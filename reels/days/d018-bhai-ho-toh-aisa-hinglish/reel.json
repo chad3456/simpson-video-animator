@@ -1,0 +1,310 @@
+{
+ "day": 18,
+ "slug": "d018-bhai-ho-toh-aisa-hinglish",
+ "format": "Hinglish storytime",
+ "lesson_id": "no-strength-like-utsaha",
+ "title": "Bhai ho toh aisa",
+ "tag": "RAM SE SEEKH",
+ "cta_sub": "KAL AGLA EPISODE",
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.08,
+ "bpm": 140,
+ "raga": "desh",
+ "seed": 127,
+ "verse": {
+  "kanda": "kishkindha",
+  "sarga": 1,
+  "shloka": 121,
+  "sanskrit": "उत्साहो बलवानार्य नास्त्युत्साहात्परं बलम् ।\nसोत्साहस्य हि लोकेषु न किञ्चिदपि दुर्लभम् ॥",
+  "iast": "utsāho balavān ārya nāsty utsāhāt paraṃ balam |\nsotsāhasya hi lokeṣu na kiñcid api durlabham ||",
+  "translation": "Enthusiasm is mighty, noble one; there is no strength greater than enthusiasm. For one who has it, nothing in the world is out of reach."
+ },
+ "art": {
+  "brothers": {
+   "lib": "golden_deer",
+   "path": "art/brothers.jpg"
+  },
+  "forest": {
+   "lib": "vishvamitra",
+   "path": "art/forest.jpg"
+  },
+  "rama": {
+   "lib": "rama_panchayan",
+   "path": "art/rama.jpg"
+  },
+  "milap": {
+   "lib": "bharat_milap",
+   "path": "art/milap.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "brothers",
+   "cam": [
+    [
+     0.55,
+     0.38,
+     1.5
+    ],
+    [
+     0.6,
+     0.35,
+     1.25
+    ]
+   ],
+   "top": "Bhai ho toh",
+   "title": "aisa hype man",
+   "hl": "HYPE",
+   "lines": [
+    {
+     "hi": "जब राम खुद टूट जाते हैं, तब उन्हें कौन उठाता है? छोटा भाई.",
+     "cap": "Jab Rama khud toot jaate hain, tab unhe kaun uthaata hai? Chhota bhai."
+    }
+   ],
+   "pops": [
+    {
+     "at": "toot",
+     "sticker": "💔"
+    },
+    {
+     "at": "bhai",
+     "sticker": "💪",
+     "sfx": "boom"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "brothers",
+   "cam": [
+    [
+     0.2,
+     0.66,
+     2.4
+    ],
+    [
+     0.22,
+     0.64,
+     2.0
+    ]
+   ],
+   "title": "PLOT TWIST",
+   "lines": [
+    {
+     "hi": "एक सोने का हिरण, और सीता गायब. अब पंपा झील पर बसंत है, और राम का दिल बिल्कुल डाउन.",
+     "cap": "Ek sone ka hiran, aur Sita gaayab. Ab Pampa jheel par basant hai, aur Rama ka dil bilkul down."
+    }
+   ],
+   "pops": [
+    {
+     "at": "hiran",
+     "sticker": "🦌",
+     "sfx": "scratch"
+    },
+    {
+     "at": "down",
+     "sticker": "📉"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ],
+   "fx": [
+    "desat",
+    "glitch"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "forest",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.6
+    ],
+    [
+     0.45,
+     0.5,
+     1.9
+    ]
+   ],
+   "lines": [
+    {
+     "hi": "लक्ष्मण कहते हैं: भैया, ये कमज़ोर मूड छोड़ो. जो खोया है, वो मेहनत से ही वापस मिलता है.",
+     "cap": "Lakshmana kehte hain: bhaiya, ye kamzor mood chhodo. Jo khoya hai, wo mehnat se hi waapas milta hai."
+    }
+   ],
+   "pops": [
+    {
+     "at": "mehnat",
+     "sticker": "🔥"
+    }
+   ],
+   "fx": [
+    "ink"
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "brothers",
+   "cam": [
+    [
+     0.72,
+     0.58,
+     1.4
+    ],
+    [
+     0.72,
+     0.56,
+     1.6
+    ]
+   ],
+   "lines": [
+    {
+     "hi": "उत्साह ही सबसे बड़ी ताकत है. उत्साह वाले के लिए दुनिया में कुछ भी मुश्किल नहीं.",
+     "cap": "Utsaah hi sabse badi taakat hai. Utsaah wale ke liye duniya mein kuch bhi mushkil nahi."
+    }
+   ],
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.3,
+     1.25
+    ],
+    [
+     0.43,
+     0.27,
+     1.6
+    ]
+   ],
+   "badge": {
+    "text": "Utsaah = power",
+    "emoji": "⚡",
+    "color": "saffron",
+    "ref": "Kishkindha Kanda 1.121–124"
+   },
+   "lines": [
+    {
+     "hi": "और राम? शोक छोड़ कर, फिर से हिम्मत में आ जाते हैं.",
+     "cap": "Aur Rama? Shok chhod kar, phir se himmat mein aa jaate hain."
+    }
+   ],
+   "pops": [
+    {
+     "at": "himmat",
+     "sticker": "🦁",
+     "sfx": "boom"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "flex",
+   "art": "milap",
+   "cam": [
+    [
+     0.45,
+     0.35,
+     1.4
+    ],
+    [
+     0.45,
+     0.3,
+     1.7
+    ]
+   ],
+   "lines": [
+    {
+     "hi": "दोस्त डाउन हो, तो बस सब ठीक हो जाएगा मत बोलो. उसे याद दिलाओ कि वो कौन है.",
+     "cap": "Dost down ho, toh bas sab theek ho jaayega mat bolo. Use yaad dilaao ki wo kaun hai."
+    }
+   ],
+   "pops": [
+    {
+     "at": "yaad",
+     "sticker": "🫵"
+    }
+   ],
+   "fx": [
+    "ink"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "title": "Ram se seekh #18",
+   "lines": [
+    {
+     "hi": "राम से सीख, दिन अठारह. अपने लक्ष्मण को टैग करो.",
+     "cap": "Ram se seekh, Day 18. Apne Lakshmana ko tag karo."
+    }
+   ],
+   "pops": [
+    {
+     "at": "tag",
+     "sticker": "🏷️"
+    }
+   ],
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "A high-energy dhol or desi hip-hop motivation track from Instagram's library",
+  "Any trending 'bro hype' or 'get up again' audio"
+ ],
+ "caption": "Bhai ho toh aisa 💪\n\nAfter Sita was taken, Rama broke down by Pampa lake. Lakshmana told him to drop the despair, because what is lost comes back only through effort, and enthusiasm is the greatest strength. Rama got up again.\n\n“उत्साहो बलवानार्य नास्त्युत्साहात्परं बलम् । सोत्साहस्य हि लोकेषु न किञ्चिदपि दुर्लभम् ॥”\nValmiki Ramayana, Kishkindha Kanda 1.121 (with 1.120–124)\n\nUtsaah = power. Apne Lakshmana ko tag karo. Day 18 of learning from Rama.",
+ "hashtags": [
+  "#Ramayana",
+  "#Valmiki",
+  "#ShriRam",
+  "#RamLakshman",
+  "#RamSeSeekh",
+  "#Motivation",
+  "#Brothers",
+  "#Reels",
+  "#SanskritShloka"
+ ]
+}
