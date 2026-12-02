@@ -1,0 +1,319 @@
+{
+ "day": 20,
+ "slug": "d020-green-flags-dad-edition",
+ "format": "green flag / red flag",
+ "lesson_id": "cant-imagine-life-without",
+ "title": "Green flags, dad edition",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "bpm": 140,
+ "raga": "bhairavi",
+ "seed": 137,
+ "verse": {
+  "kanda": "ayodhya",
+  "sarga": 12,
+  "shloka": 33,
+  "sanskrit": "क्षमा यस्मिन्दमस्त्यागः सत्यं धर्मः कृतज्ञता ।\nअप्यहिंसा च भूतानां तमृते का गतिर्मम ॥",
+  "iast": "kṣamā yasmin damas tyāgaḥ satyaṃ dharmaḥ kṛtajñatā |\napy ahiṃsā ca bhūtānāṃ tam ṛte kā gatir mama ||",
+  "translation": "In him are forgiveness, self-control, generosity, truth, dharma, gratitude, and harmlessness to all beings. Without him, what refuge do I have?"
+ },
+ "art": {
+  "chamber": {
+   "lib": "kaikeyi_chamber",
+   "path": "art/chamber.jpg"
+  },
+  "king": {
+   "lib": "kaikeyi_dasharatha",
+   "path": "art/king.jpg"
+  },
+  "crowd": {
+   "lib": "exile_orchha",
+   "path": "art/crowd.jpg"
+  },
+  "milap": {
+   "lib": "bharat_milap",
+   "path": "art/milap.jpg"
+  },
+  "court": {
+   "lib": "coronation_kangra",
+   "path": "art/court.jpg"
+  },
+  "rama": {
+   "lib": "rama_panchayan",
+   "path": "art/rama.jpg"
+  },
+  "chaos": {
+   "lib": "battle_mewar",
+   "path": "art/chaos.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "chamber",
+   "cam": [
+    [
+     0.25,
+     0.65,
+     2.0
+    ],
+    [
+     0.22,
+     0.62,
+     2.3
+    ]
+   ],
+   "top": "Green flags:",
+   "title": "DAD EDITION",
+   "hl": "DAD",
+   "vo": "King Dasharatha is begging Queen Kaikeyi not to send Rama away. And his whole argument? A list of Rama's green flags.",
+   "pops": [
+    {
+     "at": "begging",
+     "sticker": "🥺"
+    },
+    {
+     "at": "flags",
+     "sticker": "✅",
+     "sfx": "pop"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "desat"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "crowd",
+   "cam": [
+    [
+     0.5,
+     0.6,
+     1.5
+    ],
+    [
+     0.5,
+     0.55,
+     1.3
+    ]
+   ],
+   "badge": {
+    "text": "Green flag 1",
+    "emoji": "✅",
+    "color": "green",
+    "ref": "Ayodhya Kanda 12.27"
+   },
+   "vo": "Thousands of people live in that palace. Not one of them has a single complaint about Rama. Zero gossip.",
+   "pops": [
+    {
+     "at": "complaint",
+     "sticker": "🤐"
+    }
+   ],
+   "fx": [
+    "ink"
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "court",
+   "cam": [
+    [
+     0.5,
+     0.55,
+     1.5
+    ],
+    [
+     0.5,
+     0.45,
+     1.3
+    ]
+   ],
+   "badge": {
+    "text": "Green flag 2",
+    "emoji": "✅",
+    "color": "green",
+    "ref": "Ayodhya Kanda 12.29"
+   },
+   "vo": "He wins the world with truth, people in need with giving, his elders with service.",
+   "pops": [
+    {
+     "at": "giving",
+     "sticker": "🤲"
+    }
+   ],
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "milap",
+   "cam": [
+    [
+     0.45,
+     0.35,
+     1.5
+    ],
+    [
+     0.45,
+     0.3,
+     1.8
+    ]
+   ],
+   "badge": {
+    "text": "Green flag 3",
+    "emoji": "✅",
+    "color": "green",
+    "ref": "Ayodhya Kanda 12.32"
+   },
+   "vo": "And Dasharatha can't remember Rama ever saying one unkind word to anyone.",
+   "pops": [
+    {
+     "at": "unkind",
+     "sticker": "🚫"
+    }
+   ],
+   "fx": [
+    "rays"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "king",
+   "cam": [
+    [
+     0.5,
+     0.35,
+     1.2
+    ],
+    [
+     0.5,
+     0.3,
+     1.35
+    ]
+   ],
+   "vo": "Forgiveness, self-control, generosity, truth, gratitude, harming no one. Without him, where do I even go?",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "chaos",
+   "cam": [
+    [
+     0.27,
+     0.42,
+     2.2
+    ],
+    [
+     0.29,
+     0.4,
+     1.9
+    ]
+   ],
+   "badge": {
+    "text": "Red flag",
+    "emoji": "🚩",
+    "color": "red"
+   },
+   "vo": "Meanwhile us: one bad day, and the whole family group chat gets the full rant.",
+   "pops": [
+    {
+     "at": "rant",
+     "sticker": "📢",
+     "sfx": "scratch"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ],
+   "fx": [
+    "glitch",
+    "desat"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.3,
+     1.25
+    ],
+    [
+     0.43,
+     0.27,
+     1.6
+    ]
+   ],
+   "top": "The goal:",
+   "title": "be someone they can't imagine life without",
+   "hl": "CAN'T",
+   "vo": "Not the loudest. Not the richest. The one people can't imagine life without.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "title": "Day 20 of learning from Rama",
+   "vo": "Day twenty of learning from Rama. Send this to the person you can't imagine life without.",
+   "pops": [
+    {
+     "at": "Send",
+     "sticker": "📩"
+    }
+   ],
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "A soft, emotional slowed bhajan-lofi or sitar track from Instagram's library",
+  "Any trending 'irreplaceable' or 'the one' audio"
+ ],
+ "caption": "Green flags, dad edition ✅\n\nBegging Kaikeyi not to send Rama away, King Dasharatha listed his son's qualities: not one complaint from anyone in the palace, wins people with truth, giving and service, never spoke an unkind word.\n\n“क्षमा यस्मिन्दमस्त्यागः सत्यं धर्मः कृतज्ञता । अप्यहिंसा च भूतानां तमृते का गतिर्मम ॥”\nValmiki Ramayana, Ayodhya Kanda 12.33 (with 12.27–32)\n\nBe the person people can't imagine life without. Day 20 of learning from Rama.",
+ "hashtags": [
+  "#Ramayana",
+  "#Valmiki",
+  "#ShriRam",
+  "#JaiShriRam",
+  "#GreenFlags",
+  "#Family",
+  "#LifeLessons",
+  "#Reels",
+  "#SanskritShloka"
+ ]
+}
