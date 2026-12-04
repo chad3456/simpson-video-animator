@@ -1,0 +1,270 @@
+{
+ "day": 22,
+ "slug": "d022-pov-you-could-win-dirty",
+ "format": "POV storytime",
+ "lesson_id": "dharma-is-supreme",
+ "title": "POV: you could win dirty",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "bpm": 140,
+ "raga": "desh",
+ "seed": 131,
+ "verse": {
+  "kanda": "ayodhya",
+  "sarga": 21,
+  "shloka": 40,
+  "sanskrit": "धर्मो हि परमो लोके धर्मे सत्यं प्रतिष्ठितम् ।\nधर्मसंश्रितमेतच्च पितुर्वचनमुत्तमम् ॥",
+  "iast": "dharmo hi paramo loke dharme satyaṃ pratiṣṭhitam |\ndharmasaṃśritam etac ca pitur vacanam uttamam ||",
+  "translation": "Dharma is supreme in this world, and truth rests on dharma. This excellent word of my father stands on dharma."
+ },
+ "art": {
+  "chamber": {
+   "lib": "kaikeyi_chamber",
+   "path": "art/chamber.jpg"
+  },
+  "brothers": {
+   "lib": "golden_deer",
+   "path": "art/brothers.jpg"
+  },
+  "chariot": {
+   "lib": "exile_chariot",
+   "path": "art/chariot.jpg"
+  },
+  "rama": {
+   "lib": "rama_panchayan",
+   "path": "art/rama.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "chamber",
+   "cam": [
+    [
+     0.28,
+     0.72,
+     1.5
+    ],
+    [
+     0.3,
+     0.7,
+     1.3
+    ]
+   ],
+   "top": "POV:",
+   "title": "you could WIN DIRTY",
+   "hl": "WIN|DIRTY",
+   "vo": "You just lost the crown you were promised. And your brother says: one word from you, and we take it back. By force.",
+   "pops": [
+    {
+     "at": "crown",
+     "sticker": "👑"
+    },
+    {
+     "at": "force",
+     "sticker": "🏹",
+     "sfx": "boom"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "desat"
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "brothers",
+   "cam": [
+    [
+     0.66,
+     0.45,
+     1.5
+    ],
+    [
+     0.67,
+     0.42,
+     1.7
+    ]
+   ],
+   "vo": "Lakshmana is furious. With me at your side, bow in hand, who can stop you? He's ready to fight the whole city.",
+   "pops": [
+    {
+     "at": "furious",
+     "sticker": "😤"
+    },
+    {
+     "at": "city",
+     "sticker": "🔥",
+     "sfx": "scratch"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ],
+   "fx": [
+    "glitch",
+    "shake"
+   ],
+   "top": "Lakshmana:"
+  },
+  {
+   "kind": "story",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.32,
+     1.8
+    ],
+    [
+     0.43,
+     0.3,
+     2.1
+    ]
+   ],
+   "vo": "Rama doesn't yell back. He says: Lakshmana, I know how much you love me. But this isn't about winning.",
+   "pops": [
+    {
+     "at": "love",
+     "sticker": "🫶"
+    }
+   ],
+   "fx": [
+    "rays"
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.2
+    ],
+    [
+     0.5,
+     0.4,
+     1.4
+    ]
+   ],
+   "vo": "Dharma is supreme in this world. Truth itself stands on dharma. And my father's word stands on it too.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "chariot",
+   "cam": [
+    [
+     0.3,
+     0.5,
+     1.4
+    ],
+    [
+     0.42,
+     0.55,
+     1.7
+    ]
+   ],
+   "badge": {
+    "text": "Right > winning",
+    "emoji": "⚖️",
+    "color": "gold",
+    "ref": "Ayodhya Kanda 21.40"
+   },
+   "vo": "He could have taken the throne. He took the forest road instead, because the right way mattered more than the win.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "flex",
+   "art": "chariot",
+   "cam": [
+    [
+     0.42,
+     0.55,
+     1.5
+    ],
+    [
+     0.38,
+     0.5,
+     1.3
+    ]
+   ],
+   "vo": "So when you could cheat the test, game the rules, or steamroll someone to get ahead, remember: a win built on wrong doesn't hold.",
+   "pops": [
+    {
+     "at": "cheat",
+     "sticker": "🙅"
+    },
+    {
+     "at": "hold",
+     "sticker": "🧱"
+    }
+   ],
+   "fx": [
+    "ink"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "title": "Day 22 of learning from Rama",
+   "vo": "Day twenty two of learning from Rama. Send this to your ride or die who'd fight the whole city for you.",
+   "pops": [
+    {
+     "at": "Send",
+     "sticker": "📩"
+    }
+   ],
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "A slow, tense-to-calm sitar or flute track from Instagram's library",
+  "Any trending 'choose the high road' audio"
+ ],
+ "caption": "POV: you could win dirty… and you don't ⚖️\n\nWhen Rama lost the throne on the eve of his coronation, Lakshmana was furious and ready to take it back by force. Rama calmed him: \"I know your love for me,\" then explained that dharma comes first, and he would keep his father's word.\n\n“धर्मो हि परमो लोके धर्मे सत्यं प्रतिष्ठितम् । धर्मसंश्रितमेतच्च पितुर्वचनमुत्तमम् ॥”\nValmiki Ramayana, Ayodhya Kanda 21.40 (with 21.2–43)\n\nRight > winning. Day 22 of learning from Rama.",
+ "hashtags": [
+  "#Ramayana",
+  "#Valmiki",
+  "#JaiShriRam",
+  "#Lakshmana",
+  "#Dharma",
+  "#Integrity",
+  "#LifeLessons",
+  "#Reels",
+  "#SanskritShloka"
+ ]
+}
