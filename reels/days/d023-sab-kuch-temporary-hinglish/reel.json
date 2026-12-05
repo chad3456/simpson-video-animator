@@ -1,0 +1,266 @@
+{
+ "day": 23,
+ "slug": "d023-sab-kuch-temporary-hinglish",
+ "format": "Hinglish storytime",
+ "lesson_id": "impermanence",
+ "title": "Sab kuch temporary hai",
+ "tag": "RAM SE SEEKH",
+ "cta_sub": "KAL AGLA EPISODE",
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.08,
+ "bpm": 140,
+ "raga": "bhairavi",
+ "seed": 137,
+ "verse": {
+  "kanda": "ayodhya",
+  "sarga": 105,
+  "shloka": 16,
+  "sanskrit": "सर्वे क्षयान्ता निचयाः पतनान्ताः समुच्छ्रयाः ।\nसंयोगा विप्रयोगान्ता मरणान्तं च जीवितम् ॥",
+  "iast": "sarve kṣayāntā nicayāḥ patanāntāḥ samucchrayāḥ |\nsaṃyogā viprayogāntā maraṇāntaṃ ca jīvitam ||",
+  "translation": "Every hoard ends in loss, every rise ends in a fall, every meeting ends in parting, and life ends in death."
+ },
+ "art": {
+  "milap": {
+   "lib": "bharat_milap",
+   "path": "art/milap.jpg"
+  },
+  "rama": {
+   "lib": "rama_panchayan",
+   "path": "art/rama.jpg"
+  },
+  "grief": {
+   "lib": "dasharatha_death",
+   "path": "art/grief.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "milap",
+   "cam": [
+    [
+     0.45,
+     0.35,
+     1.8
+    ],
+    [
+     0.45,
+     0.32,
+     1.5
+    ]
+   ],
+   "top": "Sab kuch",
+   "title": "TEMPORARY hai",
+   "hl": "TEMPORARY",
+   "lines": [
+    {
+     "hi": "भरत रोते हुए जंगल तक आए. पापा चले गए, भैया जंगल में. अब सब खत्म?",
+     "cap": "Bharata rote hue jungle tak aaye. Papa chale gaye, bhaiya jungle mein. Ab sab khatam?"
+    }
+   ],
+   "pops": [
+    {
+     "at": "rote",
+     "sticker": "😭"
+    },
+    {
+     "at": "khatam",
+     "sticker": "💔",
+     "sfx": "boom"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "desat"
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "grief",
+   "cam": [
+    [
+     0.5,
+     0.72,
+     1.5
+    ],
+    [
+     0.52,
+     0.7,
+     1.75
+    ]
+   ],
+   "title": "PLOT TWIST",
+   "lines": [
+    {
+     "hi": "राम का दुख भी उतना ही बड़ा था. फिर भी उन्होंने भरत को एक ऐसी बात बोली, जो आज भी सीधी दिल पे लगती है.",
+     "cap": "Rama ka dukh bhi utna hi bada tha. Phir bhi unhone Bharata ko ek aisi baat boli, jo aaj bhi seedhi dil pe lagti hai."
+    }
+   ],
+   "pops": [],
+   "sfx": [
+    "scratch"
+   ],
+   "fx": [
+    "glitch",
+    "shake"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "milap",
+   "cam": [
+    [
+     0.97,
+     0.2,
+     3.0
+    ],
+    [
+     0.95,
+     0.22,
+     2.6
+    ]
+   ],
+   "lines": [
+    {
+     "hi": "हर जमा चीज़ खत्म होती है, हर ऊंचाई के बाद गिरना है. हर मिलन का अंत बिछड़ना, और ज़िंदगी का अंत मौत.",
+     "cap": "Har jama cheez khatam hoti hai, har oonchai ke baad girna hai. Har milan ka ant bichhadna, aur zindagi ka ant maut."
+    }
+   ],
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.3,
+     1.25
+    ],
+    [
+     0.43,
+     0.27,
+     1.6
+    ]
+   ],
+   "badge": {
+    "text": "Hold it lightly",
+    "emoji": "🍃",
+    "color": "saffron",
+    "ref": "Ayodhya Kanda 105.16"
+   },
+   "lines": [
+    {
+     "hi": "मतलब उदास रहना नहीं. मतलब, जो है उसकी कद्र करो, और जो जाए उसे जाने दो.",
+     "cap": "Matlab udaas rehna nahi. Matlab, jo hai uski kadar karo, aur jo jaaye use jaane do."
+    }
+   ],
+   "pops": [
+    {
+     "at": "kadar",
+     "sticker": "🫶",
+     "sfx": "boom"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "flex",
+   "art": "milap",
+   "cam": [
+    [
+     0.45,
+     0.35,
+     1.4
+    ],
+    [
+     0.45,
+     0.3,
+     1.7
+    ]
+   ],
+   "lines": [
+    {
+     "hi": "वो दोस्ती, वो जॉब, वो वायरल पोस्ट, कुछ भी परमानेंट नहीं. तो जो ज़रूरी हैं, उन्हें आज ही बता दो.",
+     "cap": "Wo dosti, wo job, wo viral post, kuch bhi permanent nahi. Toh jo zaroori hain, unhe aaj hi bata do."
+    }
+   ],
+   "pops": [
+    {
+     "at": "viral",
+     "sticker": "📱"
+    },
+    {
+     "at": "aaj",
+     "sticker": "⏳"
+    }
+   ],
+   "fx": [
+    "ink"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "title": "Ram se seekh #23",
+   "lines": [
+    {
+     "hi": "राम से सीख, दिन तेईस. जिसे मिस करते हो, उसे आज मैसेज करो.",
+     "cap": "Ram se seekh, Day 23. Jise miss karte ho, use aaj message karo."
+    }
+   ],
+   "pops": [
+    {
+     "at": "message",
+     "sticker": "📩"
+    }
+   ],
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "A slow, emotional flute or sarangi track from Instagram's library",
+  "Any trending 'nothing lasts' lo-fi audio"
+ ],
+ "caption": "Sab kuch temporary hai 🍃\n\nAfter King Dasharatha died, Bharata came to the forest at Chitrakuta, heartbroken, begging Rama to return. Rama, grieving too, consoled him with one of the most quoted verses of the Ramayana: everything that rises, falls; every meeting ends in parting.\n\n“सर्वे क्षयान्ता निचयाः पतनान्ताः समुच्छ्रयाः । संयोगा विप्रयोगान्ता मरणान्तं च जीवितम् ॥”\nValmiki Ramayana, Ayodhya Kanda 105.16\n\nHold it lightly. Jise miss karte ho, use aaj message karo. Day 23 of learning from Rama.",
+ "hashtags": [
+  "#Ramayana",
+  "#Valmiki",
+  "#ShriRam",
+  "#RamBharat",
+  "#RamSeSeekh",
+  "#Impermanence",
+  "#LifeLessons",
+  "#Reels",
+  "#SanskritShloka"
+ ]
+}
