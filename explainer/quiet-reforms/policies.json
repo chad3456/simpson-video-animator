@@ -1,0 +1,325 @@
+{
+ "note": "Candidate bank for The Quiet Reforms. Hooks and figures are LEADS, not verified facts: every number must be re-checked against a primary source (PIB, ministry dashboard, Parliament answer, CAG, Economic Survey, peer-reviewed or multilateral study) on the day the episode is made. status: bank | done.",
+ "policies": [
+  {
+   "n": 1,
+   "slug": "gem",
+   "name": "Government e-Marketplace (GeM)",
+   "since": 2016,
+   "hook": "How a website replaced a purchasing desk founded in 1860 and now handles ~₹5 lakh crore a year",
+   "source_leads": "PIB factsheet Aug 2026; Lok Sabha AU4819; Economic Survey 2021-22 (World Bank 9.75%); CAG Report 18/2020",
+   "criticism_leads": "CAG: savings not benchmarked, late payments; FY26 GMV fell 7.4%",
+   "status": "done"
+  },
+  {
+   "n": 2,
+   "slug": "ujala-led-bulbs",
+   "name": "UJALA LED bulb programme",
+   "since": 2015,
+   "hook": "Bulk buying made an LED bulb ~85% cheaper; 36+ crore bulbs distributed",
+   "source_leads": "PIB UJALA pages (PRID 1787594, factsheet 148593); EESL; newsonair '37 cr LED bulbs'",
+   "criticism_leads": "Savings are modelled, not metered; bulb quality/warranty complaints; EESL finances",
+   "status": "bank"
+  },
+  {
+   "n": 3,
+   "slug": "neem-coated-urea",
+   "name": "100% neem-coated urea",
+   "since": 2015,
+   "hook": "A coating of neem oil stopped cheap farm urea from leaking to factories",
+   "source_leads": "Dept of Fertilizers; NITI/IIM evaluation; Agriculture ministry answers",
+   "criticism_leads": "Consumption effects disputed; diversion of other fertilisers",
+   "status": "bank"
+  },
+  {
+   "n": 4,
+   "slug": "aspirational-districts",
+   "name": "Aspirational Districts Programme",
+   "since": 2018,
+   "hook": "Ranking India's 112 poorest districts against each other, monthly, in public",
+   "source_leads": "UNDP appraisal 2021; NITI 'Champions of Change' dashboard",
+   "criticism_leads": "Data quality self-reported; gains vs non-aspirational districts debated",
+   "status": "bank"
+  },
+  {
+   "n": 5,
+   "slug": "svamitva",
+   "name": "SVAMITVA drone property cards",
+   "since": 2020,
+   "hook": "Drones mapped village homes so families finally hold a title deed",
+   "source_leads": "Ministry of Panchayati Raj PIB (PRID 2225839); Lok Sabha AU1154",
+   "criticism_leads": "Disputes over boundaries; whether cards unlock bank credit",
+   "status": "bank"
+  },
+  {
+   "n": 6,
+   "slug": "jan-aushadhi",
+   "name": "Pradhan Mantri Bhartiya Janaushadhi Pariyojana",
+   "since": 2015,
+   "hook": "From ~84 to 20,000+ generic-medicine stores; claimed ~₹40,000 crore saved by citizens",
+   "source_leads": "PIB Mar 2026 doc; newsonair Nov 2025; IANS Jun 2026; PMBI JA Varta",
+   "criticism_leads": "Stock-outs; doctors' prescribing; savings method",
+   "status": "bank"
+  },
+  {
+   "n": 7,
+   "slug": "pragati",
+   "name": "PRAGATI monthly project reviews",
+   "since": 2015,
+   "hook": "A monthly video call that unstuck stalled megaprojects",
+   "source_leads": "PMO; Gates Foundation / Oxford Saïd case study (2024)",
+   "criticism_leads": "Centralisation; selection of projects reviewed",
+   "status": "bank"
+  },
+  {
+   "n": 8,
+   "slug": "ibc",
+   "name": "Insolvency and Bankruptcy Code",
+   "since": 2016,
+   "hook": "Ended the era of 'sick' companies that never died",
+   "source_leads": "IBBI quarterly newsletters; RBI FSR; Economic Survey",
+   "criticism_leads": "Haircuts of 60-70%; delays beyond 330 days",
+   "status": "bank"
+  },
+  {
+   "n": 9,
+   "slug": "faceless-assessment",
+   "name": "Faceless tax assessment and appeals",
+   "since": 2020,
+   "hook": "Your tax officer no longer knows your name, and you don't know theirs",
+   "source_leads": "CBDT; Income Tax Dept press releases; Economic Survey",
+   "criticism_leads": "Backlog of appeals; quality of orders",
+   "status": "bank"
+  },
+  {
+   "n": 10,
+   "slug": "self-attestation",
+   "name": "Self-attestation and scrapping obsolete laws",
+   "since": 2014,
+   "hook": "No more gazetted-officer stamps; 1,500+ dead laws repealed",
+   "source_leads": "DARPG; Repealing and Amending Acts 2015-2023; Legislative Dept",
+   "criticism_leads": "Implementation uneven at state level",
+   "status": "bank"
+  },
+  {
+   "n": 11,
+   "slug": "svanidhi",
+   "name": "PM SVANidhi street-vendor loans",
+   "since": 2020,
+   "hook": "Collateral-free ₹10,000 loans that built credit histories for street vendors",
+   "source_leads": "MoHUA dashboard; SBI Research report on SVANidhi",
+   "criticism_leads": "Repayment rates; loan sizes small",
+   "status": "bank"
+  },
+  {
+   "n": 12,
+   "slug": "udan",
+   "name": "UDAN regional air connectivity",
+   "since": 2016,
+   "hook": "Capped fares to make small-town flights viable",
+   "source_leads": "MoCA; CAG performance audit 2023",
+   "criticism_leads": "CAG: many routes shut after subsidy period",
+   "status": "bank"
+  },
+  {
+   "n": 13,
+   "slug": "mission-indradhanush",
+   "name": "Mission Indradhanush immunisation drive",
+   "since": 2014,
+   "hook": "Door-to-door hunting for children who missed vaccines",
+   "source_leads": "MoHFW; NFHS-4 vs NFHS-5 full immunisation; Lancet/IJMR studies",
+   "criticism_leads": "Coverage still uneven; data from HMIS vs NFHS",
+   "status": "bank"
+  },
+  {
+   "n": 14,
+   "slug": "e-sanjeevani",
+   "name": "eSanjeevani telemedicine",
+   "since": 2019,
+   "hook": "Hundreds of millions of doctor consults by video, mostly rural",
+   "source_leads": "MoHFW eSanjeevani dashboard; PIB",
+   "criticism_leads": "Quality of tele-consults; connectivity",
+   "status": "bank"
+  },
+  {
+   "n": 15,
+   "slug": "pmsma",
+   "name": "PM Surakshit Matritva Abhiyan",
+   "since": 2016,
+   "hook": "Free antenatal check-up by a specialist on the 9th of every month",
+   "source_leads": "MoHFW PMSMA portal; NFHS-5",
+   "criticism_leads": "Specialist availability",
+   "status": "bank"
+  },
+  {
+   "n": 16,
+   "slug": "kayakalp-laqshya",
+   "name": "Kayakalp and LaQshya hospital quality awards",
+   "since": 2015,
+   "hook": "Cash prizes that made government hospitals compete on cleanliness",
+   "source_leads": "MoHFW; NHSRC; studies on Kayakalp",
+   "criticism_leads": "Gaming of scores",
+   "status": "bank"
+  },
+  {
+   "n": 17,
+   "slug": "one-nation-one-ration-card",
+   "name": "One Nation One Ration Card",
+   "since": 2019,
+   "hook": "Migrant workers can draw subsidised grain anywhere",
+   "source_leads": "Dept of Food & Public Distribution; IMPDS portability data",
+   "criticism_leads": "Biometric failures; exclusion",
+   "status": "bank"
+  },
+  {
+   "n": 18,
+   "slug": "digilocker",
+   "name": "DigiLocker",
+   "since": 2015,
+   "hook": "Government documents that live in your phone and count as originals",
+   "source_leads": "MeitY; DigiLocker stats; IT Rules 2016 amendment",
+   "criticism_leads": "Privacy and data protection",
+   "status": "bank"
+  },
+  {
+   "n": 19,
+   "slug": "ewaybill-gstn",
+   "name": "E-way bill and GST e-invoicing",
+   "since": 2018,
+   "hook": "Trucks stopped queuing at state borders",
+   "source_leads": "GSTN; MoRTH; IIM Calcutta/Transport Corporation truck-speed studies",
+   "criticism_leads": "Compliance burden on small traders",
+   "status": "bank"
+  },
+  {
+   "n": 20,
+   "slug": "fastag",
+   "name": "FASTag",
+   "since": 2019,
+   "hook": "Toll plazas from minutes to seconds",
+   "source_leads": "NHAI; NPCI NETC data",
+   "criticism_leads": "Double deductions; blacklisting",
+   "status": "bank"
+  },
+  {
+   "n": 21,
+   "slug": "amrit-sarovar",
+   "name": "Mission Amrit Sarovar",
+   "since": 2022,
+   "hook": "68,000+ ponds dug or revived in under two years",
+   "source_leads": "Ministry of Rural Development; Amrit Sarovar portal",
+   "criticism_leads": "Ponds dry or poorly built (media audits)",
+   "status": "bank"
+  },
+  {
+   "n": 22,
+   "slug": "soil-health-card",
+   "name": "Soil Health Card",
+   "since": 2015,
+   "hook": "A lab report for every farm, telling farmers exactly what fertiliser to use",
+   "source_leads": "Agriculture ministry; NPC evaluation study 2017",
+   "criticism_leads": "Uptake of recommendations by farmers",
+   "status": "bank"
+  },
+  {
+   "n": 23,
+   "slug": "gram-swaraj-egram",
+   "name": "e-Gram Swaraj and panchayat finance online",
+   "since": 2020,
+   "hook": "Every village council's accounts online",
+   "source_leads": "Ministry of Panchayati Raj",
+   "criticism_leads": "Data completeness",
+   "status": "bank"
+  },
+  {
+   "n": 24,
+   "slug": "india-post-payments-bank",
+   "name": "India Post Payments Bank and postman banking",
+   "since": 2018,
+   "hook": "The postman became a mobile bank branch",
+   "source_leads": "IPPB annual reports; DoP",
+   "criticism_leads": "Profitability",
+   "status": "bank"
+  },
+  {
+   "n": 25,
+   "slug": "atal-tinkering-labs",
+   "name": "Atal Tinkering Labs",
+   "since": 2016,
+   "hook": "Robotics labs in 10,000+ government and private schools",
+   "source_leads": "NITI Aayog AIM; evaluation reports",
+   "criticism_leads": "Lab usage after grants",
+   "status": "bank"
+  },
+  {
+   "n": 26,
+   "slug": "pm-wani",
+   "name": "PM-WANI public Wi-Fi",
+   "since": 2020,
+   "hook": "Let any tea stall become a Wi-Fi hotspot, licence-free",
+   "source_leads": "DoT; TRAI",
+   "criticism_leads": "Slow uptake",
+   "status": "bank"
+  },
+  {
+   "n": 27,
+   "slug": "gati-shakti",
+   "name": "PM Gati Shakti National Master Plan",
+   "since": 2021,
+   "hook": "One digital map of every road, pipe and cable before anyone digs",
+   "source_leads": "DPIIT; Logistics Performance Index 2023",
+   "criticism_leads": "Too new to judge outcomes",
+   "status": "bank"
+  },
+  {
+   "n": 28,
+   "slug": "coal-spectrum-auctions",
+   "name": "Transparent coal and spectrum auctions",
+   "since": 2015,
+   "hook": "From allocation by letter to open e-auctions",
+   "source_leads": "Ministry of Coal; DoT; Supreme Court 2014 coal judgment",
+   "criticism_leads": "Auction failures, bid concentration",
+   "status": "bank"
+  },
+  {
+   "n": 29,
+   "slug": "rera",
+   "name": "RERA real-estate regulator",
+   "since": 2016,
+   "hook": "Builders must park 70% of buyers' money in an escrow account",
+   "source_leads": "MoHUA; state RERA dashboards",
+   "criticism_leads": "Weak enforcement in some states",
+   "status": "bank"
+  },
+  {
+   "n": 30,
+   "slug": "benami-and-shell-companies",
+   "name": "Shell-company deregistration and Benami Act",
+   "since": 2016,
+   "hook": "More than 2 lakh shell companies struck off",
+   "source_leads": "MCA; Income Tax Dept",
+   "criticism_leads": "Genuine dormant firms caught; prosecutions few",
+   "status": "bank"
+  },
+  {
+   "n": 31,
+   "slug": "poshan-tracker",
+   "name": "Poshan Tracker",
+   "since": 2021,
+   "hook": "Real-time tracking of every anganwadi child's growth",
+   "source_leads": "MWCD; Poshan Tracker dashboard",
+   "criticism_leads": "Face-authentication exclusion",
+   "status": "bank"
+  },
+  {
+   "n": 32,
+   "slug": "vibrant-villages",
+   "name": "Vibrant Villages Programme",
+   "since": 2023,
+   "hook": "Building up India's emptiest border villages",
+   "source_leads": "MHA; PIB",
+   "criticism_leads": "Early stage",
+   "status": "bank"
+  }
+ ]
+}

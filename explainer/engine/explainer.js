@@ -693,7 +693,7 @@
   function stat(p) {
     const size = p.size || 96, c = p.color || '#ffd166';
     let s = glow(0, 0, size * 2.2, c, 0.25);
-    const str = (p.prefix || '') + fmtNum(p.value || 0) + (p.suffix || '');
+    const str = (p.prefix || '') + (p.dp != null ? (p.value || 0).toFixed(p.dp) : fmtNum(p.value || 0)) + (p.suffix || '');
     s += text(str, 3, 4, size, { fill: '#050818', weight: 900, op: 0.35 }) + text(str, 0, 0, size, { fill: c, weight: 900 });
     if (p.label) s += text(p.label, 0, size * 0.78, Math.max(20, size * 0.26), { weight: 800 });
     if (p.src) s += text(p.src, 0, size * 0.78 + Math.max(20, size * 0.26) * 1.25 + 4, 16, { weight: 700, fill: '#9fb4d8' });

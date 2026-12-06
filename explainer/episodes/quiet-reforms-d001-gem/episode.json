@@ -1,0 +1,1605 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "Quiet Reforms D1",
+  "title": "GeM: The Government's Own Online Marketplace",
+  "format": "explainer",
+  "look": "collage",
+  "category": "The Quiet Reforms: India 2014-2026",
+  "rating": "general",
+  "music": "collage",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "logline": "Day 1 of The Quiet Reforms, a daily explainer on little-known Indian policies since 2014. How the Government e-Marketplace replaced a purchasing desk founded in 1860, grew from ₹422 crore to over ₹5 lakh crore a year, what the World Bank found about savings, and what the CAG flagged.",
+  "source": "PIB (Aug 2026); Lok Sabha Q.4819 (2023); Economic Survey 2021-22 / World Bank; CAG Report 18 of 2020; Business Standard; Zee Business; Outlook Business.",
+  "disclaimer": "Original animation, voice and music. Figures as of the dates cited. Not affiliated with any government body or channel.",
+  "width": 1280,
+  "height": 720
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "role": "Calm, curious guide",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-list",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "sh",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 360,
+     "w": 420,
+     "h": 520,
+     "rot": -3,
+     "kicker": "PURCHASE ORDER",
+     "head": "Shopping list",
+     "text": "Pens, paper, laptops\nchairs, printers\n[[vehicles, drones]]\nsecurity guards\ncleaning services",
+     "size": 24,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 900,
+     "y": 250,
+     "text": "WHO BUYS\nALL OF THIS?",
+     "size": 54,
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q",
+     "type": "hl",
+     "x": 900,
+     "y": 470,
+     "text": "Every ministry, army unit,\nrailway zone and [[public company]]",
+     "size": 28,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Every day, somewhere in India, a government office needs something. Pens. Laptops. A jeep. A drone. Someone to guard the gate."
+    },
+    {
+     "text": "Multiply that by every ministry, army unit, railway zone, state department and public sector company in the country."
+    },
+    {
+     "text": "That is one of the largest shopping lists on Earth. And for most of the last century, it was written on paper."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-q",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 640,
+     "y": 250,
+     "value": 0,
+     "prefix": "₹",
+     "suffix": " lakh crore",
+     "dp": 2,
+     "size": 84,
+     "color": "#ffd23f",
+     "label": "bought on one government website in 2024-25",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 5.43,
+       "dp": 2,
+       "d": 0.4,
+       "t": 2.2
+      }
+     }
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 520,
+     "text": "HOW DID A WEBSITE BECOME\nTHE GOVERNMENT'S WALLET?",
+     "size": 40,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 2,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Ministry of Commerce, FY 2024-25",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Today, a single website handles more than five lakh crore rupees of that shopping in a single year."
+    },
+    {
+     "text": "Most Indians have never heard of it."
+    },
+    {
+     "text": "So how did an online store quietly become the government's wallet? And does it actually save taxpayers money?"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "ctitle",
+   "kicker": "The Quiet Reforms · Day 1",
+   "title": "GeM",
+   "sub": "The government's own online marketplace",
+   "by": "An explainer on India's Government e-Marketplace, 2016-2026",
+   "dur": 5.5,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "cchapter",
+   "num": 1,
+   "kicker": "Part one",
+   "title": "The old\nshopping desk",
+   "sub": "1860 to 2016",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p1-history",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "tl",
+     "type": "tline",
+     "x": 640,
+     "y": 380,
+     "w": 1000,
+     "shown": 0,
+     "events": [
+      {
+       "year": "1860",
+       "text": "India Stores Dept.\nset up in London",
+       "color": "#ffd23f"
+      },
+      {
+       "year": "1922",
+       "text": "Moves to India",
+       "color": "#ffd23f"
+      },
+      {
+       "year": "1951",
+       "text": "Becomes DGS&D,\ncentral buyer",
+       "color": "#ffd23f"
+      },
+      {
+       "year": "2016",
+       "text": "GeM goes live",
+       "color": "#7bdc8c"
+      },
+      {
+       "year": "2017",
+       "text": "DGS&D wound up",
+       "color": "#ff8fab"
+      }
+     ],
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade",
+     "keys": {
+      "0": {
+       "shown": 1,
+       "d": 0.5,
+       "t": 0.6
+      },
+      "1": {
+       "shown": 2,
+       "d": 0.2,
+       "t": 0.6
+      },
+      "2": {
+       "shown": 3,
+       "d": 0.3,
+       "t": 0.8
+      },
+      "4": {
+       "shown": 5,
+       "d": 0.3,
+       "t": 1.4
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Business Standard / PTI, October 2017",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The story starts in 1860, in London. The British set up an India Stores Department to buy goods for the colony centrally."
+    },
+    {
+     "text": "In 1922 it moved to India."
+    },
+    {
+     "text": "After independence, in 1951, it became the Directorate General of Supplies and Disposals. D G S and D. For decades, it was the central government's purchasing desk."
+    },
+    {
+     "text": "It ran on rate contracts, paper tenders and inspectors. Defence and railways later got to buy some items on their own."
+    },
+    {
+     "text": "That system lasted for more than sixty years."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p1-paper",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "sheet",
+     "kind": "letter",
+     "x": 250,
+     "y": 330,
+     "w": 300,
+     "h": 380,
+     "rot": -5,
+     "head": "Vendor\nregistration",
+     "fill": 7,
+     "in": 0,
+     "d": 0.2,
+     "anim": "drop",
+     "sfx": "paper",
+     "stamp": "PENDING",
+     "stampAt": 1.2
+    },
+    {
+     "id": "b",
+     "type": "sheet",
+     "kind": "letter",
+     "x": 640,
+     "y": 350,
+     "w": 300,
+     "h": 380,
+     "rot": 2,
+     "head": "Order\nplacement",
+     "fill": 7,
+     "in": 1,
+     "d": 0.2,
+     "anim": "drop",
+     "sfx": "paper",
+     "stamp": "PENDING",
+     "stampAt": 1.2
+    },
+    {
+     "id": "c",
+     "type": "sheet",
+     "kind": "letter",
+     "x": 1030,
+     "y": 330,
+     "w": 300,
+     "h": 380,
+     "rot": -1,
+     "head": "Payment\nprocessing",
+     "fill": 7,
+     "in": 1,
+     "d": 1.4,
+     "anim": "drop",
+     "sfx": "paper",
+     "stamp": "PENDING",
+     "stampAt": 1.2
+    },
+    {
+     "id": "h",
+     "type": "hl",
+     "x": 640,
+     "y": 630,
+     "text": "Every human step is a step that can be [[delayed, or bent]].",
+     "size": 28,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Think about what one purchase needed. A supplier had to be registered by an official."
+    },
+    {
+     "text": "An order had to be placed by an official, and a payment cleared by another official, each with its own file."
+    },
+    {
+     "text": "Every human step is a step that can be slowed down, or bent. Cutting those steps out was the whole point of what came next."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "cchapter",
+   "num": 2,
+   "kicker": "Part two",
+   "title": "Building the\nstore",
+   "sub": "2016 to 2017",
+   "color": "#2f6f8f",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p2-build",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "n",
+     "type": "sheet",
+     "kind": "clip",
+     "x": 330,
+     "y": 330,
+     "w": 420,
+     "h": 440,
+     "rot": -2,
+     "head": "Group of Secretaries\nrecommends",
+     "text": "Turn DGS&D into an\n[[online marketplace]]",
+     "size": 24,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "s",
+     "type": "headline",
+     "x": 900,
+     "y": 230,
+     "text": "BUILT IN\n5 MONTHS",
+     "size": 62,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "d",
+     "type": "hl",
+     "x": 900,
+     "y": 440,
+     "text": "Live on [[9 August 2016]]",
+     "size": 32,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "gem.gov.in, About GeM; PIB, 8 Aug 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "In early twenty sixteen, a group of senior secretaries advised the Prime Minister to replace that desk with something closer to an online shop."
+    },
+    {
+     "text": "The Commerce Ministry built it in about five months."
+    },
+    {
+     "text": "The Government e-Marketplace, or GeM, went live on the ninth of August, twenty sixteen."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p2-how",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "i1",
+     "type": "icon",
+     "x": 250,
+     "y": 300,
+     "glyph": "people",
+     "r": 70,
+     "color": "#5ec8e5",
+     "label": "Any seller registers online",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "i2",
+     "type": "icon",
+     "x": 640,
+     "y": 300,
+     "glyph": "coin",
+     "r": 70,
+     "color": "#ffd23f",
+     "label": "Small buys: pick and order",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "x": 1030,
+     "y": 300,
+     "glyph": "gavel",
+     "r": 70,
+     "color": "#ff8fab",
+     "label": "Big buys: bids, reverse auctions",
+     "in": 2,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "i4",
+     "type": "icon",
+     "x": 640,
+     "y": 540,
+     "glyph": "lock",
+     "r": 50,
+     "color": "#7bdc8c",
+     "label": "Order, delivery, payment tracked online",
+     "in": 3,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "It works like the shopping apps you know. A seller signs up online, with no official to win over."
+    },
+    {
+     "text": "A government buyer can order small items directly, like adding to a cart."
+    },
+    {
+     "text": "Bigger purchases go to online bids, or to a reverse auction, where sellers undercut each other in real time."
+    },
+    {
+     "text": "Orders, deliveries and payments all leave a digital trail."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p2-rule",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 400,
+     "y": 360,
+     "w": 440,
+     "h": 480,
+     "rot": -2,
+     "kicker": "GENERAL FINANCIAL RULES, 2017",
+     "head": "Rule 149",
+     "text": "Goods and services available\non GeM must be bought\n[[through GeM]].",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "stamp": "MANDATORY",
+     "stampAt": 1.6
+    },
+    {
+     "id": "x",
+     "type": "hl",
+     "x": 930,
+     "y": 300,
+     "text": "DGS&D: wound up\nin [[late 2017]]",
+     "size": 32,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "y",
+     "type": "hl",
+     "x": 930,
+     "y": 470,
+     "text": "About [[1,100 staff]]\nmoved to other departments",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Ministry of Finance, GFR 2017; Business Standard / PTI, Oct 2017",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Then came the part that made it stick. In twenty seventeen, the Finance Ministry rewrote the rule book: if something is available on GeM, government buyers have to use GeM."
+    },
+    {
+     "text": "The old purchasing desk was wound up later that year, after more than nine decades in India."
+    },
+    {
+     "text": "About eleven hundred of its staff were moved to other departments."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "cchapter",
+   "num": 3,
+   "kicker": "Part three",
+   "title": "From a trickle\nto a flood",
+   "sub": "What the numbers say",
+   "color": "#c9822a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p3-growth",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "b",
+     "type": "bars",
+     "x": 640,
+     "y": 370,
+     "w": 1040,
+     "h": 360,
+     "max": 5.6,
+     "dp": 1,
+     "values": [
+      0.1,
+      0.2,
+      0.2,
+      0.4,
+      1.1,
+      2.0,
+      4.0,
+      5.4,
+      5.0
+     ],
+     "labels": [
+      "FY18",
+      "FY19",
+      "FY20",
+      "FY21",
+      "FY22",
+      "FY23",
+      "FY24",
+      "FY25",
+      "FY26"
+     ],
+     "colors": [
+      "#5ec8e5",
+      "#5ec8e5",
+      "#5ec8e5",
+      "#5ec8e5",
+      "#5ec8e5",
+      "#5ec8e5",
+      "#5ec8e5",
+      "#ffd23f",
+      "#ff8fab"
+     ],
+     "grow": 0,
+     "anim": "fade",
+     "keys": {
+      "1": {
+       "grow": 1,
+       "d": 0.2,
+       "t": 4.0
+      }
+     }
+    },
+    {
+     "id": "t",
+     "type": "text",
+     "x": 640,
+     "y": 90,
+     "text": "Orders placed on GeM, ₹ lakh crore per year",
+     "size": 28,
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade"
+    },
+    {
+     "id": "f",
+     "type": "label",
+     "x": 300,
+     "y": 200,
+     "text": "FY17: just ₹422 crore",
+     "color": "#5ec8e5",
+     "in": 0,
+     "d": 0.6,
+     "anim": "pop",
+     "out": 2
+    },
+    {
+     "id": "src1",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Lok Sabha Q. 4819 (Mar 2023); PIB; Zee Business, Apr 2026",
+     "in": 1,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "In its first partial year, government offices bought just four hundred and twenty two crore rupees' worth of goods on GeM."
+    },
+    {
+     "text": "Then the curve took off. One lakh crore in twenty twenty-one, twenty-two. Two lakh crore the next year. Four lakh crore the year after."
+    },
+    {
+     "text": "In the year to March twenty twenty-five, it peaked at about five point four lakh crore rupees."
+    },
+    {
+     "text": "The next year it slipped by about seven percent, to five lakh crore, mainly because public sector companies ordered less. Even so, the total since launch has passed twenty lakh crore."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-scale",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s1",
+     "type": "stat",
+     "x": 300,
+     "y": 260,
+     "value": 0,
+     "suffix": " lakh+",
+     "dp": 2,
+     "size": 72,
+     "color": "#5ec8e5",
+     "label": "buyer organisations",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 1.37,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "s2",
+     "type": "stat",
+     "x": 980,
+     "y": 260,
+     "value": 0,
+     "suffix": " lakh",
+     "size": 72,
+     "color": "#ffd23f",
+     "label": "sellers and service providers",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 25,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "s3",
+     "type": "stat",
+     "x": 640,
+     "y": 510,
+     "value": 0,
+     "suffix": "+",
+     "size": 64,
+     "color": "#ff8fab",
+     "label": "product categories, plus 350 kinds of service",
+     "in": 2,
+     "d": 0.2,
+     "keys": {
+      "2": {
+       "value": 10660,
+       "d": 0.3,
+       "t": 1.8
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB factsheet, 8 August 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "By August twenty twenty-six, more than one point three seven lakh government buyer organisations were using it."
+    },
+    {
+     "text": "On the other side, about twenty five lakh sellers and service providers."
+    },
+    {
+     "text": "And over ten thousand six hundred product categories, plus three hundred and fifty kinds of service, from security guards to housekeeping."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch4",
+   "style": "cchapter",
+   "num": 4,
+   "kicker": "Part four",
+   "title": "Does it\nsave money?",
+   "sub": "The World Bank checked",
+   "color": "#3f7a4a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p4-wb",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 330,
+     "y": 300,
+     "value": 0,
+     "suffix": "%",
+     "dp": 2,
+     "size": 96,
+     "color": "#7bdc8c",
+     "label": "average saving on the median price",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 9.75,
+       "d": 0.5,
+       "t": 2.0
+      }
+     }
+    },
+    {
+     "id": "g1",
+     "type": "stat",
+     "x": 800,
+     "y": 330,
+     "value": 0,
+     "dp": 1,
+     "suffix": "%",
+     "size": 64,
+     "color": "#ffd23f",
+     "label": "low end",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 23.5,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "g2",
+     "type": "stat",
+     "x": 1060,
+     "y": 330,
+     "value": 0,
+     "dp": 1,
+     "suffix": "%",
+     "size": 64,
+     "color": "#ffd23f",
+     "label": "high end",
+     "in": 1,
+     "d": 1.2,
+     "keys": {
+      "1": {
+       "value": 60.5,
+       "d": 1.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "gl",
+     "type": "text",
+     "x": 930,
+     "y": 190,
+     "text": "Savings in the top 5 categories",
+     "size": 24,
+     "in": 1,
+     "d": 0.2,
+     "anim": "fade"
+    },
+    {
+     "id": "w",
+     "type": "label",
+     "x": 640,
+     "y": 620,
+     "text": "More bidders per tender, better price discovery",
+     "color": "#7bdc8c",
+     "in": 2,
+     "d": 0.3,
+     "anim": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "World Bank study (Feb 2019-Jan 2020), cited in Economic Survey 2021-22",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The real test of a marketplace is price. The World Bank studied GeM purchases from February twenty nineteen to January twenty twenty."
+    },
+    {
+     "text": "It found an average saving of about nine point seven five percent on the median price. In its top five categories, savings ranged from twenty three and a half to sixty and a half percent."
+    },
+    {
+     "text": "The reason was simple competition. More sellers could see each tender, so more of them bid, and prices came down."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p4-mixed",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "bal",
+     "type": "balance",
+     "x": 640,
+     "y": 380,
+     "tilt": 0,
+     "left": "GeM",
+     "right": "Retail sites",
+     "in": 0,
+     "d": 0.3,
+     "anim": "fade"
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 250,
+     "y": 150,
+     "text": "Office recliner:\n[[22% cheaper]] on GeM",
+     "size": 24,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 1030,
+     "y": 150,
+     "text": "LED bulb:\n[[22% dearer]] on GeM",
+     "size": 24,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise",
+     "hcolor": "#ff9a8a"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Economic Survey 2021-22, price comparison table",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "But it is not a magic discount machine. The government's own Economic Survey compared GeM with retail shopping sites."
+    },
+    {
+     "text": "An office recliner was about twenty two percent cheaper on GeM."
+    },
+    {
+     "text": "An ordinary LED bulb was about twenty two percent more expensive."
+    },
+    {
+     "text": "Prices depend on how many sellers really compete, and on buyers actually comparing."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch5",
+   "style": "cchapter",
+   "num": 5,
+   "kicker": "Part five",
+   "title": "The small\nseller",
+   "sub": "Who gets the orders",
+   "color": "#7a4f9a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p5-mse",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "g",
+     "type": "gbars",
+     "x": 420,
+     "y": 380,
+     "w": 460,
+     "h": 320,
+     "max": 100,
+     "unit": "%",
+     "grow": 0,
+     "anim": "fade",
+     "series": [
+      {
+       "name": "",
+       "color": "#ffd23f"
+      }
+     ],
+     "groups": [
+      {
+       "label": "of all orders",
+       "vals": [
+        68
+       ]
+      },
+      {
+       "label": "of order value",
+       "vals": [
+        47.1
+       ]
+      }
+     ],
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "grow": 1.1,
+       "d": 0.5,
+       "t": 2.5
+      }
+     }
+    },
+    {
+     "id": "gl",
+     "type": "text",
+     "x": 420,
+     "y": 150,
+     "text": "Micro and small firms' share, 2025-26",
+     "size": 24,
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade"
+    },
+    {
+     "id": "s1",
+     "type": "stat",
+     "x": 980,
+     "y": 220,
+     "value": 0,
+     "prefix": "₹",
+     "suffix": " crore",
+     "size": 54,
+     "color": "#ff8fab",
+     "label": "to 2.1 lakh women-led small firms",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 28000,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "s2",
+     "type": "stat",
+     "x": 980,
+     "y": 470,
+     "value": 0,
+     "prefix": "₹",
+     "suffix": " crore",
+     "size": 54,
+     "color": "#5ec8e5",
+     "label": "to startups, up 36% in a year",
+     "in": 2,
+     "d": 0.2,
+     "keys": {
+      "2": {
+       "value": 19000,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB factsheet, Aug 2026; GeM CEO via Zee Business, Apr 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The quieter effect is who gets to sell. Last financial year, micro and small enterprises won sixty eight percent of GeM orders, and about forty seven percent of their value."
+    },
+    {
+     "text": "More than two lakh women-led small firms won orders worth over twenty eight thousand crore rupees."
+    },
+    {
+     "text": "Startups won about nineteen thousand crore, up thirty six percent in a year. These are sellers a paper desk in Delhi was never built to reach."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch6",
+   "style": "cchapter",
+   "num": 6,
+   "kicker": "Part six",
+   "title": "The catch",
+   "sub": "What auditors found",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p6-cag",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 360,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "CAG REPORT No. 18 OF 2020",
+     "head": "GeM audit",
+     "text": "Savings method lacked\n[[adequate benchmarking]]",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 200,
+     "text": "Only [[about 25%]] of payments\non time (Sept 2019)",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 380,
+     "text": "Seller data [[not checked]]\nagainst company records",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 920,
+     "y": 560,
+     "text": "No nationwide [[performance audit]] yet",
+     "size": 26,
+     "card": true,
+     "in": 3,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "CAG Report 18 of 2020; P. Sesh Kumar (ex-IA&AS), Indian Masterminds, 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "None of this means the system is clean. In twenty twenty, the Comptroller and Auditor General said GeM's own savings claims lacked proper benchmarking."
+    },
+    {
+     "text": "It found that, as of September twenty nineteen, only about a quarter of payments to sellers were made on time. Small suppliers live or die on that."
+    },
+    {
+     "text": "It also found sellers could enter details that did not match official company records."
+    },
+    {
+     "text": "And a former audit officer points out there is still no nationwide audit of whether GeM gets the best value, or whether sellers form cartels."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 200,
+     "text": "BORING. HUGE. WORTH WATCHING.",
+     "size": 44,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q1",
+     "type": "label",
+     "x": 640,
+     "y": 380,
+     "text": "Do prices fall in your category?",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q2",
+     "type": "label",
+     "x": 640,
+     "y": 470,
+     "text": "Are small sellers paid on time?",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q3",
+     "type": "label",
+     "x": 640,
+     "y": 560,
+     "text": "Will anyone audit value for money?",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 3.2,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Public procurement is the most boring topic in government. That is exactly why it matters: it is where tax money meets the real world."
+    },
+    {
+     "text": "GeM took a paper process from 1860 and put it online, opened it to lakhs of small sellers, and in at least one independent study, cut prices."
+    },
+    {
+     "text": "The open questions are the right ones to keep asking. Are payments on time? Are prices really competitive? And will someone audit it end to end?"
+    },
+    {
+     "text": "",
+     "dur": 2.0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "cend",
+   "title": "THE QUIET REFORMS",
+   "dur": 12,
+   "credits": [
+    "# Day 1: Government e-Marketplace (GeM)",
+    "",
+    "# Sources",
+    "PIB factsheet on GeM, 8 August 2026",
+    "Lok Sabha Unstarred Q. 4819, 29 March 2023 (year-wise order value)",
+    "Zee Business and Asianet/IANS on FY 2025-26 results, April 2026",
+    "Outlook Business on FY 2024-25 results; Business Standard on FY23, FY24",
+    "gem.gov.in, About GeM; General Financial Rules 2017, Rule 149",
+    "Business Standard / PTI, 'Century-old DGS&D to close down', Oct 2017",
+    "Economic Survey 2021-22, citing the World Bank's GeM assessment",
+    "CAG Report No. 18 of 2020, Chapter IV",
+    "P. Sesh Kumar, Indian Masterminds, 2026",
+    "",
+    "# Made with",
+    "Original paper-collage animation, voice and music",
+    "Figures as of the dates cited. Not affiliated with any government body or channel."
+   ]
+  }
+ ]
+}
