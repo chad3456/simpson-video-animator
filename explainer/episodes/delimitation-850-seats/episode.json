@@ -1,0 +1,2580 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "India Explained 1",
+  "title": "850 Seats: India's Delimitation Bill, Explained",
+  "format": "explainer",
+  "category": "Current events: India",
+  "rating": "general",
+  "music": "ambient",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "width": 1280,
+  "height": 720,
+  "logline": "Why India froze its political map for fifty years, what the December 2026 Delimitation Bill changes, the north-south dilemma, the case for and the case against.",
+  "source": "PRS Legislative Research; SCC Online; Outlook; The Wire; Census of India; Election Commission of India; Carnegie Endowment (2019).",
+  "disclaimer": "Original animation. Figures as of 6 December 2026. Not affiliated with any channel, outlet or party."
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "role": "Calm, curious guide",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-chamber",
+   "bg": {
+    "kind": "studio",
+    "pal": "midnight"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "hc",
+     "type": "hemicycle",
+     "x": 640,
+     "y": 470,
+     "r": 300,
+     "rows": 10,
+     "reveal": 0,
+     "anim": "fade",
+     "groups": [
+      {
+       "n": 543,
+       "color": "#5ec8e5",
+       "label": "Today: 543",
+       "show": false
+      },
+      {
+       "n": 272,
+       "color": "#ffb347",
+       "label": "Added: about 272",
+       "show": false
+      }
+     ],
+     "keys": {
+      "0": {
+       "reveal": 0.634,
+       "d": 0.3,
+       "t": 3.0
+      },
+      "2": {
+       "reveal": 1,
+       "d": 0.3,
+       "t": 3.0
+      }
+     }
+    },
+    {
+     "id": "q",
+     "type": "text",
+     "x": 640,
+     "y": 90,
+     "text": "543 → about 815",
+     "size": 54,
+     "in": 2,
+     "d": 2.6,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.4
+    },
+    {
+     "id": "src",
+     "type": "cite",
+     "x": 640,
+     "y": 668,
+     "text": "Constitution (132nd Amendment) Bill, 2026; PRS Legislative Research",
+     "in": 1,
+     "d": 0.6,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "This is India's Lok Sabha. Five hundred and forty-three seats, one for every constituency in the country.",
+     "say": "This is India's Lok Sabha. Five hundred and forty-three seats, one for every constituency in the country."
+    },
+    {
+     "text": "That number has not changed since the nineteen-seventies. Not when India's population more than doubled. Not when whole new states were carved out."
+    },
+    {
+     "text": "In the first week of December 2026, Parliament voted to change it. If the states agree, the house grows by half, to roughly eight hundred and fifteen elected seats, plus room for more."
+    },
+    {
+     "text": "",
+     "dur": 1.2,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-question",
+   "bg": {
+    "kind": "studio",
+    "pal": "plum"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "p1",
+     "type": "pebble",
+     "x": 360,
+     "y": 600,
+     "size": 1.0,
+     "color": "#ffb347",
+     "mood": "neutral",
+     "anim": "rise"
+    },
+    {
+     "id": "p2",
+     "type": "pebble",
+     "x": 520,
+     "y": 600,
+     "size": 0.85,
+     "color": "#5ec8e5",
+     "mood": "worried",
+     "anim": "rise",
+     "in": 0,
+     "d": 0.3
+    },
+    {
+     "id": "p3",
+     "type": "pebble",
+     "x": 230,
+     "y": 600,
+     "size": 0.75,
+     "color": "#ff8fab",
+     "mood": "happy",
+     "anim": "rise",
+     "in": 0,
+     "d": 0.6,
+     "hold": "heart"
+    },
+    {
+     "id": "t1",
+     "type": "text",
+     "x": 920,
+     "y": 230,
+     "text": "Why freeze the map\nfor 50 years?",
+     "size": 46,
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "t2",
+     "type": "text",
+     "x": 920,
+     "y": 400,
+     "text": "And why unfreeze it\nnow?",
+     "size": 46,
+     "color": "#ffb347",
+     "in": 2,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "l1",
+     "type": "label",
+     "x": 920,
+     "y": 520,
+     "text": "seats  •  the census  •  north vs south  •  women's quota",
+     "color": "#c9d3ff",
+     "in": 3,
+     "d": 0.3
+    }
+   ],
+   "lines": [
+    {
+     "text": "It sounds like an administrative detail. It is not. Who gets how many seats decides whose vote counts for how much, which regions shape the government, and when one third of Parliament finally goes to women."
+    },
+    {
+     "text": "So here is the question. Why did India freeze its own political map for fifty years?"
+    },
+    {
+     "text": "And why did the government decide that now, finally, it was time to redraw it?"
+    },
+    {
+     "text": "To answer that, we need the numbers, the history, and the fight between north and south that sits underneath all of it."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "title",
+   "title": "850 Seats",
+   "sub": "India's Delimitation Bill, explained",
+   "glyph": "building",
+   "color": "#ffb347",
+   "dur": 5.5,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "chapter",
+   "kicker": "Part 1",
+   "title": "What Just Happened",
+   "glyph": "gavel",
+   "color": "#5ec8e5",
+   "dur": 3.4,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "timeline-2026",
+   "bg": {
+    "kind": "studio",
+    "pal": "midnight"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "tl",
+     "type": "tline",
+     "x": 640,
+     "y": 360,
+     "w": 880,
+     "shown": 0,
+     "anim": "fade",
+     "events": [
+      {
+       "year": "17 Apr",
+       "text": "131st Amendment\nfails: 298 to 230",
+       "color": "#ff8fab"
+      },
+      {
+       "year": "27 Nov",
+       "text": "Cabinet clears\na new version",
+       "color": "#f2c14e"
+      },
+      {
+       "year": "1 Dec",
+       "text": "Lok Sabha:\n363 to 166",
+       "color": "#7bdc8c"
+      },
+      {
+       "year": "3 Dec",
+       "text": "Rajya Sabha:\n177 to 65",
+       "color": "#7bdc8c"
+      },
+      {
+       "year": "Next",
+       "text": "14 of 28 states ratify,\nthen President's assent",
+       "color": "#5ec8e5"
+      }
+     ],
+     "keys": {
+      "0": {
+       "shown": 1,
+       "d": 1.0,
+       "t": 0.8
+      },
+      "1": {
+       "shown": 2,
+       "d": 0.6,
+       "t": 0.8
+      },
+      "2": {
+       "shown": 3,
+       "d": 0.4,
+       "t": 0.8
+      },
+      "3": {
+       "shown": 4,
+       "d": 0.4,
+       "t": 0.8
+      },
+      "4": {
+       "shown": 5,
+       "d": 0.4,
+       "t": 0.8
+      }
+     }
+    },
+    {
+     "id": "hd",
+     "type": "text",
+     "x": 640,
+     "y": 110,
+     "text": "Two tries in one year",
+     "size": 40,
+     "anim": "drop"
+    },
+    {
+     "id": "src",
+     "type": "cite",
+     "x": 640,
+     "y": 668,
+     "text": "PRS Legislative Research; Outlook; The Wire; SCC Online, Dec 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "This bill had a false start. In April 2026, the government brought a first version, the hundred and thirty-first Amendment, to a special session of Parliament."
+    },
+    {
+     "text": "It needed a two-thirds majority. It got two hundred and ninety-eight votes to two hundred and thirty, and failed."
+    },
+    {
+     "text": "On the twenty-seventh of November, the Cabinet cleared a rewritten package. On the first of December, the Lok Sabha passed it, three hundred and sixty-three to one hundred and sixty-six, clearing the two-thirds bar by about ten votes."
+    },
+    {
+     "text": "Two days later the Rajya Sabha followed, one hundred and seventy-seven to sixty-five."
+    },
+    {
+     "text": "But it is not law yet. Because it changes how states are represented, at least half the state legislatures, fourteen of twenty-eight, must ratify it. Then the President signs. As of the sixth of December, that ratification is still underway."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "three-laws",
+   "bg": {
+    "kind": "studio",
+    "pal": "teal"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "c1",
+     "type": "card",
+     "x": 260,
+     "y": 300,
+     "w": 330,
+     "h": 200,
+     "glyph": "scales",
+     "title": "132nd Amendment",
+     "color": "#ffb347",
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "c1l",
+     "type": "label",
+     "x": 260,
+     "y": 450,
+     "text": "changes the Constitution",
+     "color": "#ffd8a8",
+     "in": 0,
+     "d": 1.0
+    },
+    {
+     "id": "c2",
+     "type": "card",
+     "x": 640,
+     "y": 300,
+     "w": 330,
+     "h": 200,
+     "glyph": "target",
+     "title": "Delimitation (Second) Bill",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "sfx": "pop"
+    },
+    {
+     "id": "c2l",
+     "type": "label",
+     "x": 640,
+     "y": 450,
+     "text": "sets up the commission",
+     "color": "#bfe9ff",
+     "in": 1,
+     "d": 1.0
+    },
+    {
+     "id": "c3",
+     "type": "card",
+     "x": 1020,
+     "y": 300,
+     "w": 330,
+     "h": 200,
+     "glyph": "building",
+     "title": "UT Laws (Amendment) Bill",
+     "color": "#7bdc8c",
+     "in": 2,
+     "d": 0.3,
+     "sfx": "pop"
+    },
+    {
+     "id": "c3l",
+     "type": "label",
+     "x": 1020,
+     "y": 450,
+     "text": "applies it to Union Territories",
+     "color": "#c8f0dd",
+     "in": 2,
+     "d": 1.0
+    },
+    {
+     "id": "stp",
+     "type": "stamp",
+     "x": 640,
+     "y": 570,
+     "text": "PASSED PARLIAMENT · AWAITING STATES",
+     "color": "#f2c14e",
+     "in": 3,
+     "d": 0.3,
+     "sfx": "thump",
+     "vol": 0.5
+    },
+    {
+     "id": "src",
+     "type": "cite",
+     "x": 640,
+     "y": 668,
+     "text": "PRS bill summaries, Nov 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "It is actually three laws travelling together. A constitutional amendment that changes the rules,"
+    },
+    {
+     "text": "a Delimitation Act that creates the commission which will redraw the map,"
+    },
+    {
+     "text": "and a smaller bill that applies the same changes to Union Territories like Puducherry and Jammu and Kashmir.",
+     "say": "and a smaller bill that applies the same changes to Union Territories like Pooducherry and Jammu and Kashmir."
+    },
+    {
+     "text": "So the accurate status is this: passed by Parliament, now waiting on the states."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "chapter",
+   "kicker": "Part 2",
+   "title": "What Is Delimitation?",
+   "glyph": "target",
+   "color": "#f2c14e",
+   "dur": 3.4,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "what-is",
+   "bg": {
+    "kind": "studio",
+    "pal": "midnight"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "dots",
+     "type": "dots",
+     "x": 640,
+     "y": 360,
+     "n": 120,
+     "cols": 15,
+     "size": 12,
+     "gap": 34,
+     "color": "#5ec8e5",
+     "alt": 0,
+     "altColor": "#ffb347",
+     "anim": "fade"
+    },
+    {
+     "id": "a1",
+     "type": "label",
+     "x": 200,
+     "y": 160,
+     "text": "How many seats per state?",
+     "color": "#ffb347",
+     "in": 1,
+     "d": 0.3,
+     "sfx": "pop"
+    },
+    {
+     "id": "a2",
+     "type": "label",
+     "x": 1080,
+     "y": 160,
+     "text": "Where do the lines go?",
+     "color": "#5ec8e5",
+     "in": 2,
+     "d": 0.3,
+     "sfx": "pop"
+    },
+    {
+     "id": "a3",
+     "type": "label",
+     "x": 640,
+     "y": 600,
+     "text": "Which seats are reserved?",
+     "color": "#ff8fab",
+     "in": 3,
+     "d": 0.3,
+     "sfx": "pop"
+    },
+    {
+     "id": "art",
+     "type": "label",
+     "x": 640,
+     "y": 100,
+     "text": "Articles 81, 82, 170, 330, 332",
+     "color": "#c9d3ff",
+     "in": 0,
+     "d": 2.0
+    },
+    {
+     "id": "src",
+     "type": "cite",
+     "x": 640,
+     "y": 668,
+     "text": "Constitution of India; Election Commission of India",
+     "in": 0,
+     "d": 0.6,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Delimitation simply means drawing limits. Every few decades, an independent commission looks at where people live and redraws the electoral map, so that each MP and each MLA represents roughly the same number of people."
+    },
+    {
+     "text": "It answers three questions. First, how many seats does each state get?"
+    },
+    {
+     "text": "Second, where exactly do the boundaries of each constituency run?"
+    },
+    {
+     "text": "And third, which of those seats are reserved, for Scheduled Castes, for Scheduled Tribes, and now, for women."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "commission",
+   "bg": {
+    "kind": "studio",
+    "pal": "teal"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "judge",
+     "type": "pebble",
+     "x": 640,
+     "y": 470,
+     "size": 1.0,
+     "color": "#f2c14e",
+     "mood": "calm",
+     "anim": "rise"
+    },
+    {
+     "id": "jl",
+     "type": "label",
+     "x": 640,
+     "y": 290,
+     "text": "Supreme Court judge (chair)",
+     "color": "#f2c14e",
+     "in": 0,
+     "d": 0.6
+    },
+    {
+     "id": "cec",
+     "type": "pebble",
+     "x": 380,
+     "y": 500,
+     "size": 0.85,
+     "color": "#5ec8e5",
+     "mood": "neutral",
+     "anim": "rise",
+     "in": 0,
+     "d": 1.6
+    },
+    {
+     "id": "cl",
+     "type": "label",
+     "x": 380,
+     "y": 545,
+     "text": "Chief Election Commissioner",
+     "color": "#5ec8e5",
+     "in": 0,
+     "d": 2.0
+    },
+    {
+     "id": "sec",
+     "type": "pebble",
+     "x": 900,
+     "y": 500,
+     "size": 0.85,
+     "color": "#7bdc8c",
+     "mood": "neutral",
+     "anim": "rise",
+     "in": 0,
+     "d": 2.6
+    },
+    {
+     "id": "sl",
+     "type": "label",
+     "x": 900,
+     "y": 545,
+     "text": "State Election Commissioner",
+     "color": "#7bdc8c",
+     "in": 0,
+     "d": 3.0
+    },
+    {
+     "id": "crowd",
+     "type": "crowd",
+     "x": 640,
+     "y": 650,
+     "n": 10,
+     "cols": 10,
+     "w": 700,
+     "rowh": 60,
+     "size": 0.35,
+     "colors": [
+      "#9fb4d8",
+      "#c9d3ff"
+     ],
+     "mood": "neutral",
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "al",
+     "type": "label",
+     "x": 640,
+     "y": 120,
+     "text": "+ 5 MPs and 5 MLAs per state: may speak, cannot vote",
+     "color": "#c9d3ff",
+     "in": 1,
+     "d": 0.6
+    },
+    {
+     "id": "gav",
+     "type": "icon",
+     "x": 1120,
+     "y": 250,
+     "glyph": "lock",
+     "r": 60,
+     "color": "#ff8fab",
+     "in": 2,
+     "d": 0.3,
+     "sfx": "pop"
+    },
+    {
+     "id": "gl",
+     "type": "label",
+     "x": 1120,
+     "y": 345,
+     "text": "orders cannot be\nchallenged in court",
+     "color": "#ff8fab",
+     "in": 2,
+     "d": 0.6
+    },
+    {
+     "id": "src",
+     "type": "cite",
+     "x": 640,
+     "y": 668,
+     "text": "Delimitation (Second) Bill, 2026, via SCC Online and PRS",
+     "in": 0,
+     "d": 0.6,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Under the new bill, the commission has three members: a serving or retired Supreme Court judge as chair, the Chief Election Commissioner or an Election Commissioner, and the election commissioner of the state being redrawn."
+    },
+    {
+     "text": "Five MPs and five MLAs from each state sit in as associate members. They can argue, but they cannot vote or sign."
+    },
+    {
+     "text": "Draft maps are published for public objections. And once the final orders are printed in the Gazette, they have the force of law, and no court can question them. That has been true of every commission since the first one."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "chapter",
+   "kicker": "Part 3",
+   "title": "Seventy Years of Redrawing",
+   "glyph": "globe",
+   "color": "#ffb347",
+   "dur": 3.4,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "history-1",
+   "bg": {
+    "kind": "studio",
+    "pal": "dusk"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "tl",
+     "type": "tline",
+     "x": 640,
+     "y": 380,
+     "w": 860,
+     "shown": 0,
+     "events": [
+      {
+       "year": "1952",
+       "text": "1st commission\n1951 census → 494 seats",
+       "color": "#f2c14e"
+      },
+      {
+       "year": "1963",
+       "text": "2nd commission\n1961 census → 522 seats",
+       "color": "#f2c14e"
+      },
+      {
+       "year": "1973",
+       "text": "3rd commission\n1971 census → 542 seats",
+       "color": "#f2c14e"
+      },
+      {
+       "year": "1976",
+       "text": "42nd Amendment\nfreezes seats till 2001",
+       "color": "#ff8fab"
+      }
+     ],
+     "keys": {
+      "0": {
+       "shown": 1,
+       "d": 0.5,
+       "t": 0.8
+      },
+      "1": {
+       "shown": 2,
+       "d": 0.3,
+       "t": 0.8
+      },
+      "2": {
+       "shown": 3,
+       "d": 0.3,
+       "t": 0.8
+      },
+      "3": {
+       "shown": 4,
+       "d": 0.5,
+       "t": 0.8
+      }
+     }
+    },
+    {
+     "id": "src",
+     "type": "cite",
+     "x": 640,
+     "y": 668,
+     "text": "Election Commission of India; Delimitation Commission Acts 1952, 1962, 1972",
+     "in": 0,
+     "d": 0.6,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The Constitution's original idea was simple. After every census, recount and redraw. India did exactly that three times."
+    },
+    {
+     "text": "The first commission, in 1952, used the 1951 census. The second, in 1963, the 1961 census, and the Lok Sabha grew."
+    },
+    {
+     "text": "The third, in 1973, used the 1971 census and set the house at five hundred and forty-two seats. Sikkim's seat later made it five hundred and forty-three."
+    },
+    {
+     "text": "Then, in 1976, during the Emergency, the forty-second Amendment pressed pause. Seat shares between states would stay on the 1971 census until the year 2001."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "why-freeze",
+   "bg": {
+    "kind": "studio",
+    "pal": "plum"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "fam",
+     "type": "pebble",
+     "x": 300,
+     "y": 560,
+     "size": 1.0,
+     "color": "#7bdc8c",
+     "mood": "happy",
+     "anim": "rise"
+    },
+    {
+     "id": "fam2",
+     "type": "pebble",
+     "x": 420,
+     "y": 560,
+     "size": 0.6,
+     "color": "#7bdc8c",
+     "mood": "happy",
+     "anim": "rise",
+     "in": 0,
+     "d": 0.3
+    },
+    {
+     "id": "fl",
+     "type": "label",
+     "x": 360,
+     "y": 330,
+     "text": "states that cut births",
+     "color": "#7bdc8c",
+     "in": 0,
+     "d": 0.8
+    },
+    {
+     "id": "scale",
+     "type": "scale",
+     "x": 900,
+     "y": 470,
+     "tilt": 0,
+     "left": "people",
+     "right": "heart",
+     "in": 1,
+     "d": 0.3,
+     "keys": {
+      "2": {
+       "tilt": -0.6,
+       "d": 0.4,
+       "t": 1.4
+      }
+     }
+    },
+    {
+     "id": "sl",
+     "type": "label",
+     "x": 900,
+     "y": 230,
+     "text": "lose seats?",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 1.4,
+     "sfx": "pop"
+    },
+    {
+     "id": "fx",
+     "type": "label",
+     "x": 640,
+     "y": 120,
+     "text": "The fix: don't move seats until growth evens out",
+     "color": "#f2c14e",
+     "in": 3,
+     "d": 0.3
+    },
+    {
+     "id": "src",
+     "type": "cite",
+     "x": 640,
+     "y": 668,
+     "text": "Statement of Objects and Reasons, 42nd and 84th Amendments",
+     "in": 0,
+     "d": 0.6,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Why freeze? Because of family planning. India was asking states to bring down their birth rates."
+    },
+    {
+     "text": "But if seats follow population, the states that succeeded, mostly in the south, would lose seats in Parliament,"
+    },
+    {
+     "text": "while states where populations kept growing would gain them. Success would be punished."
+    },
+    {
+     "text": "So the deal was: hold seat shares still, and let population growth even out across the country first."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "history-2",
+   "bg": {
+    "kind": "studio",
+    "pal": "dusk"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "tl",
+     "type": "tline",
+     "x": 640,
+     "y": 380,
+     "w": 860,
+     "shown": 0,
+     "events": [
+      {
+       "year": "2001",
+       "text": "84th Amendment: freeze\ntill first census after 2026",
+       "color": "#ff8fab"
+      },
+      {
+       "year": "2002–08",
+       "text": "Kuldip Singh commission\nredraws lines, not counts",
+       "color": "#f2c14e"
+      },
+      {
+       "year": "2023",
+       "text": "106th Amendment:\n1/3 seats for women",
+       "color": "#c792ea"
+      },
+      {
+       "year": "2026",
+       "text": "The freeze is due\nto expire",
+       "color": "#5ec8e5"
+      }
+     ],
+     "keys": {
+      "0": {
+       "shown": 1,
+       "d": 0.5,
+       "t": 0.8
+      },
+      "1": {
+       "shown": 2,
+       "d": 0.5,
+       "t": 0.8
+      },
+      "2": {
+       "shown": 3,
+       "d": 0.5,
+       "t": 0.8
+      },
+      "3": {
+       "shown": 4,
+       "d": 0.5,
+       "t": 0.8
+      }
+     }
+    },
+    {
+     "id": "src",
+     "type": "cite",
+     "x": 640,
+     "y": 668,
+     "text": "84th (2001), 87th (2003) and 106th (2023) Amendments; Delimitation Act, 2002",
+     "in": 0,
+     "d": 0.6,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "In 2001, the gap still had not closed, so the eighty-fourth Amendment extended the freeze until the first census after 2026."
+    },
+    {
+     "text": "A fourth commission, led by Justice Kuldip Singh, redrew constituency boundaries inside each state using the 2001 census. Those maps took effect in 2008, and they are the ones you vote in today. But the number of seats per state did not move."
+    },
+    {
+     "text": "Then in 2023 came the Nari Shakti Vandan Adhiniyam, the hundred and sixth Amendment. One third of seats for women, but only after the next delimitation.",
+     "say": "Then in twenty twenty-three came the Naari Shakti Vandan Adhiniyam, the hundred and sixth Amendment. One third of seats for women, but only after the next delimitation."
+    },
+    {
+     "text": "That tied everything together. No new delimitation, no women's reservation. And the freeze was running out anyway."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch4",
+   "style": "chapter",
+   "kicker": "Part 4",
+   "title": "Why It Was High Time",
+   "glyph": "alarm",
+   "color": "#ff8fab",
+   "dur": 3.4,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "per-mp",
+   "bg": {
+    "kind": "studio",
+    "pal": "midnight"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "b",
+     "type": "bars",
+     "x": 640,
+     "y": 400,
+     "w": 760,
+     "h": 300,
+     "values": [
+      10.1,
+      22.3,
+      27.0
+     ],
+     "labels": [
+      "1971",
+      "2011",
+      "2026 (est.)"
+     ],
+     "colors": [
+      "#5ec8e5",
+      "#f2c14e",
+      "#ff8fab"
+     ],
+     "unit": " lakh",
+     "max": 30,
+     "anim": "fade",
+     "title": "People per Lok Sabha MP"
+    },
+    {
+     "id": "l18",
+     "type": "label",
+     "x": 640,
+     "y": 110,
+     "text": "With ~815 seats: about 18 lakh each",
+     "color": "#7bdc8c",
+     "in": 2,
+     "d": 0.4,
+     "sfx": "pop"
+    },
+    {
+     "id": "src",
+     "type": "cite",
+     "x": 640,
+     "y": 668,
+     "text": "Census 1971 and 2011; UN population estimate for 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Start with the simplest number. In 1971, one MP represented about ten lakh people.",
+     "say": "Start with the simplest number. In nineteen seventy-one, one MP represented about ten lakh people."
+    },
+    {
+     "text": "By 2011 it was twenty-two lakh. Today it is roughly twenty-seven lakh, a crowd bigger than the population of many countries, with one voice in Parliament."
+    },
+    {
+     "text": "With around eight hundred and fifteen seats, that falls back to about eighteen lakh per MP."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "world",
+   "bg": {
+    "kind": "studio",
+    "pal": "teal"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "b",
+     "type": "bars",
+     "x": 640,
+     "y": 400,
+     "w": 820,
+     "h": 290,
+     "values": [
+      1.0,
+      7.6,
+      27.0
+     ],
+     "labels": [
+      "UK MP",
+      "US House member",
+      "Indian MP"
+     ],
+     "colors": [
+      "#7bdc8c",
+      "#5ec8e5",
+      "#ff8fab"
+     ],
+     "unit": " lakh",
+     "max": 30,
+     "anim": "fade",
+     "title": "Population per lower-house member (approx.)"
+    },
+    {
+     "id": "src",
+     "type": "cite",
+     "x": 640,
+     "y": 668,
+     "text": "UK: 650 MPs; US: 2020 census apportionment; India: 543 MPs",
+     "in": 0,
+     "d": 0.6,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Compare that with other big democracies. A British MP speaks for about one lakh people. A member of the American House, about seven and a half lakh."
+    },
+    {
+     "text": "An Indian MP, more than twenty-five lakh. No large democracy stretches its representatives this thin."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "unequal",
+   "bg": {
+    "kind": "studio",
+    "pal": "ember"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "big",
+     "type": "stat",
+     "x": 360,
+     "y": 300,
+     "value": 0,
+     "size": 80,
+     "color": "#ff8fab",
+     "label": "voters in Malkajgiri (Telangana)",
+     "keys": {
+      "0": {
+       "value": 3700000,
+       "d": 0.5,
+       "t": 2.0
+      }
+     }
+    },
+    {
+     "id": "small",
+     "type": "stat",
+     "x": 920,
+     "y": 300,
+     "value": 0,
+     "size": 80,
+     "color": "#5ec8e5",
+     "label": "voters in Lakshadweep",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 57000,
+       "d": 0.5,
+       "t": 1.6
+      }
+     }
+    },
+    {
+     "id": "same",
+     "type": "label",
+     "x": 640,
+     "y": 480,
+     "text": "Same: one MP each",
+     "color": "#f2c14e",
+     "in": 2,
+     "d": 0.3,
+     "sfx": "pop"
+    },
+    {
+     "id": "src",
+     "type": "cite",
+     "x": 640,
+     "y": 668,
+     "text": "Election Commission of India, 2024 electoral rolls (rounded)",
+     "in": 0,
+     "d": 0.6,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Inside states, the gaps are just as stark. Malkajgiri, on the edge of Hyderabad, has around thirty-seven lakh registered voters.",
+     "say": "Inside states, the gaps are just as stark. Mulkaajgiri, on the edge of Hyderabad, has around thirty-seven lakh registered voters."
+    },
+    {
+     "text": "Lakshadweep has about fifty-seven thousand."
+    },
+    {
+     "text": "Each elects exactly one MP. Some of that is geography, islands need a voice. But much of it is just a map drawn on a census from 2001, before India's cities exploded."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "women",
+   "bg": {
+    "kind": "studio",
+    "pal": "plum"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "hc",
+     "type": "hemicycle",
+     "x": 640,
+     "y": 470,
+     "r": 280,
+     "rows": 9,
+     "reveal": 0,
+     "groups": [
+      {
+       "n": 74,
+       "color": "#ff8fab",
+       "label": "Women MPs, 2024"
+      },
+      {
+       "n": 469,
+       "color": "#3a4a8a",
+       "label": "Men"
+      }
+     ],
+     "keys": {
+      "0": {
+       "reveal": 1,
+       "d": 0.3,
+       "t": 2.5
+      }
+     }
+    },
+    {
+     "id": "pct",
+     "type": "text",
+     "x": 640,
+     "y": 110,
+     "text": "13.6%",
+     "size": 60,
+     "color": "#ff8fab",
+     "in": 0,
+     "d": 2.0,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "tgt",
+     "type": "label",
+     "x": 640,
+     "y": 190,
+     "text": "Target: 33%",
+     "color": "#f2c14e",
+     "in": 1,
+     "d": 0.3,
+     "sfx": "pop"
+    },
+    {
+     "id": "src",
+     "type": "cite",
+     "x": 640,
+     "y": 668,
+     "text": "Election Commission of India, 2024; 106th Amendment Act, 2023",
+     "in": 0,
+     "d": 0.6,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Then there is the women's quota. In 2024, voters sent seventy-four women to the Lok Sabha. That is about fourteen percent."
+    },
+    {
+     "text": "Parliament already promised one third, back in 2023. But the promise was locked behind a delimitation that kept getting pushed into the future. This bill is the key."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "chamber",
+   "bg": {
+    "kind": "studio",
+    "pal": "midnight"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "hall",
+     "type": "icon",
+     "x": 640,
+     "y": 330,
+     "glyph": "building",
+     "r": 110,
+     "color": "#f2c14e",
+     "anim": "pop"
+    },
+    {
+     "id": "s888",
+     "type": "stat",
+     "x": 640,
+     "y": 520,
+     "value": 0,
+     "size": 72,
+     "color": "#f2c14e",
+     "label": "seats in the new Lok Sabha chamber (2023)",
+     "keys": {
+      "0": {
+       "value": 888,
+       "d": 0.6,
+       "t": 1.6
+      }
+     }
+    },
+    {
+     "id": "src",
+     "type": "cite",
+     "x": 640,
+     "y": 668,
+     "text": "Central Vista project, Ministry of Housing and Urban Affairs",
+     "in": 0,
+     "d": 0.6,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The government had been preparing for this for years. The new Parliament building, opened in 2023, has a Lok Sabha chamber with eight hundred and eighty-eight seats."
+    },
+    {
+     "text": "Fifty years of freeze, a quarter-century-old map, an unkept promise to women, and an empty chamber waiting. That is the government's case that it was high time."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch5",
+   "style": "chapter",
+   "kicker": "Part 5",
+   "title": "The North–South Problem",
+   "glyph": "scales",
+   "color": "#c792ea",
+   "dur": 3.4,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "share",
+   "bg": {
+    "kind": "studio",
+    "pal": "midnight"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "g",
+     "type": "gbars",
+     "x": 640,
+     "y": 400,
+     "w": 880,
+     "h": 300,
+     "max": 18,
+     "grow": 0,
+     "unit": "%",
+     "groups": [
+      {
+       "label": "Uttar Pradesh",
+       "vals": [
+        14.7,
+        16.5
+       ]
+      },
+      {
+       "label": "Bihar",
+       "vals": [
+        7.4,
+        8.6
+       ]
+      },
+      {
+       "label": "Tamil Nadu",
+       "vals": [
+        7.2,
+        6.0
+       ]
+      },
+      {
+       "label": "Kerala",
+       "vals": [
+        3.7,
+        2.8
+       ]
+      }
+     ],
+     "series": [
+      {
+       "name": "share of seats",
+       "color": "#5ec8e5"
+      },
+      {
+       "name": "share of people (2011)",
+       "color": "#ffb347"
+      }
+     ],
+     "keys": {
+      "0": {
+       "grow": 1,
+       "d": 0.3,
+       "t": 2.5
+      }
+     }
+    },
+    {
+     "id": "src",
+     "type": "cite",
+     "x": 640,
+     "y": 668,
+     "text": "Seats: 543-seat Lok Sabha; population: Census 2011",
+     "in": 0,
+     "d": 0.6,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Here is why delimitation is so explosive. Look at each state's share of seats, in blue, next to its share of people, in orange."
+    },
+    {
+     "text": "Uttar Pradesh and Bihar have more people than seats. Tamil Nadu and Kerala have more seats than people. That gap is the family-planning freeze, still working exactly as designed."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "pure-pop",
+   "bg": {
+    "kind": "studio",
+    "pal": "ember"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "g",
+     "type": "bars",
+     "x": 640,
+     "y": 420,
+     "w": 940,
+     "h": 260,
+     "max": 12,
+     "grow": 0,
+     "fmt": "int",
+     "values": [
+      11,
+      10,
+      6,
+      8,
+      8,
+      8
+     ],
+     "labels": [
+      "UP",
+      "Bihar",
+      "Rajasthan",
+      "Tamil Nadu",
+      "Kerala",
+      "AP + TG"
+     ],
+     "colors": [
+      "#7bdc8c",
+      "#7bdc8c",
+      "#7bdc8c",
+      "#ff8fab",
+      "#ff8fab",
+      "#ff8fab"
+     ],
+     "keys": {
+      "1": {
+       "grow": 1,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "hd",
+     "type": "label",
+     "x": 640,
+     "y": 110,
+     "text": "If 543 seats followed population alone",
+     "color": "#f2c14e",
+     "in": 0,
+     "d": 0.3
+    },
+    {
+     "id": "gn",
+     "type": "label",
+     "x": 400,
+     "y": 190,
+     "text": "seats gained",
+     "color": "#7bdc8c",
+     "in": 1,
+     "d": 0.5
+    },
+    {
+     "id": "ls",
+     "type": "label",
+     "x": 880,
+     "y": 190,
+     "text": "seats lost",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 0.5
+    },
+    {
+     "id": "src",
+     "type": "cite",
+     "x": 640,
+     "y": 668,
+     "text": "Estimate: Vaishnav & Hintson, Carnegie Endowment (2019), 2026 projections",
+     "in": 0,
+     "d": 0.6,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "If you simply re-shared the same five hundred and forty-three seats by today's population, the result would be dramatic."
+    },
+    {
+     "text": "One widely cited estimate, from the Carnegie Endowment, found Uttar Pradesh would gain about eleven seats and Bihar ten, while Tamil Nadu, Kerala, and the two Telugu states would each lose about eight."
+    },
+    {
+     "text": "Southern leaders called that a penalty for good governance. And the April bill, which moved away from the 1971 shares, failed partly over exactly this fear."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "fix",
+   "bg": {
+    "kind": "studio",
+    "pal": "teal"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "g",
+     "type": "gbars",
+     "x": 640,
+     "y": 410,
+     "w": 1000,
+     "h": 300,
+     "max": 125,
+     "grow": 0,
+     "unit": "",
+     "groups": [
+      {
+       "label": "UP",
+       "vals": [
+        80,
+        120
+       ]
+      },
+      {
+       "label": "Maharashtra",
+       "vals": [
+        48,
+        72
+       ]
+      },
+      {
+       "label": "Bihar",
+       "vals": [
+        40,
+        60
+       ]
+      },
+      {
+       "label": "Tamil Nadu",
+       "vals": [
+        39,
+        59
+       ]
+      },
+      {
+       "label": "Karnataka",
+       "vals": [
+        28,
+        42
+       ]
+      },
+      {
+       "label": "Kerala",
+       "vals": [
+        20,
+        30
+       ]
+      }
+     ],
+     "series": [
+      {
+       "name": "today",
+       "color": "#5ec8e5"
+      },
+      {
+       "name": "projected",
+       "color": "#ffb347"
+      }
+     ],
+     "keys": {
+      "0": {
+       "grow": 1,
+       "d": 0.6,
+       "t": 2.5
+      }
+     }
+    },
+    {
+     "id": "stp",
+     "type": "stamp",
+     "x": 640,
+     "y": 110,
+     "text": "EVERYONE +50%",
+     "color": "#7bdc8c",
+     "in": 1,
+     "d": 0.3,
+     "sfx": "thump",
+     "vol": 0.5
+    },
+    {
+     "id": "src",
+     "type": "cite",
+     "x": 640,
+     "y": 668,
+     "text": "Government projection, 28 Nov 2026, via delimitation.in; final numbers set by the Commission",
+     "in": 0,
+     "d": 0.6,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The December version solves it with a blunt instrument. Every state's seats go up by fifty percent. Uttar Pradesh, eighty to a hundred and twenty. Tamil Nadu, thirty-nine to about fifty-nine. Kerala, twenty to thirty."
+    },
+    {
+     "text": "Nobody loses a seat, and every state's share of Parliament stays almost exactly where it is. Home Minister Amit Shah's pitch was that states which controlled their population would not be punished."
+    },
+    {
+     "text": "Assemblies grow by half too. The cap on a state assembly rises from five hundred to six hundred and fifty members."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch6",
+   "style": "chapter",
+   "kicker": "Part 6",
+   "title": "The Fine Print",
+   "glyph": "folder",
+   "color": "#5ec8e5",
+   "dur": 3.4,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "fine-1",
+   "bg": {
+    "kind": "studio",
+    "pal": "midnight"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "k1",
+     "type": "card",
+     "x": 250,
+     "y": 250,
+     "w": 320,
+     "h": 190,
+     "glyph": "people",
+     "title": "Max 850 seats\n815 states + 35 UTs",
+     "color": "#ffb347",
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "k2",
+     "type": "card",
+     "x": 640,
+     "y": 250,
+     "w": 320,
+     "h": 190,
+     "glyph": "lock",
+     "title": "State shares frozen\nuntil 2051",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 0.3,
+     "sfx": "pop"
+    },
+    {
+     "id": "k3",
+     "type": "card",
+     "x": 1030,
+     "y": 250,
+     "w": 320,
+     "h": 190,
+     "glyph": "target",
+     "title": "New boundaries on\nlatest census (2011)",
+     "color": "#5ec8e5",
+     "in": 2,
+     "d": 0.3,
+     "sfx": "pop"
+    },
+    {
+     "id": "k3l",
+     "type": "label",
+     "x": 1030,
+     "y": 400,
+     "text": "Census 2027 is still being counted",
+     "color": "#bfe9ff",
+     "in": 2,
+     "d": 2.5
+    },
+    {
+     "id": "src",
+     "type": "cite",
+     "x": 640,
+     "y": 668,
+     "text": "Constitution (132nd Amendment) Bill, 2026 — PRS summary",
+     "in": 0,
+     "d": 0.6,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Now the fine print. The constitutional ceiling for the Lok Sabha rises from five hundred and fifty to eight hundred and fifty: up to eight hundred and fifteen from states and thirty-five from Union Territories."
+    },
+    {
+     "text": "The shares between states stay pinned to the 1971 census for another twenty-five years, until 2051."
+    },
+    {
+     "text": "But inside each state, the lines get redrawn on the latest published census, which in practice means 2011. The government argued that waiting for the 2027 census would delay women's reservation by years."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "fine-2",
+   "bg": {
+    "kind": "studio",
+    "pal": "plum"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "k4",
+     "type": "card",
+     "x": 250,
+     "y": 250,
+     "w": 320,
+     "h": 190,
+     "glyph": "heart",
+     "title": "1/3 seats for women\nrotating",
+     "color": "#ff8fab",
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "k5",
+     "type": "card",
+     "x": 640,
+     "y": 250,
+     "w": 320,
+     "h": 190,
+     "glyph": "shield",
+     "title": "SC/ST seats\nreset to new census",
+     "color": "#f2c14e",
+     "in": 1,
+     "d": 0.3,
+     "sfx": "pop"
+    },
+    {
+     "id": "k6",
+     "type": "card",
+     "x": 1030,
+     "y": 250,
+     "w": 320,
+     "h": 190,
+     "glyph": "calc",
+     "title": "Delimitation Act 2002\nrepealed",
+     "color": "#7bdc8c",
+     "in": 2,
+     "d": 0.3,
+     "sfx": "pop"
+    },
+    {
+     "id": "goal",
+     "type": "stamp",
+     "x": 640,
+     "y": 520,
+     "text": "TARGET: 2029 GENERAL ELECTION",
+     "color": "#5ec8e5",
+     "in": 3,
+     "d": 0.3,
+     "sfx": "thump",
+     "vol": 0.5
+    },
+    {
+     "id": "src",
+     "type": "cite",
+     "x": 640,
+     "y": 668,
+     "text": "Delimitation (Second) Bill, 2026; PRS; delimitation.in",
+     "in": 0,
+     "d": 0.6,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "One third of seats in the Lok Sabha and every assembly are reserved for women, including SC and ST women, and those reserved seats rotate between constituencies. The quota runs for fifteen years unless Parliament extends it."
+    },
+    {
+     "text": "Seats reserved for Scheduled Castes and Scheduled Tribes are recalculated on the new census, and grow along with the house."
+    },
+    {
+     "text": "The old Delimitation Act of 2002 is repealed and replaced."
+    },
+    {
+     "text": "The government's aim is to have the new map, and the women's quota, in place for the 2029 general election. No official timetable has been notified yet."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch7",
+   "style": "chapter",
+   "kicker": "Part 7",
+   "title": "The Case Against",
+   "glyph": "eye",
+   "color": "#ff7a59",
+   "dur": 3.4,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "critics-1",
+   "bg": {
+    "kind": "studio",
+    "pal": "ember"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "q1",
+     "type": "quote",
+     "x": 640,
+     "y": 200,
+     "text": "Pushed through\nwithout consensus",
+     "by": "Mallikarjun Kharge, Congress",
+     "color": "#ff8fab",
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q2",
+     "type": "quote",
+     "x": 400,
+     "y": 460,
+     "text": "Keep the house at 543\nfor 25 more years",
+     "by": "P. Chidambaram (paraphrased)",
+     "color": "#ffb347",
+     "size": 24,
+     "in": 1,
+     "d": 0.3,
+     "sfx": "pop"
+    },
+    {
+     "id": "q3",
+     "type": "quote",
+     "x": 900,
+     "y": 460,
+     "text": "A threat to\nfederal balance",
+     "by": "DMK and TMC members",
+     "color": "#5ec8e5",
+     "size": 24,
+     "in": 2,
+     "d": 0.3,
+     "sfx": "pop"
+    },
+    {
+     "id": "src",
+     "type": "cite",
+     "x": 640,
+     "y": 668,
+     "text": "Rajya Sabha debate, 3 Dec 2026, via Outlook",
+     "in": 0,
+     "d": 0.6,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Critics are not short of objections. Opposition leader Mallikarjun Kharge says he asked the Prime Minister four times since April for an all-party meeting, and that the bill went through without consensus."
+    },
+    {
+     "text": "Former finance minister P. Chidambaram warned about gerrymandering and argued the house should stay at five hundred and forty-three for another twenty-five years."
+    },
+    {
+     "text": "Members from the DMK and Trinamool raised concerns about federal balance, even though the DMK ultimately voted for the bill in the Lok Sabha.",
+     "say": "Members from the D.M.K. and Trinamool raised concerns about federal balance, even though the D.M.K. ultimately voted for the bill in the Lok Sabha."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "critics-2",
+   "bg": {
+    "kind": "studio",
+    "pal": "ember"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "c1",
+     "type": "card",
+     "x": 230,
+     "y": 260,
+     "w": 300,
+     "h": 190,
+     "glyph": "scales",
+     "title": "Unequal votes\nlocked till 2051",
+     "color": "#ff8fab",
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "c2",
+     "type": "card",
+     "x": 530,
+     "y": 260,
+     "w": 260,
+     "h": 190,
+     "glyph": "calc",
+     "title": "15-year-old\ncensus data",
+     "color": "#ffb347",
+     "in": 1,
+     "d": 0.3,
+     "sfx": "pop"
+    },
+    {
+     "id": "c3",
+     "type": "card",
+     "x": 810,
+     "y": 260,
+     "w": 260,
+     "h": 190,
+     "glyph": "lock",
+     "title": "No court\nreview",
+     "color": "#5ec8e5",
+     "in": 2,
+     "d": 0.3,
+     "sfx": "pop"
+    },
+    {
+     "id": "c4",
+     "type": "card",
+     "x": 1090,
+     "y": 260,
+     "w": 260,
+     "h": 190,
+     "glyph": "people",
+     "title": "Bigger house,\nless time each",
+     "color": "#c792ea",
+     "in": 3,
+     "d": 0.3,
+     "sfx": "pop"
+    },
+    {
+     "id": "src",
+     "type": "cite",
+     "x": 640,
+     "y": 668,
+     "text": "PRS 'Issues for Consideration', Nov 2026; The Leaflet; Vidhi Centre",
+     "in": 0,
+     "d": 0.6,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "There are structural worries too. The fifty percent rule keeps a voter in Uttar Pradesh worth less than a voter in Kerala, and locks that in until 2051. The north-south problem is postponed, not solved."
+    },
+    {
+     "text": "The new boundaries will rest on 2011 data, fifteen years old, while a fresh census is literally being counted."
+    },
+    {
+     "text": "The commission's maps cannot be challenged in court, which puts enormous trust in three people."
+    },
+    {
+     "text": "And a house of eight hundred and fifty means less speaking time per MP, and higher costs, unless Parliament also changes how it works."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "critics-3",
+   "bg": {
+    "kind": "studio",
+    "pal": "midnight"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "f",
+     "type": "feed",
+     "x": 640,
+     "y": 340,
+     "w": 620,
+     "app": "ON THE RECORD",
+     "anim": "rise",
+     "posts": [
+      {
+       "tag": "Opposition",
+       "text": "alleges MPs were pressured or paid to switch votes",
+       "color": "#ff8fab",
+       "stamp": "ALLEGED"
+      },
+      {
+       "tag": "Government",
+       "text": "rejects it; says the 50% formula came from opposition asks",
+       "color": "#5ec8e5",
+       "stamp": "DENIED"
+      },
+      {
+       "tag": "The record",
+       "text": "April: 298 for. December: 363 for.",
+       "color": "#f2c14e"
+      }
+     ],
+     "stamps": 0,
+     "keys": {
+      "1": {
+       "stamps": 1,
+       "d": 0.3,
+       "t": 1.0
+      }
+     }
+    },
+    {
+     "id": "src",
+     "type": "cite",
+     "x": 640,
+     "y": 668,
+     "text": "The Wire; Outlook, Dec 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "And then there is the vote itself. Between April and December, the government gained sixty-five votes. Opposition leaders allege MPs were pressured or paid to switch."
+    },
+    {
+     "text": "The government denies this, and says it changed the formula to a uniform fifty percent because opposition MPs asked for exactly that in April. No allegation has been proven. Both claims are on the record."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch8",
+   "style": "chapter",
+   "kicker": "Finally",
+   "title": "What Everyone Agrees On",
+   "glyph": "spark",
+   "color": "#7bdc8c",
+   "dur": 3.4,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "studio",
+    "pal": "teal"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "p1",
+     "type": "pebble",
+     "x": 420,
+     "y": 600,
+     "size": 0.95,
+     "color": "#ffb347",
+     "mood": "calm",
+     "anim": "rise"
+    },
+    {
+     "id": "p2",
+     "type": "pebble",
+     "x": 560,
+     "y": 600,
+     "size": 0.9,
+     "color": "#5ec8e5",
+     "mood": "happy",
+     "anim": "rise",
+     "in": 0,
+     "d": 0.3,
+     "hold": "heart"
+    },
+    {
+     "id": "p3",
+     "type": "pebble",
+     "x": 700,
+     "y": 600,
+     "size": 0.85,
+     "color": "#ff8fab",
+     "mood": "calm",
+     "anim": "rise",
+     "in": 0,
+     "d": 0.6
+    },
+    {
+     "id": "p4",
+     "type": "pebble",
+     "x": 840,
+     "y": 600,
+     "size": 0.9,
+     "color": "#7bdc8c",
+     "mood": "happy",
+     "anim": "rise",
+     "in": 0,
+     "d": 0.9
+    },
+    {
+     "id": "a1",
+     "type": "label",
+     "x": 640,
+     "y": 130,
+     "text": "Women's reservation should happen",
+     "color": "#f2c14e",
+     "in": 0,
+     "d": 1.2
+    },
+    {
+     "id": "a2",
+     "type": "label",
+     "x": 640,
+     "y": 190,
+     "text": "2001 maps are out of date",
+     "color": "#f2c14e",
+     "in": 0,
+     "d": 3.0
+    },
+    {
+     "id": "a3",
+     "type": "label",
+     "x": 640,
+     "y": 250,
+     "text": "No state should be punished for development",
+     "color": "#f2c14e",
+     "in": 0,
+     "d": 4.8
+    },
+    {
+     "id": "q1",
+     "type": "label",
+     "x": 640,
+     "y": 340,
+     "text": "Will 14 states ratify?  •  Will the maps be fair?  •  What happens in 2051?",
+     "color": "#bfe9ff",
+     "in": 1,
+     "d": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "text": "Strip away the shouting and there is real common ground. Almost everyone says women's reservation must happen. Almost everyone admits the 2001 maps are out of date. And no party argues that a state should lose power because it did well."
+    },
+    {
+     "text": "What remains are three questions to watch. Will fourteen states ratify? Will the commission draw maps that both sides trust? And what happens when this freeze, too, runs out in 2051?"
+    },
+    {
+     "text": "For fifty years, India chose to keep its map still. Now it has chosen to make the room bigger. Whether that was the fair fix, or just a bigger pause, is a question the next generation of voters will answer."
+    },
+    {
+     "text": "",
+     "dur": 2.4,
+     "sfx": "swell"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "end",
+   "title": "LUMEN",
+   "dur": 8,
+   "credits": [
+    "Figures as of 6 December 2026. Passed by Parliament; awaiting state ratification and assent.",
+    "PRS Legislative Research; SCC Online; Outlook; The Wire; dnpindia; Free Press Journal",
+    "delimitation.in projections; Census of India 1971 and 2011; Election Commission of India",
+    "Vaishnav and Hintson, Carnegie Endowment (2019); 42nd, 84th, 87th, 106th Amendments",
+    "Original animation, voice and music. Not affiliated with any channel, outlet or party."
+   ]
+  }
+ ]
+}
