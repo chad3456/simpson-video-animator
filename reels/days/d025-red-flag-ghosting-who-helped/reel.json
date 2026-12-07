@@ -1,0 +1,270 @@
+{
+ "day": 25,
+ "slug": "d025-red-flag-ghosting-who-helped",
+ "format": "Red flag",
+ "lesson_id": "no-atonement-for-ingratitude",
+ "title": "Red flag: ghosting who helped you",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "bpm": 140,
+ "raga": "darbari",
+ "seed": 149,
+ "verse": {
+  "kanda": "kishkindha",
+  "sarga": 34,
+  "shloka": 12,
+  "sanskrit": "गोघ्ने चैव सुरापे च चौरे भग्नव्रते तथा ।\nनिष्कृतिर्विहिता सद्भिः कृतघ्ने नास्ति निष्कृतिः ॥",
+  "iast": "goghne caiva surāpe ca caure bhagnavrate tathā |\nniṣkṛtir vihitā sadbhiḥ kṛtaghne nāsti niṣkṛtiḥ ||",
+  "translation": "For one who kills a cow, drinks liquor, steals or breaks a vow, the wise have laid down an atonement; for the ungrateful there is none."
+ },
+ "art": {
+  "party": {
+   "lib": "coronation_kangra",
+   "path": "art/party.jpg"
+  },
+  "alliance": {
+   "lib": "sugriva_alliance",
+   "path": "art/alliance.jpg"
+  },
+  "brothers": {
+   "lib": "golden_deer",
+   "path": "art/brothers.jpg"
+  },
+  "rama": {
+   "lib": "rama_panchayan",
+   "path": "art/rama.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "alliance",
+   "cam": [
+    [
+     0.17,
+     0.24,
+     2.0
+    ],
+    [
+     0.2,
+     0.26,
+     1.75
+    ]
+   ],
+   "top": "Red flag:",
+   "title": "GHOSTING who helped you",
+   "hl": "GHOSTING",
+   "vo": "Rama helps Sugriva win back his kingdom. Sugriva promises: when the rains end, my army searches for Sita. Then the rains end.",
+   "pops": [
+    {
+     "at": "kingdom",
+     "sticker": "👑"
+    },
+    {
+     "at": "end.",
+     "sticker": "☀️",
+     "sfx": "boom"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "desat"
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "party",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.6
+    ],
+    [
+     0.5,
+     0.45,
+     1.9
+    ]
+   ],
+   "title": "SEEN. NO REPLY.",
+   "vo": "And Sugriva? Lost in palace parties. The promise? Totally forgotten.",
+   "pops": [
+    {
+     "at": "parties",
+     "sticker": "🥳",
+     "sfx": "scratch"
+    },
+    {
+     "at": "forgotten",
+     "sticker": "👻"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ],
+   "fx": [
+    "glitch",
+    "shake"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "brothers",
+   "cam": [
+    [
+     0.66,
+     0.45,
+     1.5
+    ],
+    [
+     0.67,
+     0.42,
+     1.7
+    ]
+   ],
+   "vo": "So Rama sends Lakshmana. And Lakshmana walks into that palace absolutely furious.",
+   "pops": [
+    {
+     "at": "furious",
+     "sticker": "😤"
+    }
+   ],
+   "fx": [
+    "rays"
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "alliance",
+   "cam": [
+    [
+     0.43,
+     0.45,
+     1.3
+    ],
+    [
+     0.43,
+     0.42,
+     1.5
+    ]
+   ],
+   "vo": "He quotes an ancient verse: even for the worst wrongs, the wise have laid down a way to make amends. For the ungrateful, there is none.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "alliance",
+   "cam": [
+    [
+     0.3,
+     0.5,
+     2.0
+    ],
+    [
+     0.3,
+     0.5,
+     2.3
+    ]
+   ],
+   "badge": {
+    "text": "Remember who helped",
+    "emoji": "🤝",
+    "color": "gold",
+    "ref": "Kishkindha Kanda 34.12"
+   },
+   "vo": "Sugriva gets the message, says sorry, and sends his whole army out to search.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "flex",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.3
+    ],
+    [
+     0.55,
+     0.35,
+     1.6
+    ]
+   ],
+   "vo": "So the friend who helped you move, the teacher who believed in you, the coworker who covered your shift: don't ghost them once you're winning.",
+   "pops": [
+    {
+     "at": "move",
+     "sticker": "📦"
+    },
+    {
+     "at": "winning",
+     "sticker": "🏆"
+    }
+   ],
+   "fx": [
+    "ink"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "title": "Day 25 of learning from Rama",
+   "vo": "Day twenty five of learning from Rama. Tag someone you owe a thank you.",
+   "pops": [
+    {
+     "at": "Tag",
+     "sticker": "🏷️"
+    }
+   ],
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "A punchy desi-trap beat from Instagram's library",
+  "Any trending 'remember who was there' audio"
+ ],
+ "caption": "Red flag: ghosting the people who helped you 🚩\n\nRama helped Sugriva win back his kingdom, and Sugriva promised to send his army to search for Sita once the rains ended. Then he got lost in celebrations and forgot. Rama sent Lakshmana, who reminded him with an ancient verse: there is a way to make amends for almost any wrong, but not for ingratitude. Sugriva apologized and kept his word.\n\n“गोघ्ने चैव सुरापे च चौरे भग्नव्रते तथा । निष्कृतिर्विहिता सद्भिः कृतघ्ने नास्ति निष्कृतिः ॥”\nValmiki Ramayana, Kishkindha Kanda 34.12 (with 34.8–13)\n\nRemember who helped. Tag someone you owe a thank you. Day 25 of learning from Rama.",
+ "hashtags": [
+  "#Ramayana",
+  "#Valmiki",
+  "#JaiShriRam",
+  "#Lakshmana",
+  "#Sugriva",
+  "#Gratitude",
+  "#Friendship",
+  "#Reels",
+  "#SanskritShloka"
+ ]
+}
