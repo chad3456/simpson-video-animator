@@ -1,0 +1,1411 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "Quiet Reforms D2",
+  "title": "UJALA: How India Bought Its Way to Cheap LED Bulbs",
+  "format": "explainer",
+  "look": "collage",
+  "category": "The Quiet Reforms: India 2014-2026",
+  "rating": "general",
+  "music": "collage",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "logline": "Day 2 of The Quiet Reforms. How a little-known public company used bulk buying to cut the price of an LED bulb from ₹450-500 to ₹70, moved the whole market, and what independent evaluators say about the claimed power savings.",
+  "source": "Ministry of Power / PIB (Jan 2025); PIB UJALA factsheet; KfW ex-post evaluation of EESL (2024); Prayas Energy Group (2017).",
+  "disclaimer": "Original animation, voice and music. Figures as of the dates cited. Not affiliated with any government body or channel.",
+  "width": 1280,
+  "height": 720
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "role": "Calm, curious guide",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-bulbs",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 330,
+     "y": 220,
+     "text": "Old bulb: [[₹10 to 15]]",
+     "size": 34,
+     "card": true,
+     "in": 0,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 330,
+     "y": 360,
+     "text": "LED bulb: [[₹450 to 500]]",
+     "size": 34,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise",
+     "hcolor": "#ff9a8a"
+    },
+    {
+     "id": "i",
+     "type": "icon",
+     "x": 900,
+     "y": 250,
+     "glyph": "spark",
+     "r": 110,
+     "color": "#ffd23f",
+     "in": 2,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "il",
+     "type": "hl",
+     "x": 900,
+     "y": 420,
+     "text": "Same light, about [[90% less power]]",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.6,
+     "anim": "rise"
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 600,
+     "text": "WHO PAYS 40 TIMES MORE FOR A BULB?",
+     "size": 38,
+     "bg": "#1d1b19",
+     "color": "#f4ecdc",
+     "in": 3,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Ministry of Power, 'UJALA: 10 Years', PIB, 6 Jan 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "In twenty fourteen, an ordinary bulb in an Indian shop cost ten or fifteen rupees."
+    },
+    {
+     "text": "An LED bulb, giving the same light, cost four hundred and fifty to five hundred rupees."
+    },
+    {
+     "text": "The LED used about ninety percent less electricity. Over its life it would pay for itself many times over."
+    },
+    {
+     "text": "But almost nobody buys a bulb that costs forty times more, however clever the maths."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-q",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 640,
+     "y": 240,
+     "value": 0,
+     "prefix": "₹",
+     "size": 130,
+     "color": "#ffd23f",
+     "label": "an LED bulb at a government counter today",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 70,
+       "d": 0.4,
+       "t": 2.0
+      }
+     }
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 520,
+     "text": "HOW DO YOU MAKE A BULB\n85% CHEAPER?",
+     "size": 42,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Ministry of Power, PIB, 6 Jan 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Ten years later, the same kind of bulb sells for seventy rupees at government counters, and LEDs light most Indian homes."
+    },
+    {
+     "text": "So how did a government make a bulb about eighty five percent cheaper, without paying for it? And did it save as much power as it says?"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "ctitle",
+   "kicker": "The Quiet Reforms · Day 2",
+   "title": "UJALA",
+   "sub": "How India bought its way to cheap LED bulbs",
+   "by": "An explainer on the Unnat Jyoti by Affordable LEDs for All programme, 2015-2025",
+   "dur": 5.5,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "cchapter",
+   "num": 1,
+   "kicker": "Part one",
+   "title": "The price\ntrap",
+   "sub": "Why good tech stays expensive",
+   "color": "#c9822a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p1-trap",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "c1",
+     "type": "label",
+     "x": 360,
+     "y": 220,
+     "text": "Few buyers",
+     "color": "#5ec8e5",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "c2",
+     "type": "label",
+     "x": 920,
+     "y": 220,
+     "text": "Small factories",
+     "color": "#ffd23f",
+     "in": 0,
+     "d": 1.4,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "c3",
+     "type": "label",
+     "x": 920,
+     "y": 480,
+     "text": "High prices",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "c4",
+     "type": "label",
+     "x": 360,
+     "y": 480,
+     "text": "Even fewer buyers",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "a1",
+     "type": "scrib",
+     "kind": "arrow",
+     "x": 470,
+     "y": 220,
+     "x2": 330,
+     "y2": 0,
+     "bend": 0,
+     "color": "#e6ebff",
+     "width": 5,
+     "in": 0,
+     "d": 1.0,
+     "anim": "none"
+    },
+    {
+     "id": "a2",
+     "type": "scrib",
+     "kind": "arrow",
+     "x": 920,
+     "y": 260,
+     "x2": 1,
+     "y2": 180,
+     "bend": 0,
+     "color": "#e6ebff",
+     "width": 5,
+     "in": 1,
+     "d": 0,
+     "anim": "none"
+    },
+    {
+     "id": "a3",
+     "type": "scrib",
+     "kind": "arrow",
+     "x": 810,
+     "y": 480,
+     "x2": -330,
+     "y2": 0,
+     "bend": 0,
+     "color": "#e6ebff",
+     "width": 5,
+     "in": 1,
+     "d": 1.0,
+     "anim": "none"
+    },
+    {
+     "id": "a4",
+     "type": "scrib",
+     "kind": "arrow",
+     "x": 360,
+     "y": 440,
+     "x2": 1,
+     "y2": -180,
+     "bend": 0,
+     "color": "#e6ebff",
+     "width": 5,
+     "in": 2,
+     "d": 0,
+     "anim": "none"
+    },
+    {
+     "id": "t",
+     "type": "text",
+     "x": 640,
+     "y": 350,
+     "text": "the loop",
+     "size": 30,
+     "in": 2,
+     "d": 0.6,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Economists call this a chicken and egg problem. Few people buy LEDs, so factories make them in small batches."
+    },
+    {
+     "text": "Small batches keep prices high, and high prices keep buyers away."
+    },
+    {
+     "text": "The loop can last for years, while millions of homes keep burning power-hungry bulbs."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "cchapter",
+   "num": 2,
+   "kicker": "Part two",
+   "title": "Buy in bulk,\nsell at cost",
+   "sub": "The Puducherry experiment",
+   "color": "#2f6f8f",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p2-eesl",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "e",
+     "type": "sheet",
+     "kind": "clip",
+     "x": 330,
+     "y": 340,
+     "w": 430,
+     "h": 460,
+     "rot": -2,
+     "head": "EESL",
+     "text": "A joint venture of public\nsector power companies.\n[[Buys in bulk, sells at cost.]]",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "p",
+     "type": "hl",
+     "x": 920,
+     "y": 230,
+     "text": "2014 pilot, Puducherry:\n[[6 lakh LEDs]], 2 lakh homes",
+     "size": 28,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "q",
+     "type": "hl",
+     "x": 920,
+     "y": 430,
+     "text": "Pay in instalments\non your [[power bill]]",
+     "size": 28,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB UJALA factsheet; Ministry of Power",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The answer came from a little-known public company, Energy Efficiency Services Limited, or E E S L, owned by state-run power firms."
+    },
+    {
+     "text": "In twenty fourteen it ran a pilot in Puducherry: about six lakh LED bulbs for around two lakh households."
+    },
+    {
+     "text": "Families could pay in small instalments added to their electricity bill. The bulb paid for itself through lower bills."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p2-launch",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "tl",
+     "type": "tline",
+     "x": 640,
+     "y": 380,
+     "w": 1000,
+     "shown": 0,
+     "events": [
+      {
+       "year": "2014",
+       "text": "Puducherry pilot\nat ₹310 a bulb",
+       "color": "#ffd23f"
+      },
+      {
+       "year": "2014-15",
+       "text": "Andhra Pradesh\nat ₹204",
+       "color": "#ffd23f"
+      },
+      {
+       "year": "Jan 2015",
+       "text": "National launch",
+       "color": "#7bdc8c"
+      },
+      {
+       "year": "2017-18",
+       "text": "Tender price\nabout ₹38 to 39",
+       "color": "#7bdc8c"
+      },
+      {
+       "year": "2025",
+       "text": "36.87 crore\nbulbs",
+       "color": "#ff8fab"
+      }
+     ],
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade",
+     "keys": {
+      "0": {
+       "shown": 2,
+       "d": 0.5,
+       "t": 1.5
+      },
+      "1": {
+       "shown": 3,
+       "d": 0.5,
+       "t": 0.6
+      },
+      "2": {
+       "shown": 4,
+       "d": 0.4,
+       "t": 0.8
+      },
+      "3": {
+       "shown": 5,
+       "d": 0.4,
+       "t": 0.8
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB UJALA factsheet; KfW ex-post evaluation of EESL, 2024",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The Puducherry bulbs were bought at three hundred and ten rupees each. In Andhra Pradesh, a bigger order brought it down to about two hundred and four."
+    },
+    {
+     "text": "On the fifth of January, twenty fifteen, the Prime Minister launched it nationwide. It was later given the name UJALA."
+    },
+    {
+     "text": "Each national tender was bigger than the last. By twenty seventeen and eighteen, EESL was paying manufacturers only about thirty eight or thirty nine rupees a bulb."
+    },
+    {
+     "text": "By January twenty twenty-five, it had handed out about thirty six point nine crore LED bulbs."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "cchapter",
+   "num": 3,
+   "kicker": "Part three",
+   "title": "The whole\nmarket moved",
+   "sub": "Not just government bulbs",
+   "color": "#3f7a4a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p3-price",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "b",
+     "type": "bars",
+     "x": 640,
+     "y": 380,
+     "w": 900,
+     "h": 340,
+     "max": 620,
+     "fmt": "int",
+     "values": [
+      595,
+      110,
+      310,
+      39
+     ],
+     "labels": [
+      "Shops, 2014",
+      "Shops, 2019",
+      "Tender, 2014",
+      "Tender, 2018"
+     ],
+     "colors": [
+      "#ff8fab",
+      "#ff8fab",
+      "#ffd23f",
+      "#ffd23f"
+     ],
+     "grow": 0,
+     "anim": "fade",
+     "keys": {
+      "0": {
+       "grow": 1,
+       "d": 0.3,
+       "t": 4.0
+      }
+     }
+    },
+    {
+     "id": "t",
+     "type": "text",
+     "x": 640,
+     "y": 90,
+     "text": "Price of an LED bulb, ₹",
+     "size": 28,
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "KfW ex-post evaluation of EESL, 2024",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Here is the part that rarely gets told. The price did not fall only at government counters."
+    },
+    {
+     "text": "A German development bank, KfW, which helped finance EESL, found that the average shop price of an LED bulb fell from about five hundred and ninety five rupees in January twenty fourteen to about one hundred and ten by August twenty nineteen."
+    },
+    {
+     "text": "It credited that mainly to UJALA's giant orders, which let factories scale up. So every buyer benefited, not only those at the counters."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-market",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s1",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "dp": 1,
+     "suffix": "%",
+     "size": 80,
+     "color": "#5ec8e5",
+     "label": "India's share of world LED demand, 2013-14",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 0.1,
+       "d": 0.3,
+       "t": 1.0
+      }
+     }
+    },
+    {
+     "id": "s2",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": "%",
+     "size": 80,
+     "color": "#ffd23f",
+     "label": "by 2015-16",
+     "in": 0,
+     "d": 2.0,
+     "keys": {
+      "0": {
+       "value": 12,
+       "d": 2.0,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "s3",
+     "type": "stat",
+     "x": 640,
+     "y": 520,
+     "value": 0,
+     "suffix": " crore",
+     "size": 72,
+     "color": "#ff8fab",
+     "label": "LED bulbs sold in the market overall",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 408,
+       "d": 0.3,
+       "t": 1.6
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB UJALA factsheet; Ministry of Power, Jan 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "India went from about a tenth of a percent of world LED demand in twenty thirteen, fourteen, to about twelve percent just two years later."
+    },
+    {
+     "text": "By twenty twenty-five, the government counts more than four hundred crore LED bulbs sold in the open market, more than ten times what UJALA handed out itself."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch4",
+   "style": "cchapter",
+   "num": 4,
+   "kicker": "Part four",
+   "title": "The claimed\nsavings",
+   "sub": "Ministry of Power figures",
+   "color": "#7a4f9a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p4-claims",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s1",
+     "type": "stat",
+     "x": 330,
+     "y": 220,
+     "value": 0,
+     "suffix": " bn kWh",
+     "size": 64,
+     "color": "#ffd23f",
+     "label": "electricity saved a year",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 47.9,
+       "dp": 1,
+       "d": 0.3,
+       "t": 1.5
+      }
+     },
+     "dp": 1
+    },
+    {
+     "id": "s2",
+     "type": "stat",
+     "x": 950,
+     "y": 220,
+     "value": 0,
+     "suffix": " MW",
+     "size": 64,
+     "color": "#5ec8e5",
+     "label": "peak demand avoided",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 9586,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "s3",
+     "type": "stat",
+     "x": 330,
+     "y": 500,
+     "value": 0,
+     "prefix": "₹",
+     "suffix": " crore",
+     "size": 64,
+     "color": "#7bdc8c",
+     "label": "saved on bills a year",
+     "in": 2,
+     "d": 0.2,
+     "keys": {
+      "2": {
+       "value": 19153,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "s4",
+     "type": "stat",
+     "x": 950,
+     "y": 500,
+     "value": 0,
+     "suffix": " crore",
+     "size": 64,
+     "color": "#ff8fab",
+     "label": "LED street lights too",
+     "in": 3,
+     "d": 0.2,
+     "keys": {
+      "3": {
+       "value": 1.34,
+       "d": 0.3,
+       "t": 1.5
+      }
+     },
+     "dp": 2
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Ministry of Power, 'UJALA: 10 Years', PIB, 6 Jan 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The Ministry of Power puts the savings at about forty eight billion units of electricity a year."
+    },
+    {
+     "text": "It says that avoided about nine and a half thousand megawatts of peak demand, about as much as a dozen large eight-hundred-megawatt coal units."
+    },
+    {
+     "text": "And it values the saving on household bills at about nineteen thousand crore rupees a year."
+    },
+    {
+     "text": "A sister programme replaced more than one point three crore street lights with LEDs."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch5",
+   "style": "cchapter",
+   "num": 5,
+   "kicker": "Part five",
+   "title": "The catch",
+   "sub": "Savings on paper, savings on the meter",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p5-deemed",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "THE ASSUMPTIONS",
+     "head": "'Deemed' savings",
+     "text": "Every bulb is used.\nEvery bulb replaces\na [[60-watt]] old bulb.\nEach burns [[7 to 8 hours]] a day.",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 210,
+     "text": "Prayas survey, 2017:\nLEDs mostly replaced [[CFLs]]",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 400,
+     "text": "KfW, 2024: 7 hours is [[too high]];\nUN climate body uses 3.5",
+     "size": 26,
+     "card": true,
+     "in": 3,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 920,
+     "y": 580,
+     "text": "Half the hours, roughly\n[[half the savings]]",
+     "size": 26,
+     "card": true,
+     "in": 4,
+     "d": 0.3,
+     "anim": "rise",
+     "hcolor": "#ff9a8a"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Prayas (Energy Group), Aug 2017; KfW ex-post evaluation, 2024",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Now the catch. Those savings are not measured on anyone's meter. They are calculated from assumptions."
+    },
+    {
+     "text": "The model assumes every bulb is used, every bulb replaces a sixty watt old bulb, and each one burns seven or eight hours a day."
+    },
+    {
+     "text": "In twenty seventeen, the Pune research group Prayas surveyed about a thousand households in three cities. LEDs had mostly replaced energy-saving CFLs, not old bulbs, so each swap saved less."
+    },
+    {
+     "text": "KfW's twenty twenty-four evaluation called seven hours too high, noting that the U N climate body uses three and a half."
+    },
+    {
+     "text": "If bulbs really burn half as long, the real savings could be roughly half the official figure. Prayas noted that no comprehensive national evaluation had been done."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p5-money",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "g",
+     "type": "gbars",
+     "x": 420,
+     "y": 380,
+     "w": 520,
+     "h": 300,
+     "max": 30,
+     "unit": "%",
+     "grow": 0,
+     "anim": "fade",
+     "series": [
+      {
+       "name": "",
+       "color": "#ff8fab"
+      }
+     ],
+     "groups": [
+      {
+       "label": "2022",
+       "vals": [
+        13
+       ]
+      },
+      {
+       "label": "2023",
+       "vals": [
+        23
+       ]
+      }
+     ],
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "grow": 1.1,
+       "d": 0.5,
+       "t": 2.5
+      }
+     }
+    },
+    {
+     "id": "gl",
+     "type": "text",
+     "x": 420,
+     "y": 150,
+     "text": "EESL net loss on its business, % (KfW)",
+     "size": 24,
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade"
+    },
+    {
+     "id": "f",
+     "type": "hl",
+     "x": 960,
+     "y": 260,
+     "text": "Bulb failures:\n[[2% to 14%]] by city",
+     "size": 26,
+     "card": "#fbf7ee",
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "m",
+     "type": "hl",
+     "x": 960,
+     "y": 460,
+     "text": "Some towns [[didn't repay]]\nfor street lights",
+     "size": 26,
+     "card": "#fbf7ee",
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "KfW ex-post evaluation of EESL, 2024; Prayas, 2017",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The company behind it paid a price too. KfW found EESL's returns turned negative: minus thirteen percent in twenty twenty-two and minus twenty three in twenty twenty-three."
+    },
+    {
+     "text": "Surveys found between two and fourteen percent of bulbs failed, and many families never claimed the warranty."
+    },
+    {
+     "text": "And some municipalities did not repay for their LED street lights for long periods, which squeezed EESL's cash and forced it to cut back."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p5-but",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "headline",
+     "x": 640,
+     "y": 220,
+     "text": "47% TO 73%",
+     "size": 90,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "t",
+     "type": "hl",
+     "x": 640,
+     "y": 420,
+     "text": "of surveyed households said they\nwould [[not have bought an LED]] without UJALA",
+     "size": 30,
+     "card": true,
+     "in": 0,
+     "d": 1.0,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Prayas (Energy Group), 2017; KfW, 2024",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Still, the core idea held up. In the same surveys, forty seven to seventy three percent of households said they would not have bought an LED without the programme."
+    },
+    {
+     "text": "And KfW's evaluators rate the bulk buying itself a clear strength: it lowered LED prices for every consumer in India."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 200,
+     "text": "THE STATE AS A BULK BUYER",
+     "size": 46,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q1",
+     "type": "label",
+     "x": 640,
+     "y": 380,
+     "text": "Can it work for fans, ACs, solar pumps?",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q2",
+     "type": "label",
+     "x": 640,
+     "y": 470,
+     "text": "Who measures savings on real meters?",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q3",
+     "type": "label",
+     "x": 640,
+     "y": 560,
+     "text": "Who pays when the buyer's books go red?",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 3.2,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "UJALA is a rare case of a government not banning, taxing or subsidising its way to a goal, but simply using its size as a buyer to break a market's price trap."
+    },
+    {
+     "text": "The open questions: can the trick work for fans, air conditioners and solar pumps? Will anyone measure savings on real meters? And who pays when the buyer runs at a loss?"
+    },
+    {
+     "text": "",
+     "dur": 2.0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "cend",
+   "title": "THE QUIET REFORMS",
+   "dur": 12,
+   "credits": [
+    "# Day 2: UJALA LED bulbs",
+    "",
+    "# Sources",
+    "Ministry of Power, 'UJALA: 10 Years of Energy-Efficient Lighting', PIB, 6 January 2025",
+    "PIB factsheet on UJALA (pilot, procurement prices, global demand share)",
+    "KfW, Ex-post evaluation of EESL I and II, 2024",
+    "Prayas (Energy Group), Understanding the impacts of India's LED bulb programme,",
+    "'UJALA', Chunekar, Mulay and Kelkar, August 2017",
+    "",
+    "# Made with",
+    "Original paper-collage animation, voice and music",
+    "Figures as of the dates cited. Not affiliated with any government body or channel."
+   ]
+  }
+ ]
+}
