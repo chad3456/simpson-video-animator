@@ -1,0 +1,336 @@
+{
+ "day": 1,
+ "ep": 1,
+ "slug": "shiva-e001-where-it-begins",
+ "series": "purana",
+ "purana": "shiva",
+ "title": "Episode 1: where it begins",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "journey": {
+  "label": "Vidyeshvara Samhita",
+  "chapter": 1,
+  "of": 25
+ },
+ "cta_sub": "EPISODE 2 TOMORROW",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "bpm": 136,
+ "raga": "bhairav",
+ "seed": 301,
+ "verse": {
+  "purana": "shiva",
+  "book": "1",
+  "chapter": 1,
+  "verse": 36,
+  "sanskrit": "इति चिन्ताकुलं चित्तं जायते सततं हि नः ।\nपरोपकारसदृशो नास्ति धर्मोऽपरः खलु ॥",
+  "iast": "iti cintākulaṃ cittaṃ jāyate satataṃ hi naḥ |\nparopakāra-sadṛśo nāsti dharmo 'paraḥ khalu ||",
+  "translation": "This worry troubles our minds all the time, for truly there is no other dharma equal to helping others.",
+  "claim": "THE SHIVA PURANA LITERALLY SAYS THIS 👇",
+  "seal": "SHIVA PURANA · VIDYESHVARA SAMHITA 1.36",
+  "ref": "Shiva Purana, Vidyeshvara Samhita 1.36"
+ },
+ "art": {
+  "prayag": {
+   "lib": "bharadvaja_hermitage",
+   "path": "art/prayag.jpg"
+  },
+  "suta": {
+   "lib": "vishnu_shrine_visit",
+   "path": "art/suta.jpg"
+  },
+  "fire": {
+   "lib": "sacrificial_fire",
+   "path": "art/fire.jpg"
+  },
+  "kali": {
+   "lib": "vishnu_feast",
+   "path": "art/kali.jpg"
+  },
+  "shiva": {
+   "lib": "shiva_throne",
+   "path": "art/shiva.jpg"
+  },
+  "linga": {
+   "lib": "linga_banyan",
+   "path": "art/linga.jpg"
+  },
+  "ganga": {
+   "lib": "ganga_descent",
+   "path": "art/ganga.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "prayag",
+   "cam": [
+    [
+     0.5,
+     0.3,
+     1.9
+    ],
+    [
+     0.5,
+     0.55,
+     1.5
+    ]
+   ],
+   "top": "Shiva Purana",
+   "title": "EPISODE 1: WHERE IT BEGINS",
+   "hl": "EPISODE 1",
+   "vo": "The Shiva Purana, from verse one. Prayag, where the Ganga meets the Yamuna. Sages are holding a giant fire ritual.",
+   "pops": [
+    {
+     "at": "Prayag,",
+     "sticker": "🌊"
+    },
+    {
+     "at": "ritual.",
+     "sticker": "🔥",
+     "sfx": "boom"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "suta",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.5
+    ],
+    [
+     0.55,
+     0.5,
+     1.8
+    ]
+   ],
+   "trans": "whip",
+   "caps": "box",
+   "vo": "Then Suta walks in: the storyteller who learned every Purana from Vyasa himself. The sages have one question.",
+   "pops": [
+    {
+     "at": "storyteller",
+     "sticker": "📜"
+    },
+    {
+     "at": "question.",
+     "sticker": "❓"
+    }
+   ],
+   "fx": [
+    "rays"
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "fire",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.6
+    ]
+   ],
+   "trans": "zoom",
+   "quiz": {
+    "q": "Which age are the sages worried about?",
+    "options": [
+     "Satya Yuga, the golden age",
+     "Kali Yuga, our age"
+    ],
+    "answer": 1,
+    "reveal": 0.7
+   },
+   "vo": "Quick quiz. Which age are they worried about? Think. Kali Yuga. Ours.",
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "kali",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.5
+    ],
+    [
+     0.45,
+     0.5,
+     1.8
+    ]
+   ],
+   "caps": "type",
+   "fx": [
+    "desat"
+   ],
+   "vo": "People chasing others' money. Mocking good people. Selling sacred knowledge. Hating their own parents. Sound familiar?",
+   "pops": [
+    {
+     "at": "money.",
+     "sticker": "💸"
+    },
+    {
+     "at": "familiar?",
+     "sticker": "👀",
+     "sfx": "scratch"
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "shiva",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "vo": "But they don't say: forget those people. They say this.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "shiva",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.5
+    ],
+    [
+     0.5,
+     0.5,
+     1.6
+    ]
+   ],
+   "music": 0.5,
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "परोपकार",
+     "en": "helping others"
+    },
+    {
+     "sa": "सदृशः",
+     "en": "equal to"
+    },
+    {
+     "sa": "नास्ति",
+     "en": "there is not"
+    },
+    {
+     "sa": "धर्मः",
+     "en": "dharma, right duty"
+    },
+    {
+     "sa": "चिन्ताकुलम्",
+     "en": "filled with worry"
+    },
+    {
+     "sa": "सततम्",
+     "en": "all the time"
+    }
+   ],
+   "vo": "Paropakara: helping others. Sadrisha: equal to. Nasti dharma: there is no dharma. Nothing equals helping others."
+  },
+  {
+   "kind": "lesson",
+   "art": "linga",
+   "cam": [
+    [
+     0.6,
+     0.45,
+     1.6
+    ],
+    [
+     0.65,
+     0.42,
+     2.0
+    ]
+   ],
+   "badge": {
+    "text": "Worry for people, not about them",
+    "emoji": "🤝",
+    "color": "saffron",
+    "ref": "Vidyeshvara Samhita 1.36"
+   },
+   "vo": "They could have judged the world. Instead they worried for it, and asked for an easy way to save everyone.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "ganga",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "The book Suta says can end Kali Yuga's chaos",
+    "art": "shiva"
+   },
+   "vo": "Suta remembers Shiva and begins his answer. Episode two, tomorrow. Follow.",
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.4
+  }
+ ],
+ "music_suggestions": [
+  "A devotional Shiva trap beat from Instagram's library",
+  "Any trending 'episode 1' cinematic audio"
+ ],
+ "caption": "Shiva Purana, Episode 1: where it begins 🔱\n\nWe're reading the Shiva Purana from the first chapter to the last, one shloka a day. Chapter 1 of the Vidyeshvara Samhita: at Prayag, where the Ganga meets the Yamuna, sages holding a great sacrifice ask Suta, the disciple of Vyasa, how the people of Kali Yuga, lost in greed, slander and disrespect, can be saved. Their reason:\n\n“इति चिन्ताकुलं चित्तं जायते सततं हि नः । परोपकारसदृशो नास्ति धर्मोऽपरः खलु ॥”\nShiva Purana, Vidyeshvara Samhita 1.36\n\n“This worry troubles our minds all the time, for truly there is no other dharma equal to helping others.”\n\nEpisode 2 tomorrow: Suta's answer.",
+ "hashtags": [
+  "#ShivaPurana",
+  "#HarHarMahadev",
+  "#Mahadev",
+  "#Puranas",
+  "#SanskritShloka",
+  "#KaliYuga",
+  "#Paropakara",
+  "#Episode1",
+  "#Reels",
+  "#SanatanaDharma"
+ ]
+}

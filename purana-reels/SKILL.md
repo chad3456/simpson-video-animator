@@ -1,12 +1,13 @@
-# Purana Shloka a Day: Shiva Purana and Garuda Purana reels
+# Purana journey reels: the Shiva Purana and the Garuda Purana, start to finish
 
-One 45 to 60 second, 1080x1920 reel a day that teaches one real shloka, shown in Devanagari with its exact
-reference, so people learn both Puranas from the source. The days alternate: odd days are the **Shiva Purana**,
-even days the **Garuda Purana**. Same look and engine as the daily Ramayana reels (`reels/`): centuries-old Indian
-paintings with the paint-and-ink treatment, kinetic captions, stickers, Kokoro narration, the Sanskrit chanted in a
-temple reverb, an original desi-trap score.
+Every day, two vertical reels (1080x1920, 45 to 58 seconds): **the next episode of the Shiva Purana** and **the
+next episode of the Garuda Purana**. Each Purana is read in text order, from chapter 1 to the end. Every episode
+quotes one exact shloka from its chapter, in Devanagari with IAST and its book.chapter.verse reference, and links to
+the episodes before and after it. Same look and engine as the daily Ramayana reels (`reels/`): old Indian paintings
+with a paint-and-ink treatment, kinetic captions, stickers, Kokoro narration, the Sanskrit chanted in a temple reverb,
+an original score.
 
-## Make a reel
+## Make an episode
 
 ```bash
 pip install kokoro-onnx soundfile numpy scipy pillow indic-transliteration
@@ -14,42 +15,56 @@ mkdir -p ~/models && cd ~/models && \
   curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx && \
   curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin; cd -
 # ffmpeg, node and Playwright (Chromium) must work
-purana-reels/tools/make_reel.sh purana-reels/days/<slug> --stills-only   # verify, art, paint, audio, 4 stills
-purana-reels/tools/make_reel.sh purana-reels/days/<slug>                 # full render + caption + delivery
+STILLS=1.5,8,14,20,28,36,44 purana-reels/tools/make_reel.sh purana-reels/days/<slug> --stills-only
+purana-reels/tools/make_reel.sh purana-reels/days/<slug>
 ```
 
 Delivers `reel.mp4`, `poster.jpg`, `caption.txt` to `/mnt/project-files/purana-reels/<slug>/`.
+Slugs: `shiva-eNNN-<words>` and `garuda-eNNN-<words>`.
 
-## The daily routine
+## The daily routine (both Puranas, every day)
 
-1. Day number = highest `pNNN` in `purana-reels/days/` + 1. Odd day: Shiva. Even day: Garuda.
-2. Take the first lesson in `purana-reels/lessons.json` for that Purana whose `used` is empty. When fewer than
-   four are left for a Purana, add new ones first: read a chapter with
-   `python3 purana-reels/tools/verse.py chapter garuda 1 109 --iast` (or `search`), type the verse in clean
-   Devanagari, and run `verse.py verify purana-reels/lessons.json`. Only verses that pass go in the bank. For the
-   Shiva Purana, cross-check the story in Debroy's translation (the epub in the repo root).
-3. Write `purana-reels/days/pNNN-<slug>/reel.json` by copying the closest earlier day. Rotate formats as in
-   `reels/SKILL.md` (POV storytime, green/red flag, numbered listicle, Hinglish, "myth vs what the text says").
-4. Art: `{"lib": key}` from `purana-reels/library/library.json`. To add art, `python3 purana-reels/tools/art.py
-   search "<words>"` then `art.py add <key> <id>` (Cleveland Museum of Art Open Access, CC0 only). Add one at a time.
-5. Run with `--stills-only`, look at the stills, then the full render. Aim for 45 to 58 seconds (about 110 to 140
-   narration words).
-6. Mark the lesson `used` with the slug, commit and push, post the reel in the project thread.
+For each Purana:
+1. Read `purana-reels/journey.json`: the last episode, its `next` note, and the reading order.
+2. Read the next chapter in full: `python3 purana-reels/tools/verse.py chapter garuda 1 2 --iast` (and for the Shiva
+   Purana, the same chapter in Debroy's English, the epub in the repo root, to be sure of the story).
+3. One episode = one chapter. A run of purely technical chapters (lists of rites, gems, medicines, mantras) may be
+   covered together as one episode ("Chapters 68 to 80: the gems"), still quoting one exact verse from that run.
+4. Pick the single shloka that carries the chapter. Type it in clean Devanagari with IAST and an English rendering
+   that stays close to the Sanskrit.
+5. Write `reel.json` by copying the previous episode. Every episode has:
+   - a **recap** beat (from episode 2): `"recap": {"art": "<yesterday's main art key>", "text": "<yesterday in 8 words>"}`;
+   - the **journey** chip: `"journey": {"label": "<book label>", "chapter": N, "of": <chapters in the book>}`, `"ep": N`;
+   - the **verse** beat, then a **gloss** beat: 4 to 6 key words, `"gloss": [{"sa": "...", "en": "..."}]`;
+   - a **cta** with a **teaser** for tomorrow's chapter: `"teaser": {"text": "...", "art": "<key>"}`.
+6. Then vary the rest so no two days feel the same. Mix at least two of these per episode, and don't repeat
+   yesterday's mix:
+   - `"quiz": {"q", "options": [a, b], "answer": i, "reveal": 0.65}`: a poll whose answer lights up;
+   - caption styles `"caps": "box"` (karaoke highlight) or `"type"` (typewriter on paper), default punch;
+   - transitions `"trans": "whip"` or `"zoom"` (default ink bleed); `fx` flash, embers, rays, moon, glitch, shake, desat, ink;
+   - formats from `reels/SKILL.md`: POV, green/red flag, numbered listicle with badges, rapid-fire montage, Hinglish;
+   - big title cards (`top` + `title`), badges with the verse reference, emoji stickers on words.
+7. `STILLS=... make_reel.sh --stills-only`, look at every still (no calligraphy margins, nothing cut off, quiz and
+   gloss readable), then the full render.
+8. Append the episode to `journey.json` with `summary` and `next`, commit, push.
+
+Post both episodes in the project thread in one message: Shiva first, then Garuda, with reel.mp4 and caption.txt.
 
 ## Accuracy rules (non-negotiable)
 
-- The Sanskrit is checked by `verse.py verify` against GRETIL's e-texts in `purana-reels/data/`:
-  Shiva Purana books 1 (Vidyeshvara Samhita) and 7 (Vayaviya Samhita, 7.1 and 7.2), Venkateshvara Press edition;
-  Garuda Purana books 1 (Achara), 2 (Dharma/Preta), 3 (Brahma). `make_reel.sh` stops if it fails. Never quote from
-  memory. References use GRETIL's book.chapter.verse; other editions number differently, so the caption names the source.
-- Story beats must be in the text around the verse; note the chapters in `context`. Popular retellings not in the
-  text are not presented as the Purana's.
-- The Garuda Purana's Preta Kanda is about death and the afterlife: teach it calmly, never as fear-mongering, and no
-  graphic hell imagery.
-- English rendering is ours and the caption says so. Respectful of the gods; jokes are about us.
+- `verse.py verify` checks the Sanskrit against GRETIL's e-texts in `purana-reels/data/`; `make_reel.sh` stops if it
+  fails. Never quote from memory. GRETIL has the Shiva Purana books 1 and 7 (Venkateshvara Press) and the whole Garuda
+  Purana. References are GRETIL's book.chapter.verse; other editions number differently, and the caption says so.
+- **The Shiva Purana's books 2 to 6 (Rudra, Shatarudra, Kotirudra, Uma, Kailasa Samhitas) are not in the corpus.**
+  Before the Shiva journey reaches the end of the Vidyeshvara Samhita, a verified Sanskrit source must be added to
+  `purana-reels/data/` and wired into `verse.py`. If it is still missing then, stop the Shiva track and tell the
+  person; do not skip ahead and do not quote unverified Sanskrit.
+- Story beats must be in the chapter. Quizzes ask about what the chapter says.
+- The Garuda Purana's Preta Kanda is about death and the afterlife: teach it calmly, never fear-mongering, no graphic
+  hell imagery.
+- English renderings are ours and the caption says so. Respectful of the gods; jokes are about us.
 
-## reel.json
+## Art
 
-As in `reels/SKILL.md`, plus: `verse` = `purana` (shiva|garuda), `book` ("1", "7.1", "7.2" / "1", "2", "3"),
-`chapter`, `verse`, `sanskrit`, `iast`, `translation` (verify adds `ref`, `claim`, `seal`); `tag` (SHIVA PURANA /
-GARUDA PURANA), `icon` (🔱 / 🦅), `cta_sub` naming tomorrow's Purana.
+`{"lib": key}` from `purana-reels/library/library.json` (Cleveland Museum of Art, CC0). To add:
+`python3 purana-reels/tools/art.py search "<words>"`, then `art.py add <key> <id>`, one at a time.

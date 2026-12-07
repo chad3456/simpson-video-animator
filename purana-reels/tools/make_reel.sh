@@ -10,7 +10,7 @@ python3 purana-reels/tools/verse.py verify "$D/reel.json"      # stops here if t
 python3 purana-reels/tools/art.py get "$D/reel.json"
 python3 reels/tools/prep_art.py "$D"
 python3 reels/engine/build_audio.py "$D/reel.json"
-node reels/engine/render.mjs "$D" --stills 1.5,12,26,40
+node reels/engine/render.mjs "$D" --stills "${STILLS:-1.5,12,26,40}"
 [ "${2:-}" = "--stills-only" ] && { echo "stills in $D"; exit 0; }
 node reels/engine/render.mjs "$D"
 rm -f "$D/reel_nomusic.mp4"                                     # voice-only cut not delivered

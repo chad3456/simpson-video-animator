@@ -1,0 +1,342 @@
+{
+ "day": 1,
+ "ep": 1,
+ "slug": "garuda-e001-twenty-two-avatars",
+ "series": "purana",
+ "purana": "garuda",
+ "title": "Episode 1: twenty-two avatars",
+ "tag": "GARUDA PURANA",
+ "icon": "🦅",
+ "journey": {
+  "label": "Achara Kanda",
+  "chapter": 1,
+  "of": 240
+ },
+ "cta_sub": "EPISODE 2 TOMORROW",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "bpm": 140,
+ "raga": "yaman",
+ "seed": 302,
+ "verse": {
+  "purana": "garuda",
+  "book": "1",
+  "chapter": 1,
+  "verse": 34,
+  "sanskrit": "अवतारा ह्यसंख्येया हरेः सत्त्वनिधेर्द्विजाः ।\nमनुवेदविदो ह्याद्याः सर्वे विष्णुकलाः स्मृताः ॥",
+  "iast": "avatārā hy asaṃkhyeyā hareḥ sattva-nidher dvijāḥ |\nmanu-veda-vido hy ādyāḥ sarve viṣṇu-kalāḥ smṛtāḥ ||",
+  "translation": "O twice-born, the avatars of Hari, the treasure of goodness, are countless. The Manus, the knowers of the Veda and the first beings are all remembered as portions of Vishnu.",
+  "claim": "THE GARUDA PURANA LITERALLY SAYS THIS 👇",
+  "seal": "GARUDA PURANA · ACHARA KANDA 1.34",
+  "ref": "Garuda Purana, Achara Kanda 1.34"
+ },
+ "art": {
+  "garuda": {
+   "lib": "vishnu_garuda_bundi",
+   "path": "art/garuda.jpg"
+  },
+  "ananta": {
+   "lib": "vishnu_ananta",
+   "path": "art/ananta.jpg"
+  },
+  "garuda2": {
+   "lib": "garuda_kalighat",
+   "path": "art/garuda2.jpg"
+  },
+  "feast": {
+   "lib": "vishnu_feast",
+   "path": "art/feast.jpg"
+  },
+  "varaha": {
+   "lib": "varaha",
+   "path": "art/varaha.jpg"
+  },
+  "naraka": {
+   "lib": "garuda_naraka",
+   "path": "art/naraka.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "garuda",
+   "cam": [
+    [
+     0.3,
+     0.45,
+     2.1
+    ],
+    [
+     0.45,
+     0.45,
+     1.6
+    ]
+   ],
+   "top": "Garuda Purana",
+   "title": "EPISODE 1: THE BIG QUESTION",
+   "hl": "EPISODE 1",
+   "vo": "The Garuda Purana, from chapter one. In the Naimisha forest, sages ask the storyteller Suta the biggest question there is.",
+   "pops": [
+    {
+     "at": "forest,",
+     "sticker": "🌳"
+    },
+    {
+     "at": "is.",
+     "sticker": "❓",
+     "sfx": "boom"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "ananta",
+   "cam": [
+    [
+     0.5,
+     0.3,
+     1.8
+    ],
+    [
+     0.5,
+     0.6,
+     1.5
+    ]
+   ],
+   "trans": "zoom",
+   "title": "WHO IS THE GOD OF GODS?",
+   "hl": "GOD OF GODS",
+   "vo": "Who is the god of gods? Who creates the world, protects it, and ends it?",
+   "sfx": [
+    "riser"
+   ],
+   "fx": [
+    "rays",
+    "shake"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "garuda2",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.6
+    ],
+    [
+     0.5,
+     0.45,
+     1.4
+    ]
+   ],
+   "caps": "box",
+   "trans": "whip",
+   "vo": "Suta says: Garuda once told this to the sage Kashyapa, and I heard it from Vyasa. The answer: Narayana.",
+   "pops": [
+    {
+     "at": "Garuda",
+     "sticker": "🦅"
+    },
+    {
+     "at": "Narayana.",
+     "sticker": "🪷"
+    }
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "feast",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.6
+    ]
+   ],
+   "quiz": {
+    "q": "How many avatars does chapter one name?",
+    "options": [
+     "Ten",
+     "Twenty-two"
+    ],
+    "answer": 1,
+    "reveal": 0.66
+   },
+   "vo": "Quick quiz. How many avatars does chapter one name? Not ten. Twenty two.",
+   "sfx": [
+    "scratch"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "varaha",
+   "cam": [
+    [
+     0.45,
+     0.45,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.8
+    ]
+   ],
+   "caps": "box",
+   "trans": "whip",
+   "vo": "The boar. The fish. The turtle. Narasimha. Vamana. Parashurama. Rama. Krishna. Even Kalki, still to come.",
+   "pops": [
+    {
+     "at": "boar.",
+     "sticker": "🐗"
+    },
+    {
+     "at": "fish.",
+     "sticker": "🐟"
+    },
+    {
+     "at": "turtle.",
+     "sticker": "🐢"
+    },
+    {
+     "at": "Narasimha.",
+     "sticker": "🦁"
+    },
+    {
+     "at": "Rama.",
+     "sticker": "🏹"
+    },
+    {
+     "at": "Krishna.",
+     "sticker": "🪈"
+    },
+    {
+     "at": "Kalki,",
+     "sticker": "🐎"
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "ananta",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "vo": "And then the twist: the list is not the limit.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "garuda",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "music": 0.5,
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "अवताराः",
+     "en": "descents, avatars"
+    },
+    {
+     "sa": "असंख्येयाः",
+     "en": "countless"
+    },
+    {
+     "sa": "हरेः",
+     "en": "of Hari (Vishnu)"
+    },
+    {
+     "sa": "सत्त्वनिधेः",
+     "en": "treasure of goodness"
+    },
+    {
+     "sa": "विष्णुकलाः",
+     "en": "portions of Vishnu"
+    },
+    {
+     "sa": "स्मृताः",
+     "en": "are remembered as"
+    }
+   ],
+   "vo": "Avatara: descent. Asankhyeya: countless. Vishnu kala: a portion of Vishnu. Even great sages count as sparks of him."
+  },
+  {
+   "kind": "cta",
+   "art": "garuda2",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Why is this Purana named after a bird?",
+    "art": "garuda"
+   },
+   "vo": "Episode two, tomorrow: why this Purana is named after a bird. Follow.",
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.4
+  }
+ ],
+ "music_suggestions": [
+  "An epic flute-and-drums track from Instagram's library",
+  "Any trending 'avatar' cinematic audio"
+ ],
+ "caption": "Garuda Purana, Episode 1: twenty-two avatars 🦅\n\nWe're reading the Garuda Purana from the first chapter to the last, one shloka a day. Chapter 1 of the Achara Kanda: in the Naimisha forest, Shaunaka and the sages ask Suta who the god of gods is. Suta begins the Garuda Purana, which Garuda told the sage Kashyapa and Suta heard from Vyasa. The answer is Narayana, and the chapter lists twenty-two of his avatars, from the Kumaras and Varaha to Rama, Krishna and Kalki. Then it adds:\n\n“अवतारा ह्यसंख्येया हरेः सत्त्वनिधेर्द्विजाः । मनुवेदविदो ह्याद्याः सर्वे विष्णुकलाः स्मृताः ॥”\nGaruda Purana, Achara Kanda 1.34\n\n“The avatars of Hari, the treasure of goodness, are countless. The Manus, the knowers of the Veda and the first beings are all remembered as portions of Vishnu.”\n\nEpisode 2 tomorrow: why this Purana is named after a bird.",
+ "hashtags": [
+  "#GarudaPurana",
+  "#Puranas",
+  "#Vishnu",
+  "#Avatars",
+  "#Dashavatar",
+  "#Garuda",
+  "#SanskritShloka",
+  "#Episode1",
+  "#Reels",
+  "#SanatanaDharma"
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "about": "Where each Purana's start-to-finish journey stands. One episode a day per Purana, in text order. Update after every episode.",
+ "shiva": {
+  "order": [
+   {"book": "1", "label": "Vidyeshvara Samhita", "chapters": 25, "source": "gretil"},
+   {"book": "2.1", "label": "Rudra Samhita: Srishti Khanda", "source": "MISSING: Sanskrit text needed (see SKILL.md)"},
+   {"book": "2.2", "label": "Rudra Samhita: Sati Khanda", "source": "MISSING"},
+   {"book": "2.3", "label": "Rudra Samhita: Parvati Khanda", "source": "MISSING"},
+   {"book": "2.4", "label": "Rudra Samhita: Kumara Khanda", "source": "MISSING"},
+   {"book": "2.5", "label": "Rudra Samhita: Yuddha Khanda", "source": "MISSING"},
+   {"book": "3", "label": "Shatarudra Samhita", "source": "MISSING"},
+   {"book": "4", "label": "Kotirudra Samhita", "source": "MISSING"},
+   {"book": "5", "label": "Uma Samhita", "source": "MISSING"},
+   {"book": "6", "label": "Kailasa Samhita", "source": "MISSING"},
+   {"book": "7.1", "label": "Vayaviya Samhita, Purva Khanda", "chapters": 35, "source": "gretil"},
+   {"book": "7.2", "label": "Vayaviya Samhita, Uttara Khanda", "chapters": 41, "source": "gretil"}
+  ],
+  "episodes": [
+   {"ep": 1, "book": "1", "chapters": [1], "verse": "1.1.36", "slug": "shiva-e001-where-it-begins",
+    "summary": "At Prayag the sages ask Suta how the people of Kali Yuga can be saved, because no dharma equals helping others.",
+    "next": "Ch. 2: Suta praises the Shiva Purana as the book that ends Kali Yuga's chaos."}
+  ]
+ },
+ "garuda": {
+  "order": [
+   {"book": "1", "label": "Achara Kanda", "chapters": 240, "source": "gretil"},
+   {"book": "2", "label": "Dharma (Preta) Kanda", "chapters": 49, "source": "gretil"},
+   {"book": "3", "label": "Brahma Kanda", "chapters": 29, "source": "gretil"}
+  ],
+  "episodes": [
+   {"ep": 1, "book": "1", "chapters": [1], "verse": "1.1.34", "slug": "garuda-e001-twenty-two-avatars",
+    "summary": "In Naimisha the sages ask Suta who the god of gods is; he names Narayana and lists 22 avatars, then says they are countless.",
+    "next": "Ch. 2: Garuda's penance and wish; Vishnu names the Purana after him (1.2.49-57)."}
+  ]
+ }
+}
