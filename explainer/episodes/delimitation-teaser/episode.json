@@ -1,0 +1,1973 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "India Explained 1 (teaser)",
+  "title": "850 Seats: the 75-second version",
+  "format": "explainer",
+  "category": "Current events: India",
+  "rating": "general",
+  "music": "ambient",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.0,
+  "captions": false,
+  "width": 1280,
+  "height": 720,
+  "look": "collage",
+  "logline": "A fast-cut teaser for the Delimitation Bill explainer.",
+  "source": "PRS; Outlook; The Wire; Census of India; ECI; Carnegie Endowment (2019)",
+  "disclaimer": "Original animation. Figures as of 6 December 2026."
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "s01",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.12,
+     1.0
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 360,
+     "text": "850",
+     "size": 300,
+     "color": "#1d1b19",
+     "anim": "fade",
+     "cps": 3
+    }
+   ],
+   "lines": [
+    {
+     "text": "What happens when a country redraws its own map?",
+     "pause": 0,
+     "dur": 5.7
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s02",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "hc",
+     "type": "hemicycle",
+     "x": 640,
+     "y": 470,
+     "r": 300,
+     "rows": 10,
+     "reveal": 1,
+     "anim": "fade",
+     "groups": [
+      {
+       "n": 543,
+       "color": "#5ec8e5",
+       "label": "Lok Sabha today: 543",
+       "show": false
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.96,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s03",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 360,
+     "text": "27 LAKH PEOPLE",
+     "size": 84,
+     "bg": "#1d1b19",
+     "color": "#f6f1e6",
+     "cps": 80,
+     "anim": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.26,
+     "sfx": "pop"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s04",
+   "bg": {
+    "kind": "paperc",
+    "pal": "mustard",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 360,
+     "text": "ONE MP",
+     "size": 150,
+     "bg": null,
+     "color": "#1d1b19",
+     "cps": 80,
+     "anim": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.26,
+     "sfx": "pop"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s05",
+   "bg": {
+    "kind": "paperc",
+    "pal": "oxblood",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 640,
+     "y": 330,
+     "value": 3700000,
+     "size": 110,
+     "color": "#ff8fab",
+     "label": "voters in one seat",
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.4
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s06",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 640,
+     "y": 330,
+     "value": 57000,
+     "size": 130,
+     "color": "#5ec8e5",
+     "label": "voters in another",
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.4
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s07",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "l",
+     "type": "hl",
+     "x": 640,
+     "y": 360,
+     "text": "[[Same]] vote. [[Same]] one MP.",
+     "size": 60,
+     "card": true,
+     "delay": 0.1,
+     "speed": 0.4,
+     "anim": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.54,
+     "sfx": "pop"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s08",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "hc",
+     "type": "hemicycle",
+     "x": 640,
+     "y": 470,
+     "r": 300,
+     "rows": 10,
+     "reveal": 1,
+     "anim": "fade",
+     "groups": [
+      {
+       "n": 74,
+       "color": "#ff8fab",
+       "label": "Women MPs: 74",
+       "show": false
+      },
+      {
+       "n": 469,
+       "color": "#3a4a6a",
+       "label": "Men: 469",
+       "show": false
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.82,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s09",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 360,
+     "text": "13.6%",
+     "size": 200,
+     "bg": null,
+     "color": "#d23a2e",
+     "cps": 80,
+     "anim": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.12,
+     "sfx": "thump"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s10",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 320,
+     "text": "1952",
+     "size": 220,
+     "bg": null,
+     "color": "#1d1b19",
+     "cps": 80,
+     "anim": "pop"
+    },
+    {
+     "id": "sm",
+     "type": "headline",
+     "x": 640,
+     "y": 500,
+     "text": "494 seats",
+     "size": 40,
+     "font": "body",
+     "color": "#4a4238",
+     "anim": "fade",
+     "cps": 200
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.05,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s11",
+   "bg": {
+    "kind": "paperc",
+    "pal": "news",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 320,
+     "text": "1963",
+     "size": 220,
+     "bg": null,
+     "color": "#1d1b19",
+     "cps": 80,
+     "anim": "pop"
+    },
+    {
+     "id": "sm",
+     "type": "headline",
+     "x": 640,
+     "y": 500,
+     "text": "522 seats",
+     "size": 40,
+     "font": "body",
+     "color": "#4a4238",
+     "anim": "fade",
+     "cps": 200
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.05,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s12",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 320,
+     "text": "1973",
+     "size": 220,
+     "bg": null,
+     "color": "#1d1b19",
+     "cps": 80,
+     "anim": "pop"
+    },
+    {
+     "id": "sm",
+     "type": "headline",
+     "x": 640,
+     "y": 500,
+     "text": "542 seats",
+     "size": 40,
+     "font": "body",
+     "color": "#4a4238",
+     "anim": "fade",
+     "cps": 200
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.05,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s13",
+   "bg": {
+    "kind": "paperc",
+    "pal": "oxblood",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 320,
+     "text": "1976",
+     "size": 220,
+     "bg": null,
+     "color": "#f6f1e6",
+     "cps": 80,
+     "anim": "pop"
+    },
+    {
+     "id": "sm",
+     "type": "headline",
+     "x": 640,
+     "y": 500,
+     "text": "FROZEN",
+     "size": 40,
+     "font": "body",
+     "color": "#ffd23f",
+     "anim": "fade",
+     "cps": 200
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.4,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s14",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 320,
+     "text": "2001",
+     "size": 220,
+     "bg": null,
+     "color": "#f6f1e6",
+     "cps": 80,
+     "anim": "pop"
+    },
+    {
+     "id": "sm",
+     "type": "headline",
+     "x": 640,
+     "y": 500,
+     "text": "STILL FROZEN",
+     "size": 40,
+     "font": "body",
+     "color": "#ffd23f",
+     "anim": "fade",
+     "cps": 200
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.4,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s15",
+   "bg": {
+    "kind": "paperc",
+    "pal": "mustard",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 320,
+     "text": "2026",
+     "size": 220,
+     "bg": null,
+     "color": "#1d1b19",
+     "cps": 80,
+     "anim": "pop"
+    },
+    {
+     "id": "sm",
+     "type": "headline",
+     "x": 640,
+     "y": 500,
+     "text": "THAW?",
+     "size": 40,
+     "font": "body",
+     "color": "#4a4238",
+     "anim": "fade",
+     "cps": 200
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.4,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s16",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "l",
+     "type": "hl",
+     "x": 640,
+     "y": 360,
+     "text": "Seats by [[population]]?",
+     "size": 56,
+     "card": true,
+     "delay": 0.1,
+     "speed": 0.4,
+     "anim": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.4,
+     "sfx": "pop"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s17",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "g",
+     "type": "gbars",
+     "x": 640,
+     "y": 380,
+     "w": 900,
+     "h": 280,
+     "max": 12,
+     "grow": 1,
+     "unit": "",
+     "anim": "fade",
+     "groups": [
+      {
+       "label": "UP",
+       "vals": [
+        11,
+        0
+       ]
+      },
+      {
+       "label": "Bihar",
+       "vals": [
+        10,
+        0
+       ]
+      },
+      {
+       "label": "Tamil Nadu",
+       "vals": [
+        0,
+        8
+       ]
+      },
+      {
+       "label": "Kerala",
+       "vals": [
+        0,
+        8
+       ]
+      }
+     ],
+     "series": [
+      {
+       "name": "gain",
+       "color": "#7bdc8c"
+      },
+      {
+       "name": "loss",
+       "color": "#ff8fab"
+      }
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 2.24,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s18",
+   "bg": {
+    "kind": "paperc",
+    "pal": "oxblood",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 360,
+     "text": "THE SOUTH LOSES",
+     "size": 100,
+     "bg": null,
+     "color": "#f6f1e6",
+     "cps": 80,
+     "anim": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.26,
+     "sfx": "thump"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s19",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "l",
+     "type": "hl",
+     "x": 640,
+     "y": 360,
+     "text": "The fix: [[everyone +50%]]",
+     "size": 56,
+     "card": true,
+     "delay": 0.1,
+     "speed": 0.4,
+     "anim": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.54,
+     "sfx": "pop"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s20",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 170,
+     "text": "UTTAR PRADESH",
+     "size": 46,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "cps": 80,
+     "anim": "pop"
+    },
+    {
+     "id": "n",
+     "type": "headline",
+     "x": 640,
+     "y": 380,
+     "text": "80  →  120",
+     "size": 150,
+     "color": "#f6f1e6",
+     "anim": "fade",
+     "cps": 200
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.26,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s21",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 170,
+     "text": "TAMIL NADU",
+     "size": 46,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "cps": 80,
+     "anim": "pop"
+    },
+    {
+     "id": "n",
+     "type": "headline",
+     "x": 640,
+     "y": 380,
+     "text": "39  →  59",
+     "size": 150,
+     "color": "#f6f1e6",
+     "anim": "fade",
+     "cps": 200
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.26,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s22",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 170,
+     "text": "KERALA",
+     "size": 46,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "cps": 80,
+     "anim": "pop"
+    },
+    {
+     "id": "n",
+     "type": "headline",
+     "x": 640,
+     "y": 380,
+     "text": "20  →  30",
+     "size": 150,
+     "color": "#f6f1e6",
+     "anim": "fade",
+     "cps": 200
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.26,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s23",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "hc",
+     "type": "hemicycle",
+     "x": 640,
+     "y": 470,
+     "r": 320,
+     "rows": 10,
+     "reveal": 1,
+     "anim": "fade",
+     "groups": [
+      {
+       "n": 543,
+       "color": "#5ec8e5",
+       "label": "",
+       "show": false
+      },
+      {
+       "n": 272,
+       "color": "#ffb347",
+       "label": "",
+       "show": false
+      }
+     ]
+    },
+    {
+     "id": "sm",
+     "type": "headline",
+     "x": 640,
+     "y": 120,
+     "text": "543 → about 815",
+     "size": 40,
+     "font": "body",
+     "color": "#f6f1e6",
+     "anim": "fade",
+     "cps": 200
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 5.2,
+     "sfx": "swell"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s24",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 320,
+     "text": "363–166",
+     "size": 190,
+     "bg": null,
+     "color": "#d23a2e",
+     "cps": 80,
+     "anim": "pop"
+    },
+    {
+     "id": "sm",
+     "type": "headline",
+     "x": 640,
+     "y": 490,
+     "text": "Lok Sabha, 1 Dec",
+     "size": 34,
+     "font": "body",
+     "color": "#1d1b19",
+     "anim": "fade",
+     "cps": 200
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.47,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s25",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 320,
+     "text": "177–65",
+     "size": 190,
+     "bg": null,
+     "color": "#d23a2e",
+     "cps": 80,
+     "anim": "pop"
+    },
+    {
+     "id": "sm",
+     "type": "headline",
+     "x": 640,
+     "y": 490,
+     "text": "Rajya Sabha, 3 Dec",
+     "size": 34,
+     "font": "body",
+     "color": "#1d1b19",
+     "anim": "fade",
+     "cps": 200
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.47,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s26",
+   "bg": {
+    "kind": "paperc",
+    "pal": "mustard",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 320,
+     "text": "14 of 28",
+     "size": 190,
+     "bg": null,
+     "color": "#d23a2e",
+     "cps": 80,
+     "anim": "pop"
+    },
+    {
+     "id": "sm",
+     "type": "headline",
+     "x": 640,
+     "y": 490,
+     "text": "states must ratify",
+     "size": 34,
+     "font": "body",
+     "color": "#1d1b19",
+     "anim": "fade",
+     "cps": 200
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.47,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s27",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 320,
+     "text": "1/3",
+     "size": 190,
+     "bg": null,
+     "color": "#d23a2e",
+     "cps": 80,
+     "anim": "pop"
+    },
+    {
+     "id": "sm",
+     "type": "headline",
+     "x": 640,
+     "y": 490,
+     "text": "seats for women",
+     "size": 34,
+     "font": "body",
+     "color": "#1d1b19",
+     "anim": "fade",
+     "cps": 200
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.47,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s28",
+   "bg": {
+    "kind": "paperc",
+    "pal": "news",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 320,
+     "text": "2011",
+     "size": 190,
+     "bg": null,
+     "color": "#d23a2e",
+     "cps": 80,
+     "anim": "pop"
+    },
+    {
+     "id": "sm",
+     "type": "headline",
+     "x": 640,
+     "y": 490,
+     "text": "census for new boundaries",
+     "size": 34,
+     "font": "body",
+     "color": "#1d1b19",
+     "anim": "fade",
+     "cps": 200
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.47,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s29",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 320,
+     "text": "2051",
+     "size": 190,
+     "bg": null,
+     "color": "#ffd23f",
+     "cps": 80,
+     "anim": "pop"
+    },
+    {
+     "id": "sm",
+     "type": "headline",
+     "x": 640,
+     "y": 490,
+     "text": "next change in state shares",
+     "size": 34,
+     "font": "body",
+     "color": "#f6f1e6",
+     "anim": "fade",
+     "cps": 200
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.47,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s30",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 320,
+     "text": "3",
+     "size": 190,
+     "bg": null,
+     "color": "#d23a2e",
+     "cps": 80,
+     "anim": "pop"
+    },
+    {
+     "id": "sm",
+     "type": "headline",
+     "x": 640,
+     "y": 490,
+     "text": "people draw the map",
+     "size": 34,
+     "font": "body",
+     "color": "#1d1b19",
+     "anim": "fade",
+     "cps": 200
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.47,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s31",
+   "bg": {
+    "kind": "paperc",
+    "pal": "oxblood",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 320,
+     "text": "0",
+     "size": 190,
+     "bg": null,
+     "color": "#ffd23f",
+     "cps": 80,
+     "anim": "pop"
+    },
+    {
+     "id": "sm",
+     "type": "headline",
+     "x": 640,
+     "y": 490,
+     "text": "courts that can overturn it",
+     "size": 34,
+     "font": "body",
+     "color": "#f6f1e6",
+     "anim": "fade",
+     "cps": 200
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.47,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s32",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 320,
+     "text": "2029",
+     "size": 190,
+     "bg": null,
+     "color": "#d23a2e",
+     "cps": 80,
+     "anim": "pop"
+    },
+    {
+     "id": "sm",
+     "type": "headline",
+     "x": 640,
+     "y": 490,
+     "text": "first election on the new map?",
+     "size": 34,
+     "font": "body",
+     "color": "#1d1b19",
+     "anim": "fade",
+     "cps": 200
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 1.47,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s33",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "l",
+     "type": "hl",
+     "x": 640,
+     "y": 360,
+     "text": "A [[bigger room]].\nOr a [[longer pause]]?",
+     "size": 58,
+     "card": true,
+     "delay": 0.1,
+     "speed": 0.4,
+     "anim": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "A bigger room. Or just a longer pause?",
+     "pause": 0,
+     "dur": 4.0
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s34",
+   "bg": {
+    "kind": "paperc",
+    "pal": "oxblood",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 330,
+     "text": "850 SEATS",
+     "size": 120,
+     "bg": "#1d1b19",
+     "color": "#f6f1e6",
+     "cps": 80,
+     "anim": "pop"
+    },
+    {
+     "id": "s2",
+     "type": "headline",
+     "x": 640,
+     "y": 470,
+     "text": "India's Delimitation Bill, explained · full video",
+     "size": 30,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "anim": "fade",
+     "cps": 200
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 4.6,
+     "sfx": "swell"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "s35",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      10,
+      -4
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 640,
+     "y": 360,
+     "text": "Figures as of 6 Dec 2026. Passed by Parliament; awaiting\nratification by 14 of 28 states and Presidential assent.\nSources: PRS, Outlook, The Wire, Census of India, ECI, Carnegie (2019).",
+     "size": 22,
+     "card": true,
+     "anim": "fade",
+     "draw": 0
+    }
+   ],
+   "lines": [
+    {
+     "text": "",
+     "pause": 0,
+     "dur": 4.0
+    }
+   ]
+  }
+ ]
+}
