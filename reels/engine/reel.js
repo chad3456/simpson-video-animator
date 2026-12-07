@@ -163,7 +163,7 @@ const Reel = (() => {
     ctx.save(); ctx.font = '34px Anton'; ctx.textBaseline = 'middle';
     const tag = (R.tag || 'LEARNING FROM RAMA') + ` · DAY ${R.day}`, tw = ctx.measureText(tag).width;
     ctx.fillStyle = 'rgba(18,11,7,0.78)'; roundRect(48, 70, tw + 84, 62, 31); ctx.fill();
-    ctx.fillStyle = C.saffron; ctx.font = '36px Anton'; ctx.fillText('🏹', 62, 102);
+    ctx.fillStyle = C.saffron; ctx.font = '36px Anton'; ctx.fillText(R.icon || '🏹', 62, 102);
     ctx.font = '34px Anton'; ctx.fillStyle = C.white; ctx.fillText(tag, 112, 102); ctx.restore();
   }
   function roundRect(x, y, w, h, r) { ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); }
@@ -264,7 +264,7 @@ const Reel = (() => {
     ctx.closePath(); ctx.fillStyle = ctx.createPattern(paperTex, 'repeat'); ctx.fill(); ctx.restore();
     ctx.save(); ctx.clip(); ctx.restore();
     ctx.textAlign = 'center';
-    ctx.font = '40px Anton'; ctx.fillStyle = C.red; ctx.fillText('VALMIKI LITERALLY WROTE THIS 👇', W / 2 - 20, y + 86);
+    ctx.font = '40px Anton'; ctx.fillStyle = C.red; ctx.fillText(V.claim || 'VALMIKI LITERALLY WROTE THIS 👇', W / 2 - 20, y + 86);
     // Devanagari, revealed left to right line by line during the chant
     const lines = V.sanskrit.replace(/ ([।॥|])/g, '\u00a0$1').split('\n');
     const segsAll = []; lines.forEach(ln => wrap(ln, '58px Tiro', w - 90).forEach(sg => segsAll.push(sg)));
@@ -287,7 +287,7 @@ const Reel = (() => {
     if (sp > 0) {
       const refEn = `${{ bala: 'Bala', ayodhya: 'Ayodhya', aranya: 'Aranya', kishkindha: 'Kishkindha', sundara: 'Sundara', yuddha: 'Yuddha', uttara: 'Uttara' }[V.kanda]} Kanda ${V.sarga}.${V.shloka}`;
       ctx.save(); ctx.translate(W / 2 - 20, y + h - 90); ctx.rotate(-0.04); ctx.scale(sp, sp);
-      const seal = 'VALMIKI RAMAYANA · ' + refEn.toUpperCase();
+      const seal = V.seal || ('VALMIKI RAMAYANA · ' + refEn.toUpperCase());
       ctx.font = '40px Anton'; const tw = ctx.measureText(seal).width + 60;
       ctx.strokeStyle = C.red; ctx.lineWidth = 6; roundRect(-tw / 2, -46, tw, 82, 12); ctx.stroke();
       ctx.fillStyle = C.red; ctx.fillText(seal, 0, 10); ctx.restore();

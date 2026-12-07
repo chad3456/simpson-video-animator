@@ -1,0 +1,333 @@
+{
+ "day": 1,
+ "slug": "p001-the-ego-fight-of-the-gods",
+ "series": "purana",
+ "purana": "shiva",
+ "lesson_id": "drop-the-ego",
+ "title": "The ego fight of the gods",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "cta_sub": "DAY 2: GARUDA PURANA, TOMORROW",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "bpm": 138,
+ "raga": "bhairav",
+ "seed": 201,
+ "verse": {
+  "purana": "shiva",
+  "book": "1",
+  "chapter": 9,
+  "verse": 34,
+  "sanskrit": "त्यजतं मानमात्मीयं मयीशे कुरुतं मतिम् ।\nमत्प्रसादेन लोकेषु सर्वोऽप्यर्थः प्रकाशते ॥",
+  "iast": "tyajataṃ mānam ātmīyaṃ mayīśe kurutaṃ matim |\nmat-prasādena lokeṣu sarvo 'py arthaḥ prakāśate ||",
+  "translation": "Both of you, give up your pride and fix your minds on me, the Lord. By my grace, everything in the worlds comes to light.",
+  "claim": "THE SHIVA PURANA LITERALLY SAYS THIS 👇",
+  "seal": "SHIVA PURANA · VIDYESHVARA SAMHITA 9.34",
+  "ref": "Shiva Purana, Vidyeshvara Samhita 9.34"
+ },
+ "art": {
+  "gods": {
+   "lib": "vishnu_ananta",
+   "path": "art/gods.jpg"
+  },
+  "fire": {
+   "lib": "sacrificial_fire",
+   "path": "art/fire.jpg"
+  },
+  "boar": {
+   "lib": "varaha",
+   "path": "art/boar.jpg"
+  },
+  "brahma": {
+   "lib": "brahma_kalighat",
+   "path": "art/brahma.jpg"
+  },
+  "shiva": {
+   "lib": "shiva_throne",
+   "path": "art/shiva.jpg"
+  },
+  "linga": {
+   "lib": "linga_banyan",
+   "path": "art/linga.jpg"
+  },
+  "puja": {
+   "lib": "shiva_puja_night",
+   "path": "art/puja.jpg"
+  },
+  "mahakala": {
+   "lib": "mahakala",
+   "path": "art/mahakala.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "gods",
+   "cam": [
+    [
+     0.45,
+     0.28,
+     1.9
+    ],
+    [
+     0.5,
+     0.62,
+     1.6
+    ]
+   ],
+   "top": "Two gods.",
+   "title": "ONE EGO FIGHT",
+   "hl": "EGO",
+   "vo": "Brahma and Vishnu start arguing: which of us is the greatest? It turns into an actual war.",
+   "pops": [
+    {
+     "at": "greatest?",
+     "sticker": "👑"
+    },
+    {
+     "at": "war.",
+     "sticker": "⚔️",
+     "sfx": "boom"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "fire",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     2.2
+    ],
+    [
+     0.5,
+     0.45,
+     1.7
+    ]
+   ],
+   "title": "THEN: A PILLAR OF FIRE",
+   "hl": "FIRE",
+   "vo": "Then a pillar of fire splits the sky between them. No top. No bottom.",
+   "pops": [
+    {
+     "at": "fire",
+     "sticker": "🔥",
+     "sfx": "thunder"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ],
+   "fx": [
+    "flash",
+    "embers",
+    "shake"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "boar",
+   "cam": [
+    [
+     0.45,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.55,
+     1.7
+    ]
+   ],
+   "vo": "Vishnu becomes a boar and digs down to find its base. Brahma becomes a swan and flies up. Neither finds an end.",
+   "pops": [
+    {
+     "at": "boar",
+     "sticker": "🐗"
+    },
+    {
+     "at": "swan",
+     "sticker": "🦢"
+    },
+    {
+     "at": "end.",
+     "sticker": "♾️"
+    }
+   ],
+   "fx": [
+    "rays"
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "brahma",
+   "cam": [
+    [
+     0.5,
+     0.3,
+     1.8
+    ],
+    [
+     0.5,
+     0.35,
+     1.5
+    ]
+   ],
+   "title": "PLOT TWIST: HE LIES",
+   "hl": "LIES",
+   "vo": "So Brahma comes back and says: I saw the top. A ketaki flower backs his lie.",
+   "pops": [
+    {
+     "at": "top.",
+     "sticker": "🤥",
+     "sfx": "scratch"
+    },
+    {
+     "at": "flower",
+     "sticker": "🌼"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ],
+   "fx": [
+    "glitch"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "shiva",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.55
+    ]
+   ],
+   "vo": "Then Shiva steps out of the fire and tells them: give up your pride. Fix your mind on me.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "linga",
+   "cam": [
+    [
+     0.6,
+     0.45,
+     1.6
+    ],
+    [
+     0.65,
+     0.42,
+     2.0
+    ]
+   ],
+   "badge": {
+    "text": "Drop the ego",
+    "emoji": "🔥",
+    "color": "saffron",
+    "ref": "Vidyeshvara Samhita 9.34"
+   },
+   "vo": "Vishnu admits he never found the end, and is honoured for his honesty. And that pillar of fire? It is the linga.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "flex",
+   "art": "puja",
+   "cam": [
+    [
+     0.5,
+     0.55,
+     1.3
+    ],
+    [
+     0.55,
+     0.6,
+     1.6
+    ]
+   ],
+   "vo": "So next time you need to win every argument, remember: even gods couldn't reach the top of the infinite.",
+   "pops": [
+    {
+     "at": "argument,",
+     "sticker": "🗣️"
+    },
+    {
+     "at": "infinite.",
+     "sticker": "🕉️"
+    }
+   ],
+   "fx": [
+    "ink"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "mahakala",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "title": "Day 1 · Shiva Purana",
+   "vo": "Day one of Purana shlokas. Tomorrow, the Garuda Purana. Follow.",
+   "pops": [
+    {
+     "at": "Follow.",
+     "sticker": "🔱"
+    }
+   ],
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "A dark, epic Shiva tandav trap beat from Instagram's library",
+  "Any trending 'ego check' audio"
+ ],
+ "caption": "The ego fight of the gods 🔥🔱\n\nBrahma and Vishnu once fought over who was the greatest. Shiva appeared between them as a pillar of fire with no beginning and no end. Vishnu dived down as a boar to find its base, Brahma flew up as a swan to find its top. Neither could. Brahma lied that he had seen the top, with the ketaki flower as his false witness. Vishnu honestly admitted he had failed. Then Shiva appeared and told them both:\n\n“त्यजतं मानमात्मीयं मयीशे कुरुतं मतिम् । मत्प्रसादेन लोकेषु सर्वोऽप्यर्थः प्रकाशते ॥”\nShiva Purana, Vidyeshvara Samhita 9.34 (story in chapters 7–9)\n\n“Both of you, give up your pride and fix your minds on me, the Lord. By my grace, everything in the worlds comes to light.”\n\nDrop the ego. Day 1 of learning the Puranas, one shloka a day. Tomorrow: the Garuda Purana.",
+ "hashtags": [
+  "#ShivaPurana",
+  "#HarHarMahadev",
+  "#Mahadev",
+  "#Shiva",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Lingodbhava",
+  "#Ego",
+  "#Reels",
+  "#SanatanaDharma"
+ ]
+}
