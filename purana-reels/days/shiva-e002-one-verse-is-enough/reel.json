@@ -1,0 +1,318 @@
+{
+ "day": 2,
+ "ep": 2,
+ "slug": "shiva-e002-one-verse-is-enough",
+ "series": "purana",
+ "purana": "shiva",
+ "title": "Episode 2: one verse is enough",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "journey": {
+  "label": "Vidyeshvara Samhita",
+  "chapter": 2,
+  "of": 25
+ },
+ "cta_sub": "EPISODE 3 TOMORROW",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "bpm": 134,
+ "raga": "darbari",
+ "seed": 311,
+ "verse": {
+  "purana": "shiva",
+  "book": "1",
+  "chapter": 2,
+  "verse": 20,
+  "sanskrit": "एतच्छिवपुराणं हि श्लोकं श्लोकार्धमेव च ।\nयः पठेद्भक्तिसंयुक्तः स पापान्मुच्यते क्षणात् ॥",
+  "iast": "etac chivapurāṇaṃ hi ślokaṃ ślokārdham eva ca |\nyaḥ paṭhed bhakti-saṃyuktaḥ sa pāpān mucyate kṣaṇāt ||",
+  "translation": "Whoever reads this Shiva Purana with devotion, even a single verse or just half a verse, is freed from sin in an instant.",
+  "claim": "THE SHIVA PURANA LITERALLY SAYS THIS 👇",
+  "seal": "SHIVA PURANA · VIDYESHVARA SAMHITA 2.20",
+  "ref": "Shiva Purana, Vidyeshvara Samhita 2.20"
+ },
+ "art": {
+  "prayag": {
+   "lib": "bharadvaja_hermitage",
+   "path": "art/prayag.jpg"
+  },
+  "mahakala": {
+   "lib": "mahakala",
+   "path": "art/mahakala.jpg"
+  },
+  "fire": {
+   "lib": "sacrificial_fire",
+   "path": "art/fire.jpg"
+  },
+  "worship": {
+   "lib": "shiva_devi_worship",
+   "path": "art/worship.jpg"
+  },
+  "shiva": {
+   "lib": "shiva_throne",
+   "path": "art/shiva.jpg"
+  },
+  "trees": {
+   "lib": "shiva_under_trees",
+   "path": "art/trees.jpg"
+  },
+  "brahma": {
+   "lib": "brahma_kalighat",
+   "path": "art/brahma.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "prayag",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.55,
+     1.6
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "prayag",
+    "text": "Sages worry for Kali Yuga. Suta begins."
+   },
+   "vo": "Previously: the sages asked Suta how to save the people of Kali Yuga."
+  },
+  {
+   "kind": "hook",
+   "art": "mahakala",
+   "cam": [
+    [
+     0.5,
+     0.35,
+     1.8
+    ],
+    [
+     0.5,
+     0.45,
+     1.4
+    ]
+   ],
+   "trans": "zoom",
+   "title": "HIS ANSWER IS A BOOK",
+   "hl": "BOOK",
+   "vo": "His answer? A book. The Shiva Purana itself.",
+   "pops": [
+    {
+     "at": "book.",
+     "sticker": "📖",
+     "sfx": "boom"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "shake"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "fire",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.5
+    ],
+    [
+     0.5,
+     0.5,
+     1.8
+    ]
+   ],
+   "caps": "type",
+   "vo": "He says: until this Purana rises in the world, every scripture keeps arguing with every other one.",
+   "pops": [
+    {
+     "at": "arguing",
+     "sticker": "🗯️"
+    }
+   ],
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "worship",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.6
+    ]
+   ],
+   "quiz": {
+    "q": "How long was the Shiva Purana originally?",
+    "options": [
+     "24,000 verses",
+     "1,00,000 verses"
+    ],
+    "answer": 1,
+    "reveal": 0.38
+   },
+   "vo": "Quiz: how long was it originally? One lakh verses, in twelve samhitas. Vyasa cut it to twenty four thousand, in seven.",
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "shiva",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "vo": "Then comes the line that explains this whole series.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "shiva",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "श्लोकम्",
+     "en": "one verse"
+    },
+    {
+     "sa": "श्लोकार्धम्",
+     "en": "half a verse"
+    },
+    {
+     "sa": "पठेत्",
+     "en": "reads"
+    },
+    {
+     "sa": "भक्तिसंयुक्तः",
+     "en": "with devotion"
+    },
+    {
+     "sa": "मुच्यते",
+     "en": "is freed"
+    },
+    {
+     "sa": "क्षणात्",
+     "en": "in an instant"
+    }
+   ],
+   "vo": "Shlokam: one verse. Shlokardham: half a verse. Bhakti: devotion. Kshanat: in an instant."
+  },
+  {
+   "kind": "lesson",
+   "art": "trees",
+   "cam": [
+    [
+     0.55,
+     0.45,
+     1.5
+    ],
+    [
+     0.6,
+     0.45,
+     1.8
+    ]
+   ],
+   "badge": {
+    "text": "One verse a day is enough",
+    "emoji": "📿",
+    "color": "gold",
+    "ref": "Vidyeshvara Samhita 2.20"
+   },
+   "vo": "Not the whole book. One verse, even half, read with devotion. That's why we read one a day.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "mahakala",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "The sages fight over what is supreme. Brahma settles it.",
+    "art": "brahma"
+   },
+   "vo": "Episode three: the sages fight, and Brahma settles it. Follow.",
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.4
+  }
+ ],
+ "music_suggestions": [
+  "A slow, heavy Shiva drone beat from Instagram's library",
+  "Any trending 'one a day' audio"
+ ],
+ "caption": "Shiva Purana, Episode 2: one verse is enough 🔱📿\n\nChapter 2 of the Vidyeshvara Samhita. Suta answers the sages: the way out of Kali Yuga's chaos is the Shiva Purana itself. Until it rises in the world, he says, all the scriptures keep quarrelling. It was once 1,00,000 verses in twelve samhitas; Vyasa condensed it to 24,000 verses in seven. And then:\n\n“एतच्छिवपुराणं हि श्लोकं श्लोकार्धमेव च । यः पठेद्भक्तिसंयुक्तः स पापान्मुच्यते क्षणात् ॥”\nShiva Purana, Vidyeshvara Samhita 2.20\n\n“Whoever reads this Shiva Purana with devotion, even a single verse or just half a verse, is freed from sin in an instant.”\n\nThat's why this series goes one shloka a day. Episode 3 tomorrow: the sages fight over what is supreme, and Brahma settles it.",
+ "hashtags": [
+  "#ShivaPurana",
+  "#HarHarMahadev",
+  "#Mahadev",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Vyasa",
+  "#OneVerseADay",
+  "#Episode2",
+  "#Reels",
+  "#SanatanaDharma"
+ ]
+}

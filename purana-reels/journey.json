@@ -2,35 +2,139 @@
  "about": "Where each Purana's start-to-finish journey stands. One episode a day per Purana, in text order. Update after every episode.",
  "shiva": {
   "order": [
-   {"book": "1", "label": "Vidyeshvara Samhita", "chapters": 25, "source": "gretil"},
-   {"book": "2.1", "label": "Rudra Samhita: Srishti Khanda", "source": "MISSING: Sanskrit text needed (see SKILL.md)"},
-   {"book": "2.2", "label": "Rudra Samhita: Sati Khanda", "source": "MISSING"},
-   {"book": "2.3", "label": "Rudra Samhita: Parvati Khanda", "source": "MISSING"},
-   {"book": "2.4", "label": "Rudra Samhita: Kumara Khanda", "source": "MISSING"},
-   {"book": "2.5", "label": "Rudra Samhita: Yuddha Khanda", "source": "MISSING"},
-   {"book": "3", "label": "Shatarudra Samhita", "source": "MISSING"},
-   {"book": "4", "label": "Kotirudra Samhita", "source": "MISSING"},
-   {"book": "5", "label": "Uma Samhita", "source": "MISSING"},
-   {"book": "6", "label": "Kailasa Samhita", "source": "MISSING"},
-   {"book": "7.1", "label": "Vayaviya Samhita, Purva Khanda", "chapters": 35, "source": "gretil"},
-   {"book": "7.2", "label": "Vayaviya Samhita, Uttara Khanda", "chapters": 41, "source": "gretil"}
+   {
+    "book": "1",
+    "label": "Vidyeshvara Samhita",
+    "chapters": 25,
+    "source": "gretil"
+   },
+   {
+    "book": "2.1",
+    "label": "Rudra Samhita: Srishti Khanda",
+    "source": "MISSING: Sanskrit text needed (see SKILL.md)"
+   },
+   {
+    "book": "2.2",
+    "label": "Rudra Samhita: Sati Khanda",
+    "source": "MISSING"
+   },
+   {
+    "book": "2.3",
+    "label": "Rudra Samhita: Parvati Khanda",
+    "source": "MISSING"
+   },
+   {
+    "book": "2.4",
+    "label": "Rudra Samhita: Kumara Khanda",
+    "source": "MISSING"
+   },
+   {
+    "book": "2.5",
+    "label": "Rudra Samhita: Yuddha Khanda",
+    "source": "MISSING"
+   },
+   {
+    "book": "3",
+    "label": "Shatarudra Samhita",
+    "source": "MISSING"
+   },
+   {
+    "book": "4",
+    "label": "Kotirudra Samhita",
+    "source": "MISSING"
+   },
+   {
+    "book": "5",
+    "label": "Uma Samhita",
+    "source": "MISSING"
+   },
+   {
+    "book": "6",
+    "label": "Kailasa Samhita",
+    "source": "MISSING"
+   },
+   {
+    "book": "7.1",
+    "label": "Vayaviya Samhita, Purva Khanda",
+    "chapters": 35,
+    "source": "gretil"
+   },
+   {
+    "book": "7.2",
+    "label": "Vayaviya Samhita, Uttara Khanda",
+    "chapters": 41,
+    "source": "gretil"
+   }
   ],
   "episodes": [
-   {"ep": 1, "book": "1", "chapters": [1], "verse": "1.1.36", "slug": "shiva-e001-where-it-begins",
+   {
+    "ep": 1,
+    "book": "1",
+    "chapters": [
+     1
+    ],
+    "verse": "1.1.36",
+    "slug": "shiva-e001-where-it-begins",
     "summary": "At Prayag the sages ask Suta how the people of Kali Yuga can be saved, because no dharma equals helping others.",
-    "next": "Ch. 2: Suta praises the Shiva Purana as the book that ends Kali Yuga's chaos."}
+    "next": "Ch. 2: Suta praises the Shiva Purana as the book that ends Kali Yuga's chaos."
+   },
+   {
+    "ep": 2,
+    "book": "1",
+    "chapters": [
+     2
+    ],
+    "verse": "1.2.20",
+    "slug": "shiva-e002-one-verse-is-enough",
+    "summary": "Suta's answer is the Shiva Purana itself; once 1 lakh verses in 12 samhitas, Vyasa condensed it to 24,000 in 7; even one verse read with devotion frees from sin.",
+    "next": "Ch. 3: the sages argue over what is supreme and go to Brahma; he names the goal and the three-step practice (shravana, kirtana, manana, 3.21-22)."
+   }
   ]
  },
  "garuda": {
   "order": [
-   {"book": "1", "label": "Achara Kanda", "chapters": 240, "source": "gretil"},
-   {"book": "2", "label": "Dharma (Preta) Kanda", "chapters": 49, "source": "gretil"},
-   {"book": "3", "label": "Brahma Kanda", "chapters": 29, "source": "gretil"}
+   {
+    "book": "1",
+    "label": "Achara Kanda",
+    "chapters": 240,
+    "source": "gretil"
+   },
+   {
+    "book": "2",
+    "label": "Dharma (Preta) Kanda",
+    "chapters": 49,
+    "source": "gretil"
+   },
+   {
+    "book": "3",
+    "label": "Brahma Kanda",
+    "chapters": 29,
+    "source": "gretil"
+   }
   ],
   "episodes": [
-   {"ep": 1, "book": "1", "chapters": [1], "verse": "1.1.34", "slug": "garuda-e001-twenty-two-avatars",
+   {
+    "ep": 1,
+    "book": "1",
+    "chapters": [
+     1
+    ],
+    "verse": "1.1.34",
+    "slug": "garuda-e001-twenty-two-avatars",
     "summary": "In Naimisha the sages ask Suta who the god of gods is; he names Narayana and lists 22 avatars, then says they are countless.",
-    "next": "Ch. 2: Garuda's penance and wish; Vishnu names the Purana after him (1.2.49-57)."}
+    "next": "Ch. 2: Garuda's penance and wish; Vishnu names the Purana after him (1.2.49-57)."
+   },
+   {
+    "ep": 2,
+    "book": "1",
+    "chapters": [
+     2
+    ],
+    "verse": "1.2.55",
+    "slug": "garuda-e002-named-after-a-bird",
+    "summary": "Chain of teaching (Vishnu to Rudra and Brahma, to Vyasa, to Suta); Garuda's penance and four wishes; Vishnu names the Purana after him.",
+    "next": "Ch. 3: the table of contents: creation, worship, tirthas, cosmos, dharma, law, vows, dynasties, medicine (1.3.2-4)."
+   }
   ]
  }
 }
