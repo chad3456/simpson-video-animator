@@ -1,0 +1,1089 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "Quiet Reforms D3",
+  "title": "Neem Urea: The Oil That Tried to Plug a Subsidy Leak",
+  "format": "explainer",
+  "look": "collage",
+  "category": "The Quiet Reforms: India 2014-2026",
+  "rating": "general",
+  "music": "collage",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "logline": "Day 3 of The Quiet Reforms. In 2015 India coated all farm urea in neem oil to stop cheap subsidised fertiliser leaking to factories and to boost yields. What the government's own study found, and why diversion is still 'happening in a big way'.",
+  "source": "PIB (2021, 2023); ISEC Bengaluru study (2017) and Scientific Reports (2022); Business Today (Dec 2026); Indian Express (Nov 2025).",
+  "disclaimer": "Original animation, voice and music. Figures as of the dates cited. Not affiliated with any government body or channel.",
+  "width": 1280,
+  "height": 720
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "role": "Calm, curious guide",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-bag",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "bag",
+     "type": "sheet",
+     "kind": "page",
+     "x": 330,
+     "y": 360,
+     "w": 360,
+     "h": 460,
+     "rot": -3,
+     "kicker": "AGRICULTURE GRADE",
+     "head": "UREA\n45 kg",
+     "text": "Farmer pays\n[[₹266.50]]",
+     "size": 28,
+     "fill": 3,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 900,
+     "y": 220,
+     "text": "Cost to make or import:\n[[about ₹2,500]]",
+     "size": 30,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 900,
+     "y": 420,
+     "text": "Industrial urea: [[₹60-70 a kg]]\nFarm urea: [[about ₹6 a kg]]",
+     "size": 28,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise",
+     "hcolor": "#ff9a8a"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, 9 May 2023; Business Today, 2 Dec 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "This is a forty five kilo bag of urea, the fertiliser Indian farmers use more than any other. A farmer pays about two hundred and sixty six rupees for it."
+    },
+    {
+     "text": "Making or importing it costs roughly two and a half thousand rupees. The government pays the difference."
+    },
+    {
+     "text": "Now imagine you run a plywood factory. Urea is an ingredient in your glue. Factory-grade urea costs sixty to seventy rupees a kilo. Farm urea costs about six."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-q",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 640,
+     "y": 230,
+     "value": 0,
+     "suffix": "x",
+     "size": 140,
+     "color": "#ffd23f",
+     "label": "price gap between farm and factory urea",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 10,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 520,
+     "text": "HOW DO YOU STOP A WHITE\nPOWDER FROM WALKING AWAY?",
+     "size": 40,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Business Today, 2 Dec 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "A tenfold price gap is an open invitation to cheat."
+    },
+    {
+     "text": "In twenty fifteen, the government tried an unusually simple fix: coat every grain of farm urea in oil from the neem tree. Did it work? The honest answer is, partly."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "ctitle",
+   "kicker": "The Quiet Reforms · Day 3",
+   "title": "NEEM UREA",
+   "sub": "The oil that tried to plug a subsidy leak",
+   "by": "An explainer on 100% neem-coated urea, 2015-2026",
+   "dur": 5.5,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "cchapter",
+   "num": 1,
+   "kicker": "Part one",
+   "title": "The leak",
+   "sub": "Why subsidised urea walks away",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p1-leak",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s1",
+     "type": "stat",
+     "x": 330,
+     "y": 240,
+     "value": 0,
+     "prefix": "₹",
+     "suffix": " crore+",
+     "size": 64,
+     "color": "#ffd23f",
+     "label": "a year to keep urea cheap (2021)",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 50000,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "s2",
+     "type": "stat",
+     "x": 950,
+     "y": 240,
+     "value": 0,
+     "dp": 2,
+     "prefix": "₹",
+     "suffix": " lakh crore",
+     "size": 60,
+     "color": "#ff8fab",
+     "label": "on urea in 2026-27 so far",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 1.05,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "i1",
+     "type": "icon",
+     "x": 360,
+     "y": 520,
+     "glyph": "building",
+     "r": 50,
+     "color": "#5ec8e5",
+     "in": 2,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "l1",
+     "type": "label",
+     "x": 640,
+     "y": 520,
+     "text": "plywood, glue, resins",
+     "color": "#5ec8e5",
+     "in": 2,
+     "d": 0.6,
+     "anim": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, Sep 2021; Business Today / Financial Express, Dec 2026; PIB, May 2023",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Keeping urea cheap costs a lot. In twenty twenty-one, the government said it was spending more than fifty thousand crore rupees a year on it."
+    },
+    {
+     "text": "So far this financial year, the urea bill alone has passed one lakh crore."
+    },
+    {
+     "text": "Some of that cheap urea never reaches a field. It ends up in factories making plywood, adhesives and resins, which need the same chemical."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "cchapter",
+   "num": 2,
+   "kicker": "Part two",
+   "title": "A coat of\nneem oil",
+   "sub": "2004 to 2015",
+   "color": "#3f7a4a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p2-history",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "tl",
+     "type": "tline",
+     "x": 640,
+     "y": 380,
+     "w": 1000,
+     "shown": 0,
+     "events": [
+      {
+       "year": "2002",
+       "text": "National Fertilizers\nmakes neem urea",
+       "color": "#ffd23f"
+      },
+      {
+       "year": "2004",
+       "text": "Allowed, but capped\nat 35% of output",
+       "color": "#ffd23f"
+      },
+      {
+       "year": "2014",
+       "text": "About 25%\nis coated",
+       "color": "#ff8fab"
+      },
+      {
+       "year": "Mar 2015",
+       "text": "75%\nrequired",
+       "color": "#7bdc8c"
+      },
+      {
+       "year": "May 2015",
+       "text": "100%\nrequired",
+       "color": "#7bdc8c"
+      }
+     ],
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade",
+     "keys": {
+      "0": {
+       "shown": 2,
+       "d": 0.5,
+       "t": 1.5
+      },
+      "1": {
+       "shown": 3,
+       "d": 0.3,
+       "t": 0.6
+      },
+      "2": {
+       "shown": 5,
+       "d": 0.3,
+       "t": 1.6
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "ISEC Bengaluru study for the Ministry of Agriculture, 2017; PIB, Sep 2021",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Neem-coated urea was not new. A public company, National Fertilizers, began making it in two thousand two, and from two thousand four it was allowed, but only up to thirty five percent of a plant's output."
+    },
+    {
+     "text": "By twenty fourteen, only about a quarter of India's urea was coated."
+    },
+    {
+     "text": "Then the rules flipped. From March twenty fifteen, makers had to coat seventy five percent. From the twenty fifth of May, twenty fifteen, all of it."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p2-how",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "g",
+     "type": "icon",
+     "x": 330,
+     "y": 250,
+     "glyph": "lock",
+     "r": 90,
+     "color": "#3f7a4a",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "g1",
+     "type": "hl",
+     "x": 330,
+     "y": 420,
+     "text": "Factories need [[pure]] urea:\nthe oil spoils it for them",
+     "size": 26,
+     "card": true,
+     "in": 0,
+     "d": 0.8,
+     "anim": "rise"
+    },
+    {
+     "id": "h",
+     "type": "icon",
+     "x": 950,
+     "y": 250,
+     "glyph": "fruit",
+     "r": 90,
+     "color": "#c9822a",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "h1",
+     "type": "hl",
+     "x": 950,
+     "y": 420,
+     "text": "In the soil, nitrogen is\nreleased [[more slowly]]",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.8,
+     "anim": "rise"
+    },
+    {
+     "id": "s",
+     "type": "headline",
+     "x": 640,
+     "y": 610,
+     "text": "ABOUT 340 LAKH TONNES A YEAR, ALL COATED",
+     "size": 32,
+     "bg": "#1d1b19",
+     "color": "#f4ecdc",
+     "in": 2,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, Sep 2021",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The idea does two jobs. For a factory, a film of neem oil makes farm urea less useful and easier to spot."
+    },
+    {
+     "text": "For a farmer, the coating slows down how fast the nitrogen escapes from the soil, so more of it can reach the crop."
+    },
+    {
+     "text": "Since twenty fifteen, about three hundred and forty lakh tonnes of urea a year have been coated, the government says, for more than fourteen crore farmers."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "cchapter",
+   "num": 3,
+   "kicker": "Part three",
+   "title": "What farmers\nreported",
+   "sub": "The first study",
+   "color": "#2f6f8f",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p3-yields",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "b",
+     "type": "bars",
+     "x": 640,
+     "y": 380,
+     "w": 980,
+     "h": 320,
+     "max": 42,
+     "fmt": "int",
+     "unit": "%",
+     "values": [
+      38,
+      34,
+      8,
+      8,
+      5,
+      3
+     ],
+     "labels": [
+      "Soybean",
+      "Tur",
+      "Paddy",
+      "Maize",
+      "Sugarcane",
+      "Jute"
+     ],
+     "colors": [
+      "#7bdc8c",
+      "#7bdc8c",
+      "#5ec8e5",
+      "#5ec8e5",
+      "#5ec8e5",
+      "#5ec8e5"
+     ],
+     "grow": 0,
+     "anim": "fade",
+     "keys": {
+      "1": {
+       "grow": 1,
+       "d": 0.3,
+       "t": 4.0
+      }
+     }
+    },
+    {
+     "id": "t",
+     "type": "text",
+     "x": 640,
+     "y": 90,
+     "text": "Reported yield gain, neem urea vs plain urea",
+     "size": 28,
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Ramappa and Manjunatha, ISEC Bengaluru, 2017; Scientific Reports, 2022",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The main study was commissioned by the government itself, from the Institute for Social and Economic Change in Bengaluru. It surveyed farmers in six states in the monsoon season of twenty fifteen."
+    },
+    {
+     "text": "Farmers using neem urea reported higher yields: thirty eight percent for soybean, thirty four for tur dal, eight for paddy and maize, and smaller gains for sugarcane and jute."
+    },
+    {
+     "text": "The researchers also reported that diversion to non-farm use had become negligible."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch4",
+   "style": "cchapter",
+   "num": 4,
+   "kicker": "Part four",
+   "title": "The catch",
+   "sub": "Why the leak didn't fully close",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p4-study",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "READ THE FINE PRINT",
+     "head": "The 2017 study",
+     "text": "Yields were [[self-reported]].\nOne season only.\nOld plain urea was\n[[still on sale]].",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 250,
+     "text": "Paid for by the\n[[ministries it evaluated]]",
+     "size": 28,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 460,
+     "text": "Many farmers called\nneem urea [[too expensive]]",
+     "size": 28,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "ISEC Bengaluru study, 2017, its own stated limitations",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Look closely at that evidence. The yields were what farmers said, not crop-cutting measurements. It covered one season, when old plain urea was still in shops, so some farmers used both."
+    },
+    {
+     "text": "It was commissioned by the very departments running the policy."
+    },
+    {
+     "text": "And the study itself found many farmers complaining that neem urea cost more."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p4-raids",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s1",
+     "type": "stat",
+     "x": 330,
+     "y": 230,
+     "value": 0,
+     "suffix": "",
+     "size": 80,
+     "color": "#ffd23f",
+     "label": "bags of suspected farm urea seized",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 70000,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "s2",
+     "type": "stat",
+     "x": 950,
+     "y": 230,
+     "value": 0,
+     "size": 80,
+     "color": "#ff8fab",
+     "label": "units found diverting urea",
+     "in": 0,
+     "d": 1.5,
+     "keys": {
+      "0": {
+       "value": 130,
+       "d": 1.5,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "s3",
+     "type": "stat",
+     "x": 640,
+     "y": 480,
+     "value": 0,
+     "size": 72,
+     "color": "#5ec8e5",
+     "label": "mixture makers de-authorised",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 112,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Department of Fertilizers, PIB, 9 May 2023",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Eight years after full coating, the government's own flying squads were still finding leaks. In one year to May twenty twenty-three, they seized about seventy thousand bags of suspected farm urea and identified a hundred and thirty diverting units."
+    },
+    {
+     "text": "A hundred and twelve fertiliser mixture makers lost their licences, and thirty police cases were filed."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p4-now",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "q",
+     "type": "hl",
+     "x": 640,
+     "y": 230,
+     "text": "\"It is actually happening,\nand happening [[in a big way]].\"",
+     "size": 40,
+     "font": "serif",
+     "by": "Fertiliser Secretary Rajat Kumar Mishra, Dec 2026, on urea diversion",
+     "in": 0,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 360,
+     "y": 520,
+     "text": "Use still rising: [[nearly 40 million\ntonnes]] in 2024-25",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 930,
+     "y": 520,
+     "text": "CAG audit under way:\n[[169 districts]], 15 states",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Business Today, 2 Dec 2026; Indian Express, Nov 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "And this month, the country's top fertiliser official said of diversion, it is actually happening, and happening in a big way."
+    },
+    {
+     "text": "Urea use has kept climbing, to nearly forty million tonnes a year. Bigger crop areas and more irrigation explain part of that, but it is not what a fertiliser meant to make each bag go further was supposed to produce."
+    },
+    {
+     "text": "The government's auditor, the C A G, is now auditing fertiliser subsidies across a hundred and sixty nine districts in fifteen states."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 200,
+     "text": "A COATING CAN'T CLOSE A 10x PRICE GAP",
+     "size": 40,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q1",
+     "type": "label",
+     "x": 640,
+     "y": 380,
+     "text": "Measured yields, not farmers' memories?",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q2",
+     "type": "label",
+     "x": 640,
+     "y": 470,
+     "text": "Track every bag from plant to field?",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q3",
+     "type": "label",
+     "x": 640,
+     "y": 560,
+     "text": "Or narrow the price gap itself?",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 3.2,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Neem coating was cheap, fast and nationwide within months, and it made the most obvious leak harder. That is a real achievement."
+    },
+    {
+     "text": "But a coat of oil cannot fully close a tenfold price gap. The open questions: will anyone measure yields properly, track every bag, or tackle the price gap that makes cheating pay?"
+    },
+    {
+     "text": "",
+     "dur": 2.0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "cend",
+   "title": "THE QUIET REFORMS",
+   "dur": 12,
+   "credits": [
+    "# Day 3: Neem-coated urea",
+    "",
+    "# Sources",
+    "PIB, 'Neem Coated Urea' backgrounder, September 2021",
+    "K.B. Ramappa and A.V. Manjunatha, Impact of Neem Coated Urea on Production,",
+    "Productivity and Soil Health in India, ISEC Bengaluru, 2017; Scientific Reports, 2022",
+    "Department of Fertilizers, PIB release on flying squads, 9 May 2023",
+    "Business Today, 'Urea diversion concerns mount', 2 December 2026",
+    "Indian Express, 'Why India might be staring at a urea scarcity', November 2025",
+    "",
+    "# Made with",
+    "Original paper-collage animation, voice and music",
+    "Figures as of the dates cited. Not affiliated with any government body or channel."
+   ]
+  }
+ ]
+}
