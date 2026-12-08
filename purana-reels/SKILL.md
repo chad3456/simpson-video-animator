@@ -30,8 +30,11 @@ For each Purana:
    Purana, the same chapter in Debroy's English, the epub in the repo root, to be sure of the story).
 3. One episode = one chapter. A run of purely technical chapters (lists of rites, gems, medicines, mantras) may be
    covered together as one episode ("Chapters 68 to 80: the gems"), still quoting one exact verse from that run.
-4. Pick the single shloka that carries the chapter. Type it in clean Devanagari with IAST and an English rendering
-   that stays close to the Sanskrit.
+4. Pick the single shloka that carries the chapter. Type it in clean Devanagari with IAST, and give **both a Hindi
+   (`verse.hindi`) and an English (`verse.translation`) meaning**; they appear on the verse card after the chant.
+   Check the sense against the published Hindi translations in `purana-reels/refs/` (Gita Press Garuda Purana;
+   Shri Ram Sharma Acharya's Shiv Puran, Sanskrit with Hindi, parts 1-2; OCR text, so grep loosely). The verse
+   beat's narration should speak the English meaning, so the card stays up long enough to read (about 8 seconds).
 5. Write `reel.json` by copying the previous episode. Every episode has:
    - a **recap** beat (from episode 2): `"recap": {"art": "<yesterday's main art key>", "text": "<yesterday in 8 words>"}`;
    - the **journey** chip: `"journey": {"label": "<book label>", "chapter": N, "of": <chapters in the book>}`, `"ep": N`;

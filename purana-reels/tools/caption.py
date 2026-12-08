@@ -15,7 +15,8 @@ v = r["verse"]
 src = {"shiva": "GRETIL e-text of the Shiva Purana (Venkateshvara Press edition): gretil.sub.uni-goettingen.de",
        "garuda": "GRETIL e-text of the Garuda Purana: gretil.sub.uni-goettingen.de"}[v["purana"]]
 out = [r["caption"], "", " ".join(r.get("hashtags", [])), "",
-       f"Verse: {v['ref']}. Sanskrit checked against the {src}. English rendering ours: {v['translation']}",
+       *([f"हिन्दी अर्थ: {v['hindi']}"] if v.get("hindi") else []),
+       f"Verse: {v['ref']}. Sanskrit checked against the {src}. Hindi and English renderings ours, checked against published Hindi translations (Gita Press Garuda Purana; Shri Ram Sharma Acharya's Shiv Puran). English: {v['translation']}",
        "", "Art (CC0 open access, given a paint-and-ink treatment):", *art, "",
        "Music: original score made for this reel (no copyright claims). Suggestions if you swap in a track from Instagram's library:",
        *[f"• {m}" for m in r.get("music_suggestions", [])]]

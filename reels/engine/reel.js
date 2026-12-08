@@ -214,7 +214,7 @@ const Reel = (() => {
     if (!c) return;
     const i = c[0].b, B = R.beats[i];
     if (B.kind === 'verse' && TL.beats[i].chant && t < TL.beats[i].chant.end) return;
-    const yBase = B.kind === 'verse' ? 1370 : 1240;
+    const yBase = B.kind === 'verse' ? (R.verse && R.verse.hindi ? 1450 : 1370) : 1240;
     if (captionsStyled(t, c, B, yBase)) return;
     const age = t - c[0].s, s = 0.82 + 0.18 * spring(age / 0.3);
     const pops = (B.pops || []).map(p => p.at.toLowerCase());
@@ -254,7 +254,7 @@ const Reel = (() => {
     const B = R.beats[i], T = TL.beats[i], V = R.verse, ch = T.chant || { start: T.start, end: T.start + 4 };
     const tin = t - T.start, out = T.end - t, k = easeOut(tin / 0.6) * Math.min(1, out / 0.3);
     if (k <= 0) return;
-    const x = 70, w = W - 140 - 40, y = lerp(H, 430, k), h = 820;
+    const tr = !!V.hindi, x = 70, w = W - 140 - 40, y = lerp(H, tr ? 290 : 430, k), h = tr ? 1020 : 820;   // taller leaf when Hindi + English meanings are shown
     ctx.save(); ctx.globalAlpha = Math.min(1, k * 1.5);
     // torn paper
     ctx.save(); ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 18;
@@ -285,6 +285,18 @@ const Reel = (() => {
     if (V.iast) {
       ctx.font = 'italic 32px Nunito'; ctx.fillStyle = 'rgba(40,25,10,0.75)';
       V.iast.split('\n').forEach((ln, j) => { wrap(ln, 'italic 32px Nunito', w - 90).forEach(sg => { ctx.fillText(sg, W / 2 - 20, yy + 10); yy += 44; }); });
+    }
+    if (tr) {   // meanings ink in after the chant: Hindi first, then English
+      const a = Math.min(1, Math.max(0, (t - ch.end + 0.2) / 0.7));
+      if (a > 0) {
+        ctx.save(); ctx.globalAlpha *= a; yy += 18;
+        ctx.strokeStyle = 'rgba(120,70,20,0.45)'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(x + 120, yy); ctx.lineTo(x + w - 120, yy); ctx.stroke(); yy += 56;
+        ctx.font = '38px Tiro'; ctx.fillStyle = '#5a1e0e';
+        wrap('हिन्दी: ' + V.hindi, '38px Tiro', w - 100).slice(0, 3).forEach(sg => { ctx.fillText(sg, W / 2 - 20, yy); yy += 52; });
+        yy += 8; ctx.font = '31px Nunito'; ctx.fillStyle = '#1d2a4a';
+        wrap('English: ' + V.translation, '31px Nunito', w - 100).slice(0, 3).forEach(sg => { ctx.fillText(sg, W / 2 - 20, yy); yy += 42; });
+        ctx.restore();
+      }
     }
     // seal with the reference
     const sp = spring((t - ch.end + 0.2) / 0.5);
