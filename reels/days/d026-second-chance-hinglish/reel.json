@@ -1,0 +1,296 @@
+{
+ "day": 26,
+ "slug": "d026-second-chance-hinglish",
+ "format": "Hinglish storytime",
+ "lesson_id": "second-chances",
+ "title": "Second chance milega?",
+ "tag": "RAM SE SEEKH",
+ "cta_sub": "KAL AGLA EPISODE",
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.08,
+ "bpm": 140,
+ "raga": "desh",
+ "seed": 151,
+ "verse": {
+  "kanda": "sundara",
+  "sarga": 38,
+  "shloka": 34,
+  "sanskrit": "स तं निपतितं भूमौ शरण्यः शरणागतम् ।\nवधार्हमपि काकुत्स्थः कृपया पर्यपालयत् ॥",
+  "iast": "sa taṃ nipatitaṃ bhūmau śaraṇyaḥ śaraṇāgatam |\nvadhārham api kākutsthaḥ kṛpayā paryapālayat ||",
+  "translation": "Rama, the giver of refuge, out of compassion protected the one who had fallen to the ground seeking refuge, even though he deserved to die."
+ },
+ "art": {
+  "ring": {
+   "lib": "sita_ashoka_ring",
+   "path": "art/ring.jpg"
+  },
+  "forest": {
+   "lib": "golden_deer",
+   "path": "art/forest.jpg"
+  },
+  "sky": {
+   "lib": "celestial_chariot",
+   "path": "art/sky.jpg"
+  },
+  "rama": {
+   "lib": "rama_panchayan",
+   "path": "art/rama.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "ring",
+   "cam": [
+    [
+     0.72,
+     0.42,
+     1.8
+    ],
+    [
+     0.72,
+     0.4,
+     1.5
+    ]
+   ],
+   "top": "Galti ki,",
+   "title": "SECOND CHANCE milega?",
+   "hl": "SECOND|CHANCE",
+   "lines": [
+    {
+     "hi": "सीता हनुमान को एक पुरानी कहानी सुनाती हैं. एक कौआ, जिसने बहुत बड़ी गलती की थी.",
+     "cap": "Sita Hanuman ko ek purani kahani sunaati hain. Ek kauva, jisne bahut badi galti ki thi."
+    }
+   ],
+   "pops": [
+    {
+     "at": "kauva",
+     "sticker": "🐦‍⬛",
+     "sfx": "boom"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "desat"
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "forest",
+   "cam": [
+    [
+     0.55,
+     0.4,
+     1.8
+    ],
+    [
+     0.55,
+     0.38,
+     2.1
+    ]
+   ],
+   "title": "PLOT TWIST",
+   "lines": [
+    {
+     "hi": "उस कौए ने सीता पर हमला किया. राम ने एक घास का तिनका उठाया, और उसे दिव्य अस्त्र बना दिया.",
+     "cap": "Us kauve ne Sita par hamla kiya. Rama ne ek ghaas ka tinka uthaya, aur use divya astra bana diya."
+    }
+   ],
+   "pops": [
+    {
+     "at": "tinka",
+     "sticker": "🌾",
+     "sfx": "scratch"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ],
+   "fx": [
+    "glitch",
+    "shake"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "sky",
+   "cam": [
+    [
+     0.45,
+     0.6,
+     1.5
+    ],
+    [
+     0.5,
+     0.6,
+     1.8
+    ]
+   ],
+   "lines": [
+    {
+     "hi": "कौआ तीनों लोकों में भागा. पिता ने छोड़ा, देवताओं ने छोड़ा. आखिर में वो राम के पैरों में ही आ गिरा.",
+     "cap": "Kauva teeno lokon mein bhaaga. Pita ne chhoda, devtaon ne chhoda. Aakhir mein wo Rama ke pairon mein hi aa gira."
+    }
+   ],
+   "pops": [
+    {
+     "at": "bhaaga",
+     "sticker": "🏃"
+    }
+   ],
+   "fx": [
+    "ink"
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.32,
+     1.4
+    ],
+    [
+     0.43,
+     0.3,
+     1.6
+    ]
+   ],
+   "lines": [
+    {
+     "hi": "शरण देने वाले राम ने, ज़मीन पर गिरे उस शरणागत को, सज़ा के लायक होते हुए भी, दया से बचा लिया.",
+     "cap": "Sharan dene wale Rama ne, zameen par gire us sharanagat ko, saza ke laayak hote hue bhi, daya se bacha liya."
+    }
+   ],
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.3,
+     1.25
+    ],
+    [
+     0.43,
+     0.27,
+     1.6
+    ]
+   ],
+   "badge": {
+    "text": "Sorry = second chance",
+    "emoji": "🕊️",
+    "color": "saffron",
+    "ref": "Sundara Kanda 38.34"
+   },
+   "lines": [
+    {
+     "hi": "जो सच में माफी मांगे, उसके लिए दरवाज़ा बंद मत करो.",
+     "cap": "Jo sach mein maafi maange, uske liye darwaza band mat karo."
+    }
+   ],
+   "pops": [],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "flex",
+   "art": "forest",
+   "cam": [
+    [
+     0.55,
+     0.38,
+     1.4
+    ],
+    [
+     0.5,
+     0.35,
+     1.7
+    ]
+   ],
+   "lines": [
+    {
+     "hi": "वो दोस्त जिसने गड़बड़ की, पर अब सच में सॉरी है? गुस्सा जायज़ है, पर माफी भी पावर मूव है.",
+     "cap": "Wo dost jisne gadbad ki, par ab sach mein sorry hai? Gussa jaayaz hai, par maafi bhi power move hai."
+    }
+   ],
+   "pops": [
+    {
+     "at": "power",
+     "sticker": "💪"
+    }
+   ],
+   "fx": [
+    "ink"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "title": "Ram se seekh #26",
+   "lines": [
+    {
+     "hi": "राम से सीख, दिन छब्बीस. उस दोस्त को भेजो जिसे माफ करना है.",
+     "cap": "Ram se seekh, Day 26. Us dost ko bhejo jise maaf karna hai."
+    }
+   ],
+   "pops": [
+    {
+     "at": "bhejo",
+     "sticker": "📩"
+    }
+   ],
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "A soft, emotional flute track from Instagram's library",
+  "Any trending 'forgiveness' lo-fi audio"
+ ],
+ "caption": "Second chance milega? 🕊️\n\nIn the Ashoka grove, Sita tells Hanuman a story only she and Rama knew: a crow once attacked her, and Rama sent a blade of grass after it, charged as a divine weapon. The crow fled through the three worlds, but no one would shelter it, so it came back and fell at Rama's feet. Rama spared it.\n\n“स तं निपतितं भूमौ शरण्यः शरणागतम् । वधार्हमपि काकुत्स्थः कृपया पर्यपालयत् ॥”\nValmiki Ramayana, Sundara Kanda 38.34 (with 38.12–35)\n\nSorry = second chance. Day 26 of learning from Rama.",
+ "hashtags": [
+  "#Ramayana",
+  "#Valmiki",
+  "#ShriRam",
+  "#SitaRam",
+  "#RamSeSeekh",
+  "#Forgiveness",
+  "#SecondChances",
+  "#Reels",
+  "#SanskritShloka"
+ ]
+}
