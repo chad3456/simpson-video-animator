@@ -1,0 +1,916 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "Quiet Reforms D4",
+  "title": "Aspirational: Governing India's Poorest Districts by Scoreboard",
+  "format": "explainer",
+  "look": "collage",
+  "category": "The Quiet Reforms: India 2014-2026",
+  "rating": "general",
+  "music": "collage",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "logline": "Day 4 of The Quiet Reforms. Since 2018 India has ranked its 112 most backward districts against each other every month. What UNDP found, what independent health-survey analysis found, and why the jury is still out.",
+  "source": "UNDP India appraisal (2020); Agarwal & Mishra, IISER Bhopal (medRxiv 2024); BMC Public Health (2024); PMO/newsonair (2023).",
+  "disclaimer": "Original animation, voice and music. Figures as of the dates cited. Not affiliated with any government body or channel.",
+  "width": 1280,
+  "height": 720
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "role": "Calm, curious guide",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-map",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 150,
+     "text": "112 DISTRICTS",
+     "size": 80,
+     "bg": "#1d1b19",
+     "color": "#f4ecdc",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "d",
+     "type": "dots",
+     "x": 640,
+     "y": 400,
+     "n": 112,
+     "cols": 16,
+     "size": 11,
+     "gap": 36,
+     "color": "#d23a2e",
+     "in": 0,
+     "d": 0.8,
+     "anim": "fade"
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 640,
+     "y": 620,
+     "text": "Ranked against each other, [[every month]], in public",
+     "size": 30,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "UNDP India, Aspirational Districts Programme: An Appraisal, 2020",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "In January twenty eighteen, the government picked a hundred and seventeen of India's most backward districts. A hundred and twelve took part."
+    },
+    {
+     "text": "It gave them no big new scheme of their own. The idea was to make existing schemes work better there."
+    },
+    {
+     "text": "Instead, it did something governments rarely do to their own officials. It ranked the districts against each other, every month, and put the league table online."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-q",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 300,
+     "text": "CAN A LEAGUE TABLE\nMAKE A DISTRICT BETTER?",
+     "size": 48,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    }
+   ],
+   "lines": [
+    {
+     "text": "Can competition and a public scoreboard really move health, schooling and incomes in the poorest corners of a country? The evidence turns out to be more interesting than the slogans on either side."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "ctitle",
+   "kicker": "The Quiet Reforms · Day 4",
+   "title": "ASPIRATIONAL",
+   "sub": "Governing India's poorest districts by scoreboard",
+   "by": "An explainer on the Aspirational Districts Programme, 2018-2026",
+   "dur": 5.5,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "cchapter",
+   "num": 1,
+   "kicker": "Part one",
+   "title": "The idea",
+   "sub": "Converge, collaborate, compete",
+   "color": "#2f6f8f",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p1-weights",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "b",
+     "type": "bars",
+     "x": 640,
+     "y": 390,
+     "w": 980,
+     "h": 300,
+     "max": 35,
+     "fmt": "int",
+     "unit": "%",
+     "values": [
+      30,
+      30,
+      20,
+      10,
+      10
+     ],
+     "labels": [
+      "Health & nutrition",
+      "Education",
+      "Farming & water",
+      "Money & skills",
+      "Infrastructure"
+     ],
+     "colors": [
+      "#ff8fab",
+      "#5ec8e5",
+      "#7bdc8c",
+      "#ffd23f",
+      "#c792ea"
+     ],
+     "grow": 0,
+     "anim": "fade",
+     "keys": {
+      "0": {
+       "grow": 1,
+       "d": 0.3,
+       "t": 3.5
+      }
+     }
+    },
+    {
+     "id": "t",
+     "type": "text",
+     "x": 640,
+     "y": 100,
+     "text": "49 indicators, five themes: weight in the score",
+     "size": 28,
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "UNDP appraisal, 2020; NITI Aayog",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Each district is scored on forty nine indicators in five themes. Health and nutrition, and education, count for thirty percent each. Farming and water, twenty. Financial inclusion and skills, and basic infrastructure, ten each."
+    },
+    {
+     "text": "Think births in hospitals, children's nutrition, learning levels, irrigation, bank accounts, roads."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p1-delta",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 480,
+     "rot": -2,
+     "kicker": "CHAMPIONS OF CHANGE",
+     "head": "Delta ranking",
+     "text": "Ranked on [[improvement]],\nnot on where you started.",
+     "size": 24,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 250,
+     "text": "A poor district can [[top the table]]\nif it improves fastest",
+     "size": 28,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 450,
+     "text": "Run by [[NITI Aayog]] with\nthe district collector",
+     "size": 28,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "UNDP appraisal, 2020",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The trick is in how it ranks. Districts are scored on how much they improve, not on where they started. That is called a delta ranking, published on a dashboard called Champions of Change."
+    },
+    {
+     "text": "So a district that has always been near the bottom of every list can suddenly top this one."
+    },
+    {
+     "text": "The government think tank, NITI Aayog, runs it, but the real engine is the district collector, who now has a public number to answer for."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "cchapter",
+   "num": 2,
+   "kicker": "Part two",
+   "title": "What the\nappraisal found",
+   "sub": "UNDP, 2020",
+   "color": "#3f7a4a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p2-undp",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "g",
+     "type": "gbars",
+     "x": 640,
+     "y": 380,
+     "w": 900,
+     "h": 300,
+     "max": 11,
+     "unit": "",
+     "grow": 0,
+     "anim": "fade",
+     "series": [
+      {
+       "name": "",
+       "color": "#7bdc8c"
+      }
+     ],
+     "groups": [
+      {
+       "label": "Home births with\na skilled attendant",
+       "vals": [
+        9.63
+       ]
+      },
+      {
+       "label": "Severe anaemia\ntreated",
+       "vals": [
+        5.82
+       ]
+      },
+      {
+       "label": "Diarrhoea\ntreated with ORS",
+       "vals": [
+        4.8
+       ]
+      },
+      {
+       "label": "Pregnancies registered\nin first trimester",
+       "vals": [
+        4.55
+       ]
+      }
+     ],
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "grow": 1.1,
+       "d": 0.3,
+       "t": 3.0
+      }
+     }
+    },
+    {
+     "id": "t",
+     "type": "text",
+     "x": 640,
+     "y": 100,
+     "text": "Extra gain vs similar districts, percentage points",
+     "size": 28,
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "UNDP India, Aspirational Districts Programme: An Appraisal, December 2020",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "In twenty twenty, the U N Development Programme compared these districts with similar ones outside the programme."
+    },
+    {
+     "text": "On several health indicators, the aspirational districts improved faster: nearly ten extra percentage points of home births attended by a skilled birth attendant, about six more for treating severe anaemia, and about five for treating diarrhoea and early pregnancy registration."
+    },
+    {
+     "text": "They also opened more Jan Dhan bank accounts per person. UNDP called it a successful model of local development, and recommended copying it in other countries."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p2-blocks",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s1",
+     "type": "stat",
+     "x": 380,
+     "y": 280,
+     "value": 0,
+     "size": 110,
+     "color": "#ffd23f",
+     "label": "aspirational blocks",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 500,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "s2",
+     "type": "stat",
+     "x": 900,
+     "y": 280,
+     "value": 0,
+     "size": 110,
+     "color": "#5ec8e5",
+     "label": "districts they sit in",
+     "in": 0,
+     "d": 1.0,
+     "keys": {
+      "0": {
+       "value": 329,
+       "d": 1.0,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "l",
+     "type": "label",
+     "x": 640,
+     "y": 540,
+     "text": "The model scaled down to blocks in 2023",
+     "color": "#7bdc8c",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Prime Minister's Office / newsonair, 30 Sep 2023",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The government liked the model enough to copy it one level down. In twenty twenty-three it launched an Aspirational Blocks Programme: five hundred of the most backward blocks, spread across three hundred and twenty nine districts."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "cchapter",
+   "num": 3,
+   "kicker": "Part three",
+   "title": "The catch",
+   "sub": "Scoreboards measure what's reported",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p3-data",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "UNDP'S OWN CAVEATS",
+     "head": "Read the fine print",
+     "text": "Data partly [[self-reported]]\nby the districts.\nOnly [[47 people]] interviewed.\nIndependent studies scarce.",
+     "size": 21,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 260,
+     "text": "Officials: monthly ranking\nis [[too frequent]]",
+     "size": 28,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 460,
+     "text": "Money and skills [[lag]]:\nno department owns them",
+     "size": 28,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "UNDP appraisal, December 2020",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Now the fine print, starting with UNDP's own. Much of the scoreboard data is entered by the districts themselves, then partly checked by outside groups. When your ranking depends on your own numbers, the temptation is obvious."
+    },
+    {
+     "text": "The appraisal interviewed only forty seven people, and admitted independent studies were scarce. Officials told it the monthly ranking was too frequent."
+    },
+    {
+     "text": "And progress on incomes and skills lagged, partly because no single district department owns them."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-nfhs",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h1",
+     "type": "label",
+     "x": 640,
+     "y": 160,
+     "text": "Independent check: IISER Bhopal, national health survey data",
+     "color": "#5ec8e5",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "u",
+     "type": "label",
+     "x": 360,
+     "y": 330,
+     "text": "Underweight children: down 2-4%, not conclusive",
+     "color": "#7bdc8c",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "n",
+     "type": "label",
+     "x": 930,
+     "y": 330,
+     "text": "Most other health outcomes: no robust effect",
+     "color": "#ff8fab",
+     "in": 2,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 640,
+     "y": 560,
+     "value": 0,
+     "dp": 1,
+     "suffix": "%",
+     "size": 64,
+     "color": "#ff8fab",
+     "label": "of women anaemic in these districts, 2019-21, up from 58.7%",
+     "in": 3,
+     "d": 0.2,
+     "keys": {
+      "3": {
+       "value": 61.1,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Agarwal and Mishra, IISER Bhopal, medRxiv 2024 (preprint); BMC Public Health, 2024",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The more independent evidence is cooler. Economists at IISER Bhopal compared the districts using the National Family Health Survey, before the programme and after."
+    },
+    {
+     "text": "They found a possible drop of two to four percent in underweight children, which they called encouraging but not conclusive."
+    },
+    {
+     "text": "On most other health and nutrition outcomes, they found no robust effect, though the programme had been running only about a year and a half, with COVID in the middle."
+    },
+    {
+     "text": "And a separate study found anaemia among women in these districts actually rose, from about fifty nine to sixty one percent, while it rose nationally too."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 200,
+     "text": "A SCOREBOARD IS A START, NOT A CURE",
+     "size": 42,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q1",
+     "type": "label",
+     "x": 640,
+     "y": 380,
+     "text": "Who audits the districts' own numbers?",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q2",
+     "type": "label",
+     "x": 640,
+     "y": 470,
+     "text": "Do gains show up in independent surveys?",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q3",
+     "type": "label",
+     "x": 640,
+     "y": 560,
+     "text": "What happens to the bottom of the table?",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 3.2,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The Aspirational Districts Programme is cheap, clever and copied: it made officials in forgotten districts compete, and it made their progress visible. Some services clearly improved."
+    },
+    {
+     "text": "Whether children in these districts are actually healthier is still an open question. The next national health survey will be the real test."
+    },
+    {
+     "text": "",
+     "dur": 2.0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "cend",
+   "title": "THE QUIET REFORMS",
+   "dur": 12,
+   "credits": [
+    "# Day 4: Aspirational Districts Programme",
+    "",
+    "# Sources",
+    "UNDP India, Aspirational Districts Programme: An Appraisal, December 2020 (via NITI Aayog)",
+    "S.K. Agarwal and S. Mishra, Health Impact Evaluation of the Aspirational Districts",
+    "Program, IISER Bhopal, medRxiv preprint, 2024",
+    "Anaemia in India's aspirational districts, NFHS-4 and NFHS-5, BMC Public Health, 2024",
+    "Prime Minister's Office and newsonair on the Aspirational Blocks Programme, Sep 2023",
+    "",
+    "# Made with",
+    "Original paper-collage animation, voice and music",
+    "Figures as of the dates cited. Not affiliated with any government body or channel."
+   ]
+  }
+ ]
+}
