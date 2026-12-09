@@ -1,0 +1,266 @@
+{
+ "day": 27,
+ "slug": "d027-rama-would-never-punish-everyone",
+ "format": "Rama would never",
+ "lesson_id": "fight-fair",
+ "title": "Rama would never punish everyone",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "bpm": 140,
+ "raga": "darbari",
+ "seed": 157,
+ "verse": {
+  "kanda": "yuddha",
+  "sarga": 80,
+  "shloka": 39,
+  "sanskrit": "नैकस्य हेतो रक्षांसि पृथिव्यां हन्तुमर्हसि ।\nअयुध्यमानं प्रच्छन्नं प्राञ्जलिं शरणागतम् ।\nपलायन्तं प्रमत्तं वा न त्वं हन्तुमिहार्हसि ॥",
+  "iast": "naikasya heto rakṣāṃsi pṛthivyāṃ hantum arhasi |\nayudhyamānaṃ pracchannaṃ prāñjaliṃ śaraṇāgatam |\npalāyantaṃ pramattaṃ vā na tvaṃ hantum ihārhasi ||",
+  "translation": "For the sake of one, you should not destroy all the rakshasas on earth. One who is not fighting, who is hiding, who folds his hands, who seeks refuge, who flees, or who is off guard: you must not strike him."
+ },
+ "art": {
+  "battle": {
+   "lib": "battle_mewar",
+   "path": "art/battle.jpg"
+  },
+  "brothers": {
+   "lib": "golden_deer",
+   "path": "art/brothers.jpg"
+  },
+  "rama": {
+   "lib": "rama_panchayan",
+   "path": "art/rama.jpg"
+  },
+  "milap": {
+   "lib": "bharat_milap",
+   "path": "art/milap.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "battle",
+   "cam": [
+    [
+     0.27,
+     0.42,
+     2.2
+    ],
+    [
+     0.29,
+     0.4,
+     1.9
+    ]
+   ],
+   "top": "Rama would never:",
+   "title": "PUNISH EVERYONE",
+   "hl": "EVERYONE",
+   "vo": "Us: one person in the group chat is rude, so the whole group gets the silent treatment.",
+   "pops": [
+    {
+     "at": "rude",
+     "sticker": "😒"
+    },
+    {
+     "at": "treatment",
+     "sticker": "🔇",
+     "sfx": "boom"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "desat"
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "brothers",
+   "cam": [
+    [
+     0.66,
+     0.45,
+     1.5
+    ],
+    [
+     0.67,
+     0.42,
+     1.7
+    ]
+   ],
+   "title": "PLOT TWIST",
+   "vo": "In the war, Indrajit keeps attacking from hiding. Lakshmana has had enough: let me use the ultimate weapon and wipe out every rakshasa.",
+   "pops": [
+    {
+     "at": "hiding",
+     "sticker": "🫥"
+    },
+    {
+     "at": "ultimate",
+     "sticker": "☢️",
+     "sfx": "scratch"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ],
+   "fx": [
+    "glitch",
+    "shake"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.35,
+     1.4
+    ],
+    [
+     0.43,
+     0.3,
+     1.7
+    ]
+   ],
+   "vo": "Rama says no. One person is the problem. You don't punish a whole people for him.",
+   "pops": [
+    {
+     "at": "no.",
+     "sticker": "✋"
+    }
+   ],
+   "fx": [
+    "ink"
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "battle",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.35
+    ]
+   ],
+   "vo": "Not for one person's sake. And never strike someone who isn't fighting, who's hiding, who folds their hands, who asks for refuge, who runs, or who's off guard.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.3,
+     1.25
+    ],
+    [
+     0.43,
+     0.27,
+     1.6
+    ]
+   ],
+   "badge": {
+    "text": "Fight fair",
+    "emoji": "⚔️",
+    "color": "gold",
+    "ref": "Yuddha Kanda 80.39"
+   },
+   "vo": "Even in a war, Rama had rules. Strength with limits is what makes it noble.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "flex",
+   "art": "milap",
+   "cam": [
+    [
+     0.45,
+     0.35,
+     1.4
+    ],
+    [
+     0.45,
+     0.3,
+     1.7
+    ]
+   ],
+   "vo": "So call out the one who did it, not the whole class. And when someone's already down, or says sorry, stop swinging.",
+   "pops": [
+    {
+     "at": "swinging",
+     "sticker": "🛑"
+    }
+   ],
+   "fx": [
+    "ink"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "title": "Day 27 of learning from Rama",
+   "vo": "Day twenty seven of learning from Rama. Send this to the fairest person you know.",
+   "pops": [
+    {
+     "at": "Send",
+     "sticker": "📩"
+    }
+   ],
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "A tense-to-calm war drums track from Instagram's library",
+  "Any trending 'fight fair' audio"
+ ],
+ "caption": "Rama would never punish everyone for one person ⚔️\n\nDuring the war in Lanka, Indrajit kept attacking while hidden. Lakshmana wanted to use the ultimate weapon and destroy every rakshasa. Rama stopped him: you don't destroy a whole people for one person, and you never strike someone who isn't fighting, is hiding, folds their hands, seeks refuge, flees or is off guard.\n\n“नैकस्य हेतो रक्षांसि पृथिव्यां हन्तुमर्हसि । अयुध्यमानं प्रच्छन्नं प्राञ्जलिं शरणागतम् । पलायन्तं प्रमत्तं वा न त्वं हन्तुमिहार्हसि ॥”\nValmiki Ramayana, Yuddha Kanda 80.39 (with 80.36–40)\n\nFight fair. Day 27 of learning from Rama.",
+ "hashtags": [
+  "#Ramayana",
+  "#Valmiki",
+  "#JaiShriRam",
+  "#Lakshmana",
+  "#Dharma",
+  "#FightFair",
+  "#LifeLessons",
+  "#Reels",
+  "#SanskritShloka"
+ ]
+}
