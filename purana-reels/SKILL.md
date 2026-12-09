@@ -17,6 +17,7 @@ mkdir -p ~/models && cd ~/models && \
 # ffmpeg, node and Playwright (Chromium) must work
 STILLS=1.5,8,14,20,28,36,44 purana-reels/tools/make_reel.sh purana-reels/days/<slug> --stills-only
 purana-reels/tools/make_reel.sh purana-reels/days/<slug>
+# Run the two reels one after the other, never in parallel: two Kokoro TTS builds at once can stall for 20+ minutes.
 ```
 
 Delivers `reel.mp4`, `poster.jpg`, `caption.txt` to `/mnt/project-files/purana-reels/<slug>/`.

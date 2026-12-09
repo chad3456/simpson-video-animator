@@ -1,0 +1,359 @@
+{
+ "day": 3,
+ "ep": 3,
+ "slug": "shiva-e003-listen-say-reflect",
+ "series": "purana",
+ "purana": "shiva",
+ "title": "Episode 3: listen, say, reflect",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "journey": {
+  "label": "Vidyeshvara Samhita",
+  "chapter": 3,
+  "of": 25
+ },
+ "cta_sub": "EPISODE 4 TOMORROW",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "bpm": 140,
+ "raga": "bhairavi",
+ "seed": 321,
+ "verse": {
+  "purana": "shiva",
+  "book": "1",
+  "chapter": 3,
+  "verse": 22,
+  "sanskrit": "मनसा मननं तस्य महासाधनमुच्यते ।\nश्रोतव्यः कीर्तितव्यश्च मन्तव्यश्च महेश्वरः ॥",
+  "iast": "manasā mananaṃ tasya mahāsādhanam ucyate |\nśrotavyaḥ kīrtitavyaś ca mantavyaś ca maheśvaraḥ ||",
+  "translation": "Reflecting on him with the mind is called the great practice. Maheshvara is to be heard about, sung about and reflected upon.",
+  "hindi": "मन से उनका मनन करना महासाधन कहलाता है। महेश्वर के विषय में सुनना, उनका कीर्तन करना और उनका मनन करना चाहिए।",
+  "claim": "THE SHIVA PURANA LITERALLY SAYS THIS 👇",
+  "seal": "SHIVA PURANA · VIDYESHVARA SAMHITA 3.22",
+  "ref": "Shiva Purana, Vidyeshvara Samhita 3.22"
+ },
+ "art": {
+  "mahakala": {
+   "lib": "mahakala",
+   "path": "art/mahakala.jpg"
+  },
+  "fire": {
+   "lib": "sacrificial_fire",
+   "path": "art/fire.jpg"
+  },
+  "brahma": {
+   "lib": "brahma_kalighat",
+   "path": "art/brahma.jpg"
+  },
+  "shiva": {
+   "lib": "shiva_throne",
+   "path": "art/shiva.jpg"
+  },
+  "listen": {
+   "lib": "shiva_puja_night",
+   "path": "art/listen.jpg"
+  },
+  "sing": {
+   "lib": "shiva_devi_worship",
+   "path": "art/sing.jpg"
+  },
+  "reflect": {
+   "lib": "shiva_under_trees",
+   "path": "art/reflect.jpg"
+  },
+  "vyasa": {
+   "lib": "bharadvaja_hermitage",
+   "path": "art/vyasa.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "mahakala",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "mahakala",
+    "text": "Even one verse, read with devotion, is enough."
+   },
+   "vo": "Previously: even one verse, read with devotion, is enough."
+  },
+  {
+   "kind": "hook",
+   "art": "fire",
+   "cam": [
+    [
+     0.3,
+     0.3,
+     1.8
+    ],
+    [
+     0.7,
+     0.3,
+     1.8
+    ]
+   ],
+   "trans": "whip",
+   "title": "SAGES VS SAGES",
+   "hl": "VS",
+   "vo": "Long ago, the sages had a massive argument. This is supreme! No, that is!",
+   "pops": [
+    {
+     "at": "argument.",
+     "sticker": "🗯️",
+     "sfx": "boom"
+    },
+    {
+     "at": "that",
+     "sticker": "😤"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "glitch",
+    "shake"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "brahma",
+   "cam": [
+    [
+     0.5,
+     0.3,
+     1.7
+    ],
+    [
+     0.5,
+     0.35,
+     1.4
+    ]
+   ],
+   "caps": "box",
+   "vo": "So they went to Brahma. His answer: the goal is Shiva, and the way is to serve him.",
+   "pops": [
+    {
+     "at": "Brahma.",
+     "sticker": "🪷"
+    }
+   ],
+   "fx": [
+    "rays"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "shiva",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "vo": "Then he gives the method. Reflecting on him is the great practice. Hear about him, sing about him, reflect on him.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "shiva",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "music": 0.5,
+   "trans": "zoom",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "श्रोतव्यः",
+     "en": "to be heard"
+    },
+    {
+     "sa": "कीर्तितव्यः",
+     "en": "to be sung, spoken"
+    },
+    {
+     "sa": "मन्तव्यः",
+     "en": "to be reflected on"
+    },
+    {
+     "sa": "मननम्",
+     "en": "reflection"
+    },
+    {
+     "sa": "महासाधनम्",
+     "en": "the great practice"
+    },
+    {
+     "sa": "मनसा",
+     "en": "with the mind"
+    }
+   ],
+   "vo": "Shravana: hearing. Kirtana: singing. Manana: reflecting."
+  },
+  {
+   "kind": "lesson",
+   "art": "listen",
+   "cam": [
+    [
+     0.5,
+     0.55,
+     1.4
+    ],
+    [
+     0.55,
+     0.6,
+     1.6
+    ]
+   ],
+   "caps": "box",
+   "badge": {
+    "text": "#1 Listen",
+    "emoji": "👂",
+    "color": "saffron",
+    "ref": "First, from a guru (3.25)"
+   },
+   "vo": "Step one: listen, first from a teacher.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "sing",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.6
+    ]
+   ],
+   "caps": "box",
+   "badge": {
+    "text": "#2 Say it",
+    "emoji": "🗣️",
+    "color": "gold",
+    "ref": "Kirtana"
+   },
+   "vo": "Step two: say it out loud, sing it.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "reflect",
+   "cam": [
+    [
+     0.6,
+     0.45,
+     1.4
+    ],
+    [
+     0.6,
+     0.5,
+     1.7
+    ]
+   ],
+   "caps": "box",
+   "badge": {
+    "text": "#3 Reflect",
+    "emoji": "🧘",
+    "color": "green",
+    "ref": "Manana"
+   },
+   "vo": "Step three: think it over. Honestly? Still the best way to learn anything.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "mahakala",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Even Vyasa felt stuck. Who showed him the way?",
+    "art": "vyasa"
+   },
+   "vo": "Episode four: even Vyasa felt stuck. Follow.",
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.4
+  }
+ ],
+ "music_suggestions": [
+  "A calm, building Shiva dhun from Instagram's library",
+  "Any trending 'study with me' audio"
+ ],
+ "caption": "Shiva Purana, Episode 3: listen, say, reflect 🔱\n\nChapter 3 of the Vidyeshvara Samhita. The sages argue over what is supreme and go to Brahma. He tells them the goal is reaching Shiva and the means is serving him, and then gives the method in three steps: hearing (shravana), singing or speaking (kirtana) and reflecting (manana), with listening first, from a guru (3.25).\n\n“मनसा मननं तस्य महासाधनमुच्यते । श्रोतव्यः कीर्तितव्यश्च मन्तव्यश्च महेश्वरः ॥”\nShiva Purana, Vidyeshvara Samhita 3.22\n\n“Reflecting on him with the mind is called the great practice. Maheshvara is to be heard about, sung about and reflected upon.”\n\nEpisode 4 tomorrow: even Vyasa felt stuck.",
+ "hashtags": [
+  "#ShivaPurana",
+  "#HarHarMahadev",
+  "#Mahadev",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Shravana",
+  "#Kirtana",
+  "#Manana",
+  "#Episode3",
+  "#Reels"
+ ]
+}

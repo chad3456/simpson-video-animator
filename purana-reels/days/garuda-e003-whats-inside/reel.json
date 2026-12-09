@@ -1,0 +1,306 @@
+{
+ "day": 3,
+ "ep": 3,
+ "slug": "garuda-e003-whats-inside",
+ "series": "purana",
+ "purana": "garuda",
+ "title": "Episode 3: what's inside",
+ "tag": "GARUDA PURANA",
+ "icon": "🦅",
+ "journey": {
+  "label": "Achara Kanda",
+  "chapter": 3,
+  "of": 240
+ },
+ "cta_sub": "EPISODE 4 TOMORROW",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "bpm": 144,
+ "raga": "yaman",
+ "seed": 322,
+ "verse": {
+  "purana": "garuda",
+  "book": "1",
+  "chapter": 3,
+  "verse": 3,
+  "sanskrit": "वर्णाश्रमादिधर्माश्च दानराजादिधर्मकाः ।\nव्यवहारो व्रतं वंशा वैद्यकं सनिदानकम् ॥",
+  "iast": "varṇāśramādi-dharmāś ca dāna-rājādi-dharmakāḥ |\nvyavahāro vrataṃ vaṃśā vaidyakaṃ sa-nidānakam ||",
+  "translation": "The duties of the varnas and stages of life, the dharma of charity and of kings, law and conduct, vows, dynasties, and medicine with diagnosis.",
+  "hindi": "वर्ण और आश्रम के धर्म, दानधर्म और राजधर्म, व्यवहार (न्याय), व्रत, वंशों का वर्णन, और निदान सहित वैद्यक (आयुर्वेद)।",
+  "claim": "THE GARUDA PURANA LITERALLY SAYS THIS 👇",
+  "seal": "GARUDA PURANA · ACHARA KANDA 3.3",
+  "ref": "Garuda Purana, Achara Kanda 3.3"
+ },
+ "art": {
+  "garuda2": {
+   "lib": "garuda_kalighat",
+   "path": "art/garuda2.jpg"
+  },
+  "feast": {
+   "lib": "vishnu_feast",
+   "path": "art/feast.jpg"
+  },
+  "fire": {
+   "lib": "sacrificial_fire",
+   "path": "art/fire.jpg"
+  },
+  "ganga": {
+   "lib": "ganga_descent",
+   "path": "art/ganga.jpg"
+  },
+  "ocean": {
+   "lib": "markandeya_ocean",
+   "path": "art/ocean.jpg"
+  },
+  "shrine": {
+   "lib": "vishnu_shrine_visit",
+   "path": "art/shrine.jpg"
+  },
+  "garuda": {
+   "lib": "vishnu_garuda_bundi",
+   "path": "art/garuda.jpg"
+  },
+  "ananta": {
+   "lib": "vishnu_ananta",
+   "path": "art/ananta.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "garuda2",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.6
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "garuda2",
+    "text": "Four wishes. The Purana gets his name."
+   },
+   "vo": "Previously: Garuda's four wishes, and a Purana named after him."
+  },
+  {
+   "kind": "hook",
+   "art": "feast",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.6
+    ],
+    [
+     0.5,
+     0.5,
+     1.3
+    ]
+   ],
+   "trans": "zoom",
+   "top": "You think it's only about death?",
+   "title": "CHECK THE MENU",
+   "hl": "MENU",
+   "vo": "You think the Garuda Purana is only about death? Chapter three is literally the menu.",
+   "pops": [
+    {
+     "at": "death?",
+     "sticker": "💀"
+    },
+    {
+     "at": "menu.",
+     "sticker": "📋",
+     "sfx": "boom"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "fire",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.5
+    ],
+    [
+     0.5,
+     0.5,
+     1.7
+    ]
+   ],
+   "trans": "whip",
+   "vo": "Creation. Worship. Pilgrimage spots. The shape of the cosmos.",
+   "pops": [
+    {
+     "at": "Creation.",
+     "sticker": "🌌"
+    },
+    {
+     "at": "Worship.",
+     "sticker": "🪔"
+    },
+    {
+     "at": "Pilgrimage",
+     "sticker": "🛕"
+    },
+    {
+     "at": "cosmos.",
+     "sticker": "🪐"
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "ganga",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.6
+    ]
+   ],
+   "vo": "And then: duties, charity, how kings should rule, law, vows, family histories, and medicine with diagnosis.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "garuda",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "music": 0.5,
+   "caps": "type",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "दानधर्म",
+     "en": "dharma of giving"
+    },
+    {
+     "sa": "राजधर्म",
+     "en": "duty of rulers"
+    },
+    {
+     "sa": "व्यवहारः",
+     "en": "law, conduct"
+    },
+    {
+     "sa": "व्रतम्",
+     "en": "vows"
+    },
+    {
+     "sa": "वैद्यकम्",
+     "en": "medicine"
+    },
+    {
+     "sa": "निदानम्",
+     "en": "diagnosis"
+    }
+   ],
+   "vo": "Vaidyaka: medicine. Nidana: diagnosis. A Purana with a health section."
+  },
+  {
+   "kind": "twist",
+   "art": "shrine",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.6
+    ]
+   ],
+   "quiz": {
+    "q": "What did sage Kashyapa bring back to life with Garuda's knowledge?",
+    "options": [
+     "A burnt tree",
+     "A fallen king"
+    ],
+    "answer": 0,
+    "reveal": 0.62
+   },
+   "vo": "Quiz. With this knowledge, what did sage Kashyapa bring back to life? A tree burnt to ashes.",
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "ananta",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "How the universe begins: a golden egg",
+    "art": "ocean"
+   },
+   "vo": "Episode four: how the universe begins. Follow.",
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.4
+  }
+ ],
+ "music_suggestions": [
+  "A bright, quick flute-and-beat track from Instagram's library",
+  "Any trending 'what's in my bag' audio"
+ ],
+ "caption": "Garuda Purana, Episode 3: what's inside 🦅📋\n\nChapter 3 of the Achara Kanda is the Purana's own table of contents: creation, worship of the gods, tirthas, the shape of the cosmos, the manvantaras (3.2); the duties of the varnas and stages of life, charity, kingship, law, vows, dynasties and medicine with diagnosis (3.3); the Vedangas, dissolution, dharma, artha, kama and the highest knowledge (3.4). It also recalls that Kashyapa revived a burnt tree with the Garuda knowledge (3.8).\n\n“वर्णाश्रमादिधर्माश्च दानराजादिधर्मकाः । व्यवहारो व्रतं वंशा वैद्यकं सनिदानकम् ॥”\nGaruda Purana, Achara Kanda 3.3\n\nEpisode 4 tomorrow: how the universe begins.",
+ "hashtags": [
+  "#GarudaPurana",
+  "#Puranas",
+  "#Ayurveda",
+  "#Dharma",
+  "#Garuda",
+  "#Vishnu",
+  "#SanskritShloka",
+  "#Episode3",
+  "#Reels",
+  "#SanatanaDharma"
+ ]
+}
