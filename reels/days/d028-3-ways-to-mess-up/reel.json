@@ -1,0 +1,266 @@
+{
+ "day": 28,
+ "slug": "d028-3-ways-to-mess-up",
+ "format": "numbered listicle",
+ "lesson_id": "three-kinds-of-wrong",
+ "title": "3 ways to mess up (per Rama)",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "bpm": 140,
+ "raga": "yaman",
+ "seed": 163,
+ "verse": {
+  "kanda": "ayodhya",
+  "sarga": 109,
+  "shloka": 21,
+  "sanskrit": "कायेन कुरुते पापं मनसा सम्प्रधार्य च ।\nअनृतं जिह्वया चाह त्रिविधं कर्म पातकम् ॥",
+  "iast": "kāyena kurute pāpaṃ manasā sampradhārya ca |\nanṛtaṃ jihvayā cāha trividhaṃ karma pātakam ||",
+  "translation": "One does wrong with the body after deciding on it in the mind, and speaks untruth with the tongue: wrongdoing is of three kinds."
+ },
+ "art": {
+  "sages": {
+   "lib": "vishvamitra",
+   "path": "art/sages.jpg"
+  },
+  "rama": {
+   "lib": "rama_panchayan",
+   "path": "art/rama.jpg"
+  },
+  "kaikeyi": {
+   "lib": "kaikeyi_chamber",
+   "path": "art/kaikeyi.jpg"
+  },
+  "court": {
+   "lib": "coronation_kangra",
+   "path": "art/court.jpg"
+  },
+  "chariot": {
+   "lib": "exile_chariot",
+   "path": "art/chariot.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "sages",
+   "cam": [
+    [
+     0.28,
+     0.62,
+     2.0
+    ],
+    [
+     0.3,
+     0.6,
+     1.7
+    ]
+   ],
+   "top": "Per Rama, there are",
+   "title": "3 ways to mess up",
+   "hl": "3",
+   "vo": "A priest tells Rama: just break your promise, nobody will care. Rama's reply has a three-part breakdown of how we mess up.",
+   "pops": [
+    {
+     "at": "promise",
+     "sticker": "📜",
+     "sfx": "pop"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "desat"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "kaikeyi",
+   "cam": [
+    [
+     0.25,
+     0.65,
+     2.0
+    ],
+    [
+     0.27,
+     0.62,
+     1.7
+    ]
+   ],
+   "badge": {
+    "text": "#1 🧠 Mind",
+    "emoji": "",
+    "color": "gold",
+    "ref": "Ayodhya Kanda 109.21"
+   },
+   "vo": "Number one: the mind. It starts as a plan you quietly decide on.",
+   "fx": [
+    "ink"
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "court",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.6
+    ],
+    [
+     0.5,
+     0.45,
+     1.35
+    ]
+   ],
+   "badge": {
+    "text": "#2 👅 Words",
+    "emoji": "",
+    "color": "gold",
+    "ref": "Ayodhya Kanda 109.21"
+   },
+   "vo": "Number two: the tongue. The lie, the fake excuse, the rumour you spread.",
+   "pops": [
+    {
+     "at": "rumour",
+     "sticker": "🗣️"
+    }
+   ],
+   "fx": [
+    "ink"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "chariot",
+   "cam": [
+    [
+     0.3,
+     0.5,
+     1.4
+    ],
+    [
+     0.42,
+     0.55,
+     1.7
+    ]
+   ],
+   "badge": {
+    "text": "#3 💪 Actions",
+    "emoji": "",
+    "color": "gold",
+    "ref": "Ayodhya Kanda 109.21"
+   },
+   "vo": "Number three: the body. Actually doing the thing you already decided on.",
+   "pops": [
+    {
+     "at": "doing",
+     "sticker": "🎬",
+     "sfx": "boom"
+    }
+   ],
+   "fx": [
+    "rays"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.15
+    ],
+    [
+     0.5,
+     0.4,
+     1.3
+    ]
+   ],
+   "vo": "We do wrong with the body, after deciding it in the mind, and speak untruth with the tongue. Wrongdoing is of three kinds.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.3,
+     1.25
+    ],
+    [
+     0.43,
+     0.27,
+     1.6
+    ]
+   ],
+   "top": "Think, say, do:",
+   "title": "All three count",
+   "hl": "THREE",
+   "vo": "So Rama keeps his word, in thought, in speech, and in action. And that's why he walks into exile.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "title": "Which one's hardest?",
+   "vo": "Mind, words, or actions: which one is hardest for you? Comment below. Day twenty eight of learning from Rama.",
+   "pops": [
+    {
+     "at": "Comment",
+     "sticker": "💬"
+    }
+   ],
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "A clean, punchy desi-trap beat from Instagram's library",
+  "Any trending 'three things' list audio"
+ ],
+ "caption": "3 ways to mess up, according to Rama 🧠👅💪\n\nAt Chitrakuta, the priest Jabali told Rama to forget his promise to his father and take the throne. Rama refused, and explained that wrongdoing has three parts: you decide it in the mind, speak untruth with the tongue, and carry it out with the body. He chose to keep his word in all three.\n\n“कायेन कुरुते पापं मनसा सम्प्रधार्य च । अनृतं जिह्वया चाह त्रिविधं कर्म पातकम् ॥”\nValmiki Ramayana, Ayodhya Kanda 109.21\n\nThink, say, do: all three count. Which one's hardest for you? 👇 Day 28 of learning from Rama.",
+ "hashtags": [
+  "#Ramayana",
+  "#Valmiki",
+  "#ShriRam",
+  "#JaiShriRam",
+  "#Integrity",
+  "#Mindset",
+  "#LifeLessons",
+  "#Reels",
+  "#SanskritShloka"
+ ]
+}
