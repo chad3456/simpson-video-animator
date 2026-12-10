@@ -196,7 +196,7 @@ const Reel = (() => {
   function badge(t, i) {
     const B = R.beats[i], T = TL.beats[i]; if (!B.badge) return;
     const bd = B.badge, tin = t - T.start, s = spring(tin / 0.5) * Math.min(1, (T.end - t) / 0.2); if (s <= 0) return;
-    const col = { green: '#1fae4b', red: '#e0302a', saffron: C.saffron, gold: C.gold }[bd.color || 'saffron'];
+    const col = { green: '#1fae4b', red: '#e0302a', saffron: C.saffron, gold: C.gold, purple: '#7a3cff', blue: C.blue }[bd.color || 'saffron'];
     ctx.save(); ctx.translate(W / 2 - 30, 400); ctx.rotate(bd.color === 'red' ? 0.05 : -0.05); ctx.scale(s, s);
     ctx.font = '104px Anton'; const lines = wrap(bd.text.toUpperCase(), '104px Anton', 760);
     const tw = Math.max(...lines.map(l => ctx.measureText(l).width)) + (bd.emoji ? 150 : 0) + 90, th = 40 + lines.length * 112;
