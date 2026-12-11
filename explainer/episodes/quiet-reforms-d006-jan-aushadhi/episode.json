@@ -1,0 +1,997 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "Quiet Reforms D6",
+  "title": "Jan Aushadhi: India's Government Generic Pharmacies",
+  "format": "explainer",
+  "look": "collage",
+  "category": "The Quiet Reforms: India 2014-2026",
+  "rating": "general",
+  "music": "collage",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "logline": "Day 6 of The Quiet Reforms. A 2008 generic-medicine scheme that had 84 shops in 2014 now has more than 19,200. The claimed savings, and why stock-outs, doctors' prescriptions and trust still hold it back.",
+  "source": "PIB (2025, 2026); Department of Pharmaceuticals via IANS (2026); TISS / BMC Health Services Research (2022); DoP viability evaluation (c. 2025).",
+  "disclaimer": "Original animation, voice and music. Figures as of the dates cited. Not affiliated with any government body or channel.",
+  "width": 1280,
+  "height": 720
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "role": "Calm, curious guide",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-strip",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "sheet",
+     "kind": "note",
+     "x": 330,
+     "y": 340,
+     "w": 360,
+     "h": 420,
+     "rot": -3,
+     "head": "Same molecule",
+     "text": "Brand name: [[full price]]\nGeneric name: [[50-80% less]]",
+     "size": 24,
+     "fill": 4,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 880,
+     "y": 230,
+     "text": "WHY PAY\nFOR THE NAME?",
+     "size": 56,
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 880,
+     "y": 450,
+     "text": "Medicine is a big part of what\nIndian families pay [[out of pocket]]",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, Jan Aushadhi Diwas factsheets, 2025 and 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Two strips of tablets. Same molecule, same dose, same effect. One has a brand name on it. The other just says what it is."
+    },
+    {
+     "text": "In India the unbranded one can cost fifty to eighty percent less, the government says. So why do most people still buy the brand?"
+    },
+    {
+     "text": "It matters because medicines are one of the biggest things Indian families pay for out of their own pockets when someone falls ill."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-q",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s1",
+     "type": "stat",
+     "x": 380,
+     "y": 250,
+     "value": 0,
+     "size": 110,
+     "color": "#ff8fab",
+     "label": "government generic stores in 2014",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 84,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "s2",
+     "type": "stat",
+     "x": 920,
+     "y": 250,
+     "value": 0,
+     "suffix": "+",
+     "size": 110,
+     "color": "#7bdc8c",
+     "label": "by June 2026",
+     "in": 0,
+     "d": 2.0,
+     "keys": {
+      "0": {
+       "value": 19200,
+       "d": 2.0,
+       "t": 2.0
+      }
+     }
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 540,
+     "text": "DOES A CHEAP SHOP FIX AN EXPENSIVE HABIT?",
+     "size": 36,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Department of Pharmaceuticals via IANS, 17 Jun 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "In twenty fourteen, India had about eighty four government-backed generic medicine shops. By June twenty twenty-six, it had more than nineteen thousand two hundred."
+    },
+    {
+     "text": "Most Indians have walked past one. Few know the story. And the real question is: does a cheap shop fix an expensive habit?"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "ctitle",
+   "kicker": "The Quiet Reforms · Day 6",
+   "title": "JAN AUSHADHI",
+   "sub": "India's government generic pharmacies",
+   "by": "An explainer on the Pradhan Mantri Bhartiya Janaushadhi Pariyojana, 2008-2026",
+   "dur": 5.5,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "cchapter",
+   "num": 1,
+   "kicker": "Part one",
+   "title": "An old idea,\nrestarted",
+   "sub": "2008 to 2016",
+   "color": "#2f6f8f",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p1-history",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "sheet",
+     "kind": "clip",
+     "x": 360,
+     "y": 340,
+     "w": 430,
+     "h": 460,
+     "rot": -2,
+     "head": "Jan Aushadhi",
+     "text": "Launched [[November 2008]]\nby the Department of\nPharmaceuticals",
+     "size": 23,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 250,
+     "text": "By 2014: only [[about 84]]\nshops working",
+     "size": 30,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise",
+     "hcolor": "#ff9a8a"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 920,
+     "y": 450,
+     "text": "Relaunched and renamed,\nopened to [[franchisees]]",
+     "size": 28,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, March 2025; IANS, June 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "To be fair to history, this is not an NDA invention. The scheme was launched in November two thousand eight, under the previous government."
+    },
+    {
+     "text": "But it barely grew. By twenty fourteen, only about eighty four shops were working."
+    },
+    {
+     "text": "After twenty fourteen it was relaunched and renamed, and opened up so that ordinary pharmacists, entrepreneurs and charities could run shops as franchisees, with incentives to do so."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p1-model",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "i1",
+     "type": "icon",
+     "x": 250,
+     "y": 280,
+     "glyph": "flask",
+     "r": 70,
+     "color": "#5ec8e5",
+     "label": "WHO-GMP makers only",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "i2",
+     "type": "icon",
+     "x": 640,
+     "y": 280,
+     "glyph": "shield",
+     "r": 70,
+     "color": "#7bdc8c",
+     "label": "Every batch lab-tested",
+     "in": 0,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "x": 1030,
+     "y": 280,
+     "glyph": "coin",
+     "r": 70,
+     "color": "#ffd23f",
+     "label": "20% margin + incentives",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "l",
+     "type": "label",
+     "x": 640,
+     "y": 540,
+     "text": "2,110 medicines and 315 surgical items",
+     "color": "#ff8fab",
+     "in": 2,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB factsheet, 7 March 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "A central agency buys medicines only from makers certified to World Health Organization manufacturing standards, and says every batch is tested in an accredited lab before it ships."
+    },
+    {
+     "text": "Shop owners get a twenty percent margin, plus incentives of up to twenty thousand rupees a month, and extra start-up grants for women, Dalit and tribal entrepreneurs, and shops in remote regions."
+    },
+    {
+     "text": "The basket now holds about two thousand one hundred medicines and three hundred and fifteen surgical items."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "cchapter",
+   "num": 2,
+   "kicker": "Part two",
+   "title": "The\nnumbers",
+   "sub": "Shops, buyers, savings",
+   "color": "#3f7a4a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p2-growth",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "b",
+     "type": "bars",
+     "x": 640,
+     "y": 390,
+     "w": 900,
+     "h": 320,
+     "max": 26000,
+     "fmt": "int",
+     "values": [
+      84,
+      15291,
+      18000,
+      19200,
+      25000
+     ],
+     "labels": [
+      "2014",
+      "Mar 2025",
+      "Mar 2026",
+      "Jun 2026",
+      "Target 2027"
+     ],
+     "colors": [
+      "#5ec8e5",
+      "#5ec8e5",
+      "#5ec8e5",
+      "#7bdc8c",
+      "#c792ea"
+     ],
+     "grow": 0,
+     "anim": "fade",
+     "keys": {
+      "0": {
+       "grow": 1,
+       "d": 0.3,
+       "t": 4.0
+      }
+     }
+    },
+    {
+     "id": "t",
+     "type": "text",
+     "x": 640,
+     "y": 95,
+     "text": "Jan Aushadhi Kendras",
+     "size": 30,
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, Mar 2025 and Mar 2026; IANS, Jun 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "From eighty four shops, the network passed fifteen thousand in March twenty twenty-five, eighteen thousand a year later, and nineteen thousand two hundred by June twenty twenty-six. The target is twenty five thousand by March twenty twenty-seven."
+    },
+    {
+     "text": "The growth reaches places private chains rarely go: the eight north-eastern states went from one shop to more than four hundred."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p2-savings",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s1",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": "-12 lakh",
+     "size": 70,
+     "color": "#5ec8e5",
+     "label": "visitors a day",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 10,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "s2",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "prefix": "₹",
+     "suffix": " crore",
+     "size": 64,
+     "color": "#7bdc8c",
+     "label": "estimated saved by buyers (June 2025)",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 38000,
+       "d": 0.3,
+       "t": 1.8
+      }
+     }
+    },
+    {
+     "id": "s3",
+     "type": "stat",
+     "x": 640,
+     "y": 510,
+     "value": 0,
+     "suffix": " crore",
+     "size": 64,
+     "color": "#ff8fab",
+     "label": "low-cost sanitary pads sold",
+     "in": 2,
+     "d": 0.2,
+     "keys": {
+      "2": {
+       "value": 100,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB factsheet, 7 March 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The government says ten to twelve lakh people walk into these shops every day."
+    },
+    {
+     "text": "It estimates buyers had saved about thirty eight thousand crore rupees by June twenty twenty-five compared with branded equivalents, and more than forty thousand crore since."
+    },
+    {
+     "text": "The shops have also sold more than a hundred crore sanitary pads at a rupee each."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "cchapter",
+   "num": 3,
+   "kicker": "Part three",
+   "title": "The catch",
+   "sub": "Cheap shelves, empty shelves",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p3-tiss",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "g",
+     "type": "gbars",
+     "x": 420,
+     "y": 380,
+     "w": 460,
+     "h": 300,
+     "max": 100,
+     "unit": "%",
+     "grow": 0,
+     "anim": "fade",
+     "series": [
+      {
+       "name": "",
+       "color": "#ff8fab"
+      }
+     ],
+     "groups": [
+      {
+       "label": "Essential medicines\nin stock",
+       "vals": [
+        52
+       ]
+      },
+      {
+       "label": "Missing ones out\nfor 3-6 months",
+       "vals": [
+        50
+       ]
+      }
+     ],
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "grow": 1.1,
+       "d": 0.5,
+       "t": 2.5
+      }
+     }
+    },
+    {
+     "id": "gl",
+     "type": "text",
+     "x": 420,
+     "y": 140,
+     "text": "TISS survey, Mumbai shops, 2019",
+     "size": 24,
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade"
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 960,
+     "y": 280,
+     "text": "31% of buyers couldn't get\n[[all]] their prescribed medicines",
+     "size": 24,
+     "card": "#fbf7ee",
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 960,
+     "y": 470,
+     "text": "Only 25% came because\na [[doctor]] sent them",
+     "size": 24,
+     "card": "#fbf7ee",
+     "in": 3,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Lavtepatil and Ghosh, TISS, BMC Health Services Research, 2022; Department of Pharmaceuticals evaluation, c. 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Cheap medicine only helps if it is on the shelf. Researchers from the Tata Institute of Social Sciences checked shops in Mumbai in twenty nineteen."
+    },
+    {
+     "text": "Only about half the essential medicines they looked for were in stock, and about half of the missing ones had been out for three to six months."
+    },
+    {
+     "text": "A later evaluation for the government itself, across twenty two states, found nearly a third of buyers could not get all their prescribed medicines at the shop."
+    },
+    {
+     "text": "And only a quarter said a doctor had sent them there."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-doctors",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 480,
+     "rot": -2,
+     "kicker": "THE REAL BOTTLENECK",
+     "head": "The prescription",
+     "text": "Many doctors still\nwrite [[brand names]].\nSome doubt generics,\nespecially antibiotics.",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 250,
+     "text": "~40% of buyers understood\nwhat a [[generic]] is",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 450,
+     "text": "'Savings' are measured against\n[[branded prices]]",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise",
+     "hcolor": "#ff9a8a"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "TISS, 2022; Department of Pharmaceuticals evaluation, c. 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The deeper problem sits in the doctor's clinic. The TISS researchers found many physicians, especially in private practice, still prescribe by brand, and some doubt generics, particularly antibiotics."
+    },
+    {
+     "text": "The government's own evaluation found only about forty percent of buyers understood what a generic medicine is."
+    },
+    {
+     "text": "And the headline savings are an estimate, worked out against branded prices. That assumes every buyer would otherwise have bought the brand, which many would not."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 200,
+     "text": "THE SHOP IS BUILT. THE HABIT ISN'T.",
+     "size": 42,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q1",
+     "type": "label",
+     "x": 640,
+     "y": 380,
+     "text": "Can shelves stay stocked?",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q2",
+     "type": "label",
+     "x": 640,
+     "y": 470,
+     "text": "Will doctors write generic names?",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q3",
+     "type": "label",
+     "x": 640,
+     "y": 560,
+     "text": "Will anyone publish quality test results?",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 3.2,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Jan Aushadhi took a stalled idea and turned it into a network of nearly twenty thousand shops, many of them run by small entrepreneurs, selling medicine at a fraction of brand prices."
+    },
+    {
+     "text": "What it has not yet changed is the habit: what doctors write, what patients trust, and whether the shelf has what they need."
+    },
+    {
+     "text": "",
+     "dur": 2.0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "cend",
+   "title": "THE QUIET REFORMS",
+   "dur": 12,
+   "credits": [
+    "# Day 6: Jan Aushadhi (PMBJP)",
+    "",
+    "# Sources",
+    "PIB factsheets for Jan Aushadhi Diwas, March 2025 and 7 March 2026",
+    "Department of Pharmaceuticals via IANS, 17 June 2026 (kendras 2014 and 2026)",
+    "S. Lavtepatil and S. Ghosh, TISS, BMC Health Services Research 22:643, 2022",
+    "Evaluation of Continuous Viability of PMBJP, Department of Pharmaceuticals, c. 2025",
+    "",
+    "# Made with",
+    "Original paper-collage animation, voice and music",
+    "Figures as of the dates cited. Not affiliated with any government body or channel."
+   ]
+  }
+ ]
+}
