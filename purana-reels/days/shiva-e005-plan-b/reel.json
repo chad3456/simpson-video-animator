@@ -1,0 +1,289 @@
+{
+ "day": 5,
+ "ep": 5,
+ "slug": "shiva-e005-plan-b",
+ "series": "purana",
+ "purana": "shiva",
+ "title": "Episode 5: plan B",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "journey": {
+  "label": "Vidyeshvara Samhita",
+  "chapter": 5,
+  "of": 25
+ },
+ "cta_sub": "EPISODE 6 TOMORROW",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "bpm": 142,
+ "raga": "durga",
+ "seed": 521,
+ "verse": {
+  "purana": "shiva",
+  "book": "1",
+  "chapter": 5,
+  "verse": 1,
+  "sanskrit": "श्रवणादित्रिके ऽशक्तो लिंगं बेरं च शांकरम् ।\nसंस्थाप्य नित्यमभ्यर्च्य तरेत्संसारसागरम् ॥",
+  "iast": "śravaṇāditrike 'śakto liṃgaṃ beraṃ ca śāṃkaram |\nsaṃsthāpya nityam abhyarcya taret saṃsārasāgaram ||",
+  "translation": "One who cannot manage the three, hearing and the rest, should install Shankara's linga or image, worship it every day, and so cross the ocean of worldly life.",
+  "hindi": "जो श्रवण आदि तीनों साधनों में असमर्थ हो, वह शंकर का लिंग या मूर्ति स्थापित करके नित्य उसकी पूजा करे और संसार-सागर से पार हो जाए।",
+  "claim": "THE SHIVA PURANA LITERALLY SAYS THIS 👇",
+  "seal": "SHIVA PURANA · VIDYESHVARA SAMHITA 5.1",
+  "ref": "Shiva Purana, Vidyeshvara Samhita 5.1"
+ },
+ "art": {
+  "vyasa": {
+   "lib": "bharadvaja_hermitage",
+   "path": "art/vyasa.jpg"
+  },
+  "puja": {
+   "lib": "women_linga_ragamala",
+   "path": "art/puja.jpg"
+  },
+  "linga": {
+   "lib": "ekamukhalinga",
+   "path": "art/linga.jpg"
+  },
+  "murti": {
+   "lib": "shiva_parvati_chola",
+   "path": "art/murti.jpg"
+  },
+  "temple": {
+   "lib": "shiva_temple_sculptures",
+   "path": "art/temple.jpg"
+  },
+  "night": {
+   "lib": "shiva_puja_night",
+   "path": "art/night.jpg"
+  },
+  "vishnu": {
+   "lib": "vishnu_ananta",
+   "path": "art/vishnu.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "vyasa",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "vyasa",
+    "text": "Even Vyasa felt stuck, and asked for help."
+   },
+   "vo": "Previously: even Vyasa got stuck, and asked."
+  },
+  {
+   "kind": "hook",
+   "art": "puja",
+   "cam": [
+    [
+     0.5,
+     0.6,
+     1.8
+    ],
+    [
+     0.5,
+     0.55,
+     1.3
+    ]
+   ],
+   "trans": "whip",
+   "title": "CAN'T DO ALL THREE?",
+   "hl": "THREE?",
+   "vo": "Can't listen, can't sing, can't sit and reflect? The sages asked exactly that.",
+   "pops": [
+    {
+     "at": "reflect?",
+     "sticker": "🤷",
+     "sfx": "pop"
+    }
+   ],
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "night",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "vo": "Suta's answer: set up Shiva's linga or image, worship it every day, and cross the ocean of this world.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "temple",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "music": 0.5,
+   "trans": "zoom",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "अशक्तः",
+     "en": "one who is unable"
+    },
+    {
+     "sa": "लिंगम्",
+     "en": "the linga, formless sign"
+    },
+    {
+     "sa": "बेरम्",
+     "en": "image with form"
+    },
+    {
+     "sa": "नित्यम्",
+     "en": "every day"
+    },
+    {
+     "sa": "अभ्यर्च्य",
+     "en": "having worshipped"
+    },
+    {
+     "sa": "संसारसागरम्",
+     "en": "the ocean of worldly life"
+    }
+   ],
+   "vo": "Linga: the sign. Bera: the image. Samsara sagara: the ocean of this world."
+  },
+  {
+   "kind": "lesson",
+   "art": "linga",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.4,
+     1.5
+    ]
+   ],
+   "caps": "type",
+   "badge": {
+    "text": "Linga: without form",
+    "emoji": "🕉️",
+    "color": "blue",
+    "ref": "Nishkala (5.11)"
+   },
+   "vo": "Why two? Shiva is beyond form, so the linga, with no shape.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "murti",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "caps": "type",
+   "badge": {
+    "text": "Murti: with form",
+    "emoji": "🛕",
+    "color": "gold",
+    "ref": "Sakala (5.12)"
+   },
+   "vo": "He also takes form, so the image. Other gods, the text says, get only the image.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "vishnu",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Vishnu won't get up for Brahma. A fight begins.",
+    "art": "vishnu"
+   },
+   "vo": "Next: Vishnu won't get up for Brahma, and a fight begins. Follow.",
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.4
+  }
+ ],
+ "music_suggestions": [
+  "A bright temple-bell and dhol track from Instagram's library",
+  "Any trending 'plan B' audio"
+ ],
+ "caption": "Shiva Purana, Episode 5: plan B 🔱\n\nChapter 5 of the Vidyeshvara Samhita. The sages ask: what if someone cannot manage hearing, singing and reflecting? Suta answers that such a person should install Shiva's linga or image and worship it daily. Why both? Because Shiva is both beyond form (nishkala), worshipped as the linga, and with form (sakala), worshipped as the image (5.10-12); other gods, the text says, are worshipped only in images (5.13-15). Nandikeshvara then begins the story of how the linga first appeared, between Brahma and Vishnu (5.27-28).\n\n“श्रवणादित्रिके ऽशक्तो लिंगं बेरं च शांकरम् । संस्थाप्य नित्यमभ्यर्च्य तरेत्संसारसागरम् ॥”\nShiva Purana, Vidyeshvara Samhita 5.1\n\n“One who cannot manage the three, hearing and the rest, should install Shankara's linga or image, worship it every day, and so cross the ocean of worldly life.”\n\nEpisode 6 tomorrow: Vishnu won't get up for Brahma.",
+ "hashtags": [
+  "#ShivaPurana",
+  "#HarHarMahadev",
+  "#Shivling",
+  "#Mahadev",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Murti",
+  "#Episode5",
+  "#Reels"
+ ]
+}

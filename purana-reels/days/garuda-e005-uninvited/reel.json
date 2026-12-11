@@ -1,0 +1,314 @@
+{
+ "day": 5,
+ "ep": 5,
+ "slug": "garuda-e005-uninvited",
+ "series": "purana",
+ "purana": "garuda",
+ "title": "Episode 5: uninvited",
+ "tag": "GARUDA PURANA",
+ "icon": "🦅",
+ "journey": {
+  "label": "Achara Kanda",
+  "chapter": 5,
+  "of": 240
+ },
+ "cta_sub": "EPISODE 6 TOMORROW",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "bpm": 138,
+ "raga": "darbari",
+ "seed": 522,
+ "verse": {
+  "purana": "garuda",
+  "book": "1",
+  "chapter": 5,
+  "verse": 36,
+  "sanskrit": "भार्यभिः सहिताः सर्वे रुद्रं देवीं सतीं विना ।\nअनाहूता सती प्राप्ता दक्षेणैवावमानिता ॥",
+  "iast": "bhāryabhiḥ sahitāḥ sarve rudraṃ devīṃ satīṃ vinā |\nanāhūtā satī prāptā dakṣeṇaivāvamānitā ||",
+  "translation": "All of them came with their wives, except Rudra and the goddess Sati. Sati came uninvited, and was insulted by Daksha himself.",
+  "hindi": "रुद्र और देवी सती को छोड़कर (दक्ष के) सभी दामाद अपनी पत्नियों के साथ आए। सती बिना बुलाए वहाँ पहुँचीं और स्वयं दक्ष ने उनका अपमान किया।",
+  "claim": "THE GARUDA PURANA LITERALLY SAYS THIS 👇",
+  "seal": "GARUDA PURANA · ACHARA KANDA 5.36",
+  "ref": "Garuda Purana, Achara Kanda 5.36"
+ },
+ "art": {
+  "egg": {
+   "lib": "brahma_kalighat",
+   "path": "art/egg.jpg"
+  },
+  "sons": {
+   "lib": "prince_ascetics",
+   "path": "art/sons.jpg"
+  },
+  "fire": {
+   "lib": "sacrificial_fire",
+   "path": "art/fire.jpg"
+  },
+  "sati": {
+   "lib": "shiva_sati_kalighat",
+   "path": "art/sati.jpg"
+  },
+  "gauri": {
+   "lib": "divine_couple_lotus",
+   "path": "art/gauri.jpg"
+  },
+  "ganesha": {
+   "lib": "ganesha_kalighat",
+   "path": "art/ganesha.jpg"
+  },
+  "mahakala": {
+   "lib": "mahakala",
+   "path": "art/mahakala.jpg"
+  },
+  "king": {
+   "lib": "vishnu_shrine_visit",
+   "path": "art/king.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "egg",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "egg",
+    "text": "The golden egg: creation begins."
+   },
+   "vo": "Previously: the golden egg. Now, the family."
+  },
+  {
+   "kind": "hook",
+   "art": "fire",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.9
+    ],
+    [
+     0.5,
+     0.5,
+     1.3
+    ]
+   ],
+   "trans": "zoom",
+   "title": "THE PARTY SHE WASN'T INVITED TO",
+   "hl": "INVITED",
+   "vo": "The biggest family drama in the Puranas started with a guest list.",
+   "pops": [
+    {
+     "at": "list.",
+     "sticker": "📜",
+     "sfx": "pop"
+    }
+   ],
+   "fx": [
+    "glitch"
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "sons",
+   "cam": [
+    [
+     0.4,
+     0.5,
+     1.4
+    ],
+    [
+     0.6,
+     0.5,
+     1.5
+    ]
+   ],
+   "quiz": {
+    "q": "Brahma's family includes 60,000 Valakhilya sages. How big were they?",
+    "options": [
+     "The size of a thumb joint",
+     "Taller than mountains"
+    ],
+    "answer": 0,
+    "reveal": 0.62
+   },
+   "vo": "Brahma's mind-born sons fill the world. Quiz: how big were the sixty thousand Valakhilya sages? The size of a thumb joint.",
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "sati",
+   "cam": [
+    [
+     0.5,
+     0.35,
+     1.3
+    ],
+    [
+     0.5,
+     0.4,
+     1.5
+    ]
+   ],
+   "vo": "Daksha holds a great sacrifice. Everyone comes, except Rudra and Sati. She goes anyway, and her own father insults her.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "sati",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "box",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "सर्वे",
+     "en": "all"
+    },
+    {
+     "sa": "विना",
+     "en": "except"
+    },
+    {
+     "sa": "अनाहूता",
+     "en": "uninvited"
+    },
+    {
+     "sa": "प्राप्ता",
+     "en": "arrived"
+    },
+    {
+     "sa": "दक्षेण",
+     "en": "by Daksha"
+    },
+    {
+     "sa": "अवमानिता",
+     "en": "insulted"
+    }
+   ],
+   "vo": "Anahuta: uninvited. Avamanita: insulted."
+  },
+  {
+   "kind": "story",
+   "art": "mahakala",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.6
+    ],
+    [
+     0.5,
+     0.45,
+     1.3
+    ]
+   ],
+   "caps": "box",
+   "vo": "Sati gives up her body. Furious, Rudra destroys the sacrifice and curses Daksha.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "shake",
+    "flash"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "gauri",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "caps": "type",
+   "vo": "She is born again to Himalaya and Mena as Gauri, Shiva's wife once more. Their son: Ganesha.",
+   "pops": [
+    {
+     "at": "Ganesha.",
+     "sticker": "🐘"
+    }
+   ],
+   "fx": [
+    "rays"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "egg",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "A king so wicked, the sages had to step in.",
+    "art": "king"
+   },
+   "vo": "Next episode: a king so wicked, the sages had to step in. Follow.",
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.4
+  }
+ ],
+ "music_suggestions": [
+  "A dark, slow string track from Instagram's library",
+  "Any trending 'not invited' audio"
+ ],
+ "caption": "Garuda Purana, Episode 5: uninvited 🦅\n\nChapter 5 of the Achara Kanda. Brahma creates his mind-born sons and the Prajapatis, and Daksha's daughters marry the sages, Dharma, the fire and the ancestors. Kratu's wife bears the 60,000 Valakhilya sages, each the size of a thumb joint and bright as the sun (5.15-16). Then Daksha holds a horse sacrifice. Every son-in-law comes, except Rudra and Sati. Sati goes uninvited and is insulted by her father; she gives up her body, is born again to Himalaya and Mena, and becomes Gauri, Shambhu's wife, mother of Vinayaka (5.36-37). Rudra destroys the sacrifice and curses Daksha (5.38).\n\n“भार्यभिः सहिताः सर्वे रुद्रं देवीं सतीं विना । अनाहूता सती प्राप्ता दक्षेणैवावमानिता ॥”\nGaruda Purana, Achara Kanda 5.36\n\n“All of them came with their wives, except Rudra and the goddess Sati. Sati came uninvited, and was insulted by Daksha himself.”\n\nEpisode 6 tomorrow: a king so wicked the sages had to step in.",
+ "hashtags": [
+  "#GarudaPurana",
+  "#Sati",
+  "#Shiva",
+  "#Daksha",
+  "#Gauri",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode5",
+  "#Reels"
+ ]
+}

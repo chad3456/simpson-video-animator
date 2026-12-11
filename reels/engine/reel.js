@@ -292,9 +292,9 @@ const Reel = (() => {
         ctx.save(); ctx.globalAlpha *= a; yy += 18;
         ctx.strokeStyle = 'rgba(120,70,20,0.45)'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(x + 120, yy); ctx.lineTo(x + w - 120, yy); ctx.stroke(); yy += 56;
         ctx.font = '38px Tiro'; ctx.fillStyle = '#5a1e0e';
-        wrap('हिन्दी: ' + V.hindi, '38px Tiro', w - 100).slice(0, 3).forEach(sg => { ctx.fillText(sg, W / 2 - 20, yy); yy += 52; });
+        { let hf = 38, hl = wrap('हिन्दी: ' + V.hindi, '38px Tiro', w - 100); if (hl.length > 3) { hf = 33; hl = wrap('हिन्दी: ' + V.hindi, '33px Tiro', w - 100); } ctx.font = hf + 'px Tiro'; hl.slice(0, 4).forEach(sg => { ctx.fillText(sg, W / 2 - 20, yy); yy += hf + 14; }); }
         yy += 8; ctx.font = '31px Nunito'; ctx.fillStyle = '#1d2a4a';
-        wrap('English: ' + V.translation, '31px Nunito', w - 100).slice(0, 3).forEach(sg => { ctx.fillText(sg, W / 2 - 20, yy); yy += 42; });
+        { let ef = 31, el = wrap('English: ' + V.translation, '31px Nunito', w - 100); if (el.length > 3) { ef = 27; el = wrap('English: ' + V.translation, '27px Nunito', w - 100); } ctx.font = ef + 'px Nunito'; el.slice(0, 4).forEach(sg => { ctx.fillText(sg, W / 2 - 20, yy); yy += ef + 9; }); }
         ctx.restore();
       }
     }
