@@ -1,0 +1,312 @@
+{
+ "day": 29,
+ "slug": "d029-green-flags-kind-and-honest",
+ "format": "green flag / red flag",
+ "lesson_id": "kind-and-true",
+ "title": "Green flags: kind AND honest",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "bpm": 140,
+ "raga": "yaman",
+ "seed": 167,
+ "verse": {
+  "kanda": "ayodhya",
+  "sarga": 2,
+  "shloka": 32,
+  "sanskrit": "मृदुश्च स्थिरचित्तश्च सदा भव्योऽनसूयकः ।\nप्रियवादी च भूतानां सत्यवादी च राघवः ॥",
+  "iast": "mṛduś ca sthiracittaś ca sadā bhavyo 'nasūyakaḥ |\npriyavādī ca bhūtānāṃ satyavādī ca rāghavaḥ ||",
+  "translation": "Raghava is gentle and steady-minded, always good, free of envy, kind in speech to all beings, and truthful."
+ },
+ "art": {
+  "court": {
+   "lib": "coronation_kangra",
+   "path": "art/court.jpg"
+  },
+  "crowd": {
+   "lib": "exile_orchha",
+   "path": "art/crowd.jpg"
+  },
+  "milap": {
+   "lib": "bharat_milap",
+   "path": "art/milap.jpg"
+  },
+  "rama": {
+   "lib": "rama_panchayan",
+   "path": "art/rama.jpg"
+  },
+  "chaos": {
+   "lib": "battle_mewar",
+   "path": "art/chaos.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "court",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.7
+    ],
+    [
+     0.5,
+     0.45,
+     1.4
+    ]
+   ],
+   "top": "Green flags:",
+   "title": "KIND and HONEST",
+   "hl": "KIND|HONEST",
+   "vo": "King Dasharatha asks his whole court: why do you want Rama as crown prince? And they answer with a list of green flags.",
+   "pops": [
+    {
+     "at": "prince",
+     "sticker": "👑"
+    },
+    {
+     "at": "flags",
+     "sticker": "✅",
+     "sfx": "pop"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "desat"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "crowd",
+   "cam": [
+    [
+     0.5,
+     0.6,
+     1.5
+    ],
+    [
+     0.5,
+     0.55,
+     1.3
+    ]
+   ],
+   "badge": {
+    "text": "Green flag 1",
+    "emoji": "✅",
+    "color": "green",
+    "ref": "Ayodhya Kanda 2.32"
+   },
+   "vo": "He's gentle, and steady. Not hot one day and cold the next.",
+   "pops": [
+    {
+     "at": "steady",
+     "sticker": "🧘"
+    }
+   ],
+   "fx": [
+    "ink"
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "milap",
+   "cam": [
+    [
+     0.45,
+     0.35,
+     1.5
+    ],
+    [
+     0.45,
+     0.3,
+     1.8
+    ]
+   ],
+   "badge": {
+    "text": "Green flag 2",
+    "emoji": "✅",
+    "color": "green",
+    "ref": "Ayodhya Kanda 2.32"
+   },
+   "vo": "Zero envy. Your win doesn't make him feel small.",
+   "pops": [
+    {
+     "at": "win",
+     "sticker": "🏆"
+    }
+   ],
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.32,
+     1.5
+    ],
+    [
+     0.43,
+     0.3,
+     1.8
+    ]
+   ],
+   "badge": {
+    "text": "Green flag 3",
+    "emoji": "✅",
+    "color": "green",
+    "ref": "Ayodhya Kanda 2.32"
+   },
+   "vo": "And the rare combo: kind in how he speaks, and truthful at the same time.",
+   "pops": [
+    {
+     "at": "combo",
+     "sticker": "🤝",
+     "sfx": "boom"
+    }
+   ],
+   "fx": [
+    "rays"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "court",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.2
+    ],
+    [
+     0.5,
+     0.45,
+     1.35
+    ]
+   ],
+   "vo": "Gentle and steady-minded, always good, free of envy. Kind in speech to every being, and truthful.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "chaos",
+   "cam": [
+    [
+     0.27,
+     0.42,
+     2.2
+    ],
+    [
+     0.29,
+     0.4,
+     1.9
+    ]
+   ],
+   "badge": {
+    "text": "Red flag",
+    "emoji": "🚩",
+    "color": "red"
+   },
+   "vo": "Meanwhile us: brutal honesty with zero kindness, or sweet lies so nobody gets upset.",
+   "pops": [
+    {
+     "at": "lies",
+     "sticker": "🤥",
+     "sfx": "scratch"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ],
+   "fx": [
+    "glitch",
+    "desat"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.3,
+     1.25
+    ],
+    [
+     0.43,
+     0.27,
+     1.6
+    ]
+   ],
+   "top": "Rama's combo:",
+   "title": "kind + honest",
+   "hl": "HONEST",
+   "vo": "You don't have to pick one. Tell the truth, and say it kindly.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "title": "Day 29 of learning from Rama",
+   "vo": "Day twenty nine of learning from Rama. Tag the friend who's honest and kind.",
+   "pops": [
+    {
+     "at": "Tag",
+     "sticker": "🏷️"
+    }
+   ],
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "A warm, upbeat desi-pop track from Instagram's library",
+  "Any trending 'green flags' audio"
+ ],
+ "caption": "Green flags: kind AND honest ✅\n\nWhen King Dasharatha asked his court why they wanted Rama as crown prince, the citizens and kings answered with a list of his qualities: gentle, steady, free of envy, kind in speech to everyone, and truthful.\n\n“मृदुश्च स्थिरचित्तश्च सदा भव्योऽनसूयकः । प्रियवादी च भूतानां सत्यवादी च राघवः ॥”\nValmiki Ramayana, Ayodhya Kanda 2.32 (with 2.25–34)\n\nTell the truth, and say it kindly. Tag the friend who does both. Day 29 of learning from Rama.",
+ "hashtags": [
+  "#Ramayana",
+  "#Valmiki",
+  "#ShriRam",
+  "#JaiShriRam",
+  "#GreenFlags",
+  "#Kindness",
+  "#Honesty",
+  "#Reels",
+  "#SanskritShloka"
+ ]
+}
