@@ -1,0 +1,295 @@
+{
+ "day": 30,
+ "slug": "d030-dukh-mein-dost-hinglish",
+ "format": "Hinglish storytime",
+ "lesson_id": "grief-drains-you",
+ "title": "Dukh mein dost aisa ho",
+ "tag": "RAM SE SEEKH",
+ "cta_sub": "KAL AGLA EPISODE",
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.08,
+ "bpm": 140,
+ "raga": "bhairavi",
+ "seed": 173,
+ "verse": {
+  "kanda": "kishkindha",
+  "sarga": 7,
+  "shloka": 12,
+  "sanskrit": "ये शोकमनुवर्तन्ते न तेषां विद्यते सुखम् ।\nतेजश्च क्षीयते तेषां न त्वं शोचितुमर्हसि ॥",
+  "iast": "ye śokam anuvartante na teṣāṃ vidyate sukham |\ntejaś ca kṣīyate teṣāṃ na tvaṃ śocitum arhasi ||",
+  "translation": "Those who keep following their grief find no happiness, and their strength wastes away. You should not grieve."
+ },
+ "art": {
+  "forest": {
+   "lib": "golden_deer",
+   "path": "art/forest.jpg"
+  },
+  "alliance": {
+   "lib": "sugriva_alliance",
+   "path": "art/alliance.jpg"
+  },
+  "rama": {
+   "lib": "rama_panchayan",
+   "path": "art/rama.jpg"
+  },
+  "milap": {
+   "lib": "bharat_milap",
+   "path": "art/milap.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "forest",
+   "cam": [
+    [
+     0.55,
+     0.4,
+     1.8
+    ],
+    [
+     0.55,
+     0.38,
+     1.5
+    ]
+   ],
+   "top": "Dukh mein",
+   "title": "DOST aisa ho",
+   "hl": "DOST",
+   "lines": [
+    {
+     "hi": "सीता का अपहरण हो चुका है. राम पूरी तरह टूटे हुए हैं.",
+     "cap": "Sita ka apaharan ho chuka hai. Rama poori tarah toote hue hain."
+    }
+   ],
+   "pops": [
+    {
+     "at": "toote",
+     "sticker": "💔",
+     "sfx": "boom"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "desat"
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "alliance",
+   "cam": [
+    [
+     0.3,
+     0.5,
+     2.0
+    ],
+    [
+     0.3,
+     0.48,
+     2.3
+    ]
+   ],
+   "title": "PLOT TWIST",
+   "lines": [
+    {
+     "hi": "और उन्हें संभालता कौन है? सुग्रीव. जो खुद अपना घर, अपना राज्य, सब खो चुका है.",
+     "cap": "Aur unhe sambhaalta kaun hai? Sugriva. Jo khud apna ghar, apna rajya, sab kho chuka hai."
+    }
+   ],
+   "pops": [
+    {
+     "at": "Sugriva",
+     "sticker": "🐒",
+     "sfx": "scratch"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ],
+   "fx": [
+    "glitch",
+    "shake"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "alliance",
+   "cam": [
+    [
+     0.2,
+     0.4,
+     1.8
+    ],
+    [
+     0.22,
+     0.38,
+     2.1
+    ]
+   ],
+   "lines": [
+    {
+     "hi": "सुग्रीव कहते हैं: मैं तुम्हें लेक्चर नहीं दे रहा. एक दोस्त होने के नाते बोल रहा हूं.",
+     "cap": "Sugriva kehte hain: main tumhe lecture nahi de raha. Ek dost hone ke naate bol raha hoon."
+    }
+   ],
+   "pops": [
+    {
+     "at": "dost",
+     "sticker": "🫂"
+    }
+   ],
+   "fx": [
+    "ink"
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.32,
+     1.4
+    ],
+    [
+     0.43,
+     0.3,
+     1.6
+    ]
+   ],
+   "lines": [
+    {
+     "hi": "जो दुख के पीछे ही चलते रहते हैं, उन्हें सुख नहीं मिलता, और उनकी ताकत भी घटती जाती है. तुम दुखी मत रहो.",
+     "cap": "Jo dukh ke peechhe hi chalte rehte hain, unhe sukh nahi milta, aur unki taakat bhi ghat-ti jaati hai. Tum dukhi mat raho."
+    }
+   ],
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.3,
+     1.25
+    ],
+    [
+     0.43,
+     0.27,
+     1.6
+    ]
+   ],
+   "badge": {
+    "text": "Feel it, then rise",
+    "emoji": "🌧️",
+    "color": "saffron",
+    "ref": "Kishkindha Kanda 7.12–14"
+   },
+   "lines": [
+    {
+     "hi": "दुख महसूस करो, पर उसमें घर मत बना लो.",
+     "cap": "Dukh mehsoos karo, par usme ghar mat bana lo."
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "flex",
+   "art": "milap",
+   "cam": [
+    [
+     0.45,
+     0.35,
+     1.4
+    ],
+    [
+     0.45,
+     0.3,
+     1.7
+    ]
+   ],
+   "lines": [
+    {
+     "hi": "और दोस्त टूटा हो, तो ज्ञान मत झाड़ो. बस बोलो: मैं हूं ना.",
+     "cap": "Aur dost toota ho, toh gyaan mat jhaado. Bas bolo: main hoon na."
+    }
+   ],
+   "pops": [
+    {
+     "at": "hoon",
+     "sticker": "🤝"
+    }
+   ],
+   "fx": [
+    "ink"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "title": "Ram se seekh #30",
+   "lines": [
+    {
+     "hi": "राम से सीख, दिन तीस. अपने सुग्रीव को टैग करो.",
+     "cap": "Ram se seekh, Day 30. Apne Sugriva ko tag karo."
+    }
+   ],
+   "pops": [
+    {
+     "at": "tag",
+     "sticker": "🏷️"
+    }
+   ],
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "A soft, hopeful flute track from Instagram's library",
+  "Any trending 'main hoon na' friendship audio"
+ ],
+ "caption": "Dukh mein dost aisa ho 🫂\n\nAfter Sita was taken, Rama was shattered. The one who comforted him was Sugriva, who had lost his own home and kingdom. \"I'm not lecturing you, I'm saying this as a friend,\" he told Rama: those who keep following their grief lose both happiness and strength.\n\n“ये शोकमनुवर्तन्ते न तेषां विद्यते सुखम् । तेजश्च क्षीयते तेषां न त्वं शोचितुमर्हसि ॥”\nValmiki Ramayana, Kishkindha Kanda 7.12 (with 7.13–14)\n\nFeel it, then rise. Apne Sugriva ko tag karo. Day 30 of learning from Rama.",
+ "hashtags": [
+  "#Ramayana",
+  "#Valmiki",
+  "#ShriRam",
+  "#Sugriva",
+  "#RamSeSeekh",
+  "#Friendship",
+  "#MentalHealth",
+  "#Reels",
+  "#SanskritShloka"
+ ]
+}
