@@ -1,0 +1,1005 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "Quiet Reforms D7",
+  "title": "PRAGATI: Governing by Monthly Video Call",
+  "format": "explainer",
+  "look": "collage",
+  "category": "The Quiet Reforms: India 2014-2026",
+  "rating": "general",
+  "music": "collage",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "logline": "Day 7 of The Quiet Reforms. Since 2015 a monthly video call chaired by the Prime Minister has reviewed 377 stuck projects and resolved 94% of the issues raised. What the Oxford case study shows, what it can't, and the overruns on the projects the call never sees.",
+  "source": "Saïd Business School, Oxford (Dec 2024); newsonair (Jan 2026); MoSPI via Business Standard (Aug 2026); The Wire (May 2026).",
+  "disclaimer": "Original animation, voice and music. Figures as of the dates cited. Not affiliated with any government body or channel.",
+  "width": 1280,
+  "height": 720
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "role": "Calm, curious guide",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-bridge",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "sheet",
+     "kind": "clip",
+     "x": 340,
+     "y": 340,
+     "w": 420,
+     "h": 460,
+     "rot": -2,
+     "head": "Bogibeel Bridge, Assam",
+     "text": "Stalled for [[over a decade]].\nEnters PM review: 2015.\nOpens: [[2018]].",
+     "size": 24,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 880,
+     "y": 230,
+     "text": "WHAT CHANGED?",
+     "size": 60,
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 880,
+     "y": 430,
+     "text": "Not new money.\nA [[monthly video call]].",
+     "size": 34,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Saïd Business School, University of Oxford, 'From Gridlock to Growth', Dec 2024",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "India's longest rail-and-road bridge, across the Brahmaputra at Bogibeel in Assam, had been stuck for more than a decade."
+    },
+    {
+     "text": "In twenty fifteen it was put on a new list. Three years later, it opened."
+    },
+    {
+     "text": "What changed was not a new budget. It was a monthly video call, chaired by the Prime Minister."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-q",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 640,
+     "y": 240,
+     "value": 0,
+     "suffix": "",
+     "size": 130,
+     "color": "#ffd23f",
+     "label": "big projects reviewed on the call since 2014",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 377,
+       "d": 0.3,
+       "t": 1.8
+      }
+     }
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 520,
+     "text": "CAN ONE MEETING UNSTICK A COUNTRY?",
+     "size": 42,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "newsonair, 1 Jan 2026 (50th PRAGATI meeting)",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "By the end of twenty twenty-five, that call had reviewed three hundred and seventy seven of India's biggest stuck projects."
+    },
+    {
+     "text": "Can a single meeting really unstick a country's infrastructure? And what happens to the thousands of projects it never looks at?"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "ctitle",
+   "kicker": "The Quiet Reforms · Day 7",
+   "title": "PRAGATI",
+   "sub": "Governing by monthly video call",
+   "by": "An explainer on Pro-Active Governance and Timely Implementation, 2015-2026",
+   "dur": 5.5,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "cchapter",
+   "num": 1,
+   "kicker": "Part one",
+   "title": "Why projects\nget stuck",
+   "sub": "Files between offices",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p1-stuck",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "i1",
+     "type": "icon",
+     "x": 250,
+     "y": 280,
+     "glyph": "building",
+     "r": 70,
+     "color": "#5ec8e5",
+     "label": "Ministry vs ministry",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "i2",
+     "type": "icon",
+     "x": 640,
+     "y": 280,
+     "glyph": "scales",
+     "r": 70,
+     "color": "#ffd23f",
+     "label": "Centre vs state",
+     "in": 0,
+     "d": 1.4,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "x": 1030,
+     "y": 280,
+     "glyph": "folder",
+     "r": 70,
+     "color": "#ff8fab",
+     "label": "Land and green clearances",
+     "in": 0,
+     "d": 2.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "l",
+     "type": "label",
+     "x": 640,
+     "y": 540,
+     "text": "Many were 3 to 20 years overdue",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Saïd Business School, Oxford, Dec 2024",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Big Indian projects rarely stall for lack of engineers. They stall in the gaps: between two ministries, between Delhi and a state capital, or over land and environmental clearances."
+    },
+    {
+     "text": "The Oxford study found that many of the projects later reviewed had been running three to twenty years late. No single official could fix them, because no single official owned the whole problem."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "cchapter",
+   "num": 2,
+   "kicker": "Part two",
+   "title": "The last\nWednesday",
+   "sub": "How the call works",
+   "color": "#2f6f8f",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p2-how",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "ONCE A MONTH, ~90 MINUTES",
+     "head": "Who is on the call",
+     "text": "The Prime Minister.\nThe Cabinet Secretary.\n[[Every state's chief secretary]].\nCentral secretaries.",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 200,
+     "text": "1. A ministry's [[public grievances]]",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 360,
+     "text": "2. A few [[stuck projects]]",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 1.6,
+     "anim": "rise"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 920,
+     "y": 520,
+     "text": "3. One national [[scheme]]",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 3.0,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Dutta and Pandya, Saïd Business School, Dec 2024",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "PRAGATI started in twenty fifteen. Usually on the last Wednesday of the month, for about ninety minutes, the Prime Minister joins a video call with the Cabinet Secretary, the top civil servant of every state, and the secretaries of central ministries."
+    },
+    {
+     "text": "The agenda has three parts: complaints from the public about one ministry, a handful of stuck projects, and one national scheme."
+    },
+    {
+     "text": "The trick is that everyone who can say no is in the same room, in front of the one person they all answer to, with a deadline set on the spot. Weekly follow-up meetings in the Cabinet Secretariat chase the deadlines."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "cchapter",
+   "num": 3,
+   "kicker": "Part three",
+   "title": "What it\ndelivered",
+   "sub": "The government's numbers",
+   "color": "#3f7a4a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p3-numbers",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "g",
+     "type": "gbars",
+     "x": 400,
+     "y": 380,
+     "w": 460,
+     "h": 300,
+     "max": 3400,
+     "unit": "",
+     "grow": 0,
+     "anim": "fade",
+     "series": [
+      {
+       "name": "",
+       "color": "#7bdc8c"
+      }
+     ],
+     "groups": [
+      {
+       "label": "Issues raised",
+       "vals": [
+        3162
+       ]
+      },
+      {
+       "label": "Resolved",
+       "vals": [
+        2958
+       ]
+      }
+     ],
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "grow": 1.1,
+       "d": 0.4,
+       "t": 2.5
+      }
+     }
+    },
+    {
+     "id": "gl",
+     "type": "text",
+     "x": 400,
+     "y": 140,
+     "text": "Project issues taken up, to Dec 2025",
+     "size": 24,
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade"
+    },
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "dp": 2,
+     "prefix": "₹",
+     "suffix": " lakh cr",
+     "size": 60,
+     "color": "#ffd23f",
+     "label": "340 projects reviewed by June 2023 (Oxford)",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 17.05,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "t",
+     "type": "stat",
+     "x": 950,
+     "y": 480,
+     "value": 0,
+     "prefix": "₹",
+     "suffix": " lakh cr+",
+     "size": 60,
+     "color": "#ff8fab",
+     "label": "'accelerated', government's 2026 claim",
+     "in": 2,
+     "d": 0.2,
+     "keys": {
+      "2": {
+       "value": 85,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "newsonair, 1 Jan 2026; Saïd Business School, Oxford, Dec 2024",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "By its fiftieth meeting at the end of twenty twenty-five, the government says PRAGATI had taken up three thousand one hundred and sixty two specific problems on these projects, and resolved two thousand nine hundred and fifty eight, about ninety four percent."
+    },
+    {
+     "text": "The Oxford study valued the three hundred and forty projects reviewed by mid twenty twenty-three at about seventeen lakh crore rupees, or two hundred and five billion dollars."
+    },
+    {
+     "text": "The government now says projects worth more than eighty five lakh crore were accelerated. It has not published how it got from the first number to the second."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-side",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 260,
+     "value": 0,
+     "suffix": " days",
+     "size": 80,
+     "color": "#5ec8e5",
+     "label": "average grievance resolution, 2014",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 32,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 260,
+     "value": 0,
+     "suffix": " days",
+     "size": 80,
+     "color": "#7bdc8c",
+     "label": "by 2023",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 20,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "Passports: 16 days to 7 days after repeated reviews",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Saïd Business School, Oxford, Dec 2024",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The grievance part matters too. The study says the average time to settle a public complaint fell from about thirty two days in twenty fourteen to about twenty in twenty twenty-three."
+    },
+    {
+     "text": "After passport delays came up on the call again and again, issuing one fell from about sixteen days to seven."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch4",
+   "style": "cchapter",
+   "num": 4,
+   "kicker": "Part four",
+   "title": "The catch",
+   "sub": "A spotlight is not a system",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p4-study",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "READ THE FINE PRINT",
+     "head": "The Oxford study",
+     "text": "Built on [[8 projects]]\nand interviews.\n[[No comparison group]].",
+     "size": 23,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "q",
+     "type": "hl",
+     "x": 900,
+     "y": 260,
+     "text": "\"It is not possible to clone\nor replicate a leader\nsuch as PM Modi.\"",
+     "size": 28,
+     "font": "serif",
+     "by": "Dutta and Pandya, Oxford Saïd, 2024",
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 900,
+     "y": 520,
+     "text": "Works because the PM is on the call:\n[[hard to copy]] and hard to sustain",
+     "size": 24,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Dutta and Pandya, Saïd Business School, Dec 2024",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Now the catch. The Oxford study, funded by the Gates Foundation, drew its lessons from eight projects and interviews with officials. It had no comparison group: no way to know how fast similar projects moved without the call."
+    },
+    {
+     "text": "Its authors also wrote that it is not possible to clone or replicate a leader such as Prime Minister Modi."
+    },
+    {
+     "text": "That is the weakness of the model. It works because the most powerful person in the country is watching. Remove him, or let his attention drift, and the pressure goes with it."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p4-overrun",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "size": 90,
+     "color": "#5ec8e5",
+     "label": "central projects above ₹150 crore (July 2026)",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 1775,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "dp": 1,
+     "prefix": "₹",
+     "suffix": " lakh cr",
+     "size": 72,
+     "color": "#ff8fab",
+     "label": "total cost overrun",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 3.4,
+       "d": 1.6,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 640,
+     "y": 510,
+     "text": "Since mid-2025, the monthly report\n[[no longer labels projects 'delayed']]",
+     "size": 28,
+     "card": "#fbf7ee",
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "MoSPI via Business Standard, 25 Aug 2026; The Wire, 29 May 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Meanwhile, the projects PRAGATI never sees still slip. In July twenty twenty-six, the government's statistics ministry tracked one thousand seven hundred and seventy five central projects worth over a hundred and fifty crore each. Together they were about three point four lakh crore rupees over their original cost."
+    },
+    {
+     "text": "And since mid twenty twenty-five, that monthly report has stopped labelling projects as delayed at all, which makes it harder for anyone outside government to check."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 200,
+     "text": "A SPOTLIGHT, NOT YET A SYSTEM",
+     "size": 46,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q1",
+     "type": "label",
+     "x": 640,
+     "y": 380,
+     "text": "Would it survive a change of leader?",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q2",
+     "type": "label",
+     "x": 640,
+     "y": 470,
+     "text": "Can it be measured against a control group?",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q3",
+     "type": "label",
+     "x": 640,
+     "y": 560,
+     "text": "Will delay data be published again?",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 3.2,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "PRAGATI is governance at its most basic: get everyone who can say no into one meeting, with the boss watching, and set a date. For hundreds of stuck projects, it seems to have worked."
+    },
+    {
+     "text": "The open questions are about everything else. Would it survive a change of leader? Can anyone measure it properly? And will the data on delays be published again?"
+    },
+    {
+     "text": "",
+     "dur": 2.0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "cend",
+   "title": "THE QUIET REFORMS",
+   "dur": 12,
+   "credits": [
+    "# Day 7: PRAGATI",
+    "",
+    "# Sources",
+    "S. Dutta and M. Pandya, From Gridlock to Growth, Saïd Business School,",
+    "University of Oxford, December 2024 (funded by the Gates Foundation)",
+    "newsonair, 50th PRAGATI meeting, 1 January 2026",
+    "MoSPI project monitoring report via Business Standard, 25 August 2026",
+    "Pragya Singh, The Wire, 29 May 2026",
+    "",
+    "# Made with",
+    "Original paper-collage animation, voice and music",
+    "Figures as of the dates cited. Not affiliated with any government body or channel."
+   ]
+  }
+ ]
+}
