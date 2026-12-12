@@ -1,0 +1,306 @@
+{
+ "day": 6,
+ "ep": 6,
+ "slug": "shiva-e006-im-the-boss",
+ "series": "purana",
+ "purana": "shiva",
+ "title": "Episode 6: I'm the boss",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "journey": {
+  "label": "Vidyeshvara Samhita",
+  "chapter": 6,
+  "of": 25
+ },
+ "cta_sub": "EPISODE 7 TOMORROW",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "bpm": 148,
+ "raga": "hamsadhwani",
+ "seed": 621,
+ "verse": {
+  "purana": "shiva",
+  "book": "1",
+  "chapter": 6,
+  "verse": 9,
+  "sanskrit": "अहमेव वरो न त्वमहं प्रभुरहं प्रभुः ।\nपरस्परं हन्तुकामौ चक्रतुः समरोद्यमम् ॥",
+  "iast": "aham eva varo na tvam ahaṃ prabhur ahaṃ prabhuḥ |\nparasparaṃ hantukāmau cakratuḥ samarodyamam ||",
+  "translation": "\"I alone am the greatest, not you! I am the lord, I am the lord!\" Each wanting to kill the other, they made ready for battle.",
+  "hindi": "\"मैं ही श्रेष्ठ हूँ, तुम नहीं! मैं प्रभु हूँ, मैं ही प्रभु हूँ!\" एक-दूसरे को मारने की इच्छा से दोनों ने युद्ध की तैयारी की।",
+  "claim": "THE SHIVA PURANA LITERALLY SAYS THIS 👇",
+  "seal": "SHIVA PURANA · VIDYESHVARA SAMHITA 6.9",
+  "ref": "Shiva Purana, Vidyeshvara Samhita 6.9"
+ },
+ "art": {
+  "linga": {
+   "lib": "ekamukhalinga",
+   "path": "art/linga.jpg"
+  },
+  "vishnu": {
+   "lib": "vishnu_ananta",
+   "path": "art/vishnu.jpg"
+  },
+  "garuda": {
+   "lib": "vishnu_garuda_bihar",
+   "path": "art/garuda.jpg"
+  },
+  "brahma": {
+   "lib": "brahma_kalighat",
+   "path": "art/brahma.jpg"
+  },
+  "guard": {
+   "lib": "guardian_of_shiva",
+   "path": "art/guard.jpg"
+  },
+  "mahakala": {
+   "lib": "mahakala",
+   "path": "art/mahakala.jpg"
+  },
+  "shiva": {
+   "lib": "shiva_throne",
+   "path": "art/shiva.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "linga",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.4,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "linga",
+    "text": "Plan B: worship the linga or the image."
+   },
+   "vo": "Previously: plan B, the linga. Now, where it came from."
+  },
+  {
+   "kind": "hook",
+   "art": "vishnu",
+   "cam": [
+    [
+     0.6,
+     0.5,
+     1.8
+    ],
+    [
+     0.4,
+     0.5,
+     1.4
+    ]
+   ],
+   "trans": "whip",
+   "title": "BRAHMA VS VISHNU",
+   "hl": "VS",
+   "vo": "Vishnu is asleep on his serpent. Brahma walks in: get up, child, your lord is here!",
+   "pops": [
+    {
+     "at": "child,",
+     "sticker": "😤",
+     "sfx": "boom"
+    }
+   ],
+   "fx": [
+    "glitch",
+    "shake"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "garuda",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.5
+    ],
+    [
+     0.5,
+     0.45,
+     1.3
+    ]
+   ],
+   "caps": "box",
+   "vo": "Vishnu fires back: you were born from the lotus in my navel. You're my son!",
+   "pops": [
+    {
+     "at": "son!",
+     "sticker": "🪷"
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "brahma",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "vo": "Then it gets ugly. I'm the greatest, not you! I am the lord! And both get ready to kill.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "brahma",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.5
+    ],
+    [
+     0.5,
+     0.45,
+     1.4
+    ]
+   ],
+   "music": 0.5,
+   "trans": "zoom",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "अहमेव",
+     "en": "I alone"
+    },
+    {
+     "sa": "वरः",
+     "en": "the greatest"
+    },
+    {
+     "sa": "न त्वम्",
+     "en": "not you"
+    },
+    {
+     "sa": "प्रभुः",
+     "en": "lord, master"
+    },
+    {
+     "sa": "हन्तुकामौ",
+     "en": "both wanting to kill"
+    },
+    {
+     "sa": "समरोद्यमम्",
+     "en": "getting ready for war"
+    }
+   ],
+   "vo": "Aham eva varah: I alone am the best. Every fight starts there."
+  },
+  {
+   "kind": "twist",
+   "art": "guard",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "quiz": {
+    "q": "Vishnu fires the Maheshvara weapon. What does Brahma fire back?",
+    "options": [
+     "The Pashupata, Shiva's weapon",
+     "A lotus petal"
+    ],
+    "answer": 0,
+    "reveal": 0.6
+   },
+   "vo": "Swan fights eagle. Arrows fly. Vishnu fires the Maheshvara weapon. Brahma answers with the Pashupata. Shiva's weapons, both.",
+   "sfx": [
+    "riser"
+   ],
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "mahakala",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.5
+    ],
+    [
+     0.5,
+     0.5,
+     1.3
+    ]
+   ],
+   "caps": "type",
+   "vo": "The terrified gods run to Kailasa, to Shiva.",
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "shiva",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Shiva's reply: I already knew.",
+    "art": "shiva"
+   },
+   "vo": "Next episode: Shiva already knew. Follow.",
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.4
+  }
+ ],
+ "music_suggestions": [
+  "A fast, heavy dhol battle track from Instagram's library",
+  "Any trending 'who's the boss' audio"
+ ],
+ "caption": "Shiva Purana, Episode 6: I'm the boss 🔱\n\nChapter 6 of the Vidyeshvara Samhita, told by Nandikeshvara to Sanatkumara. Vishnu lies asleep on the serpent when Brahma arrives and demands that he get up and honour his lord. Vishnu replies that Brahma was born from the lotus in his navel. Each claims to be the greatest; their mounts, the swan and Garuda, and their followers join the fight. Vishnu fires the Maheshvara weapon and Brahma the Pashupata (6.15-17), and the frightened gods go to Shiva on Kailasa (6.22).\n\n“अहमेव वरो न त्वमहं प्रभुरहं प्रभुः । परस्परं हन्तुकामौ चक्रतुः समरोद्यमम् ॥”\nShiva Purana, Vidyeshvara Samhita 6.9\n\n“\"I alone am the greatest, not you! I am the lord, I am the lord!\" Each wanting to kill the other, they made ready for battle.”\n\nEpisode 7 tomorrow: Shiva already knew.",
+ "hashtags": [
+  "#ShivaPurana",
+  "#HarHarMahadev",
+  "#Brahma",
+  "#Vishnu",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Ego",
+  "#Episode6",
+  "#Reels"
+ ]
+}
