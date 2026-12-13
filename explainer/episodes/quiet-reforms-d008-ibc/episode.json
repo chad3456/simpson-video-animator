@@ -1,0 +1,985 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "Quiet Reforms D8",
+  "title": "IBC: The Law That Let Companies Die",
+  "format": "explainer",
+  "look": "collage",
+  "category": "The Quiet Reforms: India 2014-2026",
+  "rating": "general",
+  "music": "collage",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "logline": "Day 8 of The Quiet Reforms. The 2016 Insolvency and Bankruptcy Code took failing companies away from their owners: 1,484 rescues returned ₹4.35 lakh crore, and 30,000+ cases settled before admission. But creditors still take ~70% haircuts and cases take 633 days against a 330-day limit.",
+  "source": "IBBI newsletter (Apr-Jun 2026); World Bank Doing Business (2020); ThePrint (Apr 2026); Business Standard (Aug 2026).",
+  "disclaimer": "Original animation, voice and music. Figures as of the dates cited. Not affiliated with any government body or channel.",
+  "width": 1280,
+  "height": 720
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "role": "Calm, curious guide",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-settle",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 640,
+     "y": 220,
+     "value": 0,
+     "suffix": "+",
+     "size": 120,
+     "color": "#ffd23f",
+     "label": "insolvency cases settled before a judge even admitted them",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 30000,
+       "d": 0.3,
+       "t": 1.8
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 640,
+     "y": 500,
+     "text": "Defaults worth nearly\n[[₹14 lakh crore]]",
+     "size": 34,
+     "card": "#fbf7ee",
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "IBBI quarterly newsletter, April-June 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "In the last ten years, more than thirty thousand companies that owed money settled with their lenders before a judge had even admitted the case."
+    },
+    {
+     "text": "The defaults involved were worth nearly fourteen lakh crore rupees. Many paid up for one reason: they were afraid of losing their company."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-q",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "sheet",
+     "kind": "clip",
+     "x": 360,
+     "y": 340,
+     "w": 420,
+     "h": 440,
+     "rot": -2,
+     "head": "Before 2016",
+     "text": "A company could default\nfor years and\n[[keep its owners in charge]].",
+     "size": 24,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 900,
+     "y": 300,
+     "text": "WHAT CHANGED?",
+     "size": 60,
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 900,
+     "y": 470,
+     "text": "A law that lets\nlenders [[take control]]",
+     "size": 32,
+     "card": true,
+     "in": 1,
+     "d": 1.5,
+     "anim": "rise"
+    }
+   ],
+   "lines": [
+    {
+     "text": "That fear is new. For decades, an Indian company could stop paying its banks and still keep its owners firmly in charge."
+    },
+    {
+     "text": "What changed was a single law, passed in twenty sixteen, that hands control to the lenders. It is called the Insolvency and Bankruptcy Code."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "ctitle",
+   "kicker": "The Quiet Reforms · Day 8",
+   "title": "IBC",
+   "sub": "The law that let companies die",
+   "by": "An explainer on the Insolvency and Bankruptcy Code, 2016-2026",
+   "dur": 5.5,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "cchapter",
+   "num": 1,
+   "kicker": "Part one",
+   "title": "Sick, but\nnever dead",
+   "sub": "The old system",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p1-before",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": " cents",
+     "size": 80,
+     "color": "#ff8fab",
+     "label": "recovered per dollar owed, before the IBC",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 26,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": " years",
+     "size": 80,
+     "color": "#5ec8e5",
+     "label": "to close a case, roughly",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 4,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "1985 law: 'sick' companies could shelter from recovery",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "World Bank Doing Business, via Insolvency Tracker, 2020",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Under the old system, a lender chasing a failed company in India got back about twenty six cents for every dollar it was owed, and it took about four years. That was the World Bank's estimate."
+    },
+    {
+     "text": "Part of the problem was a nineteen eighty-five law for so-called sick companies. Once a firm was declared sick, recovery could be put on hold, sometimes for years, while the same owners stayed in charge."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "cchapter",
+   "num": 2,
+   "kicker": "Part two",
+   "title": "Creditors\nin control",
+   "sub": "How the code works",
+   "color": "#2f6f8f",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p2-how",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "THE RULES",
+     "head": "Once a case is admitted",
+     "text": "The owners [[lose control]].\nA professional runs the firm.\nLenders vote on a buyer.\nDeadline: [[330 days]].",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 230,
+     "text": "Rescue it with a [[resolution plan]]",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 400,
+     "text": "or [[liquidate]] and sell the assets",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 1.6,
+     "anim": "rise"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 920,
+     "y": 560,
+     "text": "Defaulting owners [[can't buy it back]]",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The code flipped that. When a company defaults on at least one crore rupees, a lender can take it to the National Company Law Tribunal."
+    },
+    {
+     "text": "If the case is admitted, the owners lose control. An insolvency professional runs the company, and a committee of lenders votes on what happens next."
+    },
+    {
+     "text": "Either a buyer rescues the business with a resolution plan, or it is liquidated and its assets are sold. The whole process is meant to finish within three hundred and thirty days."
+    },
+    {
+     "text": "And a twenty seventeen amendment stopped the defaulting owners from simply buying their company back at a discount."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "cchapter",
+   "num": 3,
+   "kicker": "Part three",
+   "title": "What it\ndelivered",
+   "sub": "Nine and a half years of data",
+   "color": "#3f7a4a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p3-numbers",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "g",
+     "type": "gbars",
+     "x": 400,
+     "y": 380,
+     "w": 460,
+     "h": 300,
+     "max": 3400,
+     "unit": "",
+     "grow": 0,
+     "anim": "fade",
+     "series": [
+      {
+       "name": "",
+       "color": "#7bdc8c"
+      }
+     ],
+     "groups": [
+      {
+       "label": "Rescued",
+       "vals": [
+        1484
+       ]
+      },
+      {
+       "label": "Liquidated",
+       "vals": [
+        3074
+       ]
+      }
+     ],
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "grow": 1.1,
+       "d": 0.4,
+       "t": 2.5
+      }
+     }
+    },
+    {
+     "id": "gl",
+     "type": "text",
+     "x": 400,
+     "y": 140,
+     "text": "How closed cases ended, to June 2026",
+     "size": 24,
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade"
+    },
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "dp": 2,
+     "prefix": "₹",
+     "suffix": " lakh cr",
+     "size": 60,
+     "color": "#ffd23f",
+     "label": "recovered through rescue plans",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 4.35,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "t",
+     "type": "stat",
+     "x": 950,
+     "y": 480,
+     "value": 0,
+     "suffix": "%",
+     "size": 60,
+     "color": "#5ec8e5",
+     "label": "of what a fire sale would have fetched",
+     "in": 2,
+     "d": 0.2,
+     "keys": {
+      "2": {
+       "value": 167,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "IBBI quarterly newsletter, April-June 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "By June twenty twenty-six, nine thousand one hundred and sixty six companies had entered the process. Of the cases that closed, one thousand four hundred and eighty four companies were rescued by a buyer, and three thousand and seventy four were liquidated."
+    },
+    {
+     "text": "The rescues returned about four point three five lakh crore rupees to creditors."
+    },
+    {
+     "text": "That is about one hundred and sixty seven percent of what the same assets would have fetched in a fire sale. Saving the business, rather than selling it for scrap, kept real value alive."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-side",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "dp": 1,
+     "suffix": "%",
+     "size": 80,
+     "color": "#7bdc8c",
+     "label": "of banks' recoveries came via the IBC, 2024-25",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 52.3,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "dp": 1,
+     "suffix": " cents",
+     "size": 80,
+     "color": "#ffd23f",
+     "label": "recovery per dollar, World Bank 2020",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 71.6,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "Liquidations per rescue: 5 in 2017-18, close to 1 in 2024-25",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "ThePrint, 1 Apr 2026; World Bank via Insolvency Tracker, 2020",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "It became the banks' main recovery tool. In twenty twenty-four to twenty-five, a little over half of everything scheduled commercial banks recovered came through the code."
+    },
+    {
+     "text": "By the World Bank's twenty twenty measure, recovery had climbed to about seventy two cents on the dollar."
+    },
+    {
+     "text": "And the mix improved. In the code's first full year, five companies were liquidated for every one rescued. By twenty twenty-four to twenty-five, the ratio was close to one to one."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch4",
+   "style": "cchapter",
+   "num": 4,
+   "kicker": "Part four",
+   "title": "The catch",
+   "sub": "Slow courts, deep haircuts",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p4-haircut",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "dp": 1,
+     "suffix": "%",
+     "size": 90,
+     "color": "#ff8fab",
+     "label": "of admitted claims recovered in rescues",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 30.5,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": " days",
+     "size": 90,
+     "color": "#5ec8e5",
+     "label": "average to approve a plan (limit: 330)",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 633,
+       "d": 1.6,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 640,
+     "y": 510,
+     "text": "Videocon: lenders got back\n[[less than 5%]]",
+     "size": 28,
+     "card": "#fbf7ee",
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "IBBI newsletter, Apr-Jun 2026; Business Standard, 4 Aug 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Now the catch. In those rescues, creditors recovered only about thirty and a half percent of the claims they had filed. In other words, a haircut of nearly seventy percent."
+    },
+    {
+     "text": "And the three hundred and thirty day deadline is mostly a hope. On average it has taken six hundred and thirty three days to get a rescue plan approved, as cases queue up in overloaded tribunals and get challenged in appeal."
+    },
+    {
+     "text": "Some outcomes were brutal. In the Videocon case, lenders got back less than five percent."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p4-liq",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "READ THE FINE PRINT",
+     "head": "Who gets liquidated",
+     "text": "About [[78%]] of liquidated\nfirms were already\n[[defunct or 'sick']]\nbefore they arrived.",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 250,
+     "text": "New cases in 2025-26: [[665]],\nthe fewest in years",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 470,
+     "text": "April 2026: Parliament amends\nthe code to [[cut delays]]",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "IBBI newsletter, Apr-Jun 2026; Business Standard, 4 Aug 2026; ThePrint, 1 Apr 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The large number of liquidations is less damning than it looks. The regulator says about seventy eight percent of the companies liquidated were already defunct, or had been stuck in the old sick-company system, before they arrived. Many were long dead."
+    },
+    {
+     "text": "But fewer lenders are now using the code. Only six hundred and sixty five new cases were admitted in twenty twenty-five to twenty-six, the fewest in years outside the pandemic."
+    },
+    {
+     "text": "In April twenty twenty-six, Parliament passed another set of amendments, aimed at speeding up admissions and cutting delays. Whether the tribunals can keep up is the real test."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 200,
+     "text": "THE THREAT WORKS. THE PROCESS IS SLOW.",
+     "size": 40,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q1",
+     "type": "label",
+     "x": 640,
+     "y": 380,
+     "text": "Can the tribunals hit 330 days?",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q2",
+     "type": "label",
+     "x": 640,
+     "y": 470,
+     "text": "Will haircuts shrink if cases come in earlier?",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q3",
+     "type": "label",
+     "x": 640,
+     "y": 560,
+     "text": "Will lenders keep using it?",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 3.2,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The code's biggest success may be the cases that never reached it: owners who paid up because, for the first time, they could lose their company."
+    },
+    {
+     "text": "The open questions are about speed. Can the tribunals meet their own deadline? Will haircuts shrink if failing firms are caught earlier? And will lenders keep using it?"
+    },
+    {
+     "text": "",
+     "dur": 2.0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "cend",
+   "title": "THE QUIET REFORMS",
+   "dur": 12,
+   "credits": [
+    "# Day 8: Insolvency and Bankruptcy Code",
+    "",
+    "# Sources",
+    "Insolvency and Bankruptcy Board of India, quarterly newsletter, April-June 2026",
+    "World Bank Doing Business data, via Insolvency Tracker, August 2020",
+    "ThePrint, Parliament passes IBC amendments, 1 April 2026",
+    "Business Standard, Is the IBC losing its relevance?, 4 August 2026",
+    "",
+    "# Made with",
+    "Original paper-collage animation, voice and music",
+    "Figures as of the dates cited. Not affiliated with any government body or channel."
+   ]
+  }
+ ]
+}
