@@ -1,0 +1,317 @@
+{
+ "day": 7,
+ "ep": 7,
+ "slug": "shiva-e007-the-pillar-of-fire",
+ "series": "purana",
+ "purana": "shiva",
+ "title": "Episode 7: the pillar of fire",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "journey": {
+  "label": "Vidyeshvara Samhita",
+  "chapter": 7,
+  "of": 25
+ },
+ "cta_sub": "EPISODE 8 TOMORROW",
+ "voice": "af_heart",
+ "speed": 1.17,
+ "bpm": 140,
+ "raga": "malkauns",
+ "seed": 721,
+ "verse": {
+  "purana": "shiva",
+  "book": "1",
+  "chapter": 7,
+  "verse": 11,
+  "sanskrit": "महानलस्तम्भविभीषणाकृति-\nर्बभूव तन्मध्यतले स निष्कलः ॥",
+  "iast": "mahānalastambhavibhīṣaṇākṛtir\nbabhūva tanmadhyatale sa niṣkalaḥ ||",
+  "translation": "Right between them, the formless one appeared, in the terrifying shape of a vast pillar of fire.",
+  "hindi": "उन दोनों के ठीक बीच में वे निष्कल (निराकार) शिव एक विशाल, भयंकर अग्नि-स्तंभ के रूप में प्रकट हुए।",
+  "claim": "THE SHIVA PURANA LITERALLY SAYS THIS 👇",
+  "seal": "SHIVA PURANA · VIDYESHVARA SAMHITA 7.11",
+  "ref": "Shiva Purana, Vidyeshvara Samhita 7.11"
+ },
+ "art": {
+  "brahma": {
+   "lib": "brahma_kalighat",
+   "path": "art/brahma.jpg"
+  },
+  "fire": {
+   "lib": "sacrificial_fire",
+   "path": "art/fire.jpg"
+  },
+  "shiva": {
+   "lib": "shiva_throne",
+   "path": "art/shiva.jpg"
+  },
+  "varaha": {
+   "lib": "varaha",
+   "path": "art/varaha.jpg"
+  },
+  "linga": {
+   "lib": "linga_banyan",
+   "path": "art/linga.jpg"
+  },
+  "mahakala": {
+   "lib": "mahakala",
+   "path": "art/mahakala.jpg"
+  },
+  "bhairava": {
+   "lib": "guardian_of_shiva",
+   "path": "art/bhairava.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "brahma",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "brahma",
+    "text": "Brahma vs Vishnu: I'm the boss!"
+   },
+   "vo": "Previously: Brahma versus Vishnu. Now their weapons are burning the worlds."
+  },
+  {
+   "kind": "hook",
+   "art": "fire",
+   "cam": [
+    [
+     0.5,
+     0.55,
+     2.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.3
+    ]
+   ],
+   "trans": "zoom",
+   "title": "THEN THE SKY CAUGHT FIRE",
+   "hl": "FIRE",
+   "vo": "Shiva steps in. Not with a word.",
+   "sfx": [
+    "thunder"
+   ],
+   "fx": [
+    "flash",
+    "shake",
+    "embers"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "fire",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.45,
+     1.6
+    ]
+   ],
+   "vo": "Right between them, the formless one appears, as a terrifying pillar of fire. Both weapons vanish into it.",
+   "sfx": [
+    "bell"
+   ],
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "linga",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "महानल",
+     "en": "great fire"
+    },
+    {
+     "sa": "स्तम्भ",
+     "en": "pillar"
+    },
+    {
+     "sa": "विभीषणाकृतिः",
+     "en": "terrifying in form"
+    },
+    {
+     "sa": "बभूव",
+     "en": "appeared, became"
+    },
+    {
+     "sa": "तन्मध्यतले",
+     "en": "right between them"
+    },
+    {
+     "sa": "निष्कलः",
+     "en": "the formless one"
+    }
+   ],
+   "vo": "Nishkala: formless. This pillar is the first linga."
+  },
+  {
+   "kind": "story",
+   "art": "varaha",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.55,
+     1.6
+    ]
+   ],
+   "caps": "box",
+   "vo": "The race begins. Vishnu dives down as a boar. Brahma flies up as a swan. Neither finds the end.",
+   "pops": [
+    {
+     "at": "boar.",
+     "sticker": "🐗"
+    },
+    {
+     "at": "swan.",
+     "sticker": "🦢"
+    }
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "brahma",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "quiz": {
+    "q": "One of them lied about reaching the end. Who?",
+    "options": [
+     "Brahma, with a ketaki flower as witness",
+     "Vishnu"
+    ],
+    "answer": 0,
+    "reveal": 0.55
+   },
+   "vo": "Brahma meets a falling ketaki flower and makes it his false witness: I saw the top!",
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "shiva",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.45,
+     1.6
+    ]
+   ],
+   "caps": "type",
+   "badge": {
+    "text": "Truth wins",
+    "emoji": "✅",
+    "color": "green",
+    "ref": "7.31"
+   },
+   "vo": "Vishnu told the truth. Shiva gives him equal honour.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "mahakala",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "The price of a lie: Bhairava appears.",
+    "art": "bhairava"
+   },
+   "vo": "Next: the price of a lie. Follow.",
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "A dark, rising cinematic drone with drums from Instagram's library",
+  "Any trending 'plot twist' audio"
+ ],
+ "caption": "Shiva Purana, Episode 7: the pillar of fire 🔱\n\nChapter 7 of the Vidyeshvara Samhita. Shiva comes to the battlefield, hidden in the sky, as the weapons of Brahma and Vishnu burn the three worlds. Between them he appears as a vast pillar of fire, and both weapons fall into it (7.10-12). Vishnu dives down as a boar and Brahma flies up as a swan to find its ends; neither can. Brahma takes a falling ketaki flower as a false witness and claims he saw the top. Shiva appears, and blesses Vishnu, who spoke the truth even while wanting to be lord, with equal honour (7.31).\n\n“महानलस्तम्भविभीषणाकृतिर्बभूव तन्मध्यतले स निष्कलः ॥”\nShiva Purana, Vidyeshvara Samhita 7.11 (a single-line verse in this edition)\n\n“Right between them, the formless one appeared, in the terrifying shape of a vast pillar of fire.”\n\nEpisode 8 tomorrow: the price of a lie.",
+ "hashtags": [
+  "#ShivaPurana",
+  "#Lingodbhava",
+  "#Jyotirlinga",
+  "#HarHarMahadev",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Truth",
+  "#Episode7",
+  "#Reels"
+ ]
+}
