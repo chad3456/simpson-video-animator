@@ -1,0 +1,261 @@
+{
+ "day": 32,
+ "slug": "d032-red-flag-backing-out",
+ "format": "Red flag",
+ "lesson_id": "dont-back-out",
+ "title": "Red flag: backing out of your word",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "bpm": 140,
+ "raga": "darbari",
+ "seed": 181,
+ "verse": {
+  "kanda": "bala",
+  "sarga": 21,
+  "shloka": 2,
+  "sanskrit": "पूर्वमर्थं प्रतिश्रुत्य प्रतिज्ञां हातुमिच्छसि ।\nराघवाणामयुक्तोऽयं कुलस्यास्य विपर्ययः ॥",
+  "iast": "pūrvam arthaṃ pratiśrutya pratijñāṃ hātum icchasi |\nrāghavāṇām ayukto 'yaṃ kulasyāsya viparyayaḥ ||",
+  "translation": "Having first promised the thing, you now wish to abandon your pledge. This reversal is unworthy of the Raghu line."
+ },
+ "art": {
+  "sages": {
+   "lib": "vishvamitra",
+   "path": "art/sages.jpg"
+  },
+  "court": {
+   "lib": "coronation_kangra",
+   "path": "art/court.jpg"
+  },
+  "brothers": {
+   "lib": "golden_deer",
+   "path": "art/brothers.jpg"
+  },
+  "rama": {
+   "lib": "rama_panchayan",
+   "path": "art/rama.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "court",
+   "cam": [
+    [
+     0.5,
+     0.6,
+     1.4
+    ],
+    [
+     0.5,
+     0.55,
+     1.2
+    ]
+   ],
+   "top": "Red flag:",
+   "title": "BACKING OUT of your word",
+   "hl": "BACKING|OUT",
+   "vo": "The sage Vishvamitra walks into King Dasharatha's court. The king says: anything you want, it's yours. Promise.",
+   "pops": [
+    {
+     "at": "anything",
+     "sticker": "🤝"
+    },
+    {
+     "at": "Promise.",
+     "sticker": "✅",
+     "sfx": "boom"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "sages",
+   "cam": [
+    [
+     0.28,
+     0.62,
+     2.0
+    ],
+    [
+     0.3,
+     0.6,
+     1.7
+    ]
+   ],
+   "title": "PLOT TWIST",
+   "vo": "Vishvamitra asks for Rama, to protect his sacred ritual from demons. And suddenly the king says: wait, no. Not my son.",
+   "pops": [
+    {
+     "at": "wait,",
+     "sticker": "😬",
+     "sfx": "scratch"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ],
+   "fx": [
+    "glitch",
+    "shake"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "sages",
+   "cam": [
+    [
+     0.5,
+     0.55,
+     1.5
+    ],
+    [
+     0.5,
+     0.5,
+     1.3
+    ]
+   ],
+   "vo": "Vishvamitra is furious. Then the family guru Vasishtha steps in: a promise you don't keep wipes out all the good you've ever done.",
+   "pops": [
+    {
+     "at": "furious",
+     "sticker": "🔥"
+    }
+   ],
+   "fx": [
+    "rays"
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "court",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.2
+    ],
+    [
+     0.5,
+     0.45,
+     1.35
+    ]
+   ],
+   "vo": "You promised first, and now you want to walk it back? That's not how Rama's family does things.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "brothers",
+   "cam": [
+    [
+     0.55,
+     0.4,
+     1.6
+    ],
+    [
+     0.55,
+     0.38,
+     1.9
+    ]
+   ],
+   "badge": {
+    "text": "Keep your word",
+    "emoji": "🤝",
+    "color": "gold",
+    "ref": "Bala Kanda 21.2–8"
+   },
+   "vo": "So the king keeps his word. Rama and Lakshmana head out with the sage, and Rama's first big adventure begins.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "flex",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.3
+    ],
+    [
+     0.55,
+     0.35,
+     1.6
+    ]
+   ],
+   "vo": "So before you say I'll be there, I got you, or I promise, ask yourself: will I still mean it when it gets hard?",
+   "pops": [
+    {
+     "at": "hard?",
+     "sticker": "🤔"
+    }
+   ],
+   "fx": [
+    "ink"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "title": "Day 32 of learning from Rama",
+   "vo": "Day thirty two of learning from Rama. Tag the friend who always keeps their word.",
+   "pops": [
+    {
+     "at": "Tag",
+     "sticker": "🏷️"
+    }
+   ],
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "A punchy desi-trap beat from Instagram's library",
+  "Any trending 'you promised' audio"
+ ],
+ "caption": "Red flag: backing out of your word 🚩\n\nKing Dasharatha promised the sage Vishvamitra anything he asked. When the sage asked for young Rama to protect his ritual, the king tried to take it back. Vishvamitra called it out, and the guru Vasishtha reminded the king that a broken promise wipes out all the good you've done. The king kept his word, and Rama's first adventure began.\n\n“पूर्वमर्थं प्रतिश्रुत्य प्रतिज्ञां हातुमिच्छसि । राघवाणामयुक्तोऽयं कुलस्यास्य विपर्ययः ॥”\nValmiki Ramayana, Bala Kanda 21.2 (with 21.6–8)\n\nKeep your word. Tag the friend who always does. Day 32 of learning from Rama.",
+ "hashtags": [
+  "#Ramayana",
+  "#Valmiki",
+  "#JaiShriRam",
+  "#Vishvamitra",
+  "#Promise",
+  "#Integrity",
+  "#LifeLessons",
+  "#Reels",
+  "#SanskritShloka"
+ ]
+}
