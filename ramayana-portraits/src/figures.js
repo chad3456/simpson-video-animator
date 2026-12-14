@@ -166,7 +166,7 @@
             const nx = -dy / d * w, ny = dx / d * w;
             pen.line([T(c[0] - nx, c[1] - ny), T(c[0] + nx, c[1] + ny)], { w: 0.011 * h, color: o.gold || '#ffc22a', taper: 0 });
           };
-          if (!o.ascetic) { band(shp, el, 0.38, 0.026); band(el, hd, 0.86, 0.019); band(el, hd, 0.78, 0.02); }
+          if (!o.ascetic && !o.plain) { band(shp, el, 0.38, 0.026); band(el, hd, 0.86, 0.019); band(el, hd, 0.78, 0.02); }
         });
         return T(hd[0] + Math.sin(a2) * 0.035, hd[1] + Math.cos(a2) * 0.035);
       };
@@ -188,9 +188,13 @@
         }
         // pleated fan at the front
         if (!o.long) for (let k = -1; k <= 1; k++) pen.line([T(k * 0.012, yH - 0.02), T(k * 0.02, (yH + skirt) / 2 + 0.05)], { w: 0.008 * h, color: cloth[3], alpha: 0.5, taper: 1 });
+        if (!o.plain || o.border) {
         pen.line([T(-hp - 0.03 - kx * 1.5, skirt), T(0, skirt + 0.03), T(hp + 0.03 + kx * 1.5, skirt)], { w: 0.014 * h, color: o.border || '#ffd23a', alpha: 0.9, taper: 0.2 });
         pen.line([T(-hp, yH - 0.05), T(0, yH - 0.03), T(hp, yH - 0.05)], { w: 0.018 * h, color: o.border || '#ffd23a', taper: 0.2 });
-        if (!o.ascetic) {
+        }
+        if (o.plain) {
+          // nothing at the throat
+        } else if (!o.ascetic) {
           pen.line([T(-0.06, yS - 0.02), T(0, yS + 0.06), T(0.06, yS - 0.02)], { w: 0.012 * h, color: '#ffd23a', taper: 0.2 });
           pen.line([T(-0.08, yS - 0.015), T(0, yS + 0.11), T(0.08, yS - 0.015)], { w: 0.01 * h, color: '#ffe68a', taper: 0.2 });
           pen.dab(...T(0, yS + 0.11), 0.012 * h, '#e0102a');
@@ -205,7 +209,8 @@
       let headF = null;
       if (s >= 24 && headType !== 'monkey') {
         headF = K.head({ x: hc[0], y: hc[1], s, turn: o.turn || 0, tilt: rot + (o.tilt || 0), female: F, jaw: F ? undefined : 0.45 });
-        if (headType === 'long' || headType === 'crown' || headType === 'veil') K.hairBack(headF, { len: F ? 2.2 : 1.6, w: 0.9, colors: o.hairColors, focus: 0.6 });
+        if (headType === 'long' || headType === 'crown' || headType === 'veil') K.hairBack(headF, { len: o.hairLen || (F ? 2.2 : 1.6), w: 0.9, colors: o.hairColors, focus: 0.6 });
+        if (headType === 'short') K.hairBack(headF, { len: 0.75, w: 0.84, colors: o.hairColors, focus: 0.6 });
         if (headType === 'veil') {
           const vf = headF.T;
           const veil = K.path([vf(-0.95, -0.3), vf(-0.75, -1.05), vf(0, -1.3), vf(0.75, -1.05), vf(0.98, -0.3), vf(1.2, 1.2), vf(-1.2, 1.2)]);
@@ -216,7 +221,7 @@
         K.fill(neck, grad); K.fill(neck, K.lin(...T(0, -0.875), ...T(0, -0.84), [RP.css(RP.hex(sk[3]), 0.7), RP.css(RP.hex(sk[3]), 0)])); K.focus(neck, 0.85);
         if (headType === 'jata') K.jata(headF, { colors: o.hairColors, strands: o.strands });
         K.face(headF, Object.assign({ skin: sk, neck: false, contourColor: '#1a0a4a', contourLight: '#ffffff', faceFlow: true }, o.face || {}));
-        if (headType === 'long' || headType === 'veil') K.hairFront(headF, { part: 0, colors: o.hairColors });
+        if (headType === 'long' || headType === 'veil' || headType === 'short') K.hairFront(headF, { part: o.part || 0, colors: o.hairColors, strands: o.strands });
         if (headType === 'veil') {
           const vf = headF.T;
           K.overlay((pen) => pen.line([vf(-1.15, 1.1), vf(-0.98, -0.3), vf(-0.78, -1.02), vf(0, -1.3), vf(0.78, -1.02), vf(0.99, -0.3), vf(1.17, 1.1)], { w: s * 0.07, color: o.veilBorder || '#ffc22a', taper: 0.2 }));

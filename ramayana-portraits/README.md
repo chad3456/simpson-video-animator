@@ -69,3 +69,8 @@ Render with `node render.js --set=ramsita` (or pass ids, space separated). `out-
 Three close portraits (Mahadeva, Neelakantha, Rudra), five vertical scenes (the Yogi of Kailash, Nataraja, the Descent of the Ganga, the Pillar of Light, Dakshinamurti) and seven landscapes (He Drinks the Poison, Shiva and Parvati on Kailash, the Family of Kailash, Rudra Tandava, Nandi Waits, Mahashivaratri, Lord of Kashi). `src/deities.js` holds the iconography: the jata with the Ganga and crescent moon, the third eye over the tripundra, Vasuki, rudraksha, tiger skin, trishul with damaru, Nandi, the lingam, Parvati and Ganesha.
 
 Render with `node render.js --set=shiva`.
+
+## The Lantern of Hollowmere (original wizard tale)
+
+Thirty paintings from an original story (`STORY-lantern.md`), using the robed-figure kit in `src/wizard.js` and the
+scenes in `src/lantern/`. Render with `node render.js --set=lantern`; output goes to `out-lantern/`.
