@@ -1,0 +1,992 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "Quiet Reforms D9",
+  "title": "Faceless: The Tax Officer With No Name",
+  "format": "explainer",
+  "look": "collage",
+  "category": "The Quiet Reforms: India 2014-2026",
+  "rating": "general",
+  "music": "collage",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "logline": "Day 9 of The Quiet Reforms. Since 2020 income tax scrutiny and appeals have run online, with computer-allocated officers the taxpayer never meets. Lakhs of cases moved over fast, but 5.4 lakh appeals holding ₹16.75 lakh crore are still pending, and the effect on corruption has never been measured.",
+  "source": "PIB (2020, 2021); CBDT (2022); Ministry of Finance Rajya Sabha reply (Dec 2025); CBDT RTI (Apr 2025); Gujarat HC (2024).",
+  "disclaimer": "Original animation, voice and music. Figures as of the dates cited. Not affiliated with any government body or channel.",
+  "width": 1280,
+  "height": 720
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "role": "Calm, curious guide",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-notice",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "sheet",
+     "kind": "clip",
+     "x": 360,
+     "y": 340,
+     "w": 420,
+     "h": 460,
+     "rot": -2,
+     "head": "Income tax notice",
+     "text": "Officer: [[not named]].\nCity: [[not stated]].\nReply: online only.",
+     "size": 24,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 900,
+     "y": 280,
+     "text": "WHO IS ASKING?",
+     "size": 60,
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 900,
+     "y": 460,
+     "text": "By design,\n[[nobody you can meet]]",
+     "size": 32,
+     "card": true,
+     "in": 1,
+     "d": 1.6,
+     "anim": "rise"
+    }
+   ],
+   "lines": [
+    {
+     "text": "If an Indian taxpayer's return is picked for scrutiny today, the notice arrives online. It doesn't say which officer is asking, or in which city."
+    },
+    {
+     "text": "That is deliberate. Since twenty twenty, most income tax assessments have been faceless: the taxpayer and the officer never meet, and neither knows who the other is."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-q",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 640,
+     "y": 240,
+     "value": 0,
+     "suffix": "",
+     "size": 120,
+     "color": "#ffd23f",
+     "label": "income tax appeals still pending, March 2025",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 539863,
+       "d": 0.3,
+       "t": 1.8
+      }
+     }
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 520,
+     "text": "DID TAKING AWAY THE FACE FIX THE SYSTEM?",
+     "size": 40,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Ministry of Finance reply, Rajya Sabha, Dec 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The idea was to take discretion, and the chance of a quiet deal, out of tax disputes."
+    },
+    {
+     "text": "But more than five lakh income tax appeals are still waiting for a decision. So did taking away the face actually fix the system?"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "ctitle",
+   "kicker": "The Quiet Reforms · Day 9",
+   "title": "FACELESS",
+   "sub": "The tax officer with no name",
+   "by": "An explainer on faceless income tax assessment and appeals, 2020-2026",
+   "dur": 5.5,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "cchapter",
+   "num": 1,
+   "kicker": "Part one",
+   "title": "The officer\nacross the desk",
+   "sub": "How it used to work",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p1-before",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "i1",
+     "type": "icon",
+     "x": 250,
+     "y": 280,
+     "glyph": "building",
+     "r": 70,
+     "color": "#5ec8e5",
+     "label": "Officer chosen by your address",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "i2",
+     "type": "icon",
+     "x": 640,
+     "y": 280,
+     "glyph": "scales",
+     "r": 70,
+     "color": "#ffd23f",
+     "label": "One person decides",
+     "in": 0,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "x": 1030,
+     "y": 280,
+     "glyph": "folder",
+     "r": 70,
+     "color": "#ff8fab",
+     "label": "Hearings in person",
+     "in": 0,
+     "d": 2.9,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "l",
+     "type": "label",
+     "x": 640,
+     "y": 540,
+     "text": "Same officer, same taxpayer, year after year",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Under the old system, your tax officer was decided by where you lived or where your business was registered."
+    },
+    {
+     "text": "The same officer could examine your accounts, call you in for meetings, and decide how much extra tax you owed, often year after year."
+    },
+    {
+     "text": "That gave one person a great deal of discretion over people they knew personally. The government's own case for change was that this invited harassment and corruption."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "cchapter",
+   "num": 2,
+   "kicker": "Part two",
+   "title": "Random,\nremote, reviewed",
+   "sub": "How faceless works",
+   "color": "#2f6f8f",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p2-how",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "AUGUST 2020",
+     "head": "The new rules",
+     "text": "Cases [[allocated by computer]].\nNo meetings: all online.\nDraft in one city,\n[[reviewed in another]].",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 230,
+     "text": "Assessments: [[13 Aug 2020]]",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 400,
+     "text": "Appeals: [[25 Sep 2020]]",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 1.6,
+     "anim": "rise"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 920,
+     "y": 560,
+     "text": "Excluded: [[search, fraud,\ninternational tax]]",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, 25 Sep 2020",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "On the thirteenth of August twenty twenty, the Prime Minister launched faceless assessment, and six weeks later, faceless appeals."
+    },
+    {
+     "text": "Now a computer allocates each case to a team somewhere in the country. Every notice, reply and hearing happens online. A draft order written in one city is reviewed by officers in another."
+    },
+    {
+     "text": "Some cases stay out: search and seizure cases, serious fraud, international tax and black money cases are still handled the old way."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "cchapter",
+   "num": 3,
+   "kicker": "Part three",
+   "title": "What it\ndelivered",
+   "sub": "The early numbers",
+   "color": "#3f7a4a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p3-numbers",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "size": 90,
+     "color": "#5ec8e5",
+     "label": "faceless assessments done by March 2021",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 82072,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "dp": 1,
+     "suffix": " lakh",
+     "size": 90,
+     "color": "#7bdc8c",
+     "label": "finalised by mid-2022",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 2.8,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 520,
+     "text": "About 88% of appeals moved to the faceless system",
+     "color": "#ffd23f",
+     "in": 2,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, 16 Mar 2021 and 25 Sep 2020; CBDT chairman, 24 Jul 2022",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The switch happened fast. By March twenty twenty-one, eighty two thousand and seventy two assessments had been completed without a face-to-face meeting."
+    },
+    {
+     "text": "By mid twenty twenty-two, the tax board's chairman said about two point eight lakh had been finalised."
+    },
+    {
+     "text": "And on day one of faceless appeals, about eighty eight percent of all pending appeals were moved into the new system."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-side",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "dp": 1,
+     "suffix": "%",
+     "size": 80,
+     "color": "#7bdc8c",
+     "label": "of returns processed the same day, 2021-22",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 22.4,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": "%",
+     "size": 80,
+     "color": "#5ec8e5",
+     "label": "processed within 30 days",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 75,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "Part of a wider move to put the tax office online",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "CBDT chairman Nitin Gupta, 24 Jul 2022",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "It came with a wider push to put the tax department online. In twenty twenty-one to twenty-two, about twenty two percent of returns were processed on the day they were filed, and three quarters within thirty days."
+    },
+    {
+     "text": "For the ordinary salaried taxpayer, who never faces scrutiny, that faster processing and faster refunds are the part they actually feel."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch4",
+   "style": "cchapter",
+   "num": 4,
+   "kicker": "Part four",
+   "title": "The catch",
+   "sub": "Faceless, but not fast",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p4-appeals",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "g",
+     "type": "gbars",
+     "x": 400,
+     "y": 380,
+     "w": 520,
+     "h": 300,
+     "max": 600000,
+     "unit": "",
+     "grow": 0,
+     "anim": "fade",
+     "series": [
+      {
+       "name": "",
+       "color": "#ff8fab"
+      }
+     ],
+     "groups": [
+      {
+       "label": "2020-21",
+       "vals": [
+        448992
+       ]
+      },
+      {
+       "label": "2022-23",
+       "vals": [
+        525367
+       ]
+      },
+      {
+       "label": "2024-25",
+       "vals": [
+        539863
+       ]
+      }
+     ],
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "grow": 1.1,
+       "d": 0.4,
+       "t": 2.5
+      }
+     }
+    },
+    {
+     "id": "gl",
+     "type": "text",
+     "x": 400,
+     "y": 140,
+     "text": "Appeals pending at first appeal stage",
+     "size": 24,
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade"
+    },
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 970,
+     "y": 250,
+     "value": 0,
+     "dp": 2,
+     "prefix": "₹",
+     "suffix": " lakh cr",
+     "size": 56,
+     "color": "#ffd23f",
+     "label": "of tax in dispute, March 2025",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 16.75,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "t",
+     "type": "stat",
+     "x": 970,
+     "y": 480,
+     "value": 0,
+     "size": 56,
+     "color": "#5ec8e5",
+     "label": "faceless appeals decided, 2024-25",
+     "in": 2,
+     "d": 0.2,
+     "keys": {
+      "2": {
+       "value": 85828,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "MoF reply, Rajya Sabha, Dec 2025; CBDT RTI via Juris Hour, Apr 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Now the catch. Appeals have piled up. At the first appeal stage, pending cases rose from about four and a half lakh in twenty twenty-one to about five point four lakh by March twenty twenty-five."
+    },
+    {
+     "text": "Those appeals hold about sixteen point seven five lakh crore rupees of disputed tax."
+    },
+    {
+     "text": "In twenty twenty-four to twenty-five, the faceless units decided about eighty six thousand appeals, while about eighty nine thousand new ones came in. At that pace, the faceless backlog of about three point seven lakh would take more than four years to clear, even if no new appeals arrived."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p4-courts",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "IN THE HIGH COURTS",
+     "head": "Orders set aside",
+     "text": "Hearings [[not granted]].\nReplies [[not considered]].\nShort deadlines.",
+     "size": 23,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 260,
+     "text": "No face also means\n[[no one to explain to]]",
+     "size": 28,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 480,
+     "text": "Proof it cut corruption:\n[[not published]]",
+     "size": 28,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "e.g. Vasupujya Infrastructures v NFAC, Gujarat HC, 2024",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "And faceless does not always mean fair. High courts have repeatedly set aside faceless orders because taxpayers were refused a video hearing, given too little time to reply, or had their replies ignored."
+    },
+    {
+     "text": "Without a face, there is also no one to explain a complicated case to."
+    },
+    {
+     "text": "Finally, the main promise, that removing the face would remove the bribe, has never been measured in public. The government has published counts of cases, not evidence that corruption fell."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 200,
+     "text": "FACELESS ISN'T THE SAME AS FAST",
+     "size": 46,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q1",
+     "type": "label",
+     "x": 640,
+     "y": 380,
+     "text": "Can the appeals backlog be cleared?",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q2",
+     "type": "label",
+     "x": 640,
+     "y": 470,
+     "text": "Will hearings become the norm, not the exception?",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q3",
+     "type": "label",
+     "x": 640,
+     "y": 560,
+     "text": "Will anyone measure the effect on corruption?",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 3.2,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Faceless tax is a real change in how the state deals with its citizens. It took the most personal part of tax administration and turned it into a queue run by computer."
+    },
+    {
+     "text": "The open questions are about that queue. Can the appeals backlog be cleared? Will hearings become routine? And will anyone ever measure whether it cut corruption?"
+    },
+    {
+     "text": "",
+     "dur": 2.0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "cend",
+   "title": "THE QUIET REFORMS",
+   "dur": 12,
+   "credits": [
+    "# Day 9: Faceless tax assessment",
+    "",
+    "# Sources",
+    "PIB, Faceless Appeals launched, 25 September 2020",
+    "PIB, Rajya Sabha reply on faceless assessments, 16 March 2021",
+    "CBDT chairman Nitin Gupta, Income Tax Day, 24 July 2022 (ANI)",
+    "Ministry of Finance, Rajya Sabha reply on pending appeals, December 2025",
+    "CBDT RTI reply via Juris Hour, 5 April 2025",
+    "Gujarat High Court, Vasupujya Infrastructures LLP v NFAC, 2024",
+    "",
+    "# Made with",
+    "Original paper-collage animation, voice and music",
+    "Figures as of the dates cited. Not affiliated with any government body or channel."
+   ]
+  }
+ ]
+}
