@@ -1,0 +1,302 @@
+{
+ "day": 8,
+ "ep": 8,
+ "slug": "shiva-e008-the-banned-flower",
+ "series": "purana",
+ "purana": "shiva",
+ "title": "Episode 8: the banned flower",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "journey": {
+  "label": "Vidyeshvara Samhita",
+  "chapter": 8,
+  "of": 25
+ },
+ "cta_sub": "EPISODE 9 TOMORROW",
+ "voice": "af_heart",
+ "speed": 1.16,
+ "bpm": 138,
+ "raga": "bhairav",
+ "seed": 821,
+ "verse": {
+  "purana": "shiva",
+  "book": "1",
+  "chapter": 8,
+  "verse": 15,
+  "sanskrit": "रे रे केतक दुष्टस्त्वं शठ दूरमितो व्रज ।\nममापि प्रेम ते पुष्पे मा भूत्पूजास्वितः परम् ॥",
+  "iast": "re re ketaka duṣṭas tvaṃ śaṭha dūram ito vraja |\nmamāpi prema te puṣpe mā bhūt pūjāsv itaḥ param ||",
+  "translation": "Hey, ketaki! You are wicked and deceitful. Go far away from here! Fond as I am of your flower, from now on let it have no place in my worship.",
+  "hindi": "अरे केतकी! तू दुष्ट और कपटी है, यहाँ से दूर चली जा। मुझे तेरे फूल से प्रेम होते हुए भी, अब से वह मेरी पूजा में न रहे।",
+  "claim": "THE SHIVA PURANA LITERALLY SAYS THIS 👇",
+  "seal": "SHIVA PURANA · VIDYESHVARA SAMHITA 8.15",
+  "ref": "Shiva Purana, Vidyeshvara Samhita 8.15"
+ },
+ "art": {
+  "fire": {
+   "lib": "sacrificial_fire",
+   "path": "art/fire.jpg"
+  },
+  "bhairava": {
+   "lib": "trikala_bhairava",
+   "path": "art/bhairava.jpg"
+  },
+  "guard": {
+   "lib": "guardian_of_shiva",
+   "path": "art/guard.jpg"
+  },
+  "brahma": {
+   "lib": "brahma_kalighat",
+   "path": "art/brahma.jpg"
+  },
+  "puja": {
+   "lib": "women_linga_ragamala",
+   "path": "art/puja.jpg"
+  },
+  "linga": {
+   "lib": "linga_banyan",
+   "path": "art/linga.jpg"
+  },
+  "shiva": {
+   "lib": "shiva_throne",
+   "path": "art/shiva.jpg"
+  },
+  "night": {
+   "lib": "shiva_puja_night",
+   "path": "art/night.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "fire",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "fire",
+    "text": "The pillar of fire, and Brahma's lie."
+   },
+   "vo": "Previously: the pillar of fire, and Brahma's lie."
+  },
+  {
+   "kind": "hook",
+   "art": "bhairava",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.9
+    ],
+    [
+     0.5,
+     0.45,
+     1.3
+    ]
+   ],
+   "trans": "zoom",
+   "title": "THE FLOWER SHIVA BANNED",
+   "hl": "BANNED",
+   "vo": "There is one flower you never offer to Shiva. Here's why.",
+   "sfx": [
+    "thunder"
+   ],
+   "fx": [
+    "shake",
+    "flash"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "guard",
+   "cam": [
+    [
+     0.5,
+     0.35,
+     1.5
+    ],
+    [
+     0.5,
+     0.4,
+     1.3
+    ]
+   ],
+   "caps": "box",
+   "vo": "From between Shiva's brows comes Bhairava. One swing, and Brahma's lying fifth head is gone.",
+   "pops": [
+    {
+     "at": "Bhairava.",
+     "sticker": "⚔️",
+     "sfx": "boom"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "brahma",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.6
+    ]
+   ],
+   "caps": "type",
+   "vo": "Vishnu begs for mercy. Brahma lives, but gets no temples or festivals of his own."
+  },
+  {
+   "kind": "verse",
+   "art": "puja",
+   "cam": [
+    [
+     0.5,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "vo": "Then Shiva turns to the false witness. Ketaki, you are wicked. Go far away. I love your flower, but it leaves my worship.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "linga",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "दुष्टः",
+     "en": "wicked"
+    },
+    {
+     "sa": "शठ",
+     "en": "you cheat"
+    },
+    {
+     "sa": "दूरम् व्रज",
+     "en": "go far away"
+    },
+    {
+     "sa": "प्रेम",
+     "en": "love, fondness"
+    },
+    {
+     "sa": "पुष्पे",
+     "en": "for your flower"
+    },
+    {
+     "sa": "पूजासु",
+     "en": "in my worship"
+    }
+   ],
+   "vo": "Shatha: cheat. Puja-su: in worship. Not any more."
+  },
+  {
+   "kind": "lesson",
+   "art": "shiva",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.45,
+     1.6
+    ]
+   ],
+   "badge": {
+    "text": "A second chance",
+    "emoji": "🌼",
+    "color": "gold",
+    "ref": "8.19-20"
+   },
+   "vo": "But the ketaki begs, and Shiva softens: my devotees will wear you, and you'll hang above me as a canopy.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "night",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Why is it called Shivaratri?",
+    "art": "night"
+   },
+   "vo": "Next: why we keep Shivaratri. Follow.",
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.3
+  }
+ ],
+ "music_suggestions": [
+  "A tense temple-drum track from Instagram's library",
+  "Any trending 'banned' or 'caught lying' audio"
+ ],
+ "caption": "Shiva Purana, Episode 8: the banned flower 🔱\n\nChapter 8 of the Vidyeshvara Samhita. Shiva creates Bhairava from between his brows, and Bhairava cuts off Brahma's fifth head, the one that lied. Vishnu pleads for Brahma, and Shiva spares him, but rules that Brahma shall have no shrines or festivals of his own (8.9-10), while making him the guru of sacrifices. Then Shiva turns to the ketaki flower, the false witness, and banishes it from his worship. When the ketaki begs forgiveness, Shiva says his devotees will wear it and it will be above him as a canopy (8.19-20).\n\n“रे रे केतक दुष्टस्त्वं शठ दूरमितो व्रज । ममापि प्रेम ते पुष्पे मा भूत्पूजास्वितः परम् ॥”\nShiva Purana, Vidyeshvara Samhita 8.15\n\n“Hey, ketaki! You are wicked and deceitful. Go far away from here! Fond as I am of your flower, from now on let it have no place in my worship.”\n\nEpisode 9 tomorrow: Shivaratri.",
+ "hashtags": [
+  "#ShivaPurana",
+  "#Ketaki",
+  "#Bhairava",
+  "#HarHarMahadev",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Mahashivratri",
+  "#Episode8",
+  "#Reels"
+ ]
+}

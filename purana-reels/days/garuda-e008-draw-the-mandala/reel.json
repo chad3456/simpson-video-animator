@@ -1,0 +1,290 @@
+{
+ "day": 8,
+ "ep": 8,
+ "slug": "garuda-e008-draw-the-mandala",
+ "series": "purana",
+ "purana": "garuda",
+ "title": "Episode 8: draw the mandala",
+ "tag": "GARUDA PURANA",
+ "icon": "🦅",
+ "journey": {
+  "label": "Achara Kanda",
+  "chapter": 8,
+  "of": 240
+ },
+ "cta_sub": "EPISODE 9 TOMORROW",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "bpm": 126,
+ "raga": "yaman",
+ "seed": 822,
+ "verse": {
+  "purana": "garuda",
+  "book": "1",
+  "chapter": 8,
+  "verse": 14,
+  "sanskrit": "ब्रह्माणं सर्वगात्रेषु करयोः श्रीधरं तथा ।\nअहं विष्णुरिति ध्यात्वा कर्णिकायां न्यसेद्धरिम् ॥",
+  "iast": "brahmāṇaṃ sarvagātreṣu karayoḥ śrīdharaṃ tathā |\nahaṃ viṣṇur iti dhyātvā karṇikāyāṃ nyased dharim ||",
+  "translation": "Place Brahma in all the limbs and Shridhara in the two hands. Then, meditating \"I am Vishnu\", set Hari in the centre of the lotus.",
+  "hindi": "पूरे शरीर में ब्रह्मा का और दोनों हाथों में श्रीधर का न्यास करे। फिर 'मैं ही विष्णु हूँ' ऐसा ध्यान करते हुए कमल की कर्णिका में श्रीहरि की स्थापना करे।",
+  "claim": "THE GARUDA PURANA LITERALLY SAYS THIS 👇",
+  "seal": "GARUDA PURANA · ACHARA KANDA 8.14",
+  "ref": "Garuda Purana, Achara Kanda 8.14"
+ },
+ "art": {
+  "girl": {
+   "lib": "surya_puja_girl",
+   "path": "art/girl.jpg"
+  },
+  "grid": {
+   "lib": "vajranabha_grid",
+   "path": "art/grid.jpg"
+  },
+  "mandala": {
+   "lib": "vajranabha_mandala",
+   "path": "art/mandala.jpg"
+  },
+  "vishnu": {
+   "lib": "vishnu_ananta",
+   "path": "art/vishnu.jpg"
+  },
+  "bundi": {
+   "lib": "vishnu_garuda_bundi",
+   "path": "art/bundi.jpg"
+  },
+  "ascetics": {
+   "lib": "prince_ascetics",
+   "path": "art/ascetics.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "girl",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "girl",
+    "text": "The puja checklist: seat to farewell."
+   },
+   "vo": "Previously: the puja checklist. Today: what you draw first."
+  },
+  {
+   "kind": "hook",
+   "art": "grid",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.25
+    ]
+   ],
+   "trans": "whip",
+   "title": "DRAW THIS BEFORE YOU PRAY",
+   "hl": "DRAW",
+   "vo": "Before worshipping Vishnu, the Garuda Purana has you draw this, in coloured powder.",
+   "pops": [
+    {
+     "at": "powder.",
+     "sticker": "🎨",
+     "sfx": "pop"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "grid",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.05
+    ]
+   ],
+   "caps": "type",
+   "vo": "Bathe. In a pavilion, mark sixteen squares, with five colours of powder."
+  },
+  {
+   "kind": "story",
+   "art": "mandala",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.6
+    ],
+    [
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "caps": "box",
+   "trans": "zoom",
+   "vo": "In the middle, a lotus: a yellow heart, white and red filaments, blue around it, dark petals, and white gates.",
+   "fx": [
+    "rays"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "vishnu",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "vo": "Then place the gods in your own body, think: I am Vishnu, and set Hari in the lotus's heart.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "mandala",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "सर्वगात्रेषु",
+     "en": "in all the limbs"
+    },
+    {
+     "sa": "करयोः",
+     "en": "in both hands"
+    },
+    {
+     "sa": "अहं विष्णुः",
+     "en": "I am Vishnu"
+    },
+    {
+     "sa": "ध्यात्वा",
+     "en": "having meditated"
+    },
+    {
+     "sa": "कर्णिकायाम्",
+     "en": "in the lotus centre"
+    },
+    {
+     "sa": "न्यसेत्",
+     "en": "should place"
+    }
+   ],
+   "vo": "Aham Vishnuh: I am Vishnu. Karnika: the lotus centre."
+  },
+  {
+   "kind": "twist",
+   "art": "bundi",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "quiz": {
+    "q": "Where in your own body is Vishnu placed first?",
+    "options": [
+     "The forehead",
+     "The heart"
+    ],
+    "answer": 1,
+    "reveal": 0.5
+   },
+   "vo": "Quiz: where in your body does Vishnu go first? The heart. Then the throat, the head, and the topknot.",
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "mandala",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Initiation: why the student is blindfolded.",
+    "art": "ascetics"
+   },
+   "vo": "Next: why the student is blindfolded. Follow.",
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.3
+  }
+ ],
+ "music_suggestions": [
+  "A gentle, meditative santoor track from Instagram's library",
+  "Any trending 'rangoli' or 'art process' audio"
+ ],
+ "caption": "Garuda Purana, Episode 8: draw the mandala 🦅\n\nChapter 8 of the Achara Kanda: the Vajranabha mandala for worshipping Vishnu. After bathing, the worshipper draws, with powder of five colours, a mandala of sixteen squares, with a lotus at its centre: a yellow pericarp, white and red filaments, blue between, dark petals, a dark square, white gates and lines of white, red, yellow and black (8.1-12). Then comes nyasa: Vishnu in the heart, Sankarshana in the throat, Pradyumna on the head, Aniruddha at the topknot, Brahma in all the limbs and Shridhara in the hands, and Hari is set in the lotus's centre with the thought “I am Vishnu” (8.13-14).\n\n“ब्रह्माणं सर्वगात्रेषु करयोः श्रीधरं तथा । अहं विष्णुरिति ध्यात्वा कर्णिकायां न्यसेद्धरिम् ॥”\nGaruda Purana, Achara Kanda 8.14\n\n“Place Brahma in all the limbs and Shridhara in the two hands. Then, meditating \"I am Vishnu\", set Hari in the centre of the lotus.”\n\nThe mandala in this reel is our own simplified diagram drawn from the text, not a traditional artwork.\n\nEpisode 9 tomorrow: initiation.",
+ "hashtags": [
+  "#GarudaPurana",
+  "#Mandala",
+  "#Vishnu",
+  "#Rangoli",
+  "#Puja",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode8",
+  "#Reels"
+ ]
+}
