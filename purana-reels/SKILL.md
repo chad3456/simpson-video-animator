@@ -48,6 +48,13 @@ For each Purana:
    - transitions `"trans": "whip"` or `"zoom"` (default ink bleed); `fx` flash, embers, rays, moon, glitch, shake, desat, ink;
    - formats from `reels/SKILL.md`: POV, green/red flag, numbered listicle with badges, rapid-fire montage, Hinglish;
    - big title cards (`top` + `title`), badges with the verse reference, emoji stickers on words.
+6b. **Narrate in Hinglish (the person's request, 15 Dec 2026).** Hindi and English mixed as people actually talk
+   ("Brahma aur Vishnu, ego chhodkar, Shiva ki puja karte hain"). Each beat uses `"lines": [{"hi": "<Devanagari,
+   English words spelled in Devanagari>", "cap": "<the same words in Roman Hinglish>"}]` instead of `"vo"`; set
+   `"voice_hi": "hm_psi"`, `"speed_hi": 1.1`, `"lang": "hinglish"`, `"cta_sub": "KAL EPISODE N"`, and
+   `verse.claim` = `"<PURANA> MEIN SACH MEIN LIKHA HAI 👇"`. Titles, badges, quiz, gloss meanings, teaser and recap
+   text in Roman Hinglish; pops match words of `cap`. Keep the verse card's Hindi and English meanings as they are.
+   Slugs end in `-hinglish`. Open the caption with one Hinglish hook line; the rest stays as before.
 7. `STILLS=... make_reel.sh --stills-only`, look at every still (no calligraphy margins, nothing cut off, quiz and
    gloss readable), then the full render.
 8. Append the episode to `journey.json` with `summary` and `next`, commit, push.

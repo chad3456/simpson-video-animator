@@ -1,0 +1,362 @@
+{
+ "day": 9,
+ "ep": 9,
+ "slug": "shiva-e009-the-night-shiva-chose-hinglish",
+ "series": "purana",
+ "purana": "shiva",
+ "title": "Episode 9 (Hinglish): Shivaratri kyun?",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "journey": {
+  "label": "Vidyeshvara Samhita",
+  "chapter": 9,
+  "of": 25
+ },
+ "cta_sub": "KAL EPISODE 10",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "bpm": 130,
+ "raga": "darbari",
+ "seed": 921,
+ "verse": {
+  "purana": "shiva",
+  "book": "1",
+  "chapter": 9,
+  "verse": 10,
+  "sanskrit": "दिनमेतत्ततः पुण्यं भविष्यति महत्तरम् ।\nशिवरात्रिरिति ख्याता तिथिरेषा मम प्रिया ॥",
+  "iast": "dinam etat tataḥ puṇyaṃ bhaviṣyati mahattaram |\nśivarātrir iti khyātā tithir eṣā mama priyā ||",
+  "translation": "From now on, this day will be supremely sacred. Known as Shivaratri, this lunar day is dear to me.",
+  "hindi": "अब से यह दिन अत्यंत पवित्र होगा। 'शिवरात्रि' नाम से प्रसिद्ध यह तिथि मुझे प्रिय है।",
+  "claim": "SHIVA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "SHIVA PURANA · VIDYESHVARA SAMHITA 9.10",
+  "ref": "Shiva Purana, Vidyeshvara Samhita 9.10"
+ },
+ "art": {
+  "bhairava": {
+   "lib": "trikala_bhairava",
+   "path": "art/bhairava.jpg"
+  },
+  "night": {
+   "lib": "shiva_puja_night",
+   "path": "art/night.jpg"
+  },
+  "worship": {
+   "lib": "shiva_devi_worship",
+   "path": "art/worship.jpg"
+  },
+  "shiva": {
+   "lib": "shiva_throne",
+   "path": "art/shiva.jpg"
+  },
+  "women": {
+   "lib": "women_linga_ragamala",
+   "path": "art/women.jpg"
+  },
+  "fire": {
+   "lib": "sacrificial_fire",
+   "path": "art/fire.jpg"
+  },
+  "mahakala": {
+   "lib": "mahakala",
+   "path": "art/mahakala.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "bhairava",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.4
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "bhairava",
+    "text": "Jhooth, paanchva sir, aur ban hua phool."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: भैरव, और बैन हुआ फूल.",
+     "cap": "Pichhli baar: Bhairava, aur ban hua phool."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "night",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.8
+    ],
+    [
+     0.5,
+     0.45,
+     1.3
+    ]
+   ],
+   "trans": "zoom",
+   "title": "SHIVARATRI KYUN?",
+   "hl": "KYUN?",
+   "pops": [
+    {
+     "at": "raat,",
+     "sticker": "🌙",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "साल में एक रात, करोड़ों लोग शिव के लिए जागते क्यों हैं?",
+     "cap": "Saal mein ek raat, karodon log Shiva ke liye jaagte kyun hain?"
+    },
+    {
+     "hi": "जवाब यहीं से शुरू होता है.",
+     "cap": "Jawaab yahin se shuru hota hai."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "worship",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.6
+    ]
+   ],
+   "caps": "type",
+   "lines": [
+    {
+     "hi": "ब्रह्मा और विष्णु, ईगो छोड़कर, शिव की पूजा करते हैं, सबसे बेस्ट चीज़ों से.",
+     "cap": "Brahma aur Vishnu, ego chhodkar, Shiva ki puja karte hain, sabse best cheezon se."
+    },
+    {
+     "hi": "शिव मुस्कुराते हैं.",
+     "cap": "Shiva muskurate hain."
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "shiva",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "lines": [
+    {
+     "hi": "और कहते हैं: आज से यह दिन पवित्र है.",
+     "cap": "Aur kehte hain: aaj se yeh din pavitra hai."
+    },
+    {
+     "hi": "शिवरात्रि कहलाएगा, और मुझे प्रिय है.",
+     "cap": "Shivaratri kehlayega, aur mujhe priya hai."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "night",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "दिनम्",
+     "en": "din"
+    },
+    {
+     "sa": "पुण्यम्",
+     "en": "pavitra, punya wala"
+    },
+    {
+     "sa": "महत्तरम्",
+     "en": "sabse zyada"
+    },
+    {
+     "sa": "शिवरात्रिः",
+     "en": "Shiva ki raat"
+    },
+    {
+     "sa": "तिथिः",
+     "en": "chandra tithi"
+    },
+    {
+     "sa": "मम प्रिया",
+     "en": "mujhe pyaari"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "शिवरात्रि: शिव की रात. मम प्रिया: मुझे प्यारी.",
+     "cap": "Shivaratri: Shiva ki raat. Mama priya: mujhe pyaari."
+    }
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "women",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.55,
+     1.5
+    ]
+   ],
+   "quiz": {
+    "q": "Ek Shivaratri ki puja ka phal kitna?",
+    "options": [
+     "Poore ek saal ki puja",
+     "Bas ek hafte ki"
+    ],
+    "answer": 0,
+    "reveal": 0.55
+   },
+   "sfx": [
+    "riser"
+   ],
+   "lines": [
+    {
+     "hi": "क्विज़: इस एक रात की पूजा कितने के बराबर?",
+     "cap": "Quiz: is ek raat ki puja kitne ke barabar?"
+    },
+    {
+     "hi": "पूरे एक साल की पूजा, एक साथ.",
+     "cap": "Poore ek saal ki puja, ek saath."
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "fire",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.45,
+     1.6
+    ]
+   ],
+   "caps": "box",
+   "badge": {
+    "text": "Arunachala",
+    "emoji": "⛰️",
+    "color": "red",
+    "ref": "9.21"
+   },
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "embers"
+   ],
+   "lines": [
+    {
+     "hi": "और वो आग का खंभा? वो कहलाएगा अरुणाचल, लाल पहाड़.",
+     "cap": "Aur woh aag ka khambha? Woh kehlayega Arunachala, laal pahaad."
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "mahakala",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Shiva ke paanch kaam. Destruction sirf ek hai.",
+    "art": "mahakala"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "अगला एपिसोड: शिव के पाँच काम. फ़ॉलो करो.",
+     "cap": "Agla episode: Shiva ke paanch kaam. Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "A slow, night-time Om Namah Shivaya chant from Instagram's library",
+  "Any trending 'all-nighter' audio"
+ ],
+ "caption": "Shivaratri kyun manate hain? Shiva Purana khud batata hai. 🌙\n\nShiva Purana, Episode 9: the night Shiva chose 🔱\n\nChapter 9 of the Vidyeshvara Samhita. Brahma and Vishnu, humbled, worship Shiva with the finest offerings. Pleased, Shiva declares the day sacred: it will be Shivaratri, dear to him (9.10). Worship on Shivaratri, fasting and in control of the senses, gives at once the fruit of a full year of worship (9.12-13). The time he appeared as the pillar is Ardra in Margashirsha (9.15-16), and the fiery linga will be known as Arunachala (9.21). Shiva then tells them he alone has both forms, with form and formless, and asks them to give up their pride (9.30-34).\n\n“दिनमेतत्ततः पुण्यं भविष्यति महत्तरम् । शिवरात्रिरिति ख्याता तिथिरेषा मम प्रिया ॥”\nShiva Purana, Vidyeshvara Samhita 9.10\n\n“From now on, this day will be supremely sacred. Known as Shivaratri, this lunar day is dear to me.”\n\nEpisode 10 tomorrow: Shiva's five jobs.",
+ "hashtags": [
+  "#ShivaPurana",
+  "#Mahashivratri",
+  "#Shivaratri",
+  "#Arunachala",
+  "#HarHarMahadev",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode9",
+  "#Reels"
+ ],
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish"
+}
