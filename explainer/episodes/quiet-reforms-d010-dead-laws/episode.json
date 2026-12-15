@@ -1,0 +1,980 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "Quiet Reforms D10",
+  "title": "Dead Laws: Clearing Out the Rulebook",
+  "format": "explainer",
+  "look": "collage",
+  "category": "The Quiet Reforms: India 2014-2026",
+  "rating": "general",
+  "music": "collage",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "logline": "Day 10 of The Quiet Reforms. Self-attestation replaced the gazetted officer's stamp in 2014, 1,562 old central laws have been repealed, and two Jan Vishwas Acts took jail out of 900 provisions. But many repeals were already dead letters, and about 7,300 criminal offences remain.",
+  "source": "PTI (Aug 2014); Moneylife (2015, 2016); Governance Now (2016); Outlook/PTI (Dec 2025); PIB (Jan 2026); IMPRI (Apr 2026).",
+  "disclaimer": "Original animation, voice and music. Figures as of the dates cited. Not affiliated with any government body or channel.",
+  "width": 1280,
+  "height": 720
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "role": "Calm, curious guide",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-stamp",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "sheet",
+     "kind": "clip",
+     "x": 360,
+     "y": 340,
+     "w": 420,
+     "h": 460,
+     "rot": -2,
+     "head": "Before August 2014",
+     "text": "Photocopy of your marksheet?\nFind a [[gazetted officer]].\nGet a [[stamp and signature]].",
+     "size": 23,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 930,
+     "y": 280,
+     "text": "NOW: SIGN IT YOURSELF",
+     "size": 44,
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 900,
+     "y": 460,
+     "text": "Show the [[original]]\nat the final stage",
+     "size": 32,
+     "card": true,
+     "in": 1,
+     "d": 1.6,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PTI via Business Standard, 1 Aug 2014",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "For decades, applying for almost anything in India meant a hunt for a gazetted officer: a senior official whose stamp and signature would vouch that your photocopy was genuine."
+    },
+    {
+     "text": "In August twenty fourteen, the new government told central and state departments to drop that. Citizens could sign their own copies, and show the originals only at the final stage."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-q",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 640,
+     "y": 240,
+     "value": 0,
+     "size": 130,
+     "color": "#ffd23f",
+     "label": "old central laws repealed since 2014",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 1562,
+       "d": 0.3,
+       "t": 1.8
+      }
+     }
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 520,
+     "text": "CLEANING THE RULEBOOK. DID IT MATTER?",
+     "size": 42,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Outlook (PTI), 17 Dec 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "It was the first move in a long clean-up. Since twenty fourteen, Parliament has repealed one thousand five hundred and sixty two old central laws."
+    },
+    {
+     "text": "That sounds enormous. But how much of it changed anyone's life? And what was left behind?"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "ctitle",
+   "kicker": "The Quiet Reforms · Day 10",
+   "title": "DEAD LAWS",
+   "sub": "Clearing out the rulebook",
+   "by": "An explainer on self-attestation, repeals and decriminalisation, 2014-2026",
+   "dur": 5.5,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "cchapter",
+   "num": 1,
+   "kicker": "Part one",
+   "title": "Paper and\nstamps",
+   "sub": "Trusting the citizen",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p1-attest",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "i1",
+     "type": "icon",
+     "x": 250,
+     "y": 280,
+     "glyph": "folder",
+     "r": 70,
+     "color": "#5ec8e5",
+     "label": "Affidavits cost money",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "i2",
+     "type": "icon",
+     "x": 640,
+     "y": 280,
+     "glyph": "building",
+     "r": 70,
+     "color": "#ffd23f",
+     "label": "Officers reluctant to sign",
+     "in": 0,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "x": 1030,
+     "y": 280,
+     "glyph": "scales",
+     "r": 70,
+     "color": "#ff8fab",
+     "label": "Lying is still a crime",
+     "in": 0,
+     "d": 2.9,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "l",
+     "type": "label",
+     "x": 640,
+     "y": 540,
+     "text": "Feb 2015: states asked to follow; some 'complacent'",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PTI, 1 Aug 2014; Moneylife, 13 Feb 2015",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The government's own reasoning was simple. Affidavits and attested copies cost citizens money and time, and many gazetted officers were reluctant to sign for strangers anyway."
+    },
+    {
+     "text": "Self-certification put the trust in the citizen, with a safety net: a false declaration could still be prosecuted."
+    },
+    {
+     "text": "By February twenty fifteen, the minister in charge said some states had adopted it and others were complacent."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "cchapter",
+   "num": 2,
+   "kicker": "Part two",
+   "title": "A rulebook\nfull of ghosts",
+   "sub": "Laws nobody used",
+   "color": "#2f6f8f",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p2-ghosts",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "2014 REVIEW",
+     "head": "The two-member panel",
+     "text": "Central Acts checked: [[2,781]].\nMarked for repeal: [[1,741]].",
+     "size": 23,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 250,
+     "text": "Indian Tramways Act, [[1886]]",
+     "size": 28,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 450,
+     "text": "1998 review: 1,382 flagged,\nonly [[415]] repealed",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Governance Now, 29 Jul 2016; Outlook, 17 Dec 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The second move was the rulebook itself. In twenty fourteen, a two-member panel set up by the Prime Minister's Office went through two thousand seven hundred and eighty one central Acts, and marked one thousand seven hundred and forty one for repeal."
+    },
+    {
+     "text": "Some were relics. One law repealed in twenty twenty-five was the Indian Tramways Act of eighteen eighty-six."
+    },
+    {
+     "text": "This had been tried before. A review commissioned in nineteen ninety-eight flagged one thousand three hundred and eighty two laws, and only four hundred and fifteen were actually repealed."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "cchapter",
+   "num": 3,
+   "kicker": "Part three",
+   "title": "What it\ndelivered",
+   "sub": "Repeals and decriminalisation",
+   "color": "#3f7a4a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p3-numbers",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "g",
+     "type": "gbars",
+     "x": 400,
+     "y": 380,
+     "w": 460,
+     "h": 300,
+     "max": 1700,
+     "unit": "",
+     "grow": 0,
+     "anim": "fade",
+     "series": [
+      {
+       "name": "",
+       "color": "#7bdc8c"
+      }
+     ],
+     "groups": [
+      {
+       "label": "After 1998 review",
+       "vals": [
+        415
+       ]
+      },
+      {
+       "label": "Since 2014",
+       "vals": [
+        1562
+       ]
+      }
+     ],
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "grow": 1.1,
+       "d": 0.4,
+       "t": 2.5
+      }
+     }
+    },
+    {
+     "id": "gl",
+     "type": "text",
+     "x": 400,
+     "y": 140,
+     "text": "Central laws actually repealed",
+     "size": 24,
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade"
+    },
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "size": 72,
+     "color": "#ffd23f",
+     "label": "repealed in one go, Dec 2025",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 71,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "t",
+     "type": "stat",
+     "x": 950,
+     "y": 480,
+     "value": 0,
+     "size": 72,
+     "color": "#5ec8e5",
+     "label": "marked for repeal in 2014",
+     "in": 1,
+     "d": 1.6,
+     "keys": {
+      "1": {
+       "value": 1741,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Governance Now, 29 Jul 2016; Outlook (PTI), 17 Dec 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "This time, the repeals actually happened. By December twenty twenty-five, one thousand five hundred and sixty two laws had gone, nearly four times the previous effort."
+    },
+    {
+     "text": "They came in batches. The latest, in December twenty twenty-five, removed seventy one laws in a single Act."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-side",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "size": 90,
+     "color": "#7bdc8c",
+     "label": "provisions decriminalised, 2023 (42 Acts)",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 183,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "size": 90,
+     "color": "#ffd23f",
+     "label": "decriminalised, April 2026 (79 Acts)",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 717,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "Jail terms for paperwork lapses replaced with fines",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Jan Vishwas Acts 2023 and 2026, via IMPRI, Apr 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Then came a harder step: taking jail out of laws that are still in use. The Jan Vishwas Act of twenty twenty-three decriminalised one hundred and eighty three provisions across forty two laws."
+    },
+    {
+     "text": "A second Jan Vishwas Act, in April twenty twenty-six, went further: seven hundred and seventeen provisions across seventy nine laws. For many minor and technical lapses, a possible prison term became a fine."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch4",
+   "style": "cchapter",
+   "num": 4,
+   "kicker": "Part four",
+   "title": "The catch",
+   "sub": "Easy wins, hard leftovers",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p4-easy",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "READ THE FINE PRINT",
+     "head": "What was repealed",
+     "text": "Mostly [[old budget Acts]]\nand amending Acts\nthat had [[already done\ntheir job]].",
+     "size": 23,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "q",
+     "type": "hl",
+     "x": 900,
+     "y": 260,
+     "text": "\"Largely paperwork and\ntechnical formalities\"",
+     "size": 28,
+     "font": "serif",
+     "by": "Vivek Tankha, Congress MP, Dec 2025",
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 900,
+     "y": 500,
+     "text": "Self-attestation adoption:\n[[never counted in public]]",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Moneylife, 24 May 2016; Outlook (PTI), 17 Dec 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Now the catch. Many of the repealed laws were not doing anything. A large share were old budget appropriation Acts and amending Acts that had already served their purpose. Removing them tidied the statute book but changed little on the ground."
+    },
+    {
+     "text": "An opposition MP called the latest round largely paperwork and technical formalities."
+    },
+    {
+     "text": "And for self-attestation, there is no public count of how many forms, offices or states actually dropped the gazetted officer."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p4-left",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "size": 90,
+     "color": "#ff8fab",
+     "label": "criminal offences in central laws (govt count, 2026)",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 7305,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "size": 90,
+     "color": "#5ec8e5",
+     "label": "of them can mean prison",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 5333,
+       "d": 1.6,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 640,
+     "y": 510,
+     "text": "Fines now set by [[officials]]:\nnew adjudicators still to be trained",
+     "size": 28,
+     "card": "#fbf7ee",
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "IMPRI, April 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "And the hard part is still large. The government's own count, given alongside the twenty twenty-six law, was about seven thousand three hundred criminal offences in central laws, over five thousand three hundred of them carrying possible prison terms."
+    },
+    {
+     "text": "Decriminalisation also moves power around. Fines are now imposed by adjudicating officers inside government, and each of the seventy nine laws needs its own officers appointed and trained before the change works in practice."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 200,
+     "text": "A CLEANER RULEBOOK, NOT YET A LIGHTER ONE",
+     "size": 40,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q1",
+     "type": "label",
+     "x": 640,
+     "y": 380,
+     "text": "Will states clear their own dead laws?",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q2",
+     "type": "label",
+     "x": 640,
+     "y": 470,
+     "text": "Will offices stop asking for stamps?",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q3",
+     "type": "label",
+     "x": 640,
+     "y": 560,
+     "text": "How many of the 5,333 prison terms will go?",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 3.2,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "This is reform by subtraction: fewer stamps, fewer dead laws, fewer jail terms for clerical mistakes. None of it makes headlines, and much of it is overdue housekeeping."
+    },
+    {
+     "text": "The open questions are about the parts that touch daily life. Will states clear out their own dead laws? Will offices really stop asking for stamps? And how many of the remaining prison terms will go?"
+    },
+    {
+     "text": "",
+     "dur": 2.0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "cend",
+   "title": "THE QUIET REFORMS",
+   "dur": 12,
+   "credits": [
+    "# Day 10: Self-attestation and dead laws",
+    "",
+    "# Sources",
+    "PTI via Business Standard, PM's push for self-certification, 1 August 2014",
+    "Moneylife, 13 February 2015 and 24 May 2016",
+    "Governance Now, 1,175 obsolete laws repealed, 29 July 2016",
+    "Outlook (PTI), Parliament passes Bill to repeal 71 obsolete laws, 17 December 2025",
+    "PIB factsheet, Repealing and Amending Act 2025, 1 January 2026",
+    "IMPRI, Jan Vishwas (Amendment of Provisions) Act 2026, April 2026",
+    "",
+    "# Made with",
+    "Original paper-collage animation, voice and music",
+    "Figures as of the dates cited. Not affiliated with any government body or channel."
+   ]
+  }
+ ]
+}
