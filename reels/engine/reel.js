@@ -254,7 +254,7 @@ const Reel = (() => {
     const B = R.beats[i], T = TL.beats[i], V = R.verse, ch = T.chant || { start: T.start, end: T.start + 4 };
     const tin = t - T.start, out = T.end - t, k = easeOut(tin / 0.6) * Math.min(1, out / 0.3);
     if (k <= 0) return;
-    const tr = !!V.hindi, x = 70, w = W - 140 - 40, y = lerp(H, tr ? 290 : 430, k), h = tr ? 1020 : 820;   // taller leaf when Hindi + English meanings are shown
+    const tr = !!V.hindi, xl = Math.max(0, V.sanskrit.split('\n').length - 2) * 110, x = 70, w = W - 140 - 40, y = lerp(H, (tr ? 290 : 430) - xl * 0.6, k), h = (tr ? 1020 : 820) + xl;   // taller leaf when Hindi + English meanings are shown
     ctx.save(); ctx.globalAlpha = Math.min(1, k * 1.5);
     // torn paper
     ctx.save(); ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 18;

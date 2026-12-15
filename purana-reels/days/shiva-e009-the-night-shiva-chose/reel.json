@@ -1,0 +1,303 @@
+{
+ "day": 9,
+ "ep": 9,
+ "slug": "shiva-e009-the-night-shiva-chose",
+ "series": "purana",
+ "purana": "shiva",
+ "title": "Episode 9: the night Shiva chose",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "journey": {
+  "label": "Vidyeshvara Samhita",
+  "chapter": 9,
+  "of": 25
+ },
+ "cta_sub": "EPISODE 10 TOMORROW",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "bpm": 130,
+ "raga": "darbari",
+ "seed": 921,
+ "verse": {
+  "purana": "shiva",
+  "book": "1",
+  "chapter": 9,
+  "verse": 10,
+  "sanskrit": "दिनमेतत्ततः पुण्यं भविष्यति महत्तरम् ।\nशिवरात्रिरिति ख्याता तिथिरेषा मम प्रिया ॥",
+  "iast": "dinam etat tataḥ puṇyaṃ bhaviṣyati mahattaram |\nśivarātrir iti khyātā tithir eṣā mama priyā ||",
+  "translation": "From now on, this day will be supremely sacred. Known as Shivaratri, this lunar day is dear to me.",
+  "hindi": "अब से यह दिन अत्यंत पवित्र होगा। 'शिवरात्रि' नाम से प्रसिद्ध यह तिथि मुझे प्रिय है।",
+  "claim": "THE SHIVA PURANA LITERALLY SAYS THIS 👇",
+  "seal": "SHIVA PURANA · VIDYESHVARA SAMHITA 9.10",
+  "ref": "Shiva Purana, Vidyeshvara Samhita 9.10"
+ },
+ "art": {
+  "bhairava": {
+   "lib": "trikala_bhairava",
+   "path": "art/bhairava.jpg"
+  },
+  "night": {
+   "lib": "shiva_puja_night",
+   "path": "art/night.jpg"
+  },
+  "worship": {
+   "lib": "shiva_devi_worship",
+   "path": "art/worship.jpg"
+  },
+  "shiva": {
+   "lib": "shiva_throne",
+   "path": "art/shiva.jpg"
+  },
+  "women": {
+   "lib": "women_linga_ragamala",
+   "path": "art/women.jpg"
+  },
+  "fire": {
+   "lib": "sacrificial_fire",
+   "path": "art/fire.jpg"
+  },
+  "mahakala": {
+   "lib": "mahakala",
+   "path": "art/mahakala.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "bhairava",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.4
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "bhairava",
+    "text": "The lie, the fifth head, the banned flower."
+   },
+   "vo": "Previously: Bhairava, and the banned flower."
+  },
+  {
+   "kind": "hook",
+   "art": "night",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.8
+    ],
+    [
+     0.5,
+     0.45,
+     1.3
+    ]
+   ],
+   "trans": "zoom",
+   "title": "WHY SHIVARATRI?",
+   "hl": "SHIVARATRI?",
+   "vo": "Why do millions stay up all night, once a year, for Shiva? It starts here.",
+   "pops": [
+    {
+     "at": "night,",
+     "sticker": "🌙",
+     "sfx": "pop"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "worship",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.6
+    ]
+   ],
+   "caps": "type",
+   "vo": "Humbled, Brahma and Vishnu worship Shiva with the finest of everything. Shiva smiles."
+  },
+  {
+   "kind": "verse",
+   "art": "shiva",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "vo": "And he declares: from now on, this day is sacred. Called Shivaratri, it is dear to me.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "night",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "दिनम्",
+     "en": "day"
+    },
+    {
+     "sa": "पुण्यम्",
+     "en": "sacred, meritorious"
+    },
+    {
+     "sa": "महत्तरम्",
+     "en": "supremely"
+    },
+    {
+     "sa": "शिवरात्रिः",
+     "en": "Shiva's night"
+    },
+    {
+     "sa": "तिथिः",
+     "en": "lunar day"
+    },
+    {
+     "sa": "मम प्रिया",
+     "en": "dear to me"
+    }
+   ],
+   "vo": "Shiva-ratri: Shiva's night. Mama priya: dear to me."
+  },
+  {
+   "kind": "twist",
+   "art": "women",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.55,
+     1.5
+    ]
+   ],
+   "quiz": {
+    "q": "One Shivaratri of worship gives the fruit of how long?",
+    "options": [
+     "A full year of worship",
+     "A single week"
+    ],
+    "answer": 0,
+    "reveal": 0.55
+   },
+   "vo": "Quiz: worship on this one night equals how much? A whole year of worship, at once.",
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "fire",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.45,
+     1.6
+    ]
+   ],
+   "caps": "box",
+   "badge": {
+    "text": "Arunachala",
+    "emoji": "⛰️",
+    "color": "red",
+    "ref": "9.21"
+   },
+   "vo": "And the pillar of fire? It will be known as Arunachala, the red mountain.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "embers"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "mahakala",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Shiva's five jobs. Only one is destruction.",
+    "art": "mahakala"
+   },
+   "vo": "Next: Shiva's five jobs. Follow.",
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "A slow, night-time Om Namah Shivaya chant from Instagram's library",
+  "Any trending 'all-nighter' audio"
+ ],
+ "caption": "Shiva Purana, Episode 9: the night Shiva chose 🔱\n\nChapter 9 of the Vidyeshvara Samhita. Brahma and Vishnu, humbled, worship Shiva with the finest offerings. Pleased, Shiva declares the day sacred: it will be Shivaratri, dear to him (9.10). Worship on Shivaratri, fasting and in control of the senses, gives at once the fruit of a full year of worship (9.12-13). The time he appeared as the pillar is Ardra in Margashirsha (9.15-16), and the fiery linga will be known as Arunachala (9.21). Shiva then tells them he alone has both forms, with form and formless, and asks them to give up their pride (9.30-34).\n\n“दिनमेतत्ततः पुण्यं भविष्यति महत्तरम् । शिवरात्रिरिति ख्याता तिथिरेषा मम प्रिया ॥”\nShiva Purana, Vidyeshvara Samhita 9.10\n\n“From now on, this day will be supremely sacred. Known as Shivaratri, this lunar day is dear to me.”\n\nEpisode 10 tomorrow: Shiva's five jobs.",
+ "hashtags": [
+  "#ShivaPurana",
+  "#Mahashivratri",
+  "#Shivaratri",
+  "#Arunachala",
+  "#HarHarMahadev",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode9",
+  "#Reels"
+ ]
+}
