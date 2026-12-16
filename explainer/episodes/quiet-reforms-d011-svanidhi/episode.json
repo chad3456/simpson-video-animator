@@ -1,0 +1,991 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "Quiet Reforms D11",
+  "title": "SVANidhi: Small Loans, First Credit History",
+  "format": "explainer",
+  "look": "collage",
+  "category": "The Quiet Reforms: India 2014-2026",
+  "rating": "general",
+  "music": "collage",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "logline": "Day 11 of The Quiet Reforms. Since June 2020, 1.15 crore collateral-free loans worth ₹18,475 crore have gone to 77 lakh street vendors, 95% of them first-time bank borrowers. But 16% of early loans went bad, the average loan is about ₹16,000, and no recent default rate is published.",
+  "source": "MoHUA Rajya Sabha reply (Aug 2026); PIB (May, Jul 2026); Cabinet (Aug 2025); SBI Research (Oct 2023); CHRI RTI (Jul 2022); ThePrint (Mar 2023).",
+  "disclaimer": "Original animation, voice and music. Figures as of the dates cited. Not affiliated with any government body or channel.",
+  "width": 1280,
+  "height": 720
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "role": "Calm, curious guide",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-cart",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "sheet",
+     "kind": "clip",
+     "x": 360,
+     "y": 340,
+     "w": 420,
+     "h": 460,
+     "rot": -2,
+     "head": "June 2020",
+     "text": "Lockdown. Carts empty.\nSavings gone.\n[[No credit history]].",
+     "size": 24,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 930,
+     "y": 280,
+     "text": "WHO LENDS TO A VENDOR?",
+     "size": 38,
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 900,
+     "y": 460,
+     "text": "A [[₹10,000]] loan,\nno collateral",
+     "size": 32,
+     "card": true,
+     "in": 1,
+     "d": 1.6,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "MoHUA reply, Rajya Sabha, Aug 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "In June twenty twenty, India's street vendors had just lived through the first Covid lockdown. Their carts had been off the streets for weeks, and their savings were gone."
+    },
+    {
+     "text": "Almost none had a bank loan. So on the first of June, the government launched a scheme to give them one: ten thousand rupees, with no collateral."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-q",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 640,
+     "y": 230,
+     "value": 0,
+     "dp": 2,
+     "suffix": " crore",
+     "size": 110,
+     "color": "#ffd23f",
+     "label": "collateral-free loans to street vendors, to July 2026",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 1.15,
+       "d": 0.3,
+       "t": 1.8
+      }
+     }
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 520,
+     "text": "CAN A TINY LOAN BUILD A CREDIT HISTORY?",
+     "size": 42,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "MoHUA reply, Rajya Sabha, Aug 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Six years later, banks have made one point one five crore of these small loans, to about seventy seven lakh vendors."
+    },
+    {
+     "text": "The bet was that a tiny loan, repaid on time, could give a vendor something they had never had: a credit history. Did it work?"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "ctitle",
+   "kicker": "The Quiet Reforms · Day 11",
+   "title": "SVANIDHI",
+   "sub": "Small loans, first credit history",
+   "by": "An explainer on the PM Street Vendor's AtmaNirbhar Nidhi, 2020-2026",
+   "dur": 5.5,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "cchapter",
+   "num": 1,
+   "kicker": "Part one",
+   "title": "Outside\nthe bank",
+   "sub": "Why vendors couldn't borrow",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p1-outside",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "i1",
+     "type": "icon",
+     "x": 250,
+     "y": 280,
+     "glyph": "folder",
+     "r": 70,
+     "color": "#5ec8e5",
+     "label": "No collateral",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "i2",
+     "type": "icon",
+     "x": 640,
+     "y": 280,
+     "glyph": "building",
+     "r": 70,
+     "color": "#ffd23f",
+     "label": "No credit record",
+     "in": 0,
+     "d": 1.4,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "x": 1030,
+     "y": 280,
+     "glyph": "scales",
+     "r": 70,
+     "color": "#ff8fab",
+     "label": "Daily cash, no paperwork",
+     "in": 0,
+     "d": 2.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "l",
+     "type": "label",
+     "x": 640,
+     "y": 540,
+     "text": "For 95% of borrowers, this was their first bank loan",
+     "color": "#7bdc8c",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "ISB study 2023, via MoHUA/PIB, Jul 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Banks avoid street vendors for obvious reasons. They have no property to pledge, no credit record, and an income that arrives in cash, a few hundred rupees at a time."
+    },
+    {
+     "text": "A study by the Indian School of Business found that for ninety five percent of borrowers, this scheme was their first ever bank loan."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "cchapter",
+   "num": 2,
+   "kicker": "Part two",
+   "title": "Repay, then\nborrow more",
+   "sub": "How the ladder works",
+   "color": "#2f6f8f",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p2-how",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "THE LADDER (SINCE 2025)",
+     "head": "Three loans",
+     "text": "1st: [[₹15,000]], 12 months.\n2nd: [[₹25,000]], 18 months.\n3rd: [[₹50,000]], 36 months.",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 230,
+     "text": "Repay on time:\n[[interest subsidy]]",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 400,
+     "text": "Take payments by UPI:\n[[cashback]]",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 1.6,
+     "anim": "rise"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 920,
+     "y": 570,
+     "text": "Repay the 2nd loan:\n[[RuPay credit card]]",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Cabinet decision, 27 Aug 2025; PIB, May 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The design is a ladder. Repay the first loan, and you can take a bigger second one, then a third. In twenty twenty-five, the first two steps were raised to fifteen thousand and twenty five thousand rupees. The third stays at fifty thousand."
+    },
+    {
+     "text": "There are nudges along the way: an interest subsidy for paying on time, and cashback for taking payments digitally."
+    },
+    {
+     "text": "And since January twenty twenty-six, vendors who repay their second loan can get a credit card linked to UPI, with a limit of up to thirty thousand rupees."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "cchapter",
+   "num": 3,
+   "kicker": "Part three",
+   "title": "What it\ndelivered",
+   "sub": "The scale and the spending",
+   "color": "#3f7a4a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p3-numbers",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 230,
+     "value": 0,
+     "dp": 2,
+     "suffix": " lakh",
+     "size": 80,
+     "color": "#5ec8e5",
+     "label": "vendors reached",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 76.95,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 230,
+     "value": 0,
+     "prefix": "₹",
+     "suffix": " cr",
+     "size": 80,
+     "color": "#ffd23f",
+     "label": "lent, to July 2026",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 18475,
+       "d": 1.6,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "stat",
+     "x": 330,
+     "y": 480,
+     "value": 0,
+     "suffix": "%",
+     "size": 72,
+     "color": "#ff8fab",
+     "label": "of beneficiaries are women",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 46,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "d",
+     "type": "stat",
+     "x": 950,
+     "y": 480,
+     "value": 0,
+     "suffix": " crore",
+     "size": 72,
+     "color": "#7bdc8c",
+     "label": "digital payments taken by vendors",
+     "in": 2,
+     "d": 0.2,
+     "keys": {
+      "2": {
+       "value": 841,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "MoHUA reply, Rajya Sabha, Aug 2026; PIB, 30 May 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "By July twenty twenty-six, the scheme had lent about eighteen thousand five hundred crore rupees to nearly seventy seven lakh vendors."
+    },
+    {
+     "text": "About forty six percent of them are women."
+    },
+    {
+     "text": "And vendors in the scheme had taken more than eight hundred and forty one crore digital payments, the kind of record a bank can later read."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-side",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "prefix": "₹",
+     "size": 80,
+     "color": "#7bdc8c",
+     "label": "more card spending than similar non-borrowers",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 1385,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": "%",
+     "size": 80,
+     "color": "#ffd23f",
+     "label": "income growth reported, 2023-2025",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 20,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "About 30% of borrowers went on to get other loans",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "SBI Research, 24 Oct 2023; ISB 2025 study via PIB, Jul 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "There is some evidence it changed lives. In twenty twenty-three, SBI Research compared borrowers with similar people who had not taken the loan, and and found the borrowers' card spending was about one thousand four hundred rupees higher."
+    },
+    {
+     "text": "A follow-up survey by the Indian School of Business found vendors' business income grew about twenty percent between twenty twenty-three and twenty twenty-five, and about thirty percent had gone on to take other loans."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch4",
+   "style": "cchapter",
+   "num": 4,
+   "kicker": "Part four",
+   "title": "The catch",
+   "sub": "Defaults and small tickets",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p4-npa",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "dp": 2,
+     "suffix": "%",
+     "size": 90,
+     "color": "#ff8fab",
+     "label": "of loans had turned bad, mid-2022",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 15.88,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "dp": 1,
+     "suffix": "%",
+     "size": 90,
+     "color": "#5ec8e5",
+     "label": "in Uttar Pradesh",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 21.3,
+       "d": 1.6,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 640,
+     "y": 510,
+     "text": "Latest default rate:\n[[not in recent official releases]]",
+     "size": 28,
+     "card": "#fbf7ee",
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "RTI reply via CHRI, 9 Jul 2022; PIB and Rajya Sabha releases, 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Now the catch. Lending to people with no credit history is risky. An RTI reply in twenty twenty-two showed that about sixteen percent of the loans disbursed by then had become non-performing assets. In Uttar Pradesh, the figure was over twenty one percent."
+    },
+    {
+     "text": "The government's recent statements on the scheme give the number of loans and the amount lent, but no default rate. So we don't know how that number looks today."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p4-small",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "READ THE FINE PRINT",
+     "head": "Who lends, how much",
+     "text": "Average loan: about\n[[₹16,000]].\nPrivate banks' share,\n2023: [[2.21%]].",
+     "size": 23,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 250,
+     "text": "No vending certificate?\n[[Often no loan]]",
+     "size": 28,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 470,
+     "text": "Income gains: from\n[[borrower surveys]]",
+     "size": 28,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Derived from MoHUA data; ThePrint, 14 Mar 2023; PIB, Jul 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The loans are also small. Divide the total lent by the number of loans and the average is about sixteen thousand rupees. That helps restock a cart. It doesn't buy a shop."
+    },
+    {
+     "text": "The risk sits mostly with public sector banks. In twenty twenty-three, private banks had made just two point two one percent of these loans. And vendors without a certificate from their local municipality have often been turned away."
+    },
+    {
+     "text": "Finally, the twenty percent income gain comes from surveys of the borrowers themselves. That is useful, but it is not the same as a careful comparison with vendors who never borrowed."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 200,
+     "text": "A FIRST RUNG, NOT YET A LADDER OUT",
+     "size": 44,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q1",
+     "type": "label",
+     "x": 640,
+     "y": 380,
+     "text": "What is today's default rate?",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q2",
+     "type": "label",
+     "x": 640,
+     "y": 470,
+     "text": "How many vendors reach the third loan?",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q3",
+     "type": "label",
+     "x": 640,
+     "y": 560,
+     "text": "Will private banks start lending?",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 3.2,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "SVANidhi turned tens of lakhs of street vendors into bank borrowers, many of them women, almost all for the first time. That is a quiet change in who the banking system sees."
+    },
+    {
+     "text": "The open questions are about what comes next. What is the default rate today? How many vendors climb to the biggest loan? And will private banks ever join in?"
+    },
+    {
+     "text": "",
+     "dur": 2.0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "cend",
+   "title": "THE QUIET REFORMS",
+   "dur": 12,
+   "credits": [
+    "# Day 11: PM SVANidhi",
+    "",
+    "# Sources",
+    "MoHUA, written reply in Rajya Sabha, data to 12 July 2026 (via The Earth News, 6 Aug 2026)",
+    "PIB, PM SVANidhi, 30 May 2026 and 23 July 2026",
+    "Cabinet decision on restructuring, 27 August 2025 (ANI via Tribune)",
+    "SBI Research, PM SVANidhi report, 24 October 2023",
+    "CHRI (Venkatesh Nayak), RTI on NPAs, 9 July 2022",
+    "ThePrint, private bank share of loans, 14 March 2023",
+    "",
+    "# Made with",
+    "Original paper-collage animation, voice and music",
+    "Figures as of the dates cited. Not affiliated with any government body or channel."
+   ]
+  }
+ ]
+}
