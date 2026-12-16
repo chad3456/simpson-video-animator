@@ -1,0 +1,377 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "KAL EPISODE 11",
+ "day": 10,
+ "ep": 10,
+ "slug": "shiva-e010-shiva-ke-paanch-kaam-hinglish",
+ "purana": "shiva",
+ "title": "Episode 10 (Hinglish): Shiva ke paanch kaam",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "journey": {
+  "label": "Vidyeshvara Samhita",
+  "chapter": 10,
+  "of": 25
+ },
+ "bpm": 136,
+ "raga": "bhairavi",
+ "seed": 1021,
+ "verse": {
+  "purana": "shiva",
+  "book": "1",
+  "chapter": 10,
+  "verse": 2,
+  "sanskrit": "सृष्टिः स्थितिश्च संहारस्तिरोभावो ऽप्यनुग्रहः ।\nपञ्चैव मे जगत्कृत्यं नित्यसिद्धमजाच्युतौ ॥",
+  "iast": "sṛṣṭiḥ sthitiś ca saṃhāras tirobhāvo 'py anugrahaḥ |\npañcaiva me jagatkṛtyaṃ nityasiddham ajācyutau ||",
+  "translation": "Creation, preservation, destruction, concealment and grace: O Brahma and Vishnu, these five alone are my eternal work in the world.",
+  "hindi": "सृष्टि, स्थिति, संहार, तिरोभाव और अनुग्रह — हे ब्रह्मा और विष्णु, ये पाँच ही जगत् में मेरे नित्य कार्य हैं।",
+  "claim": "SHIVA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "SHIVA PURANA · VIDYESHVARA SAMHITA 10.2",
+  "ref": "Shiva Purana, Vidyeshvara Samhita 10.2"
+ },
+ "art": {
+  "night": {
+   "lib": "shiva_puja_night",
+   "path": "art/night.jpg"
+  },
+  "mahakala": {
+   "lib": "mahakala",
+   "path": "art/mahakala.jpg"
+  },
+  "shiva": {
+   "lib": "shiva_mahadeva_kashmir",
+   "path": "art/shiva.jpg"
+  },
+  "fire": {
+   "lib": "sacrificial_fire",
+   "path": "art/fire.jpg"
+  },
+  "throne": {
+   "lib": "shiva_throne",
+   "path": "art/throne.jpg"
+  },
+  "linga": {
+   "lib": "linga_banyan",
+   "path": "art/linga.jpg"
+  },
+  "onelinga": {
+   "lib": "ekamukhalinga",
+   "path": "art/onelinga.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "night",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "night",
+    "text": "Shivaratri: ek raat, ek saal ki puja."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: शिवरात्रि. आज: शिव का जॉब डिस्क्रिप्शन.",
+     "cap": "Pichhli baar: Shivaratri. Aaj: Shiva ka job description."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "mahakala",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.8
+    ],
+    [
+     0.5,
+     0.45,
+     1.3
+    ]
+   ],
+   "trans": "whip",
+   "title": "SHIVA SIRF DESTROYER?",
+   "hl": "DESTROYER?",
+   "fx": [
+    "glitch",
+    "shake"
+   ],
+   "pops": [
+    {
+     "at": "destroyer",
+     "sticker": "💥",
+     "sfx": "boom"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "सब कहते हैं शिव डिस्ट्रॉयर हैं.",
+     "cap": "Sab kehte hain Shiva destroyer hain."
+    },
+    {
+     "hi": "पर शिव ख़ुद कहते हैं: मेरे पाँच काम हैं.",
+     "cap": "Par Shiva khud kehte hain: mere paanch kaam hain."
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "shiva",
+   "cam": [
+    [
+     0.5,
+     0.3,
+     1.3
+    ],
+    [
+     0.5,
+     0.3,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "lines": [
+    {
+     "hi": "क्रिएशन, प्रोटेक्शन, डिस्ट्रक्शन, छुपाना, और कृपा.",
+     "cap": "Creation, protection, destruction, chhupana, aur kripa."
+    },
+    {
+     "hi": "बस यही पाँच, हमेशा से मेरा काम.",
+     "cap": "Bas yahi paanch, hamesha se mera kaam."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "shiva",
+   "cam": [
+    [
+     0.5,
+     0.35,
+     1.4
+    ],
+    [
+     0.5,
+     0.35,
+     1.5
+    ]
+   ],
+   "music": 0.5,
+   "trans": "zoom",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "सृष्टिः",
+     "en": "creation, banana"
+    },
+    {
+     "sa": "स्थितिः",
+     "en": "palan, protection"
+    },
+    {
+     "sa": "संहारः",
+     "en": "ant, destruction"
+    },
+    {
+     "sa": "तिरोभावः",
+     "en": "chhupa dena"
+    },
+    {
+     "sa": "अनुग्रहः",
+     "en": "kripa, grace"
+    },
+    {
+     "sa": "पञ्चैव",
+     "en": "bas paanch"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "तिरोभाव: छुपा देना. अनुग्रह: कृपा, यानी मुक्ति.",
+     "cap": "Tirobhaav: chhupa dena. Anugraha: kripa, yaani mukti."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "fire",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.5
+    ],
+    [
+     0.5,
+     0.5,
+     1.3
+    ]
+   ],
+   "caps": "box",
+   "pops": [
+    {
+     "at": "dharti",
+     "sticker": "🌍"
+    },
+    {
+     "at": "paani",
+     "sticker": "💧"
+    },
+    {
+     "at": "aag",
+     "sticker": "🔥"
+    },
+    {
+     "at": "hawa",
+     "sticker": "🌬️"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "और हर काम एक एलिमेंट में दिखता है.",
+     "cap": "Aur har kaam ek element mein dikhta hai."
+    },
+    {
+     "hi": "सृष्टि धरती में, पालन पानी में, संहार आग में, छुपाना हवा में.",
+     "cap": "Srishti dharti mein, palan paani mein, samhaar aag mein, chhupana hawa mein."
+    }
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "throne",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "riser"
+   ],
+   "quiz": {
+    "q": "Paanchva kaam, kripa, kis element mein?",
+    "options": [
+     "Aakash (space)",
+     "Aag (fire)"
+    ],
+    "answer": 0,
+    "reveal": 0.55
+   },
+   "lines": [
+    {
+     "hi": "क्विज़: पाँचवाँ काम, कृपा, किस एलिमेंट में?",
+     "cap": "Quiz: paanchva kaam, kripa, kis element mein?"
+    },
+    {
+     "hi": "आकाश में.",
+     "cap": "Aakash mein."
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "onelinga",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.3
+    ],
+    [
+     0.5,
+     0.4,
+     1.5
+    ]
+   ],
+   "caps": "type",
+   "badge": {
+    "text": "Paanch mukh, ek Om",
+    "emoji": "🕉️",
+    "color": "saffron",
+    "ref": "10.9, 10.16-19"
+   },
+   "lines": [
+    {
+     "hi": "इन्हीं पाँच कामों के लिए शिव के पाँच मुख हैं. और उनसे निकला पहला मंत्र: ॐ.",
+     "cap": "Inhi paanch kaamon ke liye Shiva ke paanch mukh hain. Aur unse nikla pehla mantra: Om."
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "linga",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Linga ki sthapana kaise karein?",
+    "art": "linga"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "अगला एपिसोड: लिंग की स्थापना कैसे करें. फ़ॉलो करो.",
+     "cap": "Agla episode: linga ki sthapana kaise karein. Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "A steady, devotional damru and drone track from Instagram's library",
+  "Any trending 'job description' audio"
+ ],
+ "caption": "Shiva sirf destroyer nahi hain. Unke paanch kaam hain. 🔱\n\nShiva Purana, Episode 10: Shiva ke paanch kaam. Chapter 10 of the Vidyeshvara Samhita. Shiva tells Brahma and Vishnu his five acts: creation, preservation, destruction, concealment and grace (10.2). They are seen in the five elements: creation in earth, preservation in water, destruction in fire, concealment in air and grace in space (10.6-8). To carry them out he has five faces (10.9), and from them came the first mantra, Om: A from the north face, U from the west, M from the south, the bindu from the east and the nada from the middle (10.16-19). Brahma and Vishnu were given creation and preservation, and Rudra and Mahesha two more; grace, no one else can receive (10.10-11).\n\n“सृष्टिः स्थितिश्च संहारस्तिरोभावो ऽप्यनुग्रहः । पञ्चैव मे जगत्कृत्यं नित्यसिद्धमजाच्युतौ ॥”\nShiva Purana, Vidyeshvara Samhita 10.2\n\n“Creation, preservation, destruction, concealment and grace: O Brahma and Vishnu, these five alone are my eternal work in the world.”\n\nKal Episode 11: linga ki sthapana.",
+ "hashtags": [
+  "#ShivaPurana",
+  "#Panchakritya",
+  "#Om",
+  "#HarHarMahadev",
+  "#Hinglish",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode10",
+  "#Reels"
+ ]
+}
