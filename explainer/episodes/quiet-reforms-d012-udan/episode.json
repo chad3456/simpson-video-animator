@@ -1,0 +1,1049 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "Quiet Reforms D12",
+  "title": "UDAN: Flights to Small-Town India",
+  "format": "explainer",
+  "look": "collage",
+  "category": "The Quiet Reforms: India 2014-2026",
+  "rating": "general",
+  "music": "collage",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "logline": "Day 12 of The Quiet Reforms. Since 2016, UDAN subsidies have started 679 regional routes and flown 1.68 crore passengers. But the CAG found only 7% of early routes survived after the subsidy, and by July 2026 only 348 routes were still operating.",
+  "source": "PIB (Jul 2026); CAG Report 22 of 2023; Business Today (Jul 2026); National Herald/PTI (Dec 2025); Indian Masterminds (Oct 2026); Business Standard (Oct 2016).",
+  "disclaimer": "Original animation, voice and music. Figures as of the dates cited. Not affiliated with any government body or channel.",
+  "width": 1280,
+  "height": 720
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "role": "Calm, curious guide",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-shimla",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "sheet",
+     "kind": "clip",
+     "x": 360,
+     "y": 340,
+     "w": 420,
+     "h": 460,
+     "rot": -2,
+     "head": "April 2017",
+     "text": "Shimla to Delhi.\nA small plane.\nFares [[capped]].",
+     "size": 24,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 930,
+     "y": 280,
+     "text": "FLIGHTS FOR SMALL TOWNS",
+     "size": 40,
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 930,
+     "y": 460,
+     "text": "About [[₹2,500]] for\na one-hour flight",
+     "size": 32,
+     "card": true,
+     "in": 1,
+     "d": 1.6,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Business Standard, 21 Oct 2016; Indian Masterminds, 21 Oct 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "In April twenty seventeen, a small plane took off from Shimla for Delhi. It was the first flight of a scheme called UDAN, launched six months earlier."
+    },
+    {
+     "text": "The idea was to bring flying to small towns, with fares on many seats capped at about two thousand five hundred rupees for a one-hour flight."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-q",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 640,
+     "y": 230,
+     "value": 0,
+     "dp": 2,
+     "suffix": " crore",
+     "size": 110,
+     "color": "#ffd23f",
+     "label": "passengers flown on UDAN routes, to July 2026",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 1.68,
+       "d": 0.3,
+       "t": 1.8
+      }
+     }
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 520,
+     "text": "WHAT HAPPENS WHEN THE SUBSIDY STOPS?",
+     "size": 42,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, 17 Jul 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Nine years on, UDAN routes have carried more than one point six eight crore passengers."
+    },
+    {
+     "text": "But these routes were paid for. So the real test is simple. What happens when the subsidy stops?"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "ctitle",
+   "kicker": "The Quiet Reforms · Day 12",
+   "title": "UDAN",
+   "sub": "Flights to small-town India",
+   "by": "An explainer on the Regional Connectivity Scheme, 2016-2026",
+   "dur": 5.5,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "cchapter",
+   "num": 1,
+   "kicker": "Part one",
+   "title": "Empty\nrunways",
+   "sub": "Why small towns had no flights",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p1-empty",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "i1",
+     "type": "icon",
+     "x": 250,
+     "y": 280,
+     "glyph": "building",
+     "r": 70,
+     "color": "#5ec8e5",
+     "label": "Unused airstrips",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "i2",
+     "type": "icon",
+     "x": 640,
+     "y": 280,
+     "glyph": "scales",
+     "r": 70,
+     "color": "#ffd23f",
+     "label": "Too few passengers",
+     "in": 0,
+     "d": 1.4,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "i3",
+     "type": "icon",
+     "x": 1030,
+     "y": 280,
+     "glyph": "folder",
+     "r": 70,
+     "color": "#ff8fab",
+     "label": "Airlines chase big cities",
+     "in": 0,
+     "d": 2.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "l",
+     "type": "label",
+     "x": 640,
+     "y": 540,
+     "text": "Operational airports in India: 74 in 2014",
+     "color": "#7bdc8c",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, 17 Jul 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "India had plenty of airstrips, many built decades ago and then left unused. But airlines don't fly where they can't fill seats. Their planes earn more on busy routes between big cities."
+    },
+    {
+     "text": "In twenty fourteen, India had just seventy four operational airports. Huge parts of the country had no scheduled flights at all."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "cchapter",
+   "num": 2,
+   "kicker": "Part two",
+   "title": "Paying for\nthe empty seats",
+   "sub": "How UDAN works",
+   "color": "#2f6f8f",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p2-how",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "THE DEAL",
+     "head": "Airlines bid for routes",
+     "text": "Lowest subsidy [[wins]].\nCapped fares on\npart of the seats.\n[[3 years]] of support.",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 230,
+     "text": "Subsidy = [[viability gap funding]]",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 400,
+     "text": "Route [[exclusive]] to\nthe winning airline",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 1.6,
+     "anim": "rise"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 920,
+     "y": 570,
+     "text": "Govt [[revives airstrips]]",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "CAG Report 22 of 2023; PIB, Jul 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "UDAN works like an auction. Airlines bid to fly an unserved route, and the one asking for the smallest subsidy wins."
+    },
+    {
+     "text": "In return, the airline caps fares on part of its seats. The government fills the gap between costs and fares, and for three years no rival gets the same subsidy on that route."
+    },
+    {
+     "text": "At the same time, the government spends money reviving the old airstrips, heliports and water aerodromes that these routes need."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "cchapter",
+   "num": 3,
+   "kicker": "Part three",
+   "title": "What it\ndelivered",
+   "sub": "The scale",
+   "color": "#3f7a4a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p3-numbers",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "g",
+     "type": "gbars",
+     "x": 400,
+     "y": 380,
+     "w": 460,
+     "h": 300,
+     "max": 180,
+     "unit": "",
+     "grow": 0,
+     "anim": "fade",
+     "series": [
+      {
+       "name": "",
+       "color": "#7bdc8c"
+      }
+     ],
+     "groups": [
+      {
+       "label": "2014",
+       "vals": [
+        74
+       ]
+      },
+      {
+       "label": "July 2026",
+       "vals": [
+        165
+       ]
+      }
+     ],
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "grow": 1.1,
+       "d": 0.4,
+       "t": 2.5
+      }
+     }
+    },
+    {
+     "id": "gl",
+     "type": "text",
+     "x": 400,
+     "y": 140,
+     "text": "Operational airports in India",
+     "size": 24,
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade"
+    },
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "size": 72,
+     "color": "#ffd23f",
+     "label": "UDAN routes started",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 679,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "t",
+     "type": "stat",
+     "x": 950,
+     "y": 480,
+     "value": 0,
+     "size": 72,
+     "color": "#5ec8e5",
+     "label": "airports, heliports, water aerodromes linked",
+     "in": 1,
+     "d": 1.6,
+     "keys": {
+      "1": {
+       "value": 95,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, 17 Jul 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "By July twenty twenty-six, six hundred and seventy nine UDAN routes had been started, linking ninety five airports, heliports and water aerodromes."
+    },
+    {
+     "text": "India's count of operational airports more than doubled over the same period, from seventy four to one hundred and sixty five. Not all of that growth is down to UDAN."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-side",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "dp": 2,
+     "suffix": " lakh",
+     "size": 80,
+     "color": "#7bdc8c",
+     "label": "UDAN flights operated",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 3.58,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "prefix": "₹",
+     "suffix": " cr",
+     "size": 80,
+     "color": "#ffd23f",
+     "label": "subsidy paid to airlines, to Oct 2026",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 5091,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "July 2026: Modified UDAN, ₹28,840 crore over ten years",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, 17 Jul 2026; Indian Masterminds, 21 Oct 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "More than three and a half lakh flights have operated on these routes, with about five thousand crore rupees of subsidy paid to airlines."
+    },
+    {
+     "text": "And in July twenty twenty-six, the government doubled down: a modified UDAN, worth twenty eight thousand eight hundred and forty crore rupees over ten years, aiming for a hundred more airports and two hundred helipads."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch4",
+   "style": "cchapter",
+   "num": 4,
+   "kicker": "Part four",
+   "title": "The catch",
+   "sub": "Routes that don't last",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p4-cag",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "g",
+     "type": "gbars",
+     "x": 400,
+     "y": 380,
+     "w": 520,
+     "h": 300,
+     "max": 800,
+     "unit": "",
+     "grow": 0,
+     "anim": "fade",
+     "series": [
+      {
+       "name": "",
+       "color": "#ff8fab"
+      }
+     ],
+     "groups": [
+      {
+       "label": "Awarded",
+       "vals": [
+        774
+       ]
+      },
+      {
+       "label": "Started",
+       "vals": [
+        371
+       ]
+      },
+      {
+       "label": "Full 3 years",
+       "vals": [
+        112
+       ]
+      },
+      {
+       "label": "Still flying",
+       "vals": [
+        54
+       ]
+      }
+     ],
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "grow": 1.1,
+       "d": 0.4,
+       "t": 2.5
+      }
+     }
+    },
+    {
+     "id": "gl",
+     "type": "text",
+     "x": 400,
+     "y": 140,
+     "text": "First three rounds, CAG audit to March 2023",
+     "size": 24,
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade"
+    },
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 1000,
+     "y": 250,
+     "value": 0,
+     "prefix": "₹",
+     "suffix": " cr",
+     "size": 60,
+     "color": "#ffd23f",
+     "label": "spent on 83 sites with no flights",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 1089,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "t",
+     "type": "stat",
+     "x": 1000,
+     "y": 480,
+     "value": 0,
+     "suffix": "%",
+     "size": 60,
+     "color": "#5ec8e5",
+     "label": "of awarded routes still flying",
+     "in": 2,
+     "d": 0.2,
+     "keys": {
+      "2": {
+       "value": 7,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "CAG Report No. 22 of 2023",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Now the catch. In twenty twenty-three, the Comptroller and Auditor General looked at the first three rounds. Of seven hundred and seventy four routes awarded, only three hundred and seventy one ever started."
+    },
+    {
+     "text": "Just one hundred and twelve completed the full three years. And only fifty four were still flying after the subsidy ended: seven percent of the routes awarded."
+    },
+    {
+     "text": "The auditor also found one thousand and eighty nine crore rupees spent on eighty three airports, heliports and water aerodromes where flights had stopped or never began."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p4-now",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "JULY 2026, IN PARLIAMENT",
+     "head": "Routes still running",
+     "text": "Started: [[679]].\nStill operating: [[348]].\nUttar Pradesh alone\nlost [[34]].",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 250,
+     "text": "15 UDAN airports\n[[temporarily shut]], Dec 2025",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 470,
+     "text": "Reasons: [[subsidy ended]],\nplanes not full",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 3.5,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Business Today, 26 Jul 2026; National Herald (PTI), 1 Dec 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The pattern has continued. Figures tabled in Parliament in July twenty twenty-six showed that of six hundred and seventy nine routes ever started, only three hundred and forty eight were still operating. That's about half."
+    },
+    {
+     "text": "In December twenty twenty-five, the minister told Parliament that fifteen UDAN airports were temporarily shut. The reasons included the end of the subsidy period, low passenger numbers, and airlines short of aircraft."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 200,
+     "text": "A DOOR OPENED. MANY CLOSED AGAIN.",
+     "size": 44,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q1",
+     "type": "label",
+     "x": 640,
+     "y": 380,
+     "text": "Will the new scheme's five-year support be enough?",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q2",
+     "type": "label",
+     "x": 640,
+     "y": 470,
+     "text": "Which routes can survive without subsidy?",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q3",
+     "type": "label",
+     "x": 640,
+     "y": 560,
+     "text": "Will new airports avoid the ₹1,089 crore mistake?",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 3.2,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "UDAN put small-town India on the flight map, and more than one and a half crore journeys show the demand is real."
+    },
+    {
+     "text": "The open questions are about staying power. The new scheme offers support for up to five years instead of three. Will that be enough? Which routes can ever stand on their own? And will the next hundred airports actually see flights?"
+    },
+    {
+     "text": "",
+     "dur": 2.0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "cend",
+   "title": "THE QUIET REFORMS",
+   "dur": 12,
+   "credits": [
+    "# Day 12: UDAN",
+    "",
+    "# Sources",
+    "PIB, Modified UDAN: Strengthening India's Regional Aviation Network, 17 July 2026",
+    "CAG, Report No. 22 of 2023, Compliance Audit on RCS-UDAN",
+    "Business Today, routes data tabled in Parliament, 26 July 2026",
+    "National Herald (PTI), Rajya Sabha reply on UDAN airports, 1 December 2025",
+    "Indian Masterminds, UDAN turns 10, 21 October 2026",
+    "Business Standard, UDAN fares capped, 21 October 2016",
+    "",
+    "# Made with",
+    "Original paper-collage animation, voice and music",
+    "Figures as of the dates cited. Not affiliated with any government body or channel."
+   ]
+  }
+ ]
+}
