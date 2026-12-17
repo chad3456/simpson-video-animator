@@ -1,0 +1,266 @@
+{
+ "day": 35,
+ "slug": "d035-3-things-lakshmana-said",
+ "format": "numbered listicle",
+ "lesson_id": "enthusiasm-in-hard-tasks",
+ "title": "3 things to say when your friend spirals",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "bpm": 140,
+ "raga": "desh",
+ "seed": 197,
+ "verse": {
+  "kanda": "aranya",
+  "sarga": 63,
+  "shloka": 19,
+  "sanskrit": "शोकं विमुञ्चार्य धृतिं भजस्व सोत्साहता चास्तु विमार्गणेऽस्याः ।\nउत्साहवन्तो हि नरा न लोके सीदन्ति कर्मस्वतिदुष्करेषु ॥",
+  "iast": "śokaṃ vimuñcārya dhṛtiṃ bhajasva sotsāhatā cāstu vimārgaṇe 'syāḥ |\nutsāhavanto hi narā na loke sīdanti karmasv atiduṣkareṣu ||",
+  "translation": "Let go of grief, noble one, and hold on to courage; bring energy to the search for her. People with drive do not sink, even in the hardest tasks."
+ },
+ "art": {
+  "forest": {
+   "lib": "golden_deer",
+   "path": "art/forest.jpg"
+  },
+  "sages": {
+   "lib": "vishvamitra",
+   "path": "art/sages.jpg"
+  },
+  "milap": {
+   "lib": "bharat_milap",
+   "path": "art/milap.jpg"
+  },
+  "bridge": {
+   "lib": "bridge",
+   "path": "art/bridge.jpg"
+  },
+  "rama": {
+   "lib": "rama_panchayan",
+   "path": "art/rama.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "forest",
+   "cam": [
+    [
+     0.55,
+     0.4,
+     1.8
+    ],
+    [
+     0.55,
+     0.38,
+     1.5
+    ]
+   ],
+   "top": "Friend spiraling?",
+   "title": "3 things to say",
+   "hl": "3",
+   "vo": "Sita is gone. Rama is spiraling, asking the trees, the rivers, even the sun where she is. And Lakshmana says three things.",
+   "pops": [
+    {
+     "at": "sun",
+     "sticker": "☀️",
+     "sfx": "pop"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "desat"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "sages",
+   "cam": [
+    [
+     0.28,
+     0.62,
+     2.0
+    ],
+    [
+     0.3,
+     0.6,
+     1.7
+    ]
+   ],
+   "badge": {
+    "text": "#1 Let it go",
+    "emoji": "",
+    "color": "gold",
+    "ref": "Aranya Kanda 63.19"
+   },
+   "vo": "Number one: let go of the grief. Not the love. The spiral.",
+   "fx": [
+    "ink"
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "milap",
+   "cam": [
+    [
+     0.97,
+     0.2,
+     3.0
+    ],
+    [
+     0.95,
+     0.22,
+     2.6
+    ]
+   ],
+   "badge": {
+    "text": "#2 Hold steady",
+    "emoji": "",
+    "color": "gold",
+    "ref": "Aranya Kanda 63.19"
+   },
+   "vo": "Number two: hold on to your courage. Stand like a mountain.",
+   "pops": [
+    {
+     "at": "mountain",
+     "sticker": "🏔️"
+    }
+   ],
+   "fx": [
+    "ink"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "bridge",
+   "cam": [
+    [
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "badge": {
+    "text": "#3 Get moving",
+    "emoji": "",
+    "color": "gold",
+    "ref": "Aranya Kanda 63.19"
+   },
+   "vo": "Number three: put that energy into the search. Do something.",
+   "pops": [
+    {
+     "at": "something.",
+     "sticker": "🏃",
+     "sfx": "boom"
+    }
+   ],
+   "fx": [
+    "rays"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.15
+    ],
+    [
+     0.5,
+     0.4,
+     1.3
+    ]
+   ],
+   "vo": "Let go of grief, hold on to courage, bring energy to the search. People with drive don't sink, even in the hardest tasks.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.3,
+     1.25
+    ],
+    [
+     0.43,
+     0.27,
+     1.6
+    ]
+   ],
+   "top": "Feel it, then",
+   "title": "MOVE",
+   "hl": "MOVE",
+   "vo": "And it worked. That search led to Hanuman, the bridge, and getting Sita back.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "title": "Who's your Lakshmana?",
+   "vo": "Tag the friend who pulls you out of the spiral. Day thirty five of learning from Rama.",
+   "pops": [
+    {
+     "at": "Tag",
+     "sticker": "🏷️"
+    }
+   ],
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "A building, hopeful drums-and-flute track from Instagram's library",
+  "Any trending 'get up' motivation audio"
+ ],
+ "caption": "3 things to say when your friend spirals 🌀\n\nAfter Sita disappeared, Rama was overwhelmed, calling out to the trees, rivers and even the sun. Lakshmana pulled him back: let go of grief, hold on to courage, and put your energy into the search, because people with drive don't sink even in the hardest tasks.\n\n“शोकं विमुञ्चार्य धृतिं भजस्व सोत्साहता चास्तु विमार्गणेऽस्याः । उत्साहवन्तो हि नरा न लोके सीदन्ति कर्मस्वतिदुष्करेषु ॥”\nValmiki Ramayana, Aranya Kanda 63.19 (with 63.16–20)\n\nFeel it, then move. Tag your Lakshmana. Day 35 of learning from Rama.",
+ "hashtags": [
+  "#Ramayana",
+  "#Valmiki",
+  "#ShriRam",
+  "#Lakshmana",
+  "#Friendship",
+  "#Motivation",
+  "#LifeLessons",
+  "#Reels",
+  "#SanskritShloka"
+ ]
+}
