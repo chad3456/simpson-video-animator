@@ -1,0 +1,401 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "KAL EPISODE 13",
+ "day": 12,
+ "ep": 12,
+ "slug": "shiva-e012-teerth-par-double-hinglish",
+ "purana": "shiva",
+ "title": "Episode 12 (Hinglish): teerth par double",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "journey": {
+  "label": "Vidyeshvara Samhita",
+  "chapter": 12,
+  "of": 25
+ },
+ "bpm": 140,
+ "raga": "marwa",
+ "seed": 1221,
+ "verse": {
+  "purana": "shiva",
+  "book": "1",
+  "chapter": 12,
+  "verse": 36,
+  "sanskrit": "पुण्यक्षेत्रे कृतं पुण्यं बहुधा ऋद्धिमृच्छति ।\nपुण्यक्षेत्रे कृतं पापं महदण्वपि जायते ॥",
+  "iast": "puṇyakṣetre kṛtaṃ puṇyaṃ bahudhā ṛddhim ṛcchati |\npuṇyakṣetre kṛtaṃ pāpaṃ mahad aṇv api jāyate ||",
+  "translation": "Merit earned in a holy place grows many times over; and a sin committed in a holy place, even a tiny one, becomes great.",
+  "hindi": "पुण्य क्षेत्र में किया गया पुण्य कई गुना बढ़ता है; और पुण्य क्षेत्र में किया गया पाप, छोटा-सा भी, बड़ा हो जाता है।",
+  "claim": "SHIVA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "SHIVA PURANA · VIDYESHVARA SAMHITA 12.36",
+  "ref": "Shiva Purana, Vidyeshvara Samhita 12.36"
+ },
+ "art": {
+  "linga": {
+   "lib": "linga_banyan",
+   "path": "art/linga.jpg"
+  },
+  "ganga": {
+   "lib": "ganga_descent",
+   "path": "art/ganga.jpg"
+  },
+  "prayag": {
+   "lib": "bharadvaja_hermitage",
+   "path": "art/prayag.jpg"
+  },
+  "temple": {
+   "lib": "trichy_rock",
+   "path": "art/temple.jpg"
+  },
+  "night": {
+   "lib": "shiva_puja_night",
+   "path": "art/night.jpg"
+  },
+  "trees": {
+   "lib": "shiva_under_trees",
+   "path": "art/trees.jpg"
+  },
+  "worship": {
+   "lib": "shiva_devi_worship",
+   "path": "art/worship.jpg"
+  },
+  "sculpt": {
+   "lib": "shiva_temple_sculptures",
+   "path": "art/sculpt.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "linga",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "linga",
+    "text": "Ghar ka Shivling: jitni mehnat, utna phal."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: घर का शिवलिंग. आज: तीर्थ.",
+     "cap": "Pichhli baar: ghar ka Shivling. Aaj: teerth."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "temple",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.8
+    ],
+    [
+     0.5,
+     0.45,
+     1.3
+    ]
+   ],
+   "trans": "zoom",
+   "title": "TEERTH PAR SAB DOUBLE",
+   "hl": "DOUBLE",
+   "fx": [
+    "glitch"
+   ],
+   "pops": [
+    {
+     "at": "double",
+     "sticker": "✖️",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "तीर्थ पर पुण्य डबल होता है. पर एक कैच है.",
+     "cap": "Teerth par punya double hota hai. Par ek catch hai."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "ganga",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.5
+    ],
+    [
+     0.5,
+     0.5,
+     1.3
+    ]
+   ],
+   "caps": "type",
+   "pops": [
+    {
+     "at": "Ganga",
+     "sticker": "🌊"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "गंगा, सरस्वती, गोदावरी, नर्मदा, कावेरी. हर नदी के किनारे पुण्य क्षेत्र.",
+     "cap": "Ganga, Saraswati, Godavari, Narmada, Kaveri. Har nadi ke kinaare punya kshetra."
+    },
+    {
+     "hi": "गंगा के किनारे काशी.",
+     "cap": "Ganga ke kinaare Kashi."
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "prayag",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "lines": [
+    {
+     "hi": "कैच यह है: तीर्थ पर किया पुण्य कई गुना बढ़ता है.",
+     "cap": "Catch yeh hai: teerth par kiya punya kai guna badhta hai."
+    },
+    {
+     "hi": "और वहाँ किया पाप, छोटा सा भी, बड़ा हो जाता है.",
+     "cap": "Aur wahan kiya paap, chhota sa bhi, bada ho jaata hai."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "night",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "box",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "पुण्यक्षेत्रे",
+     "en": "teerth par"
+    },
+    {
+     "sa": "कृतम्",
+     "en": "kiya hua"
+    },
+    {
+     "sa": "बहुधा",
+     "en": "kai guna"
+    },
+    {
+     "sa": "ऋद्धिम्",
+     "en": "badhti, growth"
+    },
+    {
+     "sa": "अणु अपि",
+     "en": "chhota sa bhi"
+    },
+    {
+     "sa": "महत्",
+     "en": "bada"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "अणु अपि: छोटा सा भी. महत्: बड़ा.",
+     "cap": "Anu api: chhota sa bhi. Mahat: bada."
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "trees",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "badge": {
+    "text": "#1 Mann ka paap: dhyaan",
+    "emoji": "🧘",
+    "color": "blue",
+    "ref": "12.38-39"
+   },
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash"
+   ],
+   "lines": [
+    {
+     "hi": "तो पाप कैसे मिटें? मन का पाप: सिर्फ़ ध्यान से.",
+     "cap": "Toh paap kaise mitein? Mann ka paap: sirf dhyaan se."
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "worship",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "badge": {
+    "text": "#2 Vaani ka paap: jap",
+    "emoji": "📿",
+    "color": "gold",
+    "ref": "12.39"
+   },
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash"
+   ],
+   "lines": [
+    {
+     "hi": "बोलने का पाप: जप से.",
+     "cap": "Bolne ka paap: jap se."
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "sculpt",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.45
+    ]
+   ],
+   "badge": {
+    "text": "#3 Paise ka paap: daan",
+    "emoji": "🤲",
+    "color": "green",
+    "ref": "12.40"
+   },
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ],
+   "lines": [
+    {
+     "hi": "और पैसे से किया पाप: सिर्फ़ दान से.",
+     "cap": "Aur paise se kiya paap: sirf daan se."
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "linga",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Sadachaar: asli brahmin kaun?",
+    "art": "prayag"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "अगला एपिसोड: असली ब्राह्मण कौन? फ़ॉलो करो.",
+     "cap": "Agla episode: asli brahmin kaun? Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "A flowing river-sound and bansuri track from Instagram's library",
+  "Any trending 'there's a catch' audio"
+ ],
+ "caption": "Teerth par punya double. Par paap bhi. 🌊\n\nShiva Purana, Episode 12: teerth par double. Chapter 12 of the Vidyeshvara Samhita. Suta lists the holy rivers and their banks: the Sindhu, Sarasvati, Ganga with Kashi on its bank, Narmada, Godavari, Krishnaveni, Tungabhadra, Kaveri, Tamraparni and more, and which bath brings which fruit (12.8-33). Then the catch: merit earned in a holy place grows many times, and even a tiny sin there becomes great (12.36). Mental sin is destroyed only by meditation, spoken sin by japa, bodily sin by austerity, and sin committed through wealth by giving (12.38-40).\n\n“पुण्यक्षेत्रे कृतं पुण्यं बहुधा ऋद्धिमृच्छति । पुण्यक्षेत्रे कृतं पापं महदण्वपि जायते ॥”\nShiva Purana, Vidyeshvara Samhita 12.36\n\n“Merit earned in a holy place grows many times over; and a sin committed in a holy place, even a tiny one, becomes great.”\n\nKal Episode 13: sadachaar.",
+ "hashtags": [
+  "#ShivaPurana",
+  "#Teerth",
+  "#Kashi",
+  "#Ganga",
+  "#Hinglish",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode12",
+  "#Reels"
+ ]
+}
