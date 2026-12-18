@@ -1,0 +1,279 @@
+{
+ "day": 36,
+ "slug": "d036-dua-aur-mehnat-hinglish",
+ "format": "Hinglish storytime",
+ "lesson_id": "effort-and-fate",
+ "title": "Dua bhi, mehnat bhi",
+ "tag": "RAM SE SEEKH",
+ "cta_sub": "KAL AGLA EPISODE",
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.08,
+ "bpm": 140,
+ "raga": "desh",
+ "seed": 199,
+ "verse": {
+  "kanda": "sundara",
+  "sarga": 36,
+  "shloka": 19,
+  "sanskrit": "कच्चिदाशास्ति देवानां प्रसादं पार्थिवात्मजः ।\nकच्चित्पुरुषकारं च दैवं च प्रतिपद्यते ॥",
+  "iast": "kaccid āśāsti devānāṃ prasādaṃ pārthivātmajaḥ |\nkaccit puruṣakāraṃ ca daivaṃ ca pratipadyate ||",
+  "translation": "Does the prince hope for the grace of the gods? And does he rely on both human effort and destiny?"
+ },
+ "art": {
+  "ring": {
+   "lib": "sita_ashoka_ring",
+   "path": "art/ring.jpg"
+  },
+  "bridge": {
+   "lib": "bridge",
+   "path": "art/bridge.jpg"
+  },
+  "rama": {
+   "lib": "rama_panchayan",
+   "path": "art/rama.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "ring",
+   "cam": [
+    [
+     0.3,
+     0.42,
+     1.9
+    ],
+    [
+     0.3,
+     0.42,
+     1.6
+    ]
+   ],
+   "top": "Dua bhi,",
+   "title": "MEHNAT bhi",
+   "hl": "MEHNAT",
+   "lines": [
+    {
+     "hi": "हनुमान लंका में सीता से मिलते हैं, और राम की अंगूठी दिखाते हैं.",
+     "cap": "Hanuman Lanka mein Sita se milte hain, aur Rama ki angoothi dikhaate hain."
+    }
+   ],
+   "pops": [
+    {
+     "at": "angoothi",
+     "sticker": "💍",
+     "sfx": "boom"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "ring",
+   "cam": [
+    [
+     0.72,
+     0.45,
+     1.5
+    ],
+    [
+     0.72,
+     0.42,
+     1.7
+    ]
+   ],
+   "title": "PLOT TWIST",
+   "lines": [
+    {
+     "hi": "महीनों से कैद सीता, अपने लिए कुछ नहीं पूछतीं. वो पूछती हैं: राम ठीक हैं? उनके दोस्त हैं? वो हिम्मत में हैं?",
+     "cap": "Mahinon se qaid Sita, apne liye kuch nahi poochhtin. Wo poochhti hain: Rama theek hain? Unke dost hain? Wo himmat mein hain?"
+    }
+   ],
+   "pops": [],
+   "sfx": [
+    "scratch"
+   ],
+   "fx": [
+    "glitch"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "bridge",
+   "cam": [
+    [
+     0.42,
+     0.5,
+     1.15
+    ],
+    [
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "lines": [
+    {
+     "hi": "और फिर एक सवाल, जो आज भी हर स्टूडेंट और हर फाउंडर पर लागू होता है.",
+     "cap": "Aur phir ek sawaal, jo aaj bhi har student aur har founder par laagu hota hai."
+    }
+   ],
+   "pops": [],
+   "fx": [
+    "rays"
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.32,
+     1.4
+    ],
+    [
+     0.43,
+     0.3,
+     1.6
+    ]
+   ],
+   "lines": [
+    {
+     "hi": "क्या राम देवताओं की कृपा की आशा रखते हैं? और क्या वो मेहनत और किस्मत, दोनों पर भरोसा करते हैं?",
+     "cap": "Kya Rama devtaon ki kripa ki aasha rakhte hain? Aur kya wo mehnat aur kismat, dono par bharosa karte hain?"
+    }
+   ],
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.3,
+     1.25
+    ],
+    [
+     0.43,
+     0.27,
+     1.6
+    ]
+   ],
+   "badge": {
+    "text": "Pray + grind",
+    "emoji": "🙏",
+    "color": "saffron",
+    "ref": "Sundara Kanda 36.19"
+   },
+   "lines": [
+    {
+     "hi": "सिर्फ दुआ नहीं, सिर्फ मेहनत नहीं. दोनों.",
+     "cap": "Sirf dua nahi, sirf mehnat nahi. Dono."
+    }
+   ],
+   "pops": [],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "flex",
+   "art": "bridge",
+   "cam": [
+    [
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "lines": [
+    {
+     "hi": "राम ने यही किया. समुद्र से प्रार्थना की, और फिर पत्थर-पत्थर जोड़ कर पुल बनाया.",
+     "cap": "Rama ne yahi kiya. Samudra se praarthna ki, aur phir patthar-patthar jod kar pul banaya."
+    }
+   ],
+   "pops": [
+    {
+     "at": "pul",
+     "sticker": "🌉"
+    }
+   ],
+   "fx": [
+    "ink"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "title": "Ram se seekh #36",
+   "lines": [
+    {
+     "hi": "राम से सीख, दिन छत्तीस. जो एग्ज़ाम की तैयारी कर रहा है, उसे भेजो.",
+     "cap": "Ram se seekh, Day 36. Jo exam ki taiyaari kar raha hai, use bhejo."
+    }
+   ],
+   "pops": [
+    {
+     "at": "bhejo",
+     "sticker": "📩"
+    }
+   ],
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "An uplifting flute-and-dhol track from Instagram's library",
+  "Any trending 'pray and grind' audio"
+ ],
+ "caption": "Dua bhi, mehnat bhi 🙏💪\n\nWhen Hanuman found Sita in the Ashoka grove, she didn't ask about herself. She asked about Rama: is he well, does he have friends, is he still strong? And: does he rely on both human effort and destiny?\n\n“कच्चिदाशास्ति देवानां प्रसादं पार्थिवात्मजः । कच्चित्पुरुषकारं च दैवं च प्रतिपद्यते ॥”\nValmiki Ramayana, Sundara Kanda 36.19 (with 36.17–21)\n\nPray + grind. Send this to someone preparing for an exam. Day 36 of learning from Rama.",
+ "hashtags": [
+  "#Ramayana",
+  "#Valmiki",
+  "#SitaRam",
+  "#Hanuman",
+  "#RamSeSeekh",
+  "#HardWork",
+  "#Faith",
+  "#Reels",
+  "#SanskritShloka"
+ ]
+}
