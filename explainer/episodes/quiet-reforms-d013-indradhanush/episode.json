@@ -1,0 +1,981 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "Quiet Reforms D13",
+  "title": "Indradhanush: Hunting for the Missed Child",
+  "format": "explainer",
+  "look": "collage",
+  "category": "The Quiet Reforms: India 2014-2026",
+  "rating": "general",
+  "music": "collage",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "logline": "Day 13 of The Quiet Reforms. Since 2014, door-to-door catch-up sweeps have reached 5.46 crore unvaccinated children, and full immunisation rose from 62% to 76.4%. But the key studies were co-written by the ministry, one child in four was still not fully immunised, and 6.8 lakh remain zero-dose.",
+  "source": "PIB (2021, 2026); NFHS-4/5; BMJ (2018); IJCM (2023); WHO-UNICEF estimates (2024, 2026).",
+  "disclaimer": "Original animation, voice and music. Figures as of the dates cited. Not affiliated with any government body or channel.",
+  "width": 1280,
+  "height": 720
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "role": "Calm, curious guide",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-door",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "sheet",
+     "kind": "clip",
+     "x": 360,
+     "y": 340,
+     "w": 420,
+     "h": 460,
+     "rot": -2,
+     "head": "A sweep list (illustration)",
+     "text": "Brick kiln site.\nThree children.\n[[No vaccines on record]].",
+     "size": 24,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 930,
+     "y": 280,
+     "text": "FIND THE MISSED CHILD",
+     "size": 40,
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 930,
+     "y": 460,
+     "text": "Go to them,\n[[door to door]]",
+     "size": 32,
+     "card": true,
+     "in": 1,
+     "d": 1.6,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Indian J Community Med, 2023",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Most vaccination programmes wait for parents to bring their children to a clinic. This one goes looking for the ones who never came: on building sites, at brick kilns, among migrant and nomadic families."
+    },
+    {
+     "text": "It is called Mission Indradhanush, launched in twenty fourteen. Its job is to find the children the system missed."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-q",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 640,
+     "y": 230,
+     "value": 0,
+     "dp": 2,
+     "suffix": " crore",
+     "size": 110,
+     "color": "#ffd23f",
+     "label": "previously unvaccinated children reached",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 5.46,
+       "d": 0.3,
+       "t": 1.8
+      }
+     }
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 520,
+     "text": "HOW MANY ARE STILL MISSED?",
+     "size": 46,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, 6 Jun 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The government says the mission has reached five point four six crore children, and one point three two crore pregnant women, who had not been vaccinated before."
+    },
+    {
+     "text": "That is a big number. But the question that matters is the opposite one. How many children are still being missed?"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "ctitle",
+   "kicker": "The Quiet Reforms · Day 13",
+   "title": "INDRADHANUSH",
+   "sub": "Hunting for the missed child",
+   "by": "An explainer on Mission Indradhanush, 2014-2026",
+   "dur": 5.5,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "cchapter",
+   "num": 1,
+   "kicker": "Part one",
+   "title": "The stuck\nnumber",
+   "sub": "Why coverage stalled",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p1-stuck",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 640,
+     "y": 240,
+     "value": 0,
+     "suffix": "%",
+     "size": 110,
+     "color": "#ff8fab",
+     "label": "children fully immunised, 2015-16 (NFHS-4)",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 62,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "l",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "Almost 4 in 10 children missing at least one vaccine",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "NFHS-4 via PIB, 24 Nov 2021",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "India has run free childhood vaccination since the nineteen eighties. But by the national family health survey of twenty fifteen to sixteen, only sixty two percent of young children were fully immunised."
+    },
+    {
+     "text": "Almost four in ten were missing at least one vaccine. The ones left out were the hardest to reach: poor, mobile, urban slum and remote rural families."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "cchapter",
+   "num": 2,
+   "kicker": "Part two",
+   "title": "Sweeps, not\nwaiting rooms",
+   "sub": "How the mission works",
+   "color": "#2f6f8f",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p2-how",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "THE METHOD",
+     "head": "Catch-up rounds",
+     "text": "Pick [[low-coverage districts]].\nList every child, house by house.\nRun [[week-long sweeps]],\nmonth after month.",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 230,
+     "text": "Brick kilns, building sites,\n[[nomadic families]]",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 410,
+     "text": "2017: [[Intensified]] version,\nreviewed from the top",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 1.6,
+     "anim": "rise"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 920,
+     "y": 580,
+     "text": "Pregnant women too",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Gurnani et al., BMJ, 2018; Indian J Community Med, 2023",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The mission works in rounds. It picks the districts with the lowest coverage, makes a fresh list of every child, house by house, and then runs week-long vaccination sweeps, usually several months in a row."
+    },
+    {
+     "text": "Teams go to the places routine clinics don't reach: brick kilns, construction sites, nomadic camps. In twenty seventeen, an intensified version added closer monitoring from the very top of government."
+    },
+    {
+     "text": "Pregnant women are included, mainly for tetanus protection."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "cchapter",
+   "num": 3,
+   "kicker": "Part three",
+   "title": "What it\ndelivered",
+   "sub": "The coverage numbers",
+   "color": "#3f7a4a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p3-numbers",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "g",
+     "type": "gbars",
+     "x": 400,
+     "y": 380,
+     "w": 460,
+     "h": 300,
+     "max": 100,
+     "unit": "%",
+     "grow": 0,
+     "anim": "fade",
+     "series": [
+      {
+       "name": "",
+       "color": "#7bdc8c"
+      }
+     ],
+     "groups": [
+      {
+       "label": "2015-16",
+       "vals": [
+        62
+       ]
+      },
+      {
+       "label": "2019-21",
+       "vals": [
+        76.4
+       ]
+      }
+     ],
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "grow": 1.1,
+       "d": 0.4,
+       "t": 2.5
+      }
+     }
+    },
+    {
+     "id": "gl",
+     "type": "text",
+     "x": 400,
+     "y": 140,
+     "text": "Children fully immunised (NFHS)",
+     "size": 24,
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade"
+    },
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "dp": 1,
+     "prefix": "+",
+     "suffix": " pts",
+     "size": 60,
+     "color": "#ffd23f",
+     "label": "districts with no sweeps",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 5.1,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "t",
+     "type": "stat",
+     "x": 950,
+     "y": 480,
+     "value": 0,
+     "dp": 1,
+     "prefix": "+",
+     "suffix": " pts",
+     "size": 60,
+     "color": "#5ec8e5",
+     "label": "districts with 5+ rounds",
+     "in": 1,
+     "d": 1.6,
+     "keys": {
+      "1": {
+       "value": 20.6,
+       "d": 1.6,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Dhawan et al., Indian J Community Med, 2023",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "By the next national survey, in twenty nineteen to twenty-one, full immunisation had risen to seventy six point four percent."
+    },
+    {
+     "text": "And the rise was steepest where the mission worked hardest. Districts with no sweeps gained about five points. Districts with five or more rounds gained more than twenty."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-side",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "dp": 2,
+     "suffix": " lakh",
+     "size": 80,
+     "color": "#ff8fab",
+     "label": "zero-dose children, 2024",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 9.09,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "dp": 2,
+     "suffix": " lakh",
+     "size": 80,
+     "color": "#7bdc8c",
+     "label": "zero-dose children, 2025",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 6.79,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "2025: India leaves the 10 worst countries for missed measles shots",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "WHO-UNICEF estimates via Deccan Herald, Jul 2024; UNICEF India, 21 Jul 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Covid set this back. In twenty twenty-three, the World Health Organization and UNICEF estimated that about sixteen lakh Indian children had not received even a first dose of the basic childhood vaccine."
+    },
+    {
+     "text": "Catch-up campaigns followed. In the latest estimates, the number fell from about nine lakh in twenty twenty-four to about six point eight lakh in twenty twenty-five, and India dropped out of the ten worst countries for children missing measles vaccines, for the first time since these estimates began."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch4",
+   "style": "cchapter",
+   "num": 4,
+   "kicker": "Part four",
+   "title": "The catch",
+   "sub": "Grading its own homework",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p4-study",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "READ THE FINE PRINT",
+     "head": "Who measured it",
+     "text": "Key studies written\nwith [[health ministry]] staff.\n[[No comparison group]].",
+     "size": 23,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 250,
+     "text": "Coverage was rising anyway:\n[[effect not isolated]]",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 470,
+     "text": "Districts weren't chosen\n[[at random]]",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Gurnani et al., BMJ, 2018; Dhawan et al., IJCM, 2023",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Now the catch. The main studies of the mission were co-written by officials of the health ministry that runs it."
+    },
+    {
+     "text": "Their own authors note the limits. Routine immunisation was improving at the same time, so the mission's separate effect is not isolated. And one large study had no comparison group at all."
+    },
+    {
+     "text": "The district comparison is suggestive, but those districts weren't chosen at random, which makes cause and effect hard to pin down."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p4-gap",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": "%",
+     "size": 90,
+     "color": "#ff8fab",
+     "label": "not fully immunised, 2019-21 survey",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 24,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "dp": 2,
+     "suffix": " lakh",
+     "size": 90,
+     "color": "#5ec8e5",
+     "label": "still zero-dose in 2025",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 6.79,
+       "d": 1.6,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 640,
+     "y": 510,
+     "text": "Estimates are revised every year:\n[[don't compare old reports]]",
+     "size": 28,
+     "card": "#fbf7ee",
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "NFHS-5 via PIB, Nov 2021; UNICEF India, 21 Jul 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "And the gap is not closed. In the last national survey, about one child in four was still not fully immunised. Even the latest estimate leaves nearly seven lakh children with no basic vaccine at all."
+    },
+    {
+     "text": "The international estimates are also revised every year, and UNICEF warns they shouldn't be compared with older published reports. The next national survey will be the real test."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 200,
+     "text": "THE LAST CHILD IS THE HARDEST",
+     "size": 46,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q1",
+     "type": "label",
+     "x": 640,
+     "y": 380,
+     "text": "What will the next national survey show?",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q2",
+     "type": "label",
+     "x": 640,
+     "y": 470,
+     "text": "Can digital records keep track of migrant children?",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q3",
+     "type": "label",
+     "x": 640,
+     "y": 560,
+     "text": "Will anyone evaluate it independently?",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 3.2,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Mission Indradhanush changed the question from how many children were vaccinated to which children were missed, and then sent people to find them. The numbers moved in the right direction."
+    },
+    {
+     "text": "The open questions are about the last stretch. What will the next national survey show? Can new digital records keep track of children who move? And will anyone outside government evaluate it?"
+    },
+    {
+     "text": "",
+     "dur": 2.0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "cend",
+   "title": "THE QUIET REFORMS",
+   "dur": 12,
+   "credits": [
+    "# Day 13: Mission Indradhanush",
+    "",
+    "# Sources",
+    "PIB, health factsheet, 6 June 2026",
+    "PIB, NFHS-5 Phase II release, 24 November 2021",
+    "V. Gurnani et al., BMJ, 2018 (IMI case study)",
+    "V. Dhawan et al., Indian Journal of Community Medicine 48(6), 2023",
+    "WHO-UNICEF immunisation estimates via Deccan Herald, 15 July 2024",
+    "UNICEF India press release, 21 July 2026",
+    "",
+    "# Made with",
+    "Original paper-collage animation, voice and music",
+    "Figures as of the dates cited. Not affiliated with any government body or channel."
+   ]
+  }
+ ]
+}
