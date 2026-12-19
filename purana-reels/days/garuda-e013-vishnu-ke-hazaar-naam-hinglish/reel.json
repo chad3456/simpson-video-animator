@@ -1,0 +1,397 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "KAL EPISODE 14",
+ "day": 13,
+ "ep": 13,
+ "slug": "garuda-e013-vishnu-ke-hazaar-naam-hinglish",
+ "purana": "garuda",
+ "title": "Episode 13 (Hinglish): Vishnu ke hazaar naam",
+ "tag": "GARUDA PURANA",
+ "icon": "🦅",
+ "journey": {
+  "label": "Achara Kanda",
+  "chapter": 15,
+  "of": 240
+ },
+ "bpm": 150,
+ "raga": "hamsadhwani",
+ "seed": 1332,
+ "verse": {
+  "purana": "garuda",
+  "book": "1",
+  "chapter": 15,
+  "verse": 2,
+  "sanskrit": "परेश्वरं परं ब्रह्म परमात्मानमव्ययम् ।\nविष्णुं नामसहस्रेण स्तुवन्मुक्तो भवेन्नरः ॥",
+  "iast": "pareśvaraṃ paraṃ brahma paramātmānam avyayam |\nviṣṇuṃ nāmasahasreṇa stuvan mukto bhaven naraḥ ||",
+  "translation": "Praising Vishnu, the supreme lord, the supreme Brahman, the imperishable supreme Self, with a thousand names, a person becomes free.",
+  "hindi": "परमेश्वर, परब्रह्म, अविनाशी परमात्मा विष्णु की सहस्र नामों से स्तुति करने वाला मनुष्य मुक्त हो जाता है।",
+  "claim": "GARUDA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "GARUDA PURANA · ACHARA KANDA 15.2",
+  "ref": "Garuda Purana, Achara Kanda 15.2"
+ },
+ "art": {
+  "ananta": {
+   "lib": "vishnu_ananta",
+   "path": "art/ananta.jpg"
+  },
+  "shiva": {
+   "lib": "shiva_mahadeva_kashmir",
+   "path": "art/shiva.jpg"
+  },
+  "dvaraka": {
+   "lib": "dvarakanath",
+   "path": "art/dvaraka.jpg"
+  },
+  "bihar": {
+   "lib": "vishnu_garuda_bihar",
+   "path": "art/bihar.jpg"
+  },
+  "vamana": {
+   "lib": "vamana_bali",
+   "path": "art/vamana.jpg"
+  },
+  "avatars": {
+   "lib": "das_avataras",
+   "path": "art/avatars.jpg"
+  },
+  "bundi": {
+   "lib": "vishnu_garuda_bundi",
+   "path": "art/bundi.jpg"
+  },
+  "ocean": {
+   "lib": "markandeya_ocean",
+   "path": "art/ocean.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "ananta",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "ananta",
+    "text": "Main hi Vishnu hoon: Turiya, bas saakshi."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: मैं ही विष्णु हूँ. आज: एक हज़ार नाम.",
+     "cap": "Pichhli baar: main hi Vishnu hoon. Aaj: ek hazaar naam."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "shiva",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.7
+    ],
+    [
+     0.5,
+     0.45,
+     1.25
+    ]
+   ],
+   "trans": "zoom",
+   "title": "SHIVA KA SAWAAL",
+   "hl": "SAWAAL",
+   "fx": [
+    "rays"
+   ],
+   "pops": [
+    {
+     "at": "Shiva",
+     "sticker": "🔱",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "ट्विस्ट: यहाँ सवाल ख़ुद शिव पूछते हैं.",
+     "cap": "Twist: yahan sawaal khud Shiva poochte hain."
+    },
+    {
+     "hi": "भवसागर से पार होने के लिए क्या जपें?",
+     "cap": "Bhavsaagar se paar hone ke liye kya japein?"
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "dvaraka",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "lines": [
+    {
+     "hi": "हरि का जवाब: परमात्मा विष्णु की हज़ार नामों से स्तुति करो.",
+     "cap": "Hari ka jawaab: Paramatma Vishnu ki hazaar naamon se stuti karo."
+    },
+    {
+     "hi": "इंसान मुक्त हो जाता है.",
+     "cap": "Insaan mukt ho jaata hai."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "bihar",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "type",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "परेश्वरम्",
+     "en": "sabse bada Ishvar"
+    },
+    {
+     "sa": "अव्ययम्",
+     "en": "kabhi na ghatne wala"
+    },
+    {
+     "sa": "नामसहस्रेण",
+     "en": "hazaar naamon se"
+    },
+    {
+     "sa": "स्तुवन्",
+     "en": "stuti karte hue"
+    },
+    {
+     "sa": "मुक्तः",
+     "en": "azaad, mukt"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "स्तुवन्: स्तुति करते हुए. मुक्तः: आज़ाद.",
+     "cap": "Stuvan: stuti karte hue. Muktah: azaad."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "vamana",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.25
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "trans": "whip",
+   "top": "NAAM #1 · #3",
+   "title": "VASUDEVA · VAMANA",
+   "hl": "VAMANA",
+   "sfx": [
+    "whoosh"
+   ],
+   "lines": [
+    {
+     "hi": "रैपिड फ़ायर! पहला नाम: वासुदेव. तीसरा: वामन.",
+     "cap": "Rapid fire! Pehla naam: Vasudeva. Teesra: Vamana."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "dvaraka",
+   "cam": [
+    [
+     0.5,
+     0.55,
+     1.3
+    ],
+    [
+     0.5,
+     0.4,
+     1.5
+    ]
+   ],
+   "trans": "whip",
+   "top": "NAAM ~990",
+   "title": "DVARAKA WALE",
+   "hl": "DVARAKA",
+   "sfx": [
+    "whoosh"
+   ],
+   "lines": [
+    {
+     "hi": "फिर पद्मनाभ, गदाधर... और आख़िर में, द्वारका वाले.",
+     "cap": "Phir Padmanabha, Gadadhara... aur aakhir mein, Dvaraka wale."
+    }
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "avatars",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.2
+    ]
+   ],
+   "caps": "box",
+   "fx": [
+    "flash"
+   ],
+   "sfx": [
+    "riser"
+   ],
+   "pops": [
+    {
+     "at": "Chaturthak",
+     "sticker": "🤯",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "और एक नाम है: चतुर्थक.",
+     "cap": "Aur ek naam hai: Chaturthak."
+    },
+    {
+     "hi": "जागना, सपना, नींद, तीनों से परे. वही कल वाला तुरीय!",
+     "cap": "Jaagna, sapna, neend, teenon se pare. Wahi kal wala Turiya!"
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "bundi",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "badge": {
+    "text": "Naam #1008: Niraashray",
+    "emoji": "🕉️",
+    "color": "purple",
+    "ref": "15.158"
+   },
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash"
+   ],
+   "lines": [
+    {
+     "hi": "और नाम नंबर एक हज़ार आठ: निराश्रय. जिसे किसी सहारे की ज़रूरत नहीं.",
+     "cap": "Aur naam number 1008: Niraashray. Jise kisi sahaare ki zaroorat nahi."
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "ananta",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Nirakaar Vishnu ka dhyaan",
+    "art": "ocean"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "अगला एपिसोड: बिना रूप वाले विष्णु का ध्यान. फ़ॉलो करो.",
+     "cap": "Agla episode: bina roop wale Vishnu ka dhyaan. Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "A fast tabla and santoor track from Instagram's library",
+  "Any trending 'rapid fire' audio"
+ ],
+ "caption": "Shiva ne poocha, Vishnu ne 1008 naam bataye. 🦅\n\nGaruda Purana, Episode 13: Vishnu ke hazaar naam. Chapter 15 of the Achara Kanda. Rudra asks Hari what a person should chant to cross the ocean of worldly life (15.1). Hari answers: praise Vishnu with a thousand names and be free (15.2). Then comes the Garuda Purana's own Vishnu Sahasranama, a different list from the famous one in the Mahabharata. It opens “om Vasudevo Mahavishnur Vamano” (15.4), includes Chaturthaka, the fourth beyond waking, dream and deep sleep (15.150), and closes at name 1008 with Nirashraya, the one who needs no support (15.158).\n\n“परेश्वरं परं ब्रह्म परमात्मानमव्ययम् । विष्णुं नामसहस्रेण स्तुवन्मुक्तो भवेन्नरः ॥”\nGaruda Purana, Achara Kanda 15.2\n\n“Praising Vishnu, the supreme lord, the supreme Brahman, the imperishable supreme Self, with a thousand names, a person becomes free.”\n\nKal Episode 14: nirakaar Vishnu ka dhyaan.",
+ "hashtags": [
+  "#GarudaPurana",
+  "#VishnuSahasranama",
+  "#Vishnu",
+  "#1008Names",
+  "#Hinglish",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode13",
+  "#Reels"
+ ]
+}

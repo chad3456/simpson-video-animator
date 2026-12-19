@@ -1,0 +1,376 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "KAL EPISODE 14",
+ "day": 13,
+ "ep": 13,
+ "slug": "shiva-e013-asli-brahmin-kaun-hinglish",
+ "purana": "shiva",
+ "title": "Episode 13 (Hinglish): asli brahmin kaun?",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "journey": {
+  "label": "Vidyeshvara Samhita",
+  "chapter": 13,
+  "of": 25
+ },
+ "bpm": 128,
+ "raga": "bhairav",
+ "seed": 1331,
+ "verse": {
+  "purana": "shiva",
+  "book": "1",
+  "chapter": 13,
+  "verse": 2,
+  "sanskrit": "सदाचारयुतो विद्वान्ब्राह्मणो नाम नामतः ।\nवेदाचारयुतो विप्रो ह्येतैरेकैकवान्द्विजः ॥",
+  "iast": "sadācārayuto vidvān brāhmaṇo nāma nāmataḥ |\nvedācārayuto vipro hy etair ekaikavān dvijaḥ ||",
+  "translation": "A learned man of good conduct is a brahmana in name and in truth; one who also lives by the Veda is a vipra; one who has only one of these is a dvija.",
+  "hindi": "सदाचार से युक्त विद्वान ही नाम से ब्राह्मण है; वेद के आचार से भी युक्त हो तो विप्र; इनमें से केवल एक हो तो द्विज।",
+  "claim": "SHIVA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "SHIVA PURANA · VIDYESHVARA SAMHITA 13.2",
+  "ref": "Shiva Purana, Vidyeshvara Samhita 13.2"
+ },
+ "art": {
+  "temple": {
+   "lib": "trichy_rock",
+   "path": "art/temple.jpg"
+  },
+  "teacher": {
+   "lib": "teacher_pupil",
+   "path": "art/teacher.jpg"
+  },
+  "msg": {
+   "lib": "brahmin_message",
+   "path": "art/msg.jpg"
+  },
+  "ascetics": {
+   "lib": "prince_ascetics",
+   "path": "art/ascetics.jpg"
+  },
+  "sun": {
+   "lib": "surya_kashmir",
+   "path": "art/sun.jpg"
+  },
+  "fire": {
+   "lib": "sacrificial_fire",
+   "path": "art/fire.jpg"
+  },
+  "night": {
+   "lib": "shiva_puja_night",
+   "path": "art/night.jpg"
+  },
+  "sage": {
+   "lib": "bharadvaja_hermitage",
+   "path": "art/sage.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "temple",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "temple",
+    "text": "Teerth par punya double. Paap bhi double."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: तीर्थ पर सब डबल. आज का सवाल बड़ा है.",
+     "cap": "Pichhli baar: teerth par sab double. Aaj ka sawaal bada hai."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "msg",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.7
+    ],
+    [
+     0.5,
+     0.45,
+     1.25
+    ]
+   ],
+   "trans": "zoom",
+   "top": "ASLI BRAHMIN KAUN?",
+   "title": "JANAM SE NAHI, AACHAAR SE",
+   "hl": "AACHAAR",
+   "fx": [
+    "shake"
+   ],
+   "pops": [
+    {
+     "at": "aachaar",
+     "sticker": "⚖️",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "ब्राह्मण कौन? शिव पुराण का जवाब: सिर्फ़ जन्म नहीं, आचार.",
+     "cap": "Brahmin kaun? Shiva Purana ka jawaab: sirf janam nahi, aachaar."
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "teacher",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "lines": [
+    {
+     "hi": "सदाचार वाला विद्वान, वही नाम से ब्राह्मण.",
+     "cap": "Sadaachaar wala vidvaan, wahi naam se brahmin."
+    },
+    {
+     "hi": "साथ में वेद का आचार, तो विप्र. और सिर्फ़ एक गुण, तो बस द्विज.",
+     "cap": "Saath mein Ved ka aachaar, toh vipra. Aur sirf ek gun, toh bas dvija."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "ascetics",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "box",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "सदाचार",
+     "en": "achha aacharan"
+    },
+    {
+     "sa": "विद्वान्",
+     "en": "gyaani"
+    },
+    {
+     "sa": "नामतः",
+     "en": "naam se, sach mein"
+    },
+    {
+     "sa": "विप्रः",
+     "en": "Ved par chalne wala"
+    },
+    {
+     "sa": "एकैकवान्",
+     "en": "sirf ek gun wala"
+    },
+    {
+     "sa": "द्विजः",
+     "en": "dvija"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "यानी डिग्री दो हैं: आचार और ज्ञान. दोनों चाहिए.",
+     "cap": "Yaani degree do hain: aachaar aur gyaan. Dono chahiye."
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "sage",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "badge": {
+    "text": "Green flag: aachaar + gyaan",
+    "emoji": "✅",
+    "color": "green",
+    "ref": "13.2"
+   },
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash"
+   ],
+   "lines": [
+    {
+     "hi": "ग्रीन फ़्लैग: अच्छा आचरण और ज्ञान, दोनों साथ.",
+     "cap": "Green flag: achha aacharan aur gyaan, dono saath."
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "night",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.45
+    ]
+   ],
+   "badge": {
+    "text": "Red flag: jalan + doosron ka bura",
+    "emoji": "🚩",
+    "color": "red",
+    "ref": "13.4"
+   },
+   "sfx": [
+    "scratch"
+   ],
+   "fx": [
+    "glitch"
+   ],
+   "lines": [
+    {
+     "hi": "रेड फ़्लैग: जो जलता है और दूसरों का बुरा करता है.",
+     "cap": "Red flag: jo jalta hai aur doosron ka bura karta hai."
+    },
+    {
+     "hi": "पुराण उसे सबसे गिरा हुआ ब्राह्मण कहता है.",
+     "cap": "Purana use sabse gira hua brahmin kehta hai."
+    }
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "sun",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "riser"
+   ],
+   "quiz": {
+    "q": "Subah uthkar, purab ki taraf, kya sochna hai?",
+    "options": [
+     "Dharm, kamaai, kharcha",
+     "Sirf phone"
+    ],
+    "answer": 0,
+    "reveal": 0.55
+   },
+   "lines": [
+    {
+     "hi": "क्विज़: सुबह उठकर, पूरब की तरफ़ बैठकर, क्या सोचना है?",
+     "cap": "Quiz: subah uthkar, purab ki taraf baithkar, kya sochna hai?"
+    },
+    {
+     "hi": "धर्म, कमाई और खर्चा. यानी मॉर्निंग बजट मीटिंग!",
+     "cap": "Dharm, kamaai aur kharcha. Yaani morning budget meeting!"
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "temple",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Agni yagya: aag mein kya daalein?",
+    "art": "fire"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "अगला एपिसोड: अग्नि यज्ञ. फ़ॉलो करो.",
+     "cap": "Agla episode: agni yagya. Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "A sunrise bansuri track in Raga Bhairav from Instagram's library",
+  "Any trending 'green flag, red flag' audio"
+ ],
+ "caption": "Brahmin kaun? Shiva Purana kehta hai: aachaar se. ⚖️\n\nShiva Purana, Episode 13: asli brahmin kaun? Chapter 13 of the Vidyeshvara Samhita, on sadachara (good conduct). The sages ask about the conduct that wins the worlds. Suta answers that a learned man of good conduct is a brahmana in truth, one who also follows Vedic conduct is a vipra, and one with only one of the two is a dvija (13.2); a brahmana who is envious and harms others is called the lowest of brahmanas (13.4). Then the daily routine: rise before dawn, face east, think of the gods, then of dharma, wealth, troubles, income and expenses (13.7-8).\n\n“सदाचारयुतो विद्वान्ब्राह्मणो नाम नामतः । वेदाचारयुतो विप्रो ह्येतैरेकैकवान्द्विजः ॥”\nShiva Purana, Vidyeshvara Samhita 13.2\n\n“A learned man of good conduct is a brahmana in name and in truth; one who also lives by the Veda is a vipra; one who has only one of these is a dvija.”\n\nKal Episode 14: agni yagya.",
+ "hashtags": [
+  "#ShivaPurana",
+  "#Sadachar",
+  "#Dharma",
+  "#MorningRoutine",
+  "#Hinglish",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode13",
+  "#Reels"
+ ]
+}
