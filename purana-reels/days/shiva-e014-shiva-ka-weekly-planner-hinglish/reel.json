@@ -1,0 +1,372 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "KAL EPISODE 15",
+ "day": 14,
+ "ep": 14,
+ "slug": "shiva-e014-shiva-ka-weekly-planner-hinglish",
+ "purana": "shiva",
+ "title": "Episode 14 (Hinglish): Shiva ka weekly planner",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "journey": {
+  "label": "Vidyeshvara Samhita",
+  "chapter": 14,
+  "of": 25
+ },
+ "bpm": 120,
+ "raga": "darbari",
+ "seed": 1441,
+ "verse": {
+  "purana": "shiva",
+  "book": "1",
+  "chapter": 14,
+  "verse": 21,
+  "sanskrit": "आरोग्यं संपदश्चैव व्याधीनां शांतिरेव च ।\nपुष्टिरायुस्तथा भोगो मृतेर्हानिर्यथाक्रमम् ॥",
+  "iast": "ārogyaṃ saṃpadaś caiva vyādhīnāṃ śāntir eva ca |\npuṣṭir āyus tathā bhogo mṛter hānir yathākramam ||",
+  "translation": "Health, wealth, relief from disease, nourishment, long life, enjoyment, and warding off death: these, in order, are the fruits of the days.",
+  "hindi": "आरोग्य, संपत्ति, रोगों की शांति, पुष्टि, आयु, भोग और मृत्यु का निवारण: क्रम से यही (सात) वारों का फल है।",
+  "claim": "SHIVA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "SHIVA PURANA · VIDYESHVARA SAMHITA 14.21",
+  "ref": "Shiva Purana, Vidyeshvara Samhita 14.21"
+ },
+ "art": {
+  "msg": {
+   "lib": "brahmin_message",
+   "path": "art/msg.jpg"
+  },
+  "fire": {
+   "lib": "sacrificial_fire",
+   "path": "art/fire.jpg"
+  },
+  "sun": {
+   "lib": "surya_kashmir",
+   "path": "art/sun.jpg"
+  },
+  "grahas": {
+   "lib": "navagraha",
+   "path": "art/grahas.jpg"
+  },
+  "lakshmi": {
+   "lib": "gajalakshmi",
+   "path": "art/lakshmi.jpg"
+  },
+  "rudra": {
+   "lib": "mahakala",
+   "path": "art/rudra.jpg"
+  },
+  "budha": {
+   "lib": "budha_mandi",
+   "path": "art/budha.jpg"
+  },
+  "teacher": {
+   "lib": "teacher_pupil",
+   "path": "art/teacher.jpg"
+  },
+  "temple": {
+   "lib": "trichy_rock",
+   "path": "art/temple.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "msg",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "msg",
+    "text": "Asli brahmin: aachaar aur gyaan, dono."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: असली ब्राह्मण कौन. आज: आग, और पूरा हफ़्ता.",
+     "cap": "Pichhli baar: asli brahmin kaun. Aaj: aag, aur poora hafta."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "fire",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.6
+    ]
+   ],
+   "caps": "type",
+   "trans": "zoom",
+   "fx": [
+    "embers"
+   ],
+   "pops": [
+    {
+     "at": "aag",
+     "sticker": "🔥",
+     "sfx": "whoosh"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "आग में आहुति: अग्नि यज्ञ. देवताओं के लिए: देव यज्ञ. और वेद पढ़ना: ब्रह्म यज्ञ.",
+     "cap": "Aag mein aahuti: agni yagya. Devtaon ke liye: dev yagya. Aur Ved padhna: brahma yagya."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "grahas",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.7
+    ],
+    [
+     0.5,
+     0.45,
+     1.25
+    ]
+   ],
+   "trans": "whip",
+   "top": "7 DIN, 7 PHAL",
+   "title": "SHIVA NE BANAYA HAFTA",
+   "hl": "HAFTA",
+   "fx": [
+    "flash"
+   ],
+   "pops": [
+    {
+     "at": "hafta",
+     "sticker": "📅",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "और ट्विस्ट: हफ़्ते के सात दिन? शिव ने बनाए. संसार के डॉक्टर बनकर.",
+     "cap": "Aur twist: hafte ke saat din? Shiva ne banaaye. Sansaar ke doctor bankar."
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "sun",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "lines": [
+    {
+     "hi": "हर दिन का फल: सेहत, दौलत, रोग से राहत, पोषण, लंबी उम्र, सुख,",
+     "cap": "Har din ka phal: sehat, daulat, rog se raahat, poshan, lambi umar, sukh,"
+    },
+    {
+     "hi": "और मौत का डर दूर.",
+     "cap": "aur maut ka darr door."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "budha",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "box",
+   "gloss_title": "Ravivaar se Shanivaar",
+   "gloss": [
+    {
+     "sa": "आरोग्यम्",
+     "en": "Ravi: sehat"
+    },
+    {
+     "sa": "संपदः",
+     "en": "Som: daulat"
+    },
+    {
+     "sa": "व्याधिशांतिः",
+     "en": "Mangal: rog shaanti"
+    },
+    {
+     "sa": "पुष्टिः",
+     "en": "Budh: poshan"
+    },
+    {
+     "sa": "आयुः",
+     "en": "Guru: lambi umar"
+    },
+    {
+     "sa": "भोगः",
+     "en": "Shukra: sukh"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "रवि से शुक्र तक, हर दिन एक गिफ़्ट.",
+     "cap": "Ravi se Shukra tak, har din ek gift."
+    }
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "rudra",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "riser"
+   ],
+   "quiz": {
+    "q": "Shanivaar: maut ka darr door karne ke liye kiski puja?",
+    "options": [
+     "Rudra",
+     "Lakshmi"
+    ],
+    "answer": 0,
+    "reveal": 0.6
+   },
+   "lines": [
+    {
+     "hi": "क्विज़: शनिवार, मौत का डर दूर करने का दिन. पूजा किसकी? रुद्र की, तिल के साथ.",
+     "cap": "Quiz: Shanivaar, maut ka darr door karne ka din. Puja kiski? Rudra ki, til ke saath."
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "lakshmi",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "badge": {
+    "text": "Gareeb: tapas. Ameer: daan.",
+    "emoji": "⚖️",
+    "color": "gold",
+    "ref": "14.43"
+   },
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "rays"
+   ],
+   "lines": [
+    {
+     "hi": "पैसे नहीं? कोई बात नहीं. गरीब तप से पूजे, अमीर धन से.",
+     "cap": "Paise nahi? Koi baat nahi. Gareeb tap se pooje, ameer dhan se."
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "temple",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Puja ka sahi time aur jagah",
+    "art": "teacher"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "अगला एपिसोड: पूजा का सही टाइम और जगह. फ़ॉलो करो.",
+     "cap": "Agla episode: puja ka sahi time aur jagah. Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "A calm Raga Darbari sitar track from Instagram's library",
+  "Any trending 'weekly reset' audio"
+ ],
+ "caption": "Hafte ke saat din? Shiva Purana kehta hai, Shiva ne banaaye. 📅\n\nShiva Purana, Episode 14: Shiva ka weekly planner. Chapter 14 of the Vidyeshvara Samhita. Suta explains agni yajna (oblations into the fire), deva yajna (offerings to the gods) and brahma yajna (study of the Veda) (14.2-10). Then: at the beginning of creation Mahadeva, the physician of samsara, created the days of the week for the welfare of the worlds (14.12-20). In order, they give health, wealth, relief from disease, nourishment, long life, enjoyment and the warding off of death (14.21). On Saturday, worship Rudra with sesame (14.34-35). The poor may worship with austerity, the rich with wealth (14.43).\n\n“आरोग्यं संपदश्चैव व्याधीनां शांतिरेव च । पुष्टिरायुस्तथा भोगो मृतेर्हानिर्यथाक्रमम् ॥”\nShiva Purana, Vidyeshvara Samhita 14.21\n\n“Health, wealth, relief from disease, nourishment, long life, enjoyment, and warding off death: these, in order, are the fruits of the days.”\n\nKal Episode 15: puja ka sahi time aur jagah.",
+ "hashtags": [
+  "#ShivaPurana",
+  "#Weekdays",
+  "#Yagya",
+  "#Navagraha",
+  "#Hinglish",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode14",
+  "#Reels"
+ ]
+}

@@ -1,0 +1,352 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "KAL EPISODE 15",
+ "day": 14,
+ "ep": 14,
+ "slug": "garuda-e014-bina-roop-ka-vishnu-hinglish",
+ "purana": "garuda",
+ "title": "Episode 14 (Hinglish): bina roop ka Vishnu",
+ "tag": "GARUDA PURANA",
+ "icon": "🦅",
+ "journey": {
+  "label": "Achara Kanda",
+  "chapter": 16,
+  "of": 240
+ },
+ "bpm": 100,
+ "raga": "malkauns",
+ "seed": 1442,
+ "verse": {
+  "purana": "garuda",
+  "book": "1",
+  "chapter": 16,
+  "verse": 4,
+  "sanskrit": "सर्वभूतहृदिस्थं वै सर्वभूतमहेश्वरम् ।\nसर्वाधारं निराधारं सर्वकारणकारणम् ॥",
+  "iast": "sarvabhūtahṛdisthaṃ vai sarvabhūtamaheśvaram |\nsarvādhāraṃ nirādhāraṃ sarvakāraṇakāraṇam ||",
+  "translation": "He dwells in the heart of every being, the great lord of all beings; the support of all, yet himself without support; the cause of all causes.",
+  "hindi": "वे सब प्राणियों के हृदय में स्थित हैं, सब प्राणियों के महेश्वर हैं; सबके आधार, पर स्वयं निराधार; सब कारणों के कारण।",
+  "claim": "GARUDA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "GARUDA PURANA · ACHARA KANDA 16.4",
+  "ref": "Garuda Purana, Achara Kanda 16.4"
+ },
+ "art": {
+  "dvaraka": {
+   "lib": "dvarakanath",
+   "path": "art/dvaraka.jpg"
+  },
+  "ocean": {
+   "lib": "markandeya_ocean",
+   "path": "art/ocean.jpg"
+  },
+  "ananta": {
+   "lib": "vishnu_ananta",
+   "path": "art/ananta.jpg"
+  },
+  "bihar": {
+   "lib": "vishnu_garuda_bihar",
+   "path": "art/bihar.jpg"
+  },
+  "surya": {
+   "lib": "surya_puja_girl",
+   "path": "art/surya.jpg"
+  },
+  "bundi": {
+   "lib": "vishnu_garuda_bundi",
+   "path": "art/bundi.jpg"
+  },
+  "avatars": {
+   "lib": "das_avataras",
+   "path": "art/avatars.jpg"
+  },
+  "mahakala": {
+   "lib": "shiva_mahadeva_kashmir",
+   "path": "art/mahakala.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "dvaraka",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "dvaraka",
+    "text": "Vishnu ke 1008 naam, Vasudeva se Niraashray."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: हज़ार नाम. आज: कोई नाम नहीं, कोई रूप नहीं.",
+     "cap": "Pichhli baar: hazaar naam. Aaj: koi naam nahi, koi roop nahi."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "ocean",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.7
+    ],
+    [
+     0.5,
+     0.45,
+     1.25
+    ]
+   ],
+   "trans": "zoom",
+   "title": "NO FORM. NO FILTER.",
+   "hl": "NO FILTER",
+   "fx": [
+    "desat"
+   ],
+   "lines": [
+    {
+     "hi": "शिव ने फिर पूछा: विष्णु का ध्यान कैसे करें?",
+     "cap": "Shiva ne phir poocha: Vishnu ka dhyaan kaise karein?"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "bihar",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.6
+    ]
+   ],
+   "caps": "type",
+   "fx": [
+    "ink"
+   ],
+   "lines": [
+    {
+     "hi": "न आँख, न वाणी, न मन, न बुद्धि, न अहंकार. न प्राण भी.",
+     "cap": "Na aankh, na vaani, na mann, na buddhi, na ahankaar. Na praan bhi."
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "ananta",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "fx": [
+    "moon"
+   ],
+   "lines": [
+    {
+     "hi": "फिर भी वो हर प्राणी के दिल में है. सबका सहारा, पर ख़ुद बेसहारा.",
+     "cap": "Phir bhi woh har praani ke dil mein hai. Sabka sahaara, par khud be-sahaara."
+    },
+    {
+     "hi": "हर कारण का कारण.",
+     "cap": "Har kaaran ka kaaran."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "bundi",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "box",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "हृदिस्थम्",
+     "en": "dil mein rehne wala"
+    },
+    {
+     "sa": "सर्वाधारम्",
+     "en": "sabka sahaara"
+    },
+    {
+     "sa": "निराधारम्",
+     "en": "khud bina sahaare"
+    },
+    {
+     "sa": "कारणकारणम्",
+     "en": "kaaran ka kaaran"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "सर्वाधार, निराधार. एक ही लाइन में दोनों.",
+     "cap": "Sarvaadhaar, niraadhaar. Ek hi line mein dono."
+    }
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "surya",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "trans": "zoom",
+   "top": "PLOT TWIST",
+   "title": "OM KHAKHOLKAAYA NAMAH",
+   "hl": "KHAKHOLKAAYA",
+   "sfx": [
+    "riser"
+   ],
+   "fx": [
+    "rays"
+   ],
+   "pops": [
+    {
+     "at": "Surya",
+     "sticker": "☀️",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "फिर अचानक, सूर्य की पूजा! मूल मंत्र: ओम खखोल्काय नमः.",
+     "cap": "Phir achaanak, Surya ki puja! Mool mantra: Om Khakholkaaya namah."
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "avatars",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.2
+    ]
+   ],
+   "badge": {
+    "text": "12 Aditya. 12th: Vishnu",
+    "emoji": "☀️",
+    "color": "saffron",
+    "ref": "17.7-8"
+   },
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash"
+   ],
+   "lines": [
+    {
+     "hi": "बारह आदित्य पूजो. और बारहवें का नाम? विष्णु!",
+     "cap": "Baarah Aditya pooje. Aur baarahven ka naam? Vishnu!"
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "ananta",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Mrityunjaya: maut ko jeetne wala mantra",
+    "art": "mahakala"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "अगला एपिसोड: मृत्युंजय, मौत को जीतने वाला मंत्र. फ़ॉलो करो.",
+     "cap": "Agla episode: Mrityunjaya, maut ko jeetne wala mantra. Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "A slow, deep Raga Malkauns drone from Instagram's library",
+  "Any trending 'no filter' audio"
+ ],
+ "caption": "Na aankh, na mann, na praan. Phir bhi har dil mein. 🌌\n\nGaruda Purana, Episode 14: bina roop ka Vishnu. Chapters 16 and 17 of the Achara Kanda. Rudra asks again how to meditate on Vishnu. Hari describes him without form: without eyes, speech, mind, intellect, ego or breath (16.5-9), yet dwelling in the heart of every being, the support of all and himself without support, the cause of all causes (16.4). Then the chapter turns to the worship of the Sun, with the root mantra “om khakholkaya namah” (16.10), the nine planets (16.16), and in chapter 17 the twelve Adityas, the twelfth of whom is Vishnu (17.7-8).\n\n“सर्वभूतहृदिस्थं वै सर्वभूतमहेश्वरम् । सर्वाधारं निराधारं सर्वकारणकारणम् ॥”\nGaruda Purana, Achara Kanda 16.4\n\n“He dwells in the heart of every being, the great lord of all beings; the support of all, yet himself without support; the cause of all causes.”\n\nKal Episode 15: Mrityunjaya puja.",
+ "hashtags": [
+  "#GarudaPurana",
+  "#Vishnu",
+  "#Dhyana",
+  "#Surya",
+  "#Hinglish",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode14",
+  "#Reels"
+ ]
+}
