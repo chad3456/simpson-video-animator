@@ -1,0 +1,265 @@
+{
+ "day": 39,
+ "slug": "d039-red-flag-punching-down",
+ "format": "Red flag",
+ "lesson_id": "compassion-for-the-weak",
+ "title": "Red flag: punching down",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "bpm": 140,
+ "raga": "darbari",
+ "seed": 227,
+ "verse": {
+  "kanda": "ayodhya",
+  "sarga": 1,
+  "shloka": 15,
+  "sanskrit": "सानुक्रोशो जितक्रोधो ब्राह्मणप्रतिपूजकः ।\nदीनानुकम्पी धर्मज्ञो नित्यं प्रग्रहवाञ्छुचिः ॥",
+  "iast": "sānukrośo jitakrodho brāhmaṇapratipūjakaḥ |\ndīnānukampī dharmajño nityaṃ pragrahavāñ chuciḥ ||",
+  "translation": "Compassionate, with anger conquered, honouring the learned, kind to the distressed, knowing dharma, always self-restrained and pure."
+ },
+ "art": {
+  "chaos": {
+   "lib": "battle_mewar",
+   "path": "art/chaos.jpg"
+  },
+  "crowd": {
+   "lib": "exile_orchha",
+   "path": "art/crowd.jpg"
+  },
+  "sages": {
+   "lib": "vishvamitra",
+   "path": "art/sages.jpg"
+  },
+  "rama": {
+   "lib": "rama_panchayan",
+   "path": "art/rama.jpg"
+  },
+  "milap": {
+   "lib": "bharat_milap",
+   "path": "art/milap.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "chaos",
+   "cam": [
+    [
+     0.27,
+     0.42,
+     2.2
+    ],
+    [
+     0.29,
+     0.4,
+     1.9
+    ]
+   ],
+   "top": "Red flag:",
+   "title": "PUNCHING DOWN",
+   "hl": "PUNCHING",
+   "vo": "Rude to the waiter. Yelling at the delivery guy. Roasting the kid who can't fight back. Huge red flag.",
+   "pops": [
+    {
+     "at": "waiter.",
+     "sticker": "🍽️"
+    },
+    {
+     "at": "flag.",
+     "sticker": "🚩",
+     "sfx": "boom"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "desat"
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "crowd",
+   "cam": [
+    [
+     0.5,
+     0.6,
+     1.5
+    ],
+    [
+     0.5,
+     0.55,
+     1.3
+    ]
+   ],
+   "title": "PLOT TWIST",
+   "vo": "Rama was the crown prince, the most powerful young man in Ayodhya. So how did Valmiki describe him?",
+   "pops": [
+    {
+     "at": "powerful",
+     "sticker": "👑",
+     "sfx": "scratch"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ],
+   "fx": [
+    "glitch"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "sages",
+   "cam": [
+    [
+     0.28,
+     0.62,
+     2.0
+    ],
+    [
+     0.3,
+     0.6,
+     1.7
+    ]
+   ],
+   "vo": "Not as the strongest. As the kindest. The one who had beaten his own anger, and who always looked out for people who were struggling.",
+   "pops": [
+    {
+     "at": "struggling.",
+     "sticker": "🫶"
+    }
+   ],
+   "fx": [
+    "rays"
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.15
+    ],
+    [
+     0.5,
+     0.4,
+     1.3
+    ]
+   ],
+   "vo": "Compassionate, anger conquered, respectful to the wise, kind to those in distress, knowing what's right, always self-controlled.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.3,
+     1.25
+    ],
+    [
+     0.43,
+     0.27,
+     1.6
+    ]
+   ],
+   "badge": {
+    "text": "Power + kindness",
+    "emoji": "🫶",
+    "color": "gold",
+    "ref": "Ayodhya Kanda 1.15"
+   },
+   "vo": "How you treat people who can't do anything for you says everything.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "flex",
+   "art": "milap",
+   "cam": [
+    [
+     0.45,
+     0.35,
+     1.4
+    ],
+    [
+     0.45,
+     0.3,
+     1.7
+    ]
+   ],
+   "vo": "So thank the cleaner. Be patient with the new guy. Stand up for the kid getting roasted. That's main character energy.",
+   "pops": [
+    {
+     "at": "energy.",
+     "sticker": "✨"
+    }
+   ],
+   "fx": [
+    "ink"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "title": "Day 39 of learning from Rama",
+   "vo": "Day thirty nine of learning from Rama. Tag the kindest person in your group.",
+   "pops": [
+    {
+     "at": "Tag",
+     "sticker": "🏷️"
+    }
+   ],
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "A punchy desi-trap beat from Instagram's library",
+  "Any trending 'how you treat the waiter' audio"
+ ],
+ "caption": "Red flag: punching down 🚩\n\nAt the start of the Ayodhya Kanda, Valmiki describes the crown prince Rama not by his power, but by his character: compassionate, with anger conquered, respectful to the learned, kind to people in distress, and always self-controlled.\n\n“सानुक्रोशो जितक्रोधो ब्राह्मणप्रतिपूजकः । दीनानुकम्पी धर्मज्ञो नित्यं प्रग्रहवाञ्छुचिः ॥”\nValmiki Ramayana, Ayodhya Kanda 1.15\n\nHow you treat people who can't do anything for you says everything. Day 39 of learning from Rama.",
+ "hashtags": [
+  "#Ramayana",
+  "#Valmiki",
+  "#ShriRam",
+  "#JaiShriRam",
+  "#Kindness",
+  "#Character",
+  "#LifeLessons",
+  "#Reels",
+  "#SanskritShloka"
+ ]
+}
