@@ -1,0 +1,383 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "KAL EPISODE 16",
+ "day": 15,
+ "ep": 15,
+ "slug": "shiva-e015-jahan-mann-lage-hinglish",
+ "purana": "shiva",
+ "title": "Episode 15 (Hinglish): jahan mann lage",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "journey": {
+  "label": "Vidyeshvara Samhita",
+  "chapter": 15,
+  "of": 25
+ },
+ "bpm": 136,
+ "raga": "desh",
+ "seed": 1551,
+ "verse": {
+  "purana": "shiva",
+  "book": "1",
+  "chapter": 15,
+  "verse": 58,
+  "sanskrit": "येन केनाप्युपायेन ह्यल्पं वा यदि वा बहु ।\nदेवतार्पणबुद्ध्या च कृतं भोगाय कल्पते ॥",
+  "iast": "yena kenāpy upāyena hy alpaṃ vā yadi vā bahu |\ndevatārpaṇabuddhyā ca kṛtaṃ bhogāya kalpate ||",
+  "translation": "By whatever means, whether little or much, what is done with the thought of offering it to the deity bears fruit.",
+  "hindi": "किसी भी उपाय से, थोड़ा हो या बहुत, देवता को अर्पण की भावना से किया गया कर्म फल देने वाला होता है।",
+  "claim": "SHIVA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "SHIVA PURANA · VIDYESHVARA SAMHITA 15.58",
+  "ref": "Shiva Purana, Vidyeshvara Samhita 15.58"
+ },
+ "art": {
+  "grahas": {
+   "lib": "navagraha",
+   "path": "art/grahas.jpg"
+  },
+  "home": {
+   "lib": "women_linga_ragamala",
+   "path": "art/home.jpg"
+  },
+  "cows": {
+   "lib": "krishna_cows",
+   "path": "art/cows.jpg"
+  },
+  "tree": {
+   "lib": "shiva_under_trees",
+   "path": "art/tree.jpg"
+  },
+  "ganga": {
+   "lib": "ganga_descent",
+   "path": "art/ganga.jpg"
+  },
+  "throne": {
+   "lib": "shiva_throne",
+   "path": "art/throne.jpg"
+  },
+  "hermit": {
+   "lib": "bharadvaja_hermitage",
+   "path": "art/hermit.jpg"
+  },
+  "couple": {
+   "lib": "divine_couple_lotus",
+   "path": "art/couple.jpg"
+  },
+  "night": {
+   "lib": "shiva_puja_night",
+   "path": "art/night.jpg"
+  },
+  "linga": {
+   "lib": "linga_banyan",
+   "path": "art/linga.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "grahas",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "grahas",
+    "text": "Shiva ka weekly planner: 7 din, 7 phal."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: पूजा का सही दिन. आज: सही जगह.",
+     "cap": "Pichhli baar: puja ka sahi din. Aaj: sahi jagah."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "home",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.6
+    ],
+    [
+     0.5,
+     0.45,
+     1.25
+    ]
+   ],
+   "trans": "zoom",
+   "top": "PUNYA LEADERBOARD",
+   "title": "GHAR: 1X",
+   "hl": "1X",
+   "fx": [
+    "flash"
+   ],
+   "sfx": [
+    "whoosh"
+   ],
+   "lines": [
+    {
+     "hi": "पुण्य का लीडरबोर्ड! साफ़ घर में पूजा: वन एक्स.",
+     "cap": "Punya ka leaderboard! Saaf ghar mein puja: one X."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "cows",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.45
+    ]
+   ],
+   "trans": "whip",
+   "top": "10X · 100X",
+   "title": "GAUSHALA · NADI KINAARA",
+   "hl": "10X",
+   "sfx": [
+    "whoosh"
+   ],
+   "lines": [
+    {
+     "hi": "गौशाला: टेन एक्स. पानी का किनारा: हंड्रेड एक्स.",
+     "cap": "Gaushala: ten X. Paani ka kinaara: hundred X."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "tree",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "trans": "whip",
+   "top": "1000X",
+   "title": "BILVA · TULSI · PEEPAL",
+   "hl": "TULSI",
+   "sfx": [
+    "whoosh"
+   ],
+   "lines": [
+    {
+     "hi": "बिल्व, तुलसी, पीपल की जड़: थाउज़ेंड एक्स.",
+     "cap": "Bilva, tulsi, peepal ki jad: thousand X."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "ganga",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "trans": "whip",
+   "caps": "type",
+   "pops": [
+    {
+     "at": "choti",
+     "sticker": "🏔️",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "फिर मंदिर, तीर्थ, सात गंगाएँ, समुंदर का किनारा, और सबसे ऊपर? पहाड़ की चोटी.",
+     "cap": "Phir mandir, teerth, saat Gangaayein, samundar ka kinaara, aur sabse upar? Pahaad ki choti."
+    }
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "hermit",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "trans": "zoom",
+   "top": "PLOT TWIST",
+   "title": "JAHAN MANN LAGE",
+   "hl": "MANN",
+   "sfx": [
+    "riser"
+   ],
+   "fx": [
+    "rays"
+   ],
+   "lines": [
+    {
+     "hi": "ट्विस्ट: इन सबसे बड़ी जगह? जहाँ मन लगे.",
+     "cap": "Twist: in sabse badi jagah? Jahan mann lage."
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "couple",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "lines": [
+    {
+     "hi": "और थोड़ा हो या बहुत, भगवान को अर्पण करके किया, तो फल ज़रूर मिलता है.",
+     "cap": "Aur thoda ho ya bahut, Bhagwan ko arpan karke kiya, toh phal zaroor milta hai."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "night",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "box",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "येन केनापि",
+     "en": "kaise bhi"
+    },
+    {
+     "sa": "अल्पं वा",
+     "en": "thoda"
+    },
+    {
+     "sa": "बहु",
+     "en": "bahut"
+    },
+    {
+     "sa": "देवतार्पणबुद्ध्या",
+     "en": "Bhagwan ko arpan ki bhaavna se"
+    },
+    {
+     "sa": "कल्पते",
+     "en": "phal deta hai"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "पैसे नहीं? तो मंत्र और जप से पूजो. वो भी यज्ञ है.",
+     "cap": "Paise nahi? Toh mantra aur jap se poojo. Woh bhi yagya hai."
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "linga",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Mitti ki murti, poori puja",
+    "art": "home"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "अगला एपिसोड: मिट्टी की मूर्ति की पूजा. फ़ॉलो करो.",
+     "cap": "Agla episode: mitti ki murti ki puja. Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "An upbeat Raga Desh santoor track from Instagram's library",
+  "Any trending 'leaderboard' or ranking audio"
+ ],
+ "caption": "Ghar 1x, gaushala 10x, pahaad ki choti sabse upar. Par twist hai. 🏔️\n\nShiva Purana, Episode 15: jahan mann lage. Chapter 15 of the Vidyeshvara Samhita, on place, time and recipient. Worship in a pure house gives its normal fruit; a cowshed ten times more; a water bank ten times more again; the root of a bilva, tulasi or ashvattha ten times more; then a temple, a tirtha, the seven Gangas (Ganga, Godavari, Kaveri, Tamraparni, Sindhu, Sarayu, Reva), the seashore and the mountain top. Greater than all is the place where the mind delights (15.2-6). One who has nothing may worship by speech (mantra, hymn, japa) or by body (pilgrimage, vows) (15.56-57). Whatever is offered, little or much, with the thought of offering it to the deity, bears fruit (15.58).\n\n“येन केनाप्युपायेन ह्यल्पं वा यदि वा बहु । देवतार्पणबुद्ध्या च कृतं भोगाय कल्पते ॥”\nShiva Purana, Vidyeshvara Samhita 15.58\n\n“By whatever means, whether little or much, what is done with the thought of offering it to the deity bears fruit.”\n\nKal Episode 16: mitti ki murti ki puja.",
+ "hashtags": [
+  "#ShivaPurana",
+  "#Puja",
+  "#Teerth",
+  "#Bhakti",
+  "#Hinglish",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode15",
+  "#Reels"
+ ]
+}

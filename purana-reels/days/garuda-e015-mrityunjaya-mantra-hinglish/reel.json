@@ -1,0 +1,360 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "KAL EPISODE 16",
+ "day": 15,
+ "ep": 15,
+ "slug": "garuda-e015-mrityunjaya-mantra-hinglish",
+ "purana": "garuda",
+ "title": "Episode 15 (Hinglish): Mrityunjaya mantra",
+ "tag": "GARUDA PURANA",
+ "icon": "🦅",
+ "journey": {
+  "label": "Achara Kanda",
+  "chapter": 18,
+  "of": 240
+ },
+ "bpm": 112,
+ "raga": "bhairavi",
+ "seed": 1552,
+ "verse": {
+  "purana": "garuda",
+  "book": "1",
+  "chapter": 18,
+  "verse": 7,
+  "sanskrit": "जपेदष्टसहस्रं वै त्रिसन्ध्यं मासमेकतः ।\nजरामृत्युमहाव्याधिशत्रुच्छिवशान्तिदम् ॥",
+  "iast": "japed aṣṭasahasraṃ vai trisandhyaṃ māsam ekataḥ |\njarāmṛtyumahāvyādhiśatrucchivaśāntidam ||",
+  "translation": "Let one chant it eight thousand times at the three twilights for one month; it brings peace from old age, death, great illness and enemies.",
+  "hindi": "एक महीने तक तीनों संध्याओं में आठ हज़ार बार जप करे; यह जरा, मृत्यु, महाव्याधि और शत्रुओं से शांति देने वाला है।",
+  "claim": "GARUDA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "GARUDA PURANA · ACHARA KANDA 18.7",
+  "ref": "Garuda Purana, Achara Kanda 18.7"
+ },
+ "art": {
+  "avatars": {
+   "lib": "das_avataras",
+   "path": "art/avatars.jpg"
+  },
+  "garuda": {
+   "lib": "garuda_kalighat",
+   "path": "art/garuda.jpg"
+  },
+  "shiva": {
+   "lib": "shiva_mahadeva_kashmir",
+   "path": "art/shiva.jpg"
+  },
+  "linga": {
+   "lib": "ekamukhalinga",
+   "path": "art/linga.jpg"
+  },
+  "lotus": {
+   "lib": "divine_couple_lotus",
+   "path": "art/lotus.jpg"
+  },
+  "bundi": {
+   "lib": "vishnu_garuda_bundi",
+   "path": "art/bundi.jpg"
+  },
+  "mahakala": {
+   "lib": "mahakala",
+   "path": "art/mahakala.jpg"
+  },
+  "sun": {
+   "lib": "surya_puja_girl",
+   "path": "art/sun.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "avatars",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.2
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "avatars",
+    "text": "Bina roop ka Vishnu, aur 12 Aditya."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: बिना रूप का विष्णु. आज: मौत को जीतने वाला.",
+     "cap": "Pichhli baar: bina roop ka Vishnu. Aaj: maut ko jeetne wala."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "garuda",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.6
+    ],
+    [
+     0.5,
+     0.45,
+     1.25
+    ]
+   ],
+   "trans": "zoom",
+   "top": "STORY TIME",
+   "title": "GARUDA BANE TEACHER",
+   "hl": "TEACHER",
+   "fx": [
+    "shake"
+   ],
+   "pops": [
+    {
+     "at": "Garuda",
+     "sticker": "🦅",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "आज गरुड़ ख़ुद टीचर हैं, और स्टूडेंट? उनके पिता, कश्यप.",
+     "cap": "Aaj Garuda khud teacher hain, aur student? Unke pita, Kashyap."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "shiva",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "caps": "type",
+   "fx": [
+    "ink"
+   ],
+   "lines": [
+    {
+     "hi": "लेसन: मृत्युंजय की पूजा. अमृतेश्वर का तीन अक्षर वाला महामंत्र.",
+     "cap": "Lesson: Mrityunjaya ki puja. Amriteshvar ka teen akshar wala mahamantra."
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "linga",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "lines": [
+    {
+     "hi": "एक महीना, तीनों संध्या, आठ हज़ार जप.",
+     "cap": "Ek mahina, teenon sandhya, aath hazaar jap."
+    },
+    {
+     "hi": "पुराण कहता है: बुढ़ापा, मौत, बड़ी बीमारी और दुश्मन, सबसे शांति.",
+     "cap": "Purana kehta hai: budhaapa, maut, badi bimaari aur dushman, sabse shaanti."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "bundi",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "box",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "अष्टसहस्रम्",
+     "en": "aath hazaar"
+    },
+    {
+     "sa": "त्रिसन्ध्यम्",
+     "en": "subah, dopahar, shaam"
+    },
+    {
+     "sa": "मासम्",
+     "en": "ek mahina"
+    },
+    {
+     "sa": "जरा",
+     "en": "budhaapa"
+    },
+    {
+     "sa": "महाव्याधि",
+     "en": "badi bimaari"
+    },
+    {
+     "sa": "शान्तिदम्",
+     "en": "shaanti dene wala"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "त्रिसंध्यम्: सुबह, दोपहर, शाम. शान्तिदम्: शांति देने वाला.",
+     "cap": "Trisandhyam: subah, dopahar, shaam. Shaantidam: shaanti dene wala."
+    }
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "lotus",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "riser"
+   ],
+   "quiz": {
+    "q": "Dhyaan mein Amriteshvar ke haath mein kya hai?",
+    "options": [
+     "Amrit ka kalash",
+     "Trishul"
+    ],
+    "answer": 0,
+    "reveal": 0.6
+   },
+   "lines": [
+    {
+     "hi": "क्विज़: ध्यान में, सफ़ेद कमल पर बैठे अमृतेश्वर के हाथ में क्या है? अमृत का कलश.",
+     "cap": "Quiz: dhyaan mein, safed kamal par baithe Amriteshvar ke haath mein kya hai? Amrit ka kalash."
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "mahakala",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "badge": {
+    "text": "Puja ke 30+ steps",
+    "emoji": "📋",
+    "color": "blue",
+    "ref": "18.8-10"
+   },
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash"
+   ],
+   "lines": [
+    {
+     "hi": "और पूजा? आवाहन से विसर्जन तक, तीस से ज़्यादा स्टेप्स.",
+     "cap": "Aur puja? Aavaahan se visarjan tak, tees se zyaada steps."
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "garuda",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Saanp ka zeher aur Garuda vidya",
+    "art": "bundi"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "अगला एपिसोड: साँप का ज़हर और गरुड़ विद्या. फ़ॉलो करो.",
+     "cap": "Agla episode: saanp ka zeher aur Garuda vidya. Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "A slow Raga Bhairavi shehnai track from Instagram's library",
+  "Any trending 'story time' audio"
+ ],
+ "caption": "Garuda teacher, Kashyap student: maut ko jeetne ka mantra. 🦅\n\nGaruda Purana, Episode 15: Mrityunjaya mantra. Chapter 18 of the Achara Kanda. Suta tells the worship of Mrityunjaya as Garuda taught it to Kashyapa (18.1): the three-syllable great mantra of Amritesha (18.2-3). Meditate on Amriteshvara seated on a white lotus, granting boons and fearlessness, holding a pot of nectar in two hands, with the goddess Amrita beside him (18.5-6). Chant it eight thousand times at the three twilights for a month (18.7). The worship runs from invocation to farewell in more than thirty steps (18.8-10).\n\n“जपेदष्टसहस्रं वै त्रिसन्ध्यं मासमेकतः । जरामृत्युमहाव्याधिशत्रुच्छिवशान्तिदम् ॥”\nGaruda Purana, Achara Kanda 18.7\n\n“Let one chant it eight thousand times at the three twilights for one month; it brings peace from old age, death, great illness and enemies.”\n\nThis is what the text says, as devotional tradition; it is not medical advice.\n\nKal Episode 16: Garuda vidya.",
+ "hashtags": [
+  "#GarudaPurana",
+  "#Mrityunjaya",
+  "#Mantra",
+  "#Amriteshvara",
+  "#Hinglish",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode15",
+  "#Reels"
+ ]
+}
