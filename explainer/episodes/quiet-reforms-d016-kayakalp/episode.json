@@ -1,0 +1,1105 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "Quiet Reforms D16",
+  "title": "The Clean Prize: Kayakalp and LaQshya",
+  "format": "explainer",
+  "look": "collage",
+  "category": "The Quiet Reforms: India 2014-2026",
+  "rating": "general",
+  "music": "collage",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "logline": "Day 16 of The Quiet Reforms. Since 2015, Kayakalp has paid government hospitals to compete on cleanliness, growing from 97 rewarded facilities to 26,510; LaQshya did the same for labour rooms. But evaluators found hospitals clean up for the visit and slip back, and outcomes are barely measured.",
+  "source": "Lok Sabha replies (Jul-Aug 2024); PIB; PRC IEG Delhi (2020); GIPE (2023); BMC Pregnancy and Childbirth (2024).",
+  "disclaimer": "Original animation, voice and music. Figures as of the dates cited. Not affiliated with any government body or channel.",
+  "width": 1280,
+  "height": 720
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "role": "Calm, curious guide",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-prize",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "sheet",
+     "kind": "clip",
+     "x": 360,
+     "y": 340,
+     "w": 420,
+     "h": 460,
+     "rot": -2,
+     "head": "Scored out of 100",
+     "text": "Upkeep. Sanitation.\nWaste. [[Infection control]].\nSupport services.\nHygiene promotion.",
+     "size": 24,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 930,
+     "y": 280,
+     "text": "A PRIZE FOR CLEAN",
+     "size": 46,
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 930,
+     "y": 460,
+     "text": "Up to [[₹50 lakh]] for the\ncleanest district hospital",
+     "size": 30,
+     "card": true,
+     "in": 1,
+     "d": 1.8,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Kayakalp guidelines, MoHFW",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Since twenty fifteen, India's government hospitals have been competing in an unusual contest. Every ward, toilet and waste bin is scored against a checklist: upkeep, sanitation, waste, infection control."
+    },
+    {
+     "text": "The prize is real money. The cleanest district hospital in a large state can win fifty lakh rupees. The scheme is called Kayakalp, which means transformation."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-q",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 640,
+     "y": 230,
+     "value": 0,
+     "suffix": "",
+     "size": 110,
+     "color": "#ffd23f",
+     "label": "facilities rewarded in 2023-24",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 26510,
+       "d": 0.3,
+       "t": 1.8
+      }
+     }
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 520,
+     "text": "DOES CLEAN STAY CLEAN?",
+     "size": 46,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Lok Sabha reply, 26 Jul 2024",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "In its first year, ninety seven hospitals earned an award. By twenty twenty-three to twenty-four, more than twenty six thousand health facilities were rewarded."
+    },
+    {
+     "text": "That's a lot of trophies. The question is whether the shine lasts after the inspectors leave."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "ctitle",
+   "kicker": "The Quiet Reforms · Day 16",
+   "title": "THE CLEAN PRIZE",
+   "sub": "Paying hospitals to compete on hygiene",
+   "by": "An explainer on Kayakalp and LaQshya, 2015-2026",
+   "dur": 5.5,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "cchapter",
+   "num": 1,
+   "kicker": "Part one",
+   "title": "Nobody was\nrewarded",
+   "sub": "Why a prize",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p1-why",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": "",
+     "size": 90,
+     "color": "#5ec8e5",
+     "label": "hospitals entered in year one",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 716,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": "",
+     "size": 90,
+     "color": "#ffd23f",
+     "label": "won an award",
+     "in": 0,
+     "d": 1.8,
+     "keys": {
+      "0": {
+       "value": 97,
+       "d": 1.8,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "Launched 15 May 2015, riding on Swachh Bharat",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, 12 Jan 2021; Lok Sabha reply, 26 Jul 2024",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Dirty government hospitals were an old complaint. Patients avoided them, and infections spread inside them. But a hospital that cleaned up got nothing extra for it."
+    },
+    {
+     "text": "So in May twenty fifteen, riding on the Swachh Bharat campaign, the health ministry turned cleanliness into a competition. Seven hundred and sixteen district and central hospitals entered in the first year, and ninety seven made the grade."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "cchapter",
+   "num": 2,
+   "kicker": "Part two",
+   "title": "Score, check,\nscore again",
+   "sub": "How it works",
+   "color": "#2f6f8f",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p2-how",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "THE KAYAKALP LADDER",
+     "head": "Three checks",
+     "text": "1. Staff score their own\nhospital [[every quarter]].\n2. A [[peer]] hospital checks.\n3. A [[state team]] verifies.",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 230,
+     "text": "[[70%]] needed to\nbe considered",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 410,
+     "text": "Last year's winner must\nimprove [[5%]] to win again",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 1.8,
+     "anim": "rise"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 920,
+     "y": 580,
+     "text": "Money goes to the\n[[hospital and its team]]",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Kayakalp guidelines, MoHFW",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The design is a ladder of checks. Hospital staff score themselves every quarter. Then staff from another hospital come and score them. Finally, a state team checks the best ones."
+    },
+    {
+     "text": "Only facilities scoring seventy percent or more are considered, and last year's winner has to improve by another five percent to win again."
+    },
+    {
+     "text": "The prize money goes to the hospital's patient welfare committee, and part of it to the staff."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p2-laqshya",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": "%",
+     "size": 90,
+     "color": "#7bdc8c",
+     "label": "quality score to be certified",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 70,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": " lakh",
+     "prefix": "₹",
+     "size": 90,
+     "color": "#ffd23f",
+     "label": "for a medical college labour room",
+     "in": 0,
+     "d": 1.8,
+     "keys": {
+      "0": {
+       "value": 6,
+       "d": 1.8,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "LaQshya, Dec 2017: the same idea for labour rooms",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, 15 Mar 2018; NHSRC LaQshya incentive note",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "In December twenty seventeen, the ministry applied the same idea to the most dangerous room in any hospital: the labour room. The scheme is called LaQshya."
+    },
+    {
+     "text": "Labour rooms and maternity operation theatres that score seventy percent on national quality standards get certified, and earn up to six lakh rupees, but only if at least eighty percent of mothers say they were satisfied."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "cchapter",
+   "num": 3,
+   "kicker": "Part three",
+   "title": "What it\ndelivered",
+   "sub": "The numbers",
+   "color": "#3f7a4a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p3-numbers",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "g",
+     "type": "gbars",
+     "x": 400,
+     "y": 380,
+     "w": 480,
+     "h": 300,
+     "max": 28000,
+     "unit": "",
+     "grow": 0,
+     "anim": "fade",
+     "series": [
+      {
+       "name": "",
+       "color": "#7bdc8c"
+      }
+     ],
+     "groups": [
+      {
+       "label": "15-16",
+       "vals": [
+        97
+       ]
+      },
+      {
+       "label": "17-18",
+       "vals": [
+        2959
+       ]
+      },
+      {
+       "label": "19-20",
+       "vals": [
+        7603
+       ]
+      },
+      {
+       "label": "21-22",
+       "vals": [
+        13915
+       ]
+      },
+      {
+       "label": "23-24",
+       "vals": [
+        26510
+       ]
+      }
+     ],
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "grow": 1.4,
+       "d": 0.4,
+       "t": 2.5
+      }
+     }
+    },
+    {
+     "id": "gl",
+     "type": "text",
+     "x": 400,
+     "y": 140,
+     "text": "Facilities rewarded under Kayakalp",
+     "size": 24,
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade"
+    },
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 960,
+     "y": 250,
+     "value": 0,
+     "suffix": "",
+     "size": 64,
+     "color": "#ffd23f",
+     "label": "labour rooms certified by Dec 2022",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 644,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "t",
+     "type": "stat",
+     "x": 960,
+     "y": 480,
+     "value": 0,
+     "suffix": "",
+     "size": 64,
+     "color": "#5ec8e5",
+     "label": "maternity theatres certified",
+     "in": 1,
+     "d": 1.6,
+     "keys": {
+      "1": {
+       "value": 504,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Lok Sabha reply, 26 Jul 2024; BMC Pregnancy and Childbirth, 2024",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The contest spread fast. Rewarded facilities went from ninety seven, to about three thousand, to nearly fourteen thousand, and then to more than twenty six thousand, most of them small primary centres."
+    },
+    {
+     "text": "LaQshya grew more slowly. By December twenty twenty-two, six hundred and forty four labour rooms and five hundred and four maternity theatres had national certification, about half of those targeted."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-side",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": "%",
+     "size": 80,
+     "color": "#ff8fab",
+     "label": "Sultanpur hospital, baseline score",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 27,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "dp": 1,
+     "suffix": "%",
+     "size": 80,
+     "color": "#7bdc8c",
+     "label": "its score in the award year",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 74.2,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "15 award-winning UP facilities, studied in 2020",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Population Research Centre, IEG Delhi, for MoHFW, Feb 2020",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Inside individual hospitals, the jumps can be big. A ministry-funded study of fifteen award-winning facilities in Uttar Pradesh found the district hospital in Sultanpur went from a score of twenty seven percent to seventy four."
+    },
+    {
+     "text": "Staff there rated infection control as transformed, from below two out of five before Kayakalp to above four after."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch4",
+   "style": "cchapter",
+   "num": 4,
+   "kicker": "Part four",
+   "title": "The catch",
+   "sub": "Clean for the visit",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p4-visit",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": "%",
+     "size": 90,
+     "color": "#ff8fab",
+     "label": "of PHCs: the money didn't motivate them",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 60,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": "%",
+     "size": 90,
+     "color": "#5ec8e5",
+     "label": "sanitation score, one tribal PHC",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 15,
+       "d": 1.6,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 640,
+     "y": 510,
+     "text": "Staff: after the visit, it\n[[switches back]]",
+     "size": 28,
+     "card": "#fbf7ee",
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PRC IEG Delhi, 2020; GIPE Pune, Nandurbar study, 2023",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Now the catch. That same study heard a warning from staff themselves: once the inspection visit is over, the hospital switches back to its old conditions. Visit dates were announced in advance, and the authors called the effects transient."
+    },
+    {
+     "text": "About sixty percent of primary health centres said the prize money didn't motivate them, because little of it reached them. And in tribal Nandurbar, in Maharashtra, one primary centre scored just fifteen percent on sanitation."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p4-audit",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "READ THE FINE PRINT",
+     "head": "What evaluators found",
+     "text": "Self-scores: [[lenient]].\nPatients: [[not surveyed]].\nStaff and sweepers:\n[[short almost everywhere]].",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 260,
+     "text": "Scores measure\n[[checklists]], not cures",
+     "size": 28,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 470,
+     "text": "LaQshya's effect:\nevidence [[insufficient]]",
+     "size": 28,
+     "card": true,
+     "in": 1,
+     "d": 2.5,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PRC IEG Delhi, 2020; BMC Pregnancy and Childbirth, 2024",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Evaluators found that hospitals score themselves leniently, that patients weren't asked, and that staff and sanitation workers were short almost everywhere."
+    },
+    {
+     "text": "And a score is a checklist, not a health outcome. A twenty twenty-four review of LaQshya found the evidence on whether it saves mothers and babies insufficient to judge, with only a few small studies of results."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 200,
+     "text": "A PRIZE IS NOT A HABIT",
+     "size": 46,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q1",
+     "type": "label",
+     "x": 640,
+     "y": 380,
+     "text": "Surprise visits instead of scheduled ones?",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q2",
+     "type": "label",
+     "x": 640,
+     "y": 470,
+     "text": "Ask patients, not just staff?",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q3",
+     "type": "label",
+     "x": 640,
+     "y": 560,
+     "text": "Track infections, not just checklists?",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 3.2,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Kayakalp did something rare. It made government hospitals compete, and tens of thousands of them now chase a cleanliness score every year."
+    },
+    {
+     "text": "The open questions are about what happens between visits. Would surprise inspections tell a different story? Why not ask patients? And could the score one day track infections, instead of mops and signboards?"
+    },
+    {
+     "text": "",
+     "dur": 2.0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "cend",
+   "title": "THE QUIET REFORMS",
+   "dur": 12,
+   "credits": [
+    "# Day 16: Kayakalp and LaQshya",
+    "",
+    "# Sources",
+    "Lok Sabha Unstarred Questions 855 (26 July 2024) and 2018 (2 August 2024)",
+    "PIB, 12 January 2021 and 15 March 2018; Kayakalp guidelines; NHSRC LaQshya incentive note",
+    "Population Research Centre, IEG Delhi, Qualitative assessment of Kayakalp, February 2020",
+    "GIPE Pune, Kayakalp study, Nandurbar, 2023; BMC Pregnancy and Childbirth, 2024",
+    "",
+    "# Made with",
+    "Original paper-collage animation, voice and music",
+    "Figures as of the dates cited. Not affiliated with any government body or channel."
+   ]
+  }
+ ]
+}
