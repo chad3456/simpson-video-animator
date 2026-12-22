@@ -1,0 +1,356 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "KAL EPISODE 17",
+ "day": 16,
+ "ep": 16,
+ "slug": "garuda-e016-main-hi-garuda-hoon-hinglish",
+ "purana": "garuda",
+ "title": "Episode 16 (Hinglish): main hi Garuda hoon",
+ "tag": "GARUDA PURANA",
+ "icon": "🦅",
+ "journey": {
+  "label": "Achara Kanda",
+  "chapter": 19,
+  "of": 240
+ },
+ "bpm": 144,
+ "raga": "marwa",
+ "seed": 1662,
+ "verse": {
+  "purana": "garuda",
+  "book": "1",
+  "chapter": 19,
+  "verse": 26,
+  "sanskrit": "गरुडो ऽहमिति ध्यात्वा कुर्याद्विषहरीं क्रियाम् ।\nहंमन्त्रं गात्रविन्यस्तं विषादिहरमीरितम् ॥",
+  "iast": "garuḍo 'ham iti dhyātvā kuryād viṣaharīṃ kriyām |\nhaṃmantraṃ gātravinyastaṃ viṣādiharam īritam ||",
+  "translation": "Meditating 'I am Garuda', one should perform the rite that removes poison; the mantra 'ham', placed on the limbs, is said to remove poison and the like.",
+  "hindi": "'मैं गरुड़ हूँ' ऐसा ध्यान करके विष हरने की क्रिया करे; शरीर के अंगों पर न्यास किया गया 'हं' मंत्र विष आदि को हरने वाला कहा गया है।",
+  "claim": "GARUDA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "GARUDA PURANA · ACHARA KANDA 19.26",
+  "ref": "Garuda Purana, Achara Kanda 19.26"
+ },
+ "art": {
+  "garuda": {
+   "lib": "garuda_kalighat",
+   "path": "art/garuda.jpg"
+  },
+  "shiva": {
+   "lib": "shiva_mahadeva_kashmir",
+   "path": "art/shiva.jpg"
+  },
+  "bundi": {
+   "lib": "vishnu_garuda_bundi",
+   "path": "art/bundi.jpg"
+  },
+  "bihar": {
+   "lib": "vishnu_garuda_bihar",
+   "path": "art/bihar.jpg"
+  },
+  "ananta": {
+   "lib": "vishnu_ananta",
+   "path": "art/ananta.jpg"
+  },
+  "cows": {
+   "lib": "krishna_cows",
+   "path": "art/cows.jpg"
+  },
+  "bhairava": {
+   "lib": "trikala_bhairava",
+   "path": "art/bhairava.jpg"
+  },
+  "linga": {
+   "lib": "ekamukhalinga",
+   "path": "art/linga.jpg"
+  },
+  "sculpt": {
+   "lib": "shiva_temple_sculptures",
+   "path": "art/sculpt.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "linga",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "garuda",
+    "text": "Mrityunjaya: Garuda bane teacher."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: मृत्युंजय मंत्र. आज: गरुड़ विद्या, जो शिव ने सिखाई.",
+     "cap": "Pichhli baar: Mrityunjaya mantra. Aaj: Garuda vidya, jo Shiva ne sikhaayi."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "bundi",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.6
+    ],
+    [
+     0.5,
+     0.45,
+     1.25
+    ]
+   ],
+   "trans": "zoom",
+   "top": "GARUDA VIDYA",
+   "title": "SAANP VS GARUDA",
+   "hl": "GARUDA",
+   "fx": [
+    "glitch"
+   ],
+   "pops": [
+    {
+     "at": "saanp",
+     "sticker": "🐍",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "साँप का दुश्मन नंबर वन कौन? गरुड़. और यह पूरा चैप्टर उसी पर है.",
+     "cap": "Saanp ka dushman number one kaun? Garuda. Aur yeh poora chapter usi par hai."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "ananta",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.45
+    ]
+   ],
+   "caps": "type",
+   "trans": "whip",
+   "lines": [
+    {
+     "hi": "एपिसोड बारह याद है? मैं ही विष्णु हूँ. आज का वर्ज़न: मैं ही गरुड़ हूँ.",
+     "cap": "Episode baarah yaad hai? Main hi Vishnu hoon. Aaj ka version: main hi Garuda hoon."
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "garuda",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "lines": [
+    {
+     "hi": "मैं गरुड़ हूँ, ऐसा ध्यान करके, विष हरने की क्रिया करो.",
+     "cap": "Main Garuda hoon, aisa dhyaan karke, vish harne ki kriya karo."
+    },
+    {
+     "hi": "अंगों पर हं मंत्र, विष हरने वाला.",
+     "cap": "Angon par ham mantra, vish harne wala."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "bihar",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "box",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "गरुडो ऽहम्",
+     "en": "main Garuda hoon"
+    },
+    {
+     "sa": "ध्यात्वा",
+     "en": "dhyaan karke"
+    },
+    {
+     "sa": "विषहरीम्",
+     "en": "zeher harne wali"
+    },
+    {
+     "sa": "गात्र",
+     "en": "shareer ke ang"
+    },
+    {
+     "sa": "विन्यस्तम्",
+     "en": "rakha hua, nyaas"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "न्यास: मंत्र को शरीर के अंगों पर रखना.",
+     "cap": "Nyaas: mantra ko shareer ke angon par rakhna."
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "sculpt",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.45
+    ]
+   ],
+   "badge": {
+    "text": "Real life: turant hospital!",
+    "emoji": "🚑",
+    "color": "red",
+    "ref": "SAFETY FIRST"
+   },
+   "sfx": [
+    "scratch"
+   ],
+   "fx": [
+    "shake"
+   ],
+   "lines": [
+    {
+     "hi": "पर रियल लाइफ़ में साँप काटे, तो मंत्र नहीं, सीधे हॉस्पिटल. एंटी-वेनम ही इलाज है.",
+     "cap": "Par real life mein saanp kaate, toh mantra nahi, seedhe hospital. Anti-venom hi ilaaj hai."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "cows",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "trans": "zoom",
+   "top": "WEIRD FACT",
+   "title": "KHET MEIN 8 KHOONTE",
+   "hl": "8",
+   "sfx": [
+    "whoosh"
+   ],
+   "fx": [
+    "flash"
+   ],
+   "lines": [
+    {
+     "hi": "अगला चैप्टर: खैर की लकड़ी के आठ खूँटे, खेत में गाड़ो. बिजली से बचाव, ऐसा पुराण कहता है.",
+     "cap": "Agla chapter: khair ki lakdi ke aath khoonte, khet mein gaado. Bijli se bachaav, aisa Purana kehta hai."
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "bhairava",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Shiva ke paanch mukh",
+    "art": "linga"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "अगला एपिसोड: शिव के पाँच मुख. फ़ॉलो करो.",
+     "cap": "Agla episode: Shiva ke paanch mukh. Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "A tense Raga Marwa track with been (snake-charmer pipe) from Instagram's library",
+  "Any trending 'versus' or battle audio"
+ ],
+ "caption": "Saanp vs Garuda. Aur mantra: main hi Garuda hoon. 🦅🐍\n\nGaruda Purana, Episode 16: main hi Garuda hoon. Chapters 19 and 20 of the Achara Kanda. Suta gives the Garuda vidya against snake poison that Shiva taught (19.1), with its mantras and nyasa (placing syllables on the body). The key instruction: meditating 'I am Garuda', perform the rite that removes poison; the mantra 'ham' placed on the limbs removes poison (19.26), an echo of 'I am Vishnu' from chapter 14 (Episode 12). Chapter 20 gives protective mantras for weapons and fields, such as eight khadira-wood pegs, empowered with Garuda's mantras, buried in a field against lightning (20.8-9).\n\n“गरुडो ऽहमिति ध्यात्वा कुर्याद्विषहरीं क्रियाम् । हंमन्त्रं गात्रविन्यस्तं विषादिहरमीरितम् ॥”\nGaruda Purana, Achara Kanda 19.26 (GRETIL reads 'viṣaharāṃ (rīṃ)'; we print the corrected 'viṣaharīṃ')\n\n“Meditating 'I am Garuda', one should perform the rite that removes poison; the mantra 'ham', placed on the limbs, is said to remove poison and the like.”\n\nSafety: this is devotional text, not medical advice. If a snake bites, go to a hospital immediately; anti-venom is the treatment.\n\nKal Episode 17: Shiva ke paanch mukh.",
+ "hashtags": [
+  "#GarudaPurana",
+  "#Garuda",
+  "#GarudaVidya",
+  "#Mantra",
+  "#Hinglish",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode16",
+  "#Reels"
+ ]
+}

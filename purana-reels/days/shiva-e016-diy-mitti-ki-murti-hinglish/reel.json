@@ -1,0 +1,389 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "KAL EPISODE 17",
+ "day": 16,
+ "ep": 16,
+ "slug": "shiva-e016-diy-mitti-ki-murti-hinglish",
+ "purana": "shiva",
+ "title": "Episode 16 (Hinglish): DIY mitti ki murti",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "journey": {
+  "label": "Vidyeshvara Samhita",
+  "chapter": 16,
+  "of": 25
+ },
+ "bpm": 124,
+ "raga": "yaman",
+ "seed": 1661,
+ "verse": {
+  "purana": "shiva",
+  "book": "1",
+  "chapter": 16,
+  "verse": 16,
+  "sanskrit": "अभिषेकादात्मशुद्धिर्गंधात्पुण्यमवाप्यते ।\nआयुस्तृप्तिश्च नैवेद्याद्धूपादर्थमवाप्यते ॥",
+  "iast": "abhiṣekād ātmaśuddhir gandhāt puṇyam avāpyate |\nāyus tṛptiś ca naivedyād dhūpād artham avāpyate ||",
+  "translation": "From the ritual bath comes purity of the self; from sandal paste, merit; from the food offering, long life and contentment; from incense, wealth.",
+  "hindi": "अभिषेक से आत्मशुद्धि, गंध से पुण्य, नैवेद्य से आयु और तृप्ति, और धूप से धन प्राप्त होता है।",
+  "claim": "SHIVA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "SHIVA PURANA · VIDYESHVARA SAMHITA 16.16",
+  "ref": "Shiva Purana, Vidyeshvara Samhita 16.16"
+ },
+ "art": {
+  "hermit": {
+   "lib": "bharadvaja_hermitage",
+   "path": "art/hermit.jpg"
+  },
+  "ganga": {
+   "lib": "ganga_descent",
+   "path": "art/ganga.jpg"
+  },
+  "women": {
+   "lib": "women_linga_ragamala",
+   "path": "art/women.jpg"
+  },
+  "worship": {
+   "lib": "shiva_devi_worship",
+   "path": "art/worship.jpg"
+  },
+  "night": {
+   "lib": "shiva_puja_night",
+   "path": "art/night.jpg"
+  },
+  "ganesha": {
+   "lib": "ganesha_kalighat",
+   "path": "art/ganesha.jpg"
+  },
+  "couple": {
+   "lib": "shiva_parvati_chola",
+   "path": "art/couple.jpg"
+  },
+  "lotus": {
+   "lib": "divine_couple_lotus",
+   "path": "art/lotus.jpg"
+  },
+  "linga": {
+   "lib": "linga_banyan",
+   "path": "art/linga.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "hermit",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "hermit",
+    "text": "Sabse badi jagah: jahan mann lage."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: पूजा की सही जगह. आज: DIY, अपने हाथ से भगवान.",
+     "cap": "Pichhli baar: puja ki sahi jagah. Aaj: DIY, apne haath se Bhagwan."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "ganga",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.6
+    ],
+    [
+     0.5,
+     0.5,
+     1.25
+    ]
+   ],
+   "trans": "zoom",
+   "top": "DIY TUTORIAL",
+   "title": "MITTI KI MURTI",
+   "hl": "MITTI",
+   "fx": [
+    "ink"
+   ],
+   "pops": [
+    {
+     "at": "mitti",
+     "sticker": "🏺",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "स्टेप वन: नदी, तालाब या कुएँ के पानी के अंदर से मिट्टी लो.",
+     "cap": "Step one: nadi, taalaab ya kuen ke paani ke andar se mitti lo."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "women",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "caps": "type",
+   "trans": "whip",
+   "lines": [
+    {
+     "hi": "स्टेप टू: दूध से गूँथो, हाथ से मूर्ति बनाओ, कमल आसन पर बिठाओ.",
+     "cap": "Step two: doodh se goontho, haath se murti banao, kamal aasan par bithao."
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "worship",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "badge": {
+    "text": "Mard aur aurat: dono ka adhikaar",
+    "emoji": "✅",
+    "color": "green",
+    "ref": "16.5"
+   },
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash"
+   ],
+   "lines": [
+    {
+     "hi": "और हाँ: मर्द और औरत, दोनों का अधिकार.",
+     "cap": "Aur haan: mard aur aurat, dono ka adhikaar."
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "night",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "lines": [
+    {
+     "hi": "हर स्टेप का रिवॉर्ड: अभिषेक से मन की शुद्धि, चंदन से पुण्य,",
+     "cap": "Har step ka reward: abhishek se mann ki shuddhi, chandan se punya,"
+    },
+    {
+     "hi": "नैवेद्य से लंबी उम्र, धूप से धन.",
+     "cap": "naivedya se lambi umar, dhoop se dhan."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "lotus",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "box",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "अभिषेकात्",
+     "en": "snaan karane se"
+    },
+    {
+     "sa": "आत्मशुद्धिः",
+     "en": "mann ki safaai"
+    },
+    {
+     "sa": "गंधात्",
+     "en": "chandan se"
+    },
+    {
+     "sa": "नैवेद्यात्",
+     "en": "bhog se"
+    },
+    {
+     "sa": "धूपात्",
+     "en": "dhoop se"
+    },
+    {
+     "sa": "अर्थम्",
+     "en": "dhan"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "अर्थम्: धन. यानी धूप जलाओ, बरकत पाओ.",
+     "cap": "Artham: dhan. Yaani dhoop jalao, barkat pao."
+    }
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "ganesha",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "riser"
+   ],
+   "quiz": {
+    "q": "Deepak jalane se kya milta hai?",
+    "options": [
+     "Gyaan",
+     "Paisa"
+    ],
+    "answer": 0,
+    "reveal": 0.6
+   },
+   "lines": [
+    {
+     "hi": "क्विज़: दीपक जलाने से क्या मिलता है? ज्ञान. पान से भोग.",
+     "cap": "Quiz: deepak jalaane se kya milta hai? Gyaan. Paan se bhog."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "couple",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "fx": [
+    "rays"
+   ],
+   "title": "MAA-BAAP KI SEVA",
+   "hl": "MAA-BAAP",
+   "lines": [
+    {
+     "hi": "और आख़िर में: देवी जगत की माँ, शिव पिता. माँ-बाप की सेवा, कृपा बढ़ाती है.",
+     "cap": "Aur aakhir mein: Devi jagat ki maa, Shiva pita. Maa-baap ki seva, kripa badhaati hai."
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "linga",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Omkaar aur panchakshar ka secret",
+    "art": "night"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "अगला एपिसोड: ओंकार और पंचाक्षर. फ़ॉलो करो.",
+     "cap": "Agla episode: Omkaar aur panchakshar. Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "A light Raga Yaman sitar track from Instagram's library",
+  "Any trending 'DIY tutorial' audio"
+ ],
+ "caption": "DIY: apne haath se mitti ki murti, aur har step ka reward. 🏺\n\nShiva Purana, Episode 16: DIY mitti ki murti. Chapter 16 of the Vidyeshvara Samhita, on worshipping an earthen image. Both men and women have the right to it (16.5). Take clay from inside the water of a river, pond or well, purify it with fragrant powder, knead it with milk and shape the image by hand, seated in the lotus posture (16.5-7). The ritual bath gives purity of the self, sandal paste merit, the food offering long life and contentment, incense wealth (16.16); the lamp knowledge, betel enjoyment (16.17). The Devi is the mother of the worlds and Shiva their father; serving these parents, grace grows (16.93).\n\n“अभिषेकादात्मशुद्धिर्गंधात्पुण्यमवाप्यते । आयुस्तृप्तिश्च नैवेद्याद्धूपादर्थमवाप्यते ॥”\nShiva Purana, Vidyeshvara Samhita 16.16\n\n“From the ritual bath comes purity of the self; from sandal paste, merit; from the food offering, long life and contentment; from incense, wealth.”\n\nKal Episode 17: Omkaar aur panchakshar.",
+ "hashtags": [
+  "#ShivaPurana",
+  "#ParthivaPuja",
+  "#DIY",
+  "#Puja",
+  "#Hinglish",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode16",
+  "#Reels"
+ ]
+}
