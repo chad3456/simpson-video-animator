@@ -1,0 +1,3202 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "Video essay",
+  "title": "Doom: The Case for the Perfect Tyrant",
+  "format": "explainer",
+  "look": "collage",
+  "category": "Comics: philosophy",
+  "rating": "general",
+  "content_note": "Discusses dictatorship, the deaths of the character's parents and a sacrifice in a comic, in stylised ink paintings. Nothing graphic.",
+  "music": "collage",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "logline": "An ink-painted video essay on Doctor Doom: his 1962 creation, the Romani boy behind the mask, the 'happy' dictatorship of Latveria, Plato, Hobbes and Schmitt, what real research says about benevolent autocrats and power, and why every time Doom wins, he loses.",
+  "source": "Marvel Comics 1962-2025; Plato; Hobbes; Schmitt; Popper; Easterly (2011); Sen (1999); Hogeveen, Inzlicht & Obhi (2014); Owen & Davidson (2009); Curtis (2016); Howe (2012).",
+  "disclaimer": "Original fan commentary with original art. Not affiliated with or endorsed by Marvel.",
+  "width": 1280,
+  "height": 720
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  },
+  "doom": {
+   "name": "Doom",
+   "voice": "am_onyx:0.6+bm_george:0.4",
+   "speed": 0.86
+  },
+  "reed": {
+   "name": "Reed",
+   "voice": "am_adam:0.5+bm_lewis:0.5",
+   "speed": 0.95
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-throne",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.08,
+     1.0
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      -14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "ink-throne0",
+     "type": "photo",
+     "x": 640,
+     "y": 360,
+     "in": 0,
+     "d": 0.0,
+     "src": "plates/throne.jpg",
+     "w": 1360,
+     "h": 765,
+     "sepia": false,
+     "frame": false,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Imagine a country where nobody is hungry. Where the streets are safe at night, the hospitals are free, and the trains really do run on time."
+    },
+    {
+     "text": "Now imagine the price. One man decides everything. You cannot vote him out. You cannot criticise him. And he wears an iron mask."
+    },
+    {
+     "text": "For more than sixty years, Marvel Comics has been running this thought experiment. Its name is Doctor Doom."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-question",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "q",
+     "type": "headline",
+     "x": 640,
+     "y": 230,
+     "in": 0,
+     "d": 0.3,
+     "text": "IF ONE MAN COULD END WAR,\nHUNGER AND DISEASE...",
+     "size": 46,
+     "bg": "#1d1b19",
+     "color": "#f4ecdc",
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q2",
+     "type": "hl",
+     "x": 640,
+     "y": 420,
+     "in": 1,
+     "d": 0.3,
+     "text": "...would you trade him [[your freedom]] for it?",
+     "size": 40,
+     "card": true,
+     "anim": "rise"
+    },
+    {
+     "id": "u",
+     "type": "scrib",
+     "x": 640,
+     "y": 450,
+     "in": 1,
+     "d": 2.4,
+     "kind": "underline",
+     "w": 520,
+     "h": 80,
+     "anim": "none",
+     "sfx": "marker",
+     "vol": 0.8
+    },
+    {
+     "id": "q3",
+     "type": "hl",
+     "x": 640,
+     "y": 590,
+     "in": 2,
+     "d": 0.3,
+     "text": "Doom says [[yes]]. He has said it since 1962.",
+     "size": 28,
+     "card": "#e7e2d3",
+     "anim": "rise"
+    }
+   ],
+   "lines": [
+    {
+     "text": "That is the question at the heart of the character. If one brilliant person could end war, hunger and disease, would you hand him your freedom in exchange?"
+    },
+    {
+     "text": "Doom's answer has been the same since 1962. Yes. Obviously. And give it to him now."
+    },
+    {
+     "text": "So let's take him seriously. Where he came from, what he believes, what real philosophers and real research say about rulers like him, and why the comics keep proving him wrong."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "ctitle",
+   "kicker": "A LUMEN video essay",
+   "title": "DOOM",
+   "sub": "The case for the perfect tyrant",
+   "by": "Victor von Doom, Marvel Comics, 1962 to today",
+   "dur": 6.0,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "cchapter",
+   "num": 1,
+   "kicker": "Part one",
+   "title": "Death in\nan iron mask",
+   "sub": "New York, 1962",
+   "color": "#2e5634",
+   "pal": "cream",
+   "dur": 4.2,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p1-creators",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "lee",
+     "type": "cut",
+     "x": 290,
+     "y": 330,
+     "in": 0,
+     "d": 0.3,
+     "who": "none",
+     "face": {
+      "hair": "swept",
+      "hairC": "grey",
+      "glasses": 1,
+      "mous": 1,
+      "brow": 0.2,
+      "eyes": "calm",
+      "coat": "#2f3a52",
+      "tie": "none",
+      "face": 1.0,
+      "mouth": 0.4
+     },
+     "name": "Stan Lee",
+     "role": "writer, editor",
+     "color": "#a3b8c9",
+     "w": 230,
+     "h": 280,
+     "rot": -3,
+     "anim": "drop",
+     "sfx": "paper",
+     "vol": 0.7
+    },
+    {
+     "id": "kirby",
+     "type": "cut",
+     "x": 590,
+     "y": 340,
+     "in": 0,
+     "d": 1.6,
+     "who": "none",
+     "face": {
+      "hair": "short",
+      "hairC": "dark",
+      "brow": -0.3,
+      "eyes": "narrow",
+      "coat": "#3a3a3a",
+      "tie": "none",
+      "face": 1.08,
+      "mouth": 0.1,
+      "jaw": 1.2
+     },
+     "name": "Jack Kirby",
+     "role": "artist, co-plotter",
+     "color": "#c9b893",
+     "w": 230,
+     "h": 280,
+     "rot": 2,
+     "anim": "drop",
+     "sfx": "paper",
+     "vol": 0.7
+    },
+    {
+     "id": "ff5",
+     "type": "sheet",
+     "x": 980,
+     "y": 340,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise",
+     "sfx": "paper",
+     "vol": 0.7,
+     "w": 340,
+     "h": 440,
+     "kind": "clip",
+     "kicker": "APRIL 1962",
+     "head": "FANTASTIC FOUR\n#5",
+     "text": "Prisoners of\n[[Doctor Doom]]!",
+     "fill": 5,
+     "rot": 3,
+     "tape": true
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Fantastic Four #5, cover date July 1962",
+     "in": 0,
+     "d": 0.8,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Doom first appears in Fantastic Four number five, on newsstands in April 1962. He is created by the writer and editor Stan Lee and the artist Jack Kirby."
+    },
+    {
+     "text": "Lee said he chose the name because it was eloquent in its simplicity, and magnificent in its implied menace."
+    },
+    {
+     "text": "Kirby, a Second World War infantry veteran, had something older in mind."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p1-death",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      -14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "ink-kirby0",
+     "type": "photo",
+     "x": 640,
+     "y": 360,
+     "in": 0,
+     "d": 0.0,
+     "src": "plates/kirby.jpg",
+     "w": 1360,
+     "h": 765,
+     "sepia": false,
+     "frame": false,
+     "anim": "fade"
+    },
+    {
+     "id": "k",
+     "type": "hl",
+     "x": 640,
+     "y": 640,
+     "in": 0,
+     "d": 1.2,
+     "text": "\"the classic conception of [[Death]]\"",
+     "size": 30,
+     "card": true,
+     "anim": "rise",
+     "by": "Jack Kirby, interview, 1987"
+    }
+   ],
+   "lines": [
+    {
+     "text": "In a 1987 interview, Kirby said Doom was the classic conception of Death. The armour and the hood came from that idea, and from the old story of the Man in the Iron Mask."
+    },
+    {
+     "text": "He is not a bank robber or a gangster. From the start he is a monarch, with a castle, a country, and diplomatic immunity."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p1-scar",
+   "bg": {
+    "kind": "paperc",
+    "pal": "news"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 640,
+     "y": 170,
+     "in": 0,
+     "d": 0.3,
+     "text": "The injury: [[a cut on his chin]].",
+     "size": 38,
+     "card": true,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 640,
+     "y": 330,
+     "in": 1,
+     "d": 0.3,
+     "text": "The response: [[a mask for the rest of his life]].",
+     "size": 38,
+     "card": true,
+     "anim": "rise"
+    },
+    {
+     "id": "arr",
+     "type": "scrib",
+     "x": 360,
+     "y": 200,
+     "in": 1,
+     "d": 0.2,
+     "kind": "arrow",
+     "w": 0,
+     "h": 80,
+     "anim": "none",
+     "sfx": "marker",
+     "vol": 0.8,
+     "x2": 0,
+     "y2": 110
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 640,
+     "y": 520,
+     "in": 2,
+     "d": 0.3,
+     "text": "\"He gets a cut on his chin!\"",
+     "size": 32,
+     "card": "#f7e9a3",
+     "anim": "rise",
+     "by": "Jack Kirby, 1992"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Kirby interviews, 1987 and 1992; origin in Fantastic Four Annual #2 (1964)",
+     "in": 0,
+     "d": 0.8,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "And then there is the face. In later interviews Kirby said that the accident which scarred Doom left him with almost nothing. A small cut on his chin."
+    },
+    {
+     "text": "Doom's own perfectionism did the rest. A man who could not bear one flaw decided to hide his entire face, forever."
+    },
+    {
+     "text": "Remember that small scar. It is the key to everything that follows."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p1-mask",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      -14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "ink-mask0",
+     "type": "photo",
+     "x": 640,
+     "y": 360,
+     "in": 0,
+     "d": 0.0,
+     "src": "plates/mask.jpg",
+     "w": 1360,
+     "h": 765,
+     "sepia": false,
+     "frame": false,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Doom refers to himself in the third person. Doom does not ask. Doom decrees."
+    },
+    {
+     "text": "The mask turns a man into an institution. And that is exactly what he wants to be."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "cchapter",
+   "num": 2,
+   "kicker": "Part two",
+   "title": "The boy from\nthe camp",
+   "sub": "Latveria, a generation earlier",
+   "color": "#d23a2e",
+   "pal": "cream",
+   "dur": 4.2,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p2-village",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      -14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "ink-village0",
+     "type": "photo",
+     "x": 640,
+     "y": 360,
+     "in": 0,
+     "d": 0.0,
+     "src": "plates/village.jpg",
+     "w": 1360,
+     "h": 765,
+     "sepia": false,
+     "frame": false,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The full origin arrives in 1964, and is retold many times, most fully in Ed Brubaker's Books of Doom in 2005."
+    },
+    {
+     "text": "Victor von Doom is born to a Romani family in Latveria, a small, invented kingdom in the mountains of Eastern Europe, ruled by a cruel baron."
+    },
+    {
+     "text": "His people are outsiders. They are moved on, distrusted and policed. The first thing the boy learns about power is what it feels like to have none."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p2-witch",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      -14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "ink-witch0",
+     "type": "photo",
+     "x": 640,
+     "y": 360,
+     "in": 0,
+     "d": 0.0,
+     "src": "plates/witch.jpg",
+     "w": 1360,
+     "h": 765,
+     "sepia": false,
+     "frame": false,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "His mother, Cynthia, is a sorceress. Trying to protect her people, she bargains with a demon, Mephisto, and dies when Victor is still a baby."
+    },
+    {
+     "text": "Doom will spend his life believing her soul is trapped in hell, and that he alone is clever enough to get it back."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p2-flight",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      -14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "ink-flight0",
+     "type": "photo",
+     "x": 640,
+     "y": 360,
+     "in": 0,
+     "d": 0.0,
+     "src": "plates/flight.jpg",
+     "w": 1360,
+     "h": 765,
+     "sepia": false,
+     "frame": false,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "His father, Werner, is a healer. When he cannot save the baron's dying wife, he is hunted. He flees into the mountains with his son, and freezes to death shielding him from the snow."
+    },
+    {
+     "text": "So before he is ten, Victor has learned two lessons. The world is run by fools with power. And love, on its own, cannot keep anyone alive."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p2-lessons",
+   "bg": {
+    "kind": "paperc",
+    "pal": "sage"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "sheet",
+     "x": 640,
+     "y": 360,
+     "in": 0,
+     "d": 0.3,
+     "anim": "rise",
+     "sfx": "paper",
+     "vol": 0.7,
+     "w": 640,
+     "h": 480,
+     "kind": "note",
+     "kicker": "WHAT VICTOR LEARNED",
+     "head": "Lesson 1",
+     "text": "Those in charge are [[cruel]]\nand [[incompetent]].\n\nLesson 2\nGoodness without power\n[[cannot protect anyone]].",
+     "fill": 0,
+     "pre": 0,
+     "size": 28,
+     "rot": -1,
+     "tape": true,
+     "font": "body"
+    },
+    {
+     "id": "c",
+     "type": "scrib",
+     "x": 640,
+     "y": 420,
+     "in": 2,
+     "d": 0.2,
+     "kind": "circle",
+     "w": 560,
+     "h": 120,
+     "anim": "none",
+     "sfx": "marker",
+     "vol": 0.8,
+     "label": "so: I must rule",
+     "ly": 110,
+     "lx": 120
+    }
+   ],
+   "lines": [
+    {
+     "text": "Put those two lessons together and you get the whole of Doom's politics in one sentence."
+    },
+    {
+     "text": "The people in charge are cruel and incompetent. Goodness without power protects no one."
+    },
+    {
+     "text": "Therefore, the only safe world is one ruled by someone who is both good and powerful. And he knows exactly who that should be."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p2-college",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      -14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "ink-college0",
+     "type": "photo",
+     "x": 640,
+     "y": 360,
+     "in": 0,
+     "d": 0.0,
+     "src": "plates/college.jpg",
+     "w": 1360,
+     "h": 765,
+     "sepia": false,
+     "frame": false,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "A brilliant teenager, he wins a scholarship to a university in America. There he meets the only student who might be his equal, a lanky young scientist named Reed Richards."
+    },
+    {
+     "text": "Victor is building a machine to reach the realm of the dead and speak to his mother. Reed looks at the equations and warns him that one of them is wrong."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p2-blast",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      -14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "ink-blast0",
+     "type": "photo",
+     "x": 640,
+     "y": 360,
+     "in": 0,
+     "d": 0.0,
+     "src": "plates/blast.jpg",
+     "w": 1360,
+     "h": 765,
+     "sepia": false,
+     "frame": false,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Victor refuses to listen. The machine explodes."
+    },
+    {
+     "text": "He is expelled, and he blames Reed for the rest of his life. Not because Reed caused the accident, but because Reed was right."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p2-tibet",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      -14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "ink-tibet0",
+     "type": "photo",
+     "x": 640,
+     "y": 360,
+     "in": 0,
+     "d": 0.0,
+     "src": "plates/tibet.jpg",
+     "w": 1360,
+     "h": 765,
+     "sepia": false,
+     "frame": false,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "He wanders to the Himalayas, where a hidden order of monks takes him in. With their help, he forges a suit of armour and a mask."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p2-forge",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      -14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "ink-forge0",
+     "type": "photo",
+     "x": 640,
+     "y": 360,
+     "in": 0,
+     "d": 0.0,
+     "src": "plates/forge.jpg",
+     "w": 1360,
+     "h": 765,
+     "sepia": false,
+     "frame": false,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "In John Byrne's version from the 1980s, the scar was tiny. Victor puts the mask on while the metal is still glowing, and it is the hot iron that ruins his face."
+    },
+    {
+     "text": "It is a perfect image of the character. Doom is wounded far more by his own refusal to wait than by anything the world did to him."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "cchapter",
+   "num": 3,
+   "kicker": "Part three",
+   "title": "The happiest\ndictatorship",
+   "sub": "Latveria, under Doom",
+   "color": "#2e5634",
+   "pal": "sage",
+   "dur": 4.2,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p3-latveria",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      -14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "ink-latveria0",
+     "type": "photo",
+     "x": 640,
+     "y": 360,
+     "in": 0,
+     "d": 0.0,
+     "src": "plates/latveria.jpg",
+     "w": 1360,
+     "h": 765,
+     "sepia": false,
+     "frame": false,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Doom returns home, overthrows the baron and makes himself king. And here is where the character becomes genuinely unsettling."
+    },
+    {
+     "text": "Because in most stories, Latveria works."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-interlude",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "sheet",
+     "x": 360,
+     "y": 360,
+     "in": 0,
+     "d": 0.3,
+     "anim": "rise",
+     "sfx": "paper",
+     "vol": 0.7,
+     "w": 420,
+     "h": 520,
+     "kind": "clip",
+     "kicker": "FANTASTIC FOUR #258, 1983",
+     "head": "A DAY IN\nLATVERIA",
+     "text": "No beggars.\nNo crime.\n[[Statues of Doom\nin every square.]]",
+     "fill": 6,
+     "rot": -2,
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 870,
+     "y": 180,
+     "in": 1,
+     "d": 0.3,
+     "text": "Clean streets. Full shops.",
+     "size": 30,
+     "card": true,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 870,
+     "y": 300,
+     "in": 1,
+     "d": 2.5,
+     "text": "Robot guards [[on every corner]].",
+     "size": 30,
+     "card": true,
+     "anim": "rise"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 870,
+     "y": 430,
+     "in": 2,
+     "d": 0.3,
+     "text": "Citizens who are [[grateful]]...",
+     "size": 30,
+     "card": true,
+     "anim": "rise"
+    },
+    {
+     "id": "d",
+     "type": "hl",
+     "x": 870,
+     "y": 530,
+     "in": 2,
+     "d": 2.2,
+     "text": "...and [[afraid]].",
+     "size": 30,
+     "card": true,
+     "anim": "rise",
+     "hcolor": "#f2a1a1"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "John Byrne, 'Interlude', Fantastic Four #258 (1983)",
+     "in": 0,
+     "d": 0.8,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "In 1983, John Byrne devoted a whole issue to an ordinary day in Doom's kingdom. There are no beggars, and no crime. The shops are full, and the people seem content."
+    },
+    {
+     "text": "There are also robot guards on every corner, and a statue of Doom in every square."
+    },
+    {
+     "text": "The citizens are grateful, and they are terrified. Both things are true at once, and the comic does not let you forget either one."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-bast",
+   "bg": {
+    "kind": "paperc",
+    "pal": "news"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 640,
+     "y": 230,
+     "in": 0,
+     "d": 0.3,
+     "text": "He wishes the [[best for humanity]]...",
+     "size": 40,
+     "card": true,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 640,
+     "y": 380,
+     "in": 1,
+     "d": 0.3,
+     "text": "...but believes only [[his own rule]] can deliver it.",
+     "size": 40,
+     "card": true,
+     "anim": "rise",
+     "hcolor": "#f2a1a1"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 640,
+     "y": 540,
+     "in": 1,
+     "d": 2.5,
+     "text": "The panther goddess Bast, judging Doom",
+     "size": 22,
+     "card": "#e7e2d3",
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Jonathan Maberry, Doomwar (2010)",
+     "in": 0,
+     "d": 0.8,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Even the gods agree on this point. In the 2010 story Doomwar, the panther goddess Bast looks into Doom's heart."
+    },
+    {
+     "text": "Her verdict: he genuinely wishes the best for humanity. He simply believes that only his own rule can deliver it."
+    },
+    {
+     "text": "That is what makes him different from most villains. He is not lying about his motives. He means it."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-world",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      -14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "ink-world0",
+     "type": "photo",
+     "x": 640,
+     "y": 360,
+     "in": 0,
+     "d": 0.0,
+     "src": "plates/world.jpg",
+     "w": 1360,
+     "h": 765,
+     "sepia": false,
+     "frame": false,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "In 2025, Marvel took the idea to its limit. In Ryan North's One World Under Doom, Doom simply announces that he now rules the entire planet."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-rules",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 130,
+     "in": 0,
+     "d": 0.3,
+     "text": "PAX VICTORIS",
+     "size": 56,
+     "bg": "#2e5634",
+     "color": "#f4ecdc",
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "r1",
+     "type": "sheet",
+     "x": 400,
+     "y": 400,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise",
+     "sfx": "paper",
+     "vol": 0.7,
+     "w": 420,
+     "h": 360,
+     "kind": "page",
+     "kicker": "RULE ONE",
+     "head": "NO WAR",
+     "text": "No nation may make\nwar on [[any other]].",
+     "fill": 3,
+     "rot": -2
+    },
+    {
+     "id": "r2",
+     "type": "sheet",
+     "x": 880,
+     "y": 400,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise",
+     "sfx": "paper",
+     "vol": 0.7,
+     "w": 420,
+     "h": 360,
+     "kind": "page",
+     "kicker": "RULE TWO",
+     "head": "HEALTH & SCHOOL",
+     "text": "[[Free healthcare]].\n[[Free education]],\nto the highest level.",
+     "fill": 3,
+     "rot": 2
+    },
+    {
+     "id": "st",
+     "type": "stampc",
+     "x": 640,
+     "y": 610,
+     "in": 3,
+     "d": 0.2,
+     "text": "OR ELSE",
+     "size": 40,
+     "rot": -6,
+     "color": "#d23a2e",
+     "anim": "none",
+     "sfx": "thump"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Ryan North and R.B. Silva, One World Under Doom #1 (2025)",
+     "in": 0,
+     "d": 0.8,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Every country can keep its own government, on two conditions."
+    },
+    {
+     "text": "First, no nation may go to war against any other. Every country becomes a province of Latveria."
+    },
+    {
+     "text": "Second, every government must provide free healthcare, and free education up to the highest level."
+    },
+    {
+     "text": "Anyone who refuses meets his robot army. It is, as one reviewer put it, suspiciously good policy."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-north",
+   "bg": {
+    "kind": "paperc",
+    "pal": "sage"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "q",
+     "type": "hl",
+     "x": 640,
+     "y": 300,
+     "in": 0,
+     "d": 0.3,
+     "text": "\"the dangerous [[anti-democratic fantasy]]\"\nof one perfect ruler",
+     "size": 38,
+     "card": true,
+     "anim": "rise",
+     "by": "Ryan North, writer of One World Under Doom, 2025"
+    },
+    {
+     "id": "b",
+     "type": "scrib",
+     "x": 640,
+     "y": 300,
+     "in": 1,
+     "d": 0.3,
+     "kind": "box",
+     "w": 820,
+     "h": 200,
+     "anim": "none",
+     "sfx": "marker",
+     "vol": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "text": "North was clear about what he was doing. He said the series was about the dangerous anti-democratic fantasy that one perfect person should simply be in charge."
+    },
+    {
+     "text": "The comic makes the fantasy as attractive as possible, and then asks you to notice how attractive you found it."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "q-dream",
+   "style": "cquote",
+   "text": "Only [[Doom]] dares to dream!\nAll others serve!",
+   "by": "Doctor Doom, Iron Man #102 (1977)",
+   "dur": 5.8,
+   "size": 44,
+   "hcolor": "#2e5634",
+   "sfx": "thump"
+  },
+  {
+   "type": "card",
+   "id": "ch4",
+   "style": "cchapter",
+   "num": 4,
+   "kicker": "Part four",
+   "title": "The philosophers\nbehind the mask",
+   "sub": "Plato, Hobbes, Schmitt",
+   "color": "#d23a2e",
+   "pal": "cream",
+   "dur": 4.2,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p4-plato",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "pl",
+     "type": "cut",
+     "x": 280,
+     "y": 330,
+     "in": 0,
+     "d": 0.3,
+     "who": "none",
+     "face": {
+      "hair": "curly",
+      "hairC": "white",
+      "beard": "full",
+      "beardC": "white",
+      "brow": 0.2,
+      "eyes": "calm",
+      "coat": "#d9d0bd",
+      "tie": "none",
+      "face": 1.0
+     },
+     "name": "Plato",
+     "role": "c. 375 BC",
+     "color": "#d9c9a3",
+     "w": 230,
+     "h": 280,
+     "rot": -2,
+     "anim": "drop",
+     "sfx": "paper",
+     "vol": 0.7
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 800,
+     "y": 230,
+     "in": 1,
+     "d": 0.3,
+     "text": "Until [[philosophers rule as kings]],\ncities will have no rest from their troubles.",
+     "size": 30,
+     "card": true,
+     "anim": "rise",
+     "by": "Plato, Republic, Book V (paraphrased)"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 800,
+     "y": 480,
+     "in": 2,
+     "d": 0.3,
+     "text": "Doom: a [[scientist-king]]",
+     "size": 36,
+     "card": "#f7e9a3",
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Plato, Republic, Book V, 473c-d",
+     "in": 0,
+     "d": 0.8,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Doom's political philosophy is very old. Around 375 BC, Plato argued in the Republic that cities would never be free of trouble until philosophers became kings."
+    },
+    {
+     "text": "Rule, for Plato, is a skill, like medicine or navigation. You would not let passengers vote on how to steer a ship. You would let the navigator steer."
+    },
+    {
+     "text": "Doom is Plato's philosopher king with a doctorate in physics. The smartest person in the room, so the person who should be in charge."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p4-hobbes",
+   "bg": {
+    "kind": "paperc",
+    "pal": "news"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "hb",
+     "type": "cut",
+     "x": 280,
+     "y": 330,
+     "in": 0,
+     "d": 0.3,
+     "who": "none",
+     "face": {
+      "hair": "long",
+      "hairC": "white",
+      "mous": 1,
+      "brow": 0.1,
+      "eyes": "calm",
+      "coat": "#232323",
+      "tie": "collar",
+      "face": 1.0
+     },
+     "name": "Thomas Hobbes",
+     "role": "Leviathan, 1651",
+     "color": "#b9a6a0",
+     "w": 230,
+     "h": 280,
+     "rot": 2,
+     "anim": "drop",
+     "sfx": "paper",
+     "vol": 0.7
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 820,
+     "y": 230,
+     "in": 0,
+     "d": 1.0,
+     "text": "Without a sovereign, life is\n\"[[solitary, poor, nasty, brutish, and short]]\"",
+     "size": 28,
+     "card": true,
+     "anim": "rise",
+     "by": "Thomas Hobbes, Leviathan (1651)"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 820,
+     "y": 470,
+     "in": 1,
+     "d": 0.3,
+     "text": "Order first. [[Freedom later]].",
+     "size": 36,
+     "card": "#f7e9a3",
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Thomas Hobbes, Leviathan, ch. 13 (1651)",
+     "in": 0,
+     "d": 0.8,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The second ancestor is Thomas Hobbes. Writing after the English Civil War, he argued that without an overwhelming sovereign, human life would be solitary, poor, nasty, brutish, and short."
+    },
+    {
+     "text": "Doom's childhood is basically a Hobbesian state of nature: a cruel baron, hunted families, a father dead in the snow. His answer is Hobbes's answer. Order first. Freedom later, if ever."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p4-schmitt",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "cs",
+     "type": "cut",
+     "x": 280,
+     "y": 330,
+     "in": 0,
+     "d": 0.3,
+     "who": "none",
+     "face": {
+      "hair": "flat",
+      "hairC": "dark",
+      "brow": -0.4,
+      "eyes": "narrow",
+      "coat": "#2b2b2e",
+      "tie": "cravat",
+      "face": 0.96,
+      "mouth": -0.2
+     },
+     "name": "Carl Schmitt",
+     "role": "Political Theology, 1922",
+     "color": "#9fb0c8",
+     "w": 230,
+     "h": 280,
+     "rot": -2,
+     "anim": "drop",
+     "sfx": "paper",
+     "vol": 0.7
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 820,
+     "y": 220,
+     "in": 0,
+     "d": 0.3,
+     "text": "\"Sovereign is he who\n[[decides on the exception]].\"",
+     "size": 36,
+     "card": true,
+     "anim": "rise",
+     "by": "Carl Schmitt, Political Theology (1922)"
+    },
+    {
+     "id": "n",
+     "type": "sheet",
+     "x": 830,
+     "y": 480,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise",
+     "sfx": "paper",
+     "vol": 0.7,
+     "w": 480,
+     "h": 200,
+     "kind": "note",
+     "head": "Doom's permanent emergency",
+     "text": "Reed. Mephisto. Invaders.\nThe threat [[never ends]].",
+     "fill": 0,
+     "pre": 0,
+     "size": 22,
+     "rot": 2,
+     "font": "body"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Neal Curtis, Sovereignty and Superheroes (2016)",
+     "in": 0,
+     "d": 0.8,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The third is darker. The German jurist Carl Schmitt, who later joined the Nazi party, wrote in 1922 that the sovereign is whoever decides when the normal rules are suspended."
+    },
+    {
+     "text": "The scholar Neal Curtis uses Schmitt to read Doom. His authority depends on a permanent state of emergency. There is always another invader, another demon, another Reed Richards."
+    },
+    {
+     "text": "And as long as the emergency never ends, neither does his right to rule."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p4-honour",
+   "bg": {
+    "kind": "paperc",
+    "pal": "sage"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 640,
+     "y": 210,
+     "in": 0,
+     "d": 0.3,
+     "text": "\"insufferably pompous\"",
+     "size": 40,
+     "card": true,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 640,
+     "y": 340,
+     "in": 1,
+     "d": 0.3,
+     "text": "but he \"[[always kept his word]]\"",
+     "size": 40,
+     "card": true,
+     "anim": "rise"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 640,
+     "y": 460,
+     "in": 1,
+     "d": 1.5,
+     "text": "Sean Howe, Marvel Comics: The Untold Story (2012)",
+     "size": 20,
+     "card": "#e7e2d3",
+     "anim": "rise"
+    },
+    {
+     "id": "ul",
+     "type": "scrib",
+     "x": 640,
+     "y": 370,
+     "in": 2,
+     "d": 0.3,
+     "kind": "underline",
+     "w": 520,
+     "h": 80,
+     "anim": "none",
+     "sfx": "marker",
+     "vol": 0.8,
+     "color": "#2e5634"
+    }
+   ],
+   "lines": [
+    {
+     "text": "But Doom is not a simple fascist, and that is why readers love him. He has a code."
+    },
+    {
+     "text": "The historian Sean Howe describes him as insufferably pompous, but notes that he always kept his word. He repays his debts. He protects his people. He despises cheats."
+    },
+    {
+     "text": "Doom is what an authoritarian looks like when he truly believes his own propaganda, and is mostly competent at it. That is the most persuasive version of the argument. It is also the most dangerous."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch5",
+   "style": "cchapter",
+   "num": 5,
+   "kicker": "Part five",
+   "title": "What the evidence\nsays",
+   "sub": "Real rulers, real research",
+   "color": "#2e5634",
+   "pal": "news",
+   "dur": 4.2,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p5-easterly",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 110,
+     "in": 0,
+     "d": 0.3,
+     "text": "DO BENEVOLENT AUTOCRATS EXIST?",
+     "size": 40,
+     "bg": "#1d1b19",
+     "color": "#f4ecdc",
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "dots",
+     "type": "dots",
+     "x": 360,
+     "y": 400,
+     "in": 1,
+     "d": 0.3,
+     "n": 40,
+     "cols": 8,
+     "size": 16,
+     "gap": 34,
+     "color": "#8c877e",
+     "alt": 6,
+     "altColor": "#2e5634",
+     "anim": "pop"
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 880,
+     "y": 300,
+     "in": 1,
+     "d": 0.3,
+     "text": "A few autocracies [[grow fast]].",
+     "size": 30,
+     "card": true,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 880,
+     "y": 400,
+     "in": 2,
+     "d": 0.3,
+     "text": "Many more [[crash]].",
+     "size": 30,
+     "card": true,
+     "anim": "rise",
+     "hcolor": "#f2a1a1"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 880,
+     "y": 520,
+     "in": 3,
+     "d": 0.3,
+     "text": "Autocracy is a [[lottery]], not a strategy.",
+     "size": 30,
+     "card": "#f7e9a3",
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "William Easterly, 'Benevolent Autocrats', NYU DRI Working Paper 76 (2011)",
+     "in": 0,
+     "d": 0.8,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Does the real world contain any Dooms? Economists have tested the idea directly."
+    },
+    {
+     "text": "In a 2011 study, the economist William Easterly looked at growth under autocrats. A handful of autocratic countries did grow very fast, and they get all the attention."
+    },
+    {
+     "text": "But autocracies also produced most of the worst collapses. Growth swung wildly within a single leader's rule, and leaders explained much less of it than we like to believe."
+    },
+    {
+     "text": "His conclusion: the evidence does not support the idea of the benevolent autocrat. Betting on one is a lottery, not a plan."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p5-sen",
+   "bg": {
+    "kind": "paperc",
+    "pal": "news"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 640,
+     "y": 260,
+     "in": 0,
+     "d": 0.3,
+     "text": "No substantial famine has occurred in a\n[[functioning democracy]] with a free press.",
+     "size": 32,
+     "card": true,
+     "anim": "rise",
+     "by": "Amartya Sen, Development as Freedom (1999), paraphrased"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 640,
+     "y": 470,
+     "in": 1,
+     "d": 0.3,
+     "text": "Bad news has to be [[allowed to travel]].",
+     "size": 34,
+     "card": "#f7e9a3",
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Amartya Sen, Development as Freedom (1999)",
+     "in": 0,
+     "d": 0.8,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The Nobel prize winning economist Amartya Sen found something even sharper. No substantial famine has ever happened in a functioning democracy with a free press."
+    },
+    {
+     "text": "Not because democrats are wiser, but because bad news can travel, and leaders who ignore it lose their jobs. In a country where criticising the ruler is a crime, the ruler is the last to find out."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p5-brain",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "br",
+     "type": "brain",
+     "x": 330,
+     "y": 360,
+     "in": 0,
+     "d": 0.3,
+     "size": 1.6,
+     "color": "#d4a0a8",
+     "anim": "pop"
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 850,
+     "y": 220,
+     "in": 1,
+     "d": 0.3,
+     "text": "Feeling powerful [[dampens]] the brain's\nresponse to other people's actions.",
+     "size": 28,
+     "card": true,
+     "anim": "rise",
+     "by": "Hogeveen, Inzlicht & Obhi, J. Exp. Psychology (2014)"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 850,
+     "y": 460,
+     "in": 2,
+     "d": 0.3,
+     "text": "\"Power diminishes [[all varieties of empathy]].\"",
+     "size": 28,
+     "card": true,
+     "anim": "rise",
+     "by": "Dacher Keltner, UC Berkeley, to NPR (2013)"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Hogeveen, Inzlicht & Obhi (2014), 'Power changes how the brain responds to others'",
+     "in": 0,
+     "d": 0.8,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Psychology adds a further problem. Even a good ruler may not stay good."
+    },
+    {
+     "text": "In a 2014 experiment, Sukhvinder Obhi and colleagues made volunteers feel powerful or powerless, then measured the brain's mirror system as they watched someone else's hand move."
+    },
+    {
+     "text": "The powerful group showed much weaker resonance. Feeling powerful turned down the circuitry we use to understand other people."
+    },
+    {
+     "text": "The psychologist Dacher Keltner sums it up bluntly. Power diminishes all varieties of empathy."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p5-hubris",
+   "bg": {
+    "kind": "paperc",
+    "pal": "sage"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "sheet",
+     "x": 400,
+     "y": 360,
+     "in": 0,
+     "d": 0.3,
+     "anim": "rise",
+     "sfx": "paper",
+     "vol": 0.7,
+     "w": 440,
+     "h": 520,
+     "kind": "clip",
+     "kicker": "BRAIN, 2009",
+     "head": "HUBRIS\nSYNDROME",
+     "text": "Excessive [[self-confidence]].\nContempt for [[advice]].\nSpeaking of oneself in\nthe [[third person]].",
+     "fill": 4,
+     "rot": -2,
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 900,
+     "y": 300,
+     "in": 2,
+     "d": 0.3,
+     "text": "Sound like [[anyone]]?",
+     "size": 38,
+     "card": true,
+     "anim": "rise"
+    },
+    {
+     "id": "ar",
+     "type": "scrib",
+     "x": 700,
+     "y": 330,
+     "in": 2,
+     "d": 0.4,
+     "kind": "arrow",
+     "w": 0,
+     "h": 80,
+     "anim": "none",
+     "sfx": "marker",
+     "vol": 0.8,
+     "x2": 110,
+     "y2": -20
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "David Owen & Jonathan Davidson, 'Hubris syndrome', Brain 132 (2009)",
+     "in": 0,
+     "d": 0.8,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "In 2009, the physician and former British foreign secretary David Owen and the psychiatrist Jonathan Davidson described what they called hubris syndrome, a pattern they saw in leaders after long periods in power."
+    },
+    {
+     "text": "Its symptoms include excessive self-confidence, contempt for the advice of others, a sense of being accountable only to history, and a habit of speaking about oneself in the third person."
+    },
+    {
+     "text": "Sound like anyone?"
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p5-acton",
+   "bg": {
+    "kind": "paperc",
+    "pal": "news"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 640,
+     "y": 300,
+     "in": 0,
+     "d": 0.3,
+     "text": "\"Power tends to corrupt, and\n[[absolute power corrupts absolutely]].\"",
+     "size": 38,
+     "card": true,
+     "anim": "rise",
+     "by": "Lord Acton, letter to Bishop Creighton, 1887"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Lord Acton put it in a single line in 1887. Power tends to corrupt, and absolute power corrupts absolutely."
+    },
+    {
+     "text": "Doom is the experiment run on the most talented, most sincere ruler imaginable. So what happens to him?"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch6",
+   "style": "cchapter",
+   "num": 6,
+   "kicker": "Part six",
+   "title": "Every time\nhe wins",
+   "sub": "Emperor Doom, Secret Wars, Triumph and Torment",
+   "color": "#d23a2e",
+   "pal": "news",
+   "dur": 4.2,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p6-empty",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      -14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "ink-empty0",
+     "type": "photo",
+     "x": 640,
+     "y": 360,
+     "in": 0,
+     "d": 0.0,
+     "src": "plates/empty.jpg",
+     "w": 1360,
+     "h": 765,
+     "sepia": false,
+     "frame": false,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The comics have given Doom total victory again and again. And every time, it goes wrong in the same way."
+    },
+    {
+     "text": "In the 1987 graphic novel Emperor Doom, by David Michelinie and Bob Hall, he conquers the world with a mind control drug. War, want and sickness disappear. Everyone is happy and productive."
+    },
+    {
+     "text": "And Doom is bored. A world that obeys him without question gives him nothing to struggle against, and nothing to prove."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p6-beyonder",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "sheet",
+     "x": 400,
+     "y": 360,
+     "in": 0,
+     "d": 0.3,
+     "anim": "rise",
+     "sfx": "paper",
+     "vol": 0.7,
+     "w": 430,
+     "h": 500,
+     "kind": "clip",
+     "kicker": "1985",
+     "head": "SECRET WARS\n#10",
+     "text": "He steals the power\nof a [[god]].",
+     "fill": 5,
+     "rot": -2,
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 880,
+     "y": 330,
+     "in": 0,
+     "d": 2.0,
+     "text": "A thief of [[infinite power]].",
+     "size": 34,
+     "card": true,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Jim Shooter, Marvel Super Heroes Secret Wars #10-12 (1985)",
+     "in": 0,
+     "d": 0.8,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "In the original Secret Wars of 1984, Doom steals the power of the Beyonder, a being of almost unlimited power."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "q-beyonder",
+   "style": "cquote",
+   "text": "The Beyonder is dead! Now, the supreme being\nin the universe... is [[Doom]]!",
+   "by": "Doctor Doom, Marvel Super Heroes Secret Wars #10 (1985)",
+   "dur": 6.4,
+   "size": 36,
+   "hcolor": "#2e5634",
+   "sfx": "thump"
+  },
+  {
+   "type": "scene",
+   "id": "p6-beyonder2",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 640,
+     "y": 220,
+     "in": 0,
+     "d": 0.3,
+     "text": "Infinite power.",
+     "size": 38,
+     "card": true,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 640,
+     "y": 340,
+     "in": 1,
+     "d": 0.3,
+     "text": "Infinite [[suspicion]].",
+     "size": 38,
+     "card": true,
+     "anim": "rise",
+     "hcolor": "#f2a1a1"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 640,
+     "y": 470,
+     "in": 2,
+     "d": 0.3,
+     "text": "He loses it.",
+     "size": 38,
+     "card": "#f7e9a3",
+     "anim": "rise"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Godhood does not calm him. It makes him paranoid. He cannot stop wondering who might take it back, and he cannot stop himself from searching for threats."
+    },
+    {
+     "text": "Within a few issues, he has lost it all."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p6-battleworld",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      -14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "ink-battleworld0",
+     "type": "photo",
+     "x": 640,
+     "y": 360,
+     "in": 0,
+     "d": 0.0,
+     "src": "plates/battleworld.jpg",
+     "w": 1360,
+     "h": 765,
+     "sepia": false,
+     "frame": false,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "In 2015, in Jonathan Hickman's Secret Wars, the entire multiverse is collapsing. Doom saves what fragments he can, and stitches them into a single world, Battleworld."
+    },
+    {
+     "text": "He becomes God Doom. He is worshipped. He has rewritten history so that he is the saviour, and he has even taken Reed's wife and children as his own."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p6-kneel",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      -14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "ink-kneel0",
+     "type": "photo",
+     "x": 640,
+     "y": 360,
+     "in": 0,
+     "d": 0.0,
+     "src": "plates/kneel.jpg",
+     "w": 1360,
+     "h": 765,
+     "sepia": false,
+     "frame": false,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "At the very end, Reed Richards finally reaches him. And Doom asks the question he has been running from his whole life."
+    },
+    {
+     "text": "You think you could have done better, with this power? Don't you?",
+     "who": "doom"
+    },
+    {
+     "text": "Yes. And we both know it, don't we?",
+     "who": "reed"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "q-damn",
+   "style": "cquote",
+   "text": "Yes. [[Damn you.]]",
+   "by": "Doctor Doom, Secret Wars #9 (2016), Jonathan Hickman and Esad Ribic",
+   "dur": 5.6,
+   "size": 60,
+   "hcolor": "#2e5634",
+   "sfx": "thump"
+  },
+  {
+   "type": "scene",
+   "id": "p6-meaning",
+   "bg": {
+    "kind": "paperc",
+    "pal": "sage"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 640,
+     "y": 230,
+     "in": 0,
+     "d": 0.3,
+     "text": "The problem was never\n[[how much power]] Doom had.",
+     "size": 40,
+     "card": true,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 640,
+     "y": 420,
+     "in": 1,
+     "d": 0.3,
+     "text": "It was [[Doom]].",
+     "size": 52,
+     "card": "#f7e9a3",
+     "anim": "rise"
+    }
+   ],
+   "lines": [
+    {
+     "text": "With infinite power, after saving everything there was to save, Doom admits it. The limit on his world was never his power. It was him."
+    },
+    {
+     "text": "His pride. His grudge against Reed. The man who could not bear to be told that one of his equations was wrong."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p6-valeria",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      -14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "ink-valeria0",
+     "type": "photo",
+     "x": 640,
+     "y": 360,
+     "in": 0,
+     "d": 0.0,
+     "src": "plates/valeria.jpg",
+     "w": 1360,
+     "h": 765,
+     "sepia": false,
+     "frame": false,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "There is a darker version. In Mark Waid's Unthinkable, in 2003, Doom sacrifices Valeria, the woman who loved him when he was young, in exchange for demonic power."
+    },
+    {
+     "text": "This is the shape of the bargain, drawn as plainly as it can be. Everything soft and human in his life gets traded for strength. And he calls it necessity."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p6-hell",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      -14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "ink-hell0",
+     "type": "photo",
+     "x": 640,
+     "y": 360,
+     "in": 0,
+     "d": 0.0,
+     "src": "plates/hell.jpg",
+     "w": 1360,
+     "h": 765,
+     "sepia": false,
+     "frame": false,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "And yet the most loved Doom story of all is about the one person he could not save. In Triumph and Torment, from 1989, by Roger Stern and Mike Mignola, Doom finally goes into hell, with Doctor Strange at his side, to free his mother's soul."
+    },
+    {
+     "text": "He wins. She is released. And then he walks back out to his castle and his mask, as if nothing has changed."
+    },
+    {
+     "text": "The boy who wanted the power to save the people he loved got it. He just could not stop wanting it once they were safe."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch7",
+   "style": "cchapter",
+   "num": 7,
+   "kicker": "Part seven",
+   "title": "Why we keep\ncheering for him",
+   "sub": "And what he's really for",
+   "color": "#2e5634",
+   "pal": "sage",
+   "dur": 4.2,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p7-popper",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "kp",
+     "type": "cut",
+     "x": 280,
+     "y": 330,
+     "in": 0,
+     "d": 0.3,
+     "who": "none",
+     "face": {
+      "hair": "bald",
+      "hairC": "grey",
+      "brow": 0.3,
+      "eyes": "soft",
+      "coat": "#4a4740",
+      "tie": "bow",
+      "face": 1.02,
+      "mouth": 0.1
+     },
+     "name": "Karl Popper",
+     "role": "The Open Society, 1945",
+     "color": "#c9b893",
+     "w": 230,
+     "h": 280,
+     "rot": -2,
+     "anim": "drop",
+     "sfx": "paper",
+     "vol": 0.7
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 820,
+     "y": 200,
+     "in": 0,
+     "d": 0.3,
+     "text": "Stop asking \"[[who should rule?]]\"",
+     "size": 34,
+     "card": true,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 820,
+     "y": 350,
+     "in": 1,
+     "d": 0.3,
+     "text": "Ask: how do we remove bad rulers\n[[without bloodshed]]?",
+     "size": 32,
+     "card": true,
+     "anim": "rise",
+     "by": "Karl Popper, The Open Society and Its Enemies (1945), paraphrased"
+    },
+    {
+     "id": "x",
+     "type": "scrib",
+     "x": 820,
+     "y": 200,
+     "in": 1,
+     "d": 0.2,
+     "kind": "cross",
+     "w": 420,
+     "h": 50,
+     "anim": "none",
+     "sfx": "marker",
+     "vol": 0.8
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Karl Popper, The Open Society and Its Enemies, vol. 1, ch. 7 (1945)",
+     "in": 0,
+     "d": 0.8,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The philosopher Karl Popper, writing in exile during the Second World War, argued that Plato had asked the wrong question."
+    },
+    {
+     "text": "Who should rule is a trap, because there is no reliable answer. The better question is: how do we remove bad rulers without bloodshed?"
+    },
+    {
+     "text": "Doom has a brilliant answer to the first question. He has no answer at all to the second. And no system can depend on its ruler being Doom on his best day, forever."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p7-appeal",
+   "bg": {
+    "kind": "paperc",
+    "pal": "news"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 400,
+     "y": 220,
+     "in": 0,
+     "d": 0.3,
+     "text": "Democracy is [[slow]].",
+     "size": 34,
+     "card": true,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 400,
+     "y": 330,
+     "in": 0,
+     "d": 1.6,
+     "text": "Committees [[argue]].",
+     "size": 34,
+     "card": true,
+     "anim": "rise"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 400,
+     "y": 440,
+     "in": 0,
+     "d": 3.2,
+     "text": "Problems [[don't wait]].",
+     "size": 34,
+     "card": true,
+     "anim": "rise"
+    },
+    {
+     "id": "d",
+     "type": "hl",
+     "x": 880,
+     "y": 330,
+     "in": 1,
+     "d": 0.3,
+     "text": "Doom just [[fixes it]].",
+     "size": 44,
+     "card": "#f7e9a3",
+     "anim": "rise"
+    },
+    {
+     "id": "q",
+     "type": "scrib",
+     "x": 880,
+     "y": 330,
+     "in": 2,
+     "d": 0.3,
+     "kind": "circle",
+     "w": 470,
+     "h": 110,
+     "anim": "none",
+     "sfx": "marker",
+     "vol": 0.8,
+     "label": "the fantasy",
+     "ly": 90
+    }
+   ],
+   "lines": [
+    {
+     "text": "So why do so many readers cheer for him? Because the fantasy is real, and it is tempting."
+    },
+    {
+     "text": "Democracy is slow. Committees argue. Problems do not wait. Doom just fixes it."
+    },
+    {
+     "text": "Every age has its version of that wish. Doom lets us hold it at a safe distance, in a comic, and watch what it costs."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p7-mirror",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "scraps": 0
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      -14,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "ink-mirror0",
+     "type": "photo",
+     "x": 640,
+     "y": 360,
+     "in": 0,
+     "d": 0.0,
+     "src": "plates/mirror.jpg",
+     "w": 1360,
+     "h": 765,
+     "sepia": false,
+     "frame": false,
+     "anim": "fade"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Under all the armour, Doom's story is about something smaller. A boy who saw his parents die, and decided that the only safe thing was to never be weak, never be wrong, and never be told no."
+    },
+    {
+     "text": "The scar was small. The mask was a choice. And every kingdom he builds is just a larger mask."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream"
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 640,
+     "y": 200,
+     "in": 0,
+     "d": 0.3,
+     "text": "Who would you [[trust]] with this power?",
+     "size": 36,
+     "card": true,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 640,
+     "y": 320,
+     "in": 1,
+     "d": 0.3,
+     "text": "How would you [[take it back]]?",
+     "size": 36,
+     "card": true,
+     "anim": "rise"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 640,
+     "y": 440,
+     "in": 2,
+     "d": 0.3,
+     "text": "Who gets to tell the ruler [[he's wrong]]?",
+     "size": 36,
+     "card": true,
+     "anim": "rise"
+    }
+   ],
+   "lines": [
+    {
+     "text": "So here are three questions to keep. Who would you trust with this kind of power? How would you take it back if they turned out to be wrong?"
+    },
+    {
+     "text": "And who, in their world, is allowed to tell them so?"
+    },
+    {
+     "text": "Reed Richards was. Doom never forgave him for it. Maybe that is the whole lesson."
+    },
+    {
+     "text": "",
+     "dur": 2.6,
+     "sfx": "swell"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "cend",
+   "title": "DOOM",
+   "dur": 26,
+   "credits": [
+    "# Written, painted and animated",
+    "LUMEN, an original video essay",
+    "# Comics discussed",
+    "Stan Lee & Jack Kirby, Fantastic Four #5 (1962) and Annual #2 (1964)",
+    "John Byrne, Fantastic Four #258, 'Interlude' (1983)",
+    "Jim Shooter, Marvel Super Heroes Secret Wars (1984-85)",
+    "David Michelinie & Bob Hall, Emperor Doom (1987)",
+    "Roger Stern & Mike Mignola, Doctor Strange and Doctor Doom: Triumph and Torment (1989)",
+    "Mark Waid & Mike Wieringo, 'Unthinkable', Fantastic Four vol. 3 #66-70 (2003)",
+    "Ed Brubaker & Pablo Raimondi, Books of Doom (2005-06)",
+    "Jonathan Maberry, Doomwar (2010)",
+    "Jonathan Hickman & Esad Ribic, Secret Wars (2015-16)",
+    "Ryan North & R.B. Silva, One World Under Doom (2025)",
+    "# Philosophy",
+    "Plato, Republic, Book V; Thomas Hobbes, Leviathan (1651)",
+    "Carl Schmitt, Political Theology (1922)",
+    "Karl Popper, The Open Society and Its Enemies (1945)",
+    "Lord Acton, letter to Mandell Creighton (1887)",
+    "# Research",
+    "William Easterly, 'Benevolent Autocrats', NYU DRI WP 76 (2011)",
+    "Amartya Sen, Development as Freedom (1999)",
+    "Hogeveen, Inzlicht & Obhi, J. Exp. Psychology: General (2014)",
+    "Dacher Keltner, interview with NPR (2013)",
+    "David Owen & Jonathan Davidson, 'Hubris syndrome', Brain (2009)",
+    "# Criticism and history",
+    "Neal Curtis, Sovereignty and Superheroes (2016)",
+    "Mark Hibbett, 'Doctor Doom: The Transmedia Supervillain' (UAL)",
+    "Sean Howe, Marvel Comics: The Untold Story (2012)",
+    "# Made with",
+    "Kokoro open-weight voices, an original numpy score,",
+    "hand-coded ink monoprints and SVG collage, headless Chromium, ffmpeg",
+    "",
+    "Original fan commentary. Short quotations are used for criticism and review.",
+    "All paintings are original. Not affiliated with or endorsed by Marvel."
+   ]
+  }
+ ]
+}
