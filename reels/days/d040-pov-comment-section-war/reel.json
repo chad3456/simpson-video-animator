@@ -1,0 +1,265 @@
+{
+ "day": 40,
+ "slug": "d040-pov-comment-section-war",
+ "format": "POV storytime",
+ "lesson_id": "no-pointless-arguments",
+ "title": "POV: the comments want a fight",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "bpm": 140,
+ "raga": "yaman",
+ "seed": 229,
+ "verse": {
+  "kanda": "ayodhya",
+  "sarga": 1,
+  "shloka": 17,
+  "sanskrit": "नाश्रेयसि रतो विद्वान्न विरुद्धकथारुचिः ।\nउत्तरोत्तरयुक्तौ च वक्ता वाचस्पतिर्यथा ॥",
+  "iast": "nāśreyasi rato vidvān na viruddhakathāruciḥ |\nuttarottarayuktau ca vaktā vācaspatir yathā ||",
+  "translation": "Learned, he took no delight in what was unwholesome, had no taste for quarrelsome talk, and in debate he spoke point after point like Brihaspati himself."
+ },
+ "art": {
+  "chaos": {
+   "lib": "battle_mewar",
+   "path": "art/chaos.jpg"
+  },
+  "court": {
+   "lib": "coronation_kangra",
+   "path": "art/court.jpg"
+  },
+  "sages": {
+   "lib": "vishvamitra",
+   "path": "art/sages.jpg"
+  },
+  "rama": {
+   "lib": "rama_panchayan",
+   "path": "art/rama.jpg"
+  },
+  "milap": {
+   "lib": "bharat_milap",
+   "path": "art/milap.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "chaos",
+   "cam": [
+    [
+     0.27,
+     0.42,
+     2.2
+    ],
+    [
+     0.29,
+     0.4,
+     1.9
+    ]
+   ],
+   "top": "POV:",
+   "title": "the comments want a FIGHT",
+   "hl": "FIGHT",
+   "vo": "It's two A M. A stranger is wrong in the comments. Your thumbs are already typing a ten paragraph reply.",
+   "pops": [
+    {
+     "at": "wrong",
+     "sticker": "😤"
+    },
+    {
+     "at": "reply.",
+     "sticker": "⌨️",
+     "sfx": "boom"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "desat"
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "court",
+   "cam": [
+    [
+     0.5,
+     0.6,
+     1.4
+    ],
+    [
+     0.5,
+     0.55,
+     1.2
+    ]
+   ],
+   "title": "PLOT TWIST",
+   "vo": "Rama was one of the best speakers in Ayodhya. He could win any debate. So Valmiki notes something surprising.",
+   "pops": [
+    {
+     "at": "debate.",
+     "sticker": "🎙️",
+     "sfx": "scratch"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ],
+   "fx": [
+    "glitch"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "sages",
+   "cam": [
+    [
+     0.28,
+     0.62,
+     2.0
+    ],
+    [
+     0.3,
+     0.6,
+     1.7
+    ]
+   ],
+   "vo": "He had zero taste for pointless arguments. But when a real conversation mattered, he made every point land.",
+   "pops": [
+    {
+     "at": "land.",
+     "sticker": "🎯"
+    }
+   ],
+   "fx": [
+    "rays"
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.15
+    ],
+    [
+     0.5,
+     0.4,
+     1.3
+    ]
+   ],
+   "vo": "He took no delight in what does no good, and had no taste for quarrelsome talk. But in debate, he spoke point after point like the teacher of the gods.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.3,
+     1.25
+    ],
+    [
+     0.43,
+     0.27,
+     1.6
+    ]
+   ],
+   "badge": {
+    "text": "Pick your battles",
+    "emoji": "🧠",
+    "color": "gold",
+    "ref": "Ayodhya Kanda 1.17"
+   },
+   "vo": "Being able to win an argument doesn't mean every argument is worth having.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "flex",
+   "art": "milap",
+   "cam": [
+    [
+     0.45,
+     0.35,
+     1.4
+    ],
+    [
+     0.45,
+     0.3,
+     1.7
+    ]
+   ],
+   "vo": "So close the app. Save your energy for the conversations that actually change something.",
+   "pops": [
+    {
+     "at": "app.",
+     "sticker": "📵"
+    }
+   ],
+   "fx": [
+    "ink"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "title": "Day 40 of learning from Rama",
+   "vo": "Day forty of learning from Rama. Send this to the friend who argues with strangers online.",
+   "pops": [
+    {
+     "at": "Send",
+     "sticker": "📩"
+    }
+   ],
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "A chill, confident lo-fi beat from Instagram's library",
+  "Any trending 'not worth it' audio"
+ ],
+ "caption": "POV: the comments want a fight… and you log off 📵\n\nAt the start of the Ayodhya Kanda, Valmiki describes Rama as a brilliant speaker who had no taste for quarrelsome talk, but who, when a debate really mattered, made his case point after point like Brihaspati, the teacher of the gods.\n\n“नाश्रेयसि रतो विद्वान्न विरुद्धकथारुचिः । उत्तरोत्तरयुक्तौ च वक्ता वाचस्पतिर्यथा ॥”\nValmiki Ramayana, Ayodhya Kanda 1.17\n\nPick your battles. Day 40 of learning from Rama.",
+ "hashtags": [
+  "#Ramayana",
+  "#Valmiki",
+  "#ShriRam",
+  "#JaiShriRam",
+  "#PickYourBattles",
+  "#Mindset",
+  "#LifeLessons",
+  "#Reels",
+  "#SanskritShloka"
+ ]
+}
