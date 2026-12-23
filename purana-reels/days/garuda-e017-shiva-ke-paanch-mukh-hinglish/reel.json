@@ -1,0 +1,358 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "KAL EPISODE 18",
+ "day": 17,
+ "ep": 17,
+ "slug": "garuda-e017-shiva-ke-paanch-mukh-hinglish",
+ "purana": "garuda",
+ "title": "Episode 17 (Hinglish): Shiva ke paanch mukh",
+ "tag": "GARUDA PURANA",
+ "icon": "🦅",
+ "journey": {
+  "label": "Achara Kanda",
+  "chapter": 21,
+  "of": 240
+ },
+ "bpm": 132,
+ "raga": "bhairav",
+ "seed": 1772,
+ "verse": {
+  "purana": "garuda",
+  "book": "1",
+  "chapter": 22,
+  "verse": 1,
+  "sanskrit": "शिवार्चनं प्रवक्ष्यामि भुक्तिमुक्तिकरं परम् ।\nशान्तं सर्वगतं शून्यं मात्राद्वादशके स्थितम् ॥",
+  "iast": "śivārcanaṃ pravakṣyāmi bhuktimuktikaraṃ param |\nśāntaṃ sarvagataṃ śūnyaṃ mātrādvādaśake sthitam ||",
+  "translation": "I shall tell the supreme worship of Shiva, which grants enjoyment and liberation: Shiva who is peaceful, all-pervading, empty of all form, abiding beyond the twelve measures.",
+  "hindi": "मैं भोग और मोक्ष देने वाली श्रेष्ठ शिव-पूजा बताता हूँ: शिव जो शांत, सर्वव्यापी, शून्य (निराकार) और बारह मात्राओं में स्थित हैं।",
+  "claim": "GARUDA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "GARUDA PURANA · ACHARA KANDA 22.1",
+  "ref": "Garuda Purana, Achara Kanda 22.1"
+ },
+ "art": {
+  "bhairava": {
+   "lib": "trikala_bhairava",
+   "path": "art/bhairava.jpg"
+  },
+  "bundi": {
+   "lib": "vishnu_garuda_bundi",
+   "path": "art/bundi.jpg"
+  },
+  "linga": {
+   "lib": "ekamukhalinga",
+   "path": "art/linga.jpg"
+  },
+  "kashmir": {
+   "lib": "shiva_mahadeva_kashmir",
+   "path": "art/kashmir.jpg"
+  },
+  "sculpt": {
+   "lib": "shiva_temple_sculptures",
+   "path": "art/sculpt.jpg"
+  },
+  "throne": {
+   "lib": "shiva_throne",
+   "path": "art/throne.jpg"
+  },
+  "nandi": {
+   "lib": "shiva_nandi_madhubani",
+   "path": "art/nandi.jpg"
+  },
+  "fire": {
+   "lib": "sacrificial_fire",
+   "path": "art/fire.jpg"
+  },
+  "guard": {
+   "lib": "guardian_of_shiva",
+   "path": "art/guard.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "bhairava",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.15
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "bundi",
+    "text": "Main hi Garuda hoon: saanp vs Garuda."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: मैं ही गरुड़ हूँ. आज: विष्णु के पुराण में, शिव की पूजा!",
+     "cap": "Pichhli baar: main hi Garuda hoon. Aaj: Vishnu ke Purana mein, Shiva ki puja!"
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "kashmir",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.6
+    ],
+    [
+     0.5,
+     0.45,
+     1.2
+    ]
+   ],
+   "trans": "zoom",
+   "top": "1 SHIVA",
+   "title": "5 MUKH",
+   "hl": "5",
+   "fx": [
+    "shake"
+   ],
+   "pops": [
+    {
+     "at": "paanch",
+     "sticker": "🖐️",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "एक शिव, पाँच मुख. सद्योजात, वामदेव, अघोर, तत्पुरुष, ईशान.",
+     "cap": "Ek Shiva, paanch mukh. Sadyojaat, Vaamdev, Aghor, Tatpurush, Ishaan."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "sculpt",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.45
+    ]
+   ],
+   "caps": "type",
+   "trans": "whip",
+   "lines": [
+    {
+     "hi": "और हर मुख की अपनी कलाएँ: सिद्धि, ऋद्धि, लक्ष्मी, मेधा, कांति...",
+     "cap": "Aur har mukh ki apni kalaayein: siddhi, riddhi, Lakshmi, medha, kaanti..."
+    }
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "nandi",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "riser"
+   ],
+   "quiz": {
+    "q": "Vaamdev mukh ki kitni kalaayein?",
+    "options": [
+     "13",
+     "8"
+    ],
+    "answer": 0,
+    "reveal": 0.6
+   },
+   "lines": [
+    {
+     "hi": "क्विज़: सद्योजात की आठ कलाएँ. वामदेव की कितनी? तेरह!",
+     "cap": "Quiz: Sadyojaat ki aath kalaayein. Vaamdev ki kitni? Terah!"
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "linga",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "lines": [
+    {
+     "hi": "फिर शिव पूजा, भोग और मोक्ष दोनों देने वाली. शिव: शांत, सर्वव्यापी, शून्य.",
+     "cap": "Phir Shiva puja, bhog aur moksh dono dene wali. Shiva: shaant, sarvavyaapi, shoonya."
+    },
+    {
+     "hi": "यानी भोग भी, मोक्ष भी. दोनों एक ही पूजा में.",
+     "cap": "Yaani bhog bhi, moksh bhi. Dono ek hi puja mein."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "throne",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "box",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "शिवार्चनम्",
+     "en": "Shiva ki puja"
+    },
+    {
+     "sa": "भुक्तिमुक्ति",
+     "en": "bhog aur moksh"
+    },
+    {
+     "sa": "शान्तम्",
+     "en": "shaant"
+    },
+    {
+     "sa": "सर्वगतम्",
+     "en": "har jagah"
+    },
+    {
+     "sa": "शून्यम्",
+     "en": "shoonya, bina roop"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "शून्य: ज़ीरो नहीं, बिना रूप. एपिसोड चौदह वाले विष्णु जैसा!",
+     "cap": "Shoonya: zero nahi, bina roop. Episode chaudah wale Vishnu jaisa!"
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "fire",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "badge": {
+    "text": "Diksha = Shivatva",
+    "emoji": "🔥",
+    "color": "gold",
+    "ref": "22.17"
+   },
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lines": [
+    {
+     "hi": "और दीक्षा की आख़िरी लाइन: संस्कार से शुद्ध इंसान को शिवत्व मिलता है.",
+     "cap": "Aur diksha ki aakhri line: sanskaar se shuddh insaan ko Shivatva milta hai."
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "guard",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Shiva puja: bhasma snaan",
+    "art": "linga"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "अगला एपिसोड: शिव पूजा का भस्म स्नान. फ़ॉलो करो.",
+     "cap": "Agla episode: Shiva puja ka bhasm snaan. Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "A morning Raga Bhairav with damru from Instagram's library",
+  "Any trending 'one and five' count audio"
+ ],
+ "caption": "Vishnu ke Purana mein Shiva ki puja: ek Shiva, paanch mukh. 🖐️\n\nGaruda Purana, Episode 17: Shiva ke paanch mukh. Chapters 21 and 22 of the Achara Kanda. Chapter 21: the worship of the five faces, Sadyojata, Vamadeva, Aghora, Tatpurusha and Ishana, each with its kalas (powers): eight for Sadyojata, such as siddhi, riddhi, dhriti, Lakshmi, medha and kanti, and thirteen for Vamadeva (21.1-7). Chapter 22: the worship of Shiva, peaceful, all-pervading, without form (22.1), with nyasa, fire offering and initiation (diksha); one purified by these rites certainly attains Shiva-hood (22.17).\n\n“शिवार्चनं प्रवक्ष्यामि भुक्तिमुक्तिकरं परम् । शान्तं सर्वगतं शून्यं मात्राद्वादशके स्थितम् ॥”\nGaruda Purana, Achara Kanda 22.1 (GRETIL prints the chapter heading and 'bukti' in this verse; we print 'bhukti')\n\n“I shall tell the supreme worship of Shiva, which grants enjoyment and liberation: Shiva who is peaceful, all-pervading, empty of all form, abiding beyond the twelve measures.”\n\nKal Episode 18: bhasma snaan.",
+ "hashtags": [
+  "#GarudaPurana",
+  "#Shiva",
+  "#Panchamukha",
+  "#ShivaPuja",
+  "#Hinglish",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode17",
+  "#Reels"
+ ]
+}

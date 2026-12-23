@@ -1,0 +1,369 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "KAL EPISODE 18",
+ "day": 17,
+ "ep": 17,
+ "slug": "shiva-e017-om-ek-naav-hai-hinglish",
+ "purana": "shiva",
+ "title": "Episode 17 (Hinglish): Om ek naav hai",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "journey": {
+  "label": "Vidyeshvara Samhita",
+  "chapter": 17,
+  "of": 25
+ },
+ "bpm": 96,
+ "raga": "malkauns",
+ "seed": 1771,
+ "verse": {
+  "purana": "shiva",
+  "book": "1",
+  "chapter": 17,
+  "verse": 4,
+  "sanskrit": "प्रो हि प्रकृतिजातस्य संसारस्य महोदधेः ।\nनवं नावान्तरमिति प्रणवं वै विदुर्बुधाः ॥",
+  "iast": "pro hi prakṛtijātasya saṃsārasya mahodadheḥ |\nnavaṃ nāvāntaram iti praṇavaṃ vai vidur budhāḥ ||",
+  "translation": "For the great ocean of worldly life born of Prakriti, it is a new boat, 'nava': so the wise understand Pranava (Om).",
+  "hindi": "प्रकृति से उत्पन्न संसार रूपी महासागर के लिए यह एक नई नाव ('नव') है; इसी से ज्ञानी इसे प्रणव (ॐ) जानते हैं।",
+  "claim": "SHIVA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "SHIVA PURANA · VIDYESHVARA SAMHITA 17.4",
+  "ref": "Shiva Purana, Vidyeshvara Samhita 17.4"
+ },
+ "art": {
+  "women": {
+   "lib": "women_linga_ragamala",
+   "path": "art/women.jpg"
+  },
+  "ocean": {
+   "lib": "markandeya_ocean",
+   "path": "art/ocean.jpg"
+  },
+  "om": {
+   "lib": "om_aum",
+   "path": "art/om.jpg"
+  },
+  "ascetics": {
+   "lib": "prince_ascetics",
+   "path": "art/ascetics.jpg"
+  },
+  "trees": {
+   "lib": "shiva_under_trees",
+   "path": "art/trees.jpg"
+  },
+  "couple": {
+   "lib": "shiva_parvati_chola",
+   "path": "art/couple.jpg"
+  },
+  "night": {
+   "lib": "shiva_puja_night",
+   "path": "art/night.jpg"
+  },
+  "kashmir": {
+   "lib": "shiva_mahadeva_kashmir",
+   "path": "art/kashmir.jpg"
+  },
+  "linga": {
+   "lib": "linga_banyan",
+   "path": "art/linga.jpg"
+  },
+  "fire": {
+   "lib": "sacrificial_fire",
+   "path": "art/fire.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "women",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "women",
+    "text": "DIY mitti ki murti, har step ka reward."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: मिट्टी की मूर्ति. आज: एक अक्षर, जो पूरी नाव है.",
+     "cap": "Pichhli baar: mitti ki murti. Aaj: ek akshar, jo poori naav hai."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "ocean",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.6
+    ],
+    [
+     0.5,
+     0.5,
+     1.25
+    ]
+   ],
+   "trans": "zoom",
+   "top": "WORD ORIGIN",
+   "title": "PRA + NAVA = PRANAVA",
+   "hl": "NAVA",
+   "fx": [
+    "moon"
+   ],
+   "pops": [
+    {
+     "at": "naav",
+     "sticker": "⛵",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "ओम को प्रणव क्यों कहते हैं? शिव पुराण का जवाब: क्योंकि यह एक नाव है.",
+     "cap": "Om ko Pranav kyon kehte hain? Shiva Purana ka jawaab: kyonki yeh ek naav hai."
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "ascetics",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "lines": [
+    {
+     "hi": "संसार का महासागर, और ओम उसकी नई नाव. नव, यानी नया. इसलिए प्रणव.",
+     "cap": "Sansaar ka mahaasaagar, aur Om uski nayi naav. Nava, yaani naya. Isliye Pranav."
+    },
+    {
+     "hi": "प्र, यानी प्रकर्षेण: आगे ले जाने वाली, मोक्ष तक.",
+     "cap": "Pra, yaani prakarshena: aage le jaane wali, moksh tak."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "night",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "box",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "प्रकृतिजातस्य",
+     "en": "prakriti se bana"
+    },
+    {
+     "sa": "संसारस्य",
+     "en": "sansaar ka"
+    },
+    {
+     "sa": "महोदधेः",
+     "en": "mahaasaagar ka"
+    },
+    {
+     "sa": "नवम्",
+     "en": "naya"
+    },
+    {
+     "sa": "नाव",
+     "en": "naav"
+    },
+    {
+     "sa": "बुधाः",
+     "en": "gyaani log"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "महोदधि: महासागर. नाव: वही, नाव!",
+     "cap": "Mahodadhi: mahaasaagar. Naav: wahi, naav!"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "om",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.04
+    ]
+   ],
+   "trans": "whip",
+   "caps": "box",
+   "fx": [
+    "rays"
+   ],
+   "lines": [
+    {
+     "hi": "ओम के तीन अक्षर: अ, उ, म. यहाँ इनका मतलब: शिव, शक्ति, और दोनों का मिलन.",
+     "cap": "Om ke teen akshar: A, U, M. Yahan inka matlab: Shiva, Shakti, aur dono ka milan."
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "kashmir",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "badge": {
+    "text": "Om: sookshm, 1 akshar",
+    "emoji": "🕉️",
+    "color": "purple",
+    "ref": "17.9"
+   },
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash"
+   ],
+   "lines": [
+    {
+     "hi": "और प्रणव के दो रूप: सूक्ष्म, एक अक्षर, ओम.",
+     "cap": "Aur Pranav ke do roop: sookshm, ek akshar, Om."
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "linga",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "badge": {
+    "text": "Namah Shivaya: sthool, 5 akshar",
+    "emoji": "📿",
+    "color": "saffron",
+    "ref": "17.33-34"
+   },
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash"
+   ],
+   "lines": [
+    {
+     "hi": "और स्थूल, पाँच अक्षर: नमः शिवाय. इसी के जप से सब सिद्धि.",
+     "cap": "Aur sthool, paanch akshar: Namah Shivaya. Isi ke jap se sab siddhi."
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "trees",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Bandhan aur mukti: kya hai?",
+    "art": "fire"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "अगला एपिसोड: बंधन और मुक्ति. फ़ॉलो करो.",
+     "cap": "Agla episode: bandhan aur mukti. Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "A deep Om chant drone with soft tanpura from Instagram's library",
+  "Any trending 'word origin' explainer audio"
+ ],
+ "caption": "Om ko Pranav kyon kehte hain? Kyonki yeh ek naav hai. ⛵\n\nShiva Purana, Episode 17: Om ek naav hai. Chapter 17 of the Vidyeshvara Samhita, on Pranava and the Panchakshara. For the great ocean of samsara born of Prakriti, Om is a new boat, nava: hence pra-nava (17.4); it also means 'that which leads you onward to liberation' (17.5). Pranava has two forms: the subtle, of one syllable (Om), and the gross, of five syllables (namah shivaya) (17.9). Its A, U and M stand for Shiva, Shakti and their union (17.13-15). By japa of the Panchakshara one gains every attainment; always chant it with Om before it (17.33-34). The A-U-M card is our own diagram from the text.\n\n“प्रो हि प्रकृतिजातस्य संसारस्य महोदधेः । नवं नावान्तरमिति प्रणवं वै विदुर्बुधाः ॥”\nShiva Purana, Vidyeshvara Samhita 17.4\n\n“For the great ocean of worldly life born of Prakriti, it is a new boat, 'nava': so the wise understand Pranava (Om).”\n\nKal Episode 18: bandhan aur mukti.",
+ "hashtags": [
+  "#ShivaPurana",
+  "#Om",
+  "#Pranava",
+  "#NamahShivaya",
+  "#Hinglish",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode17",
+  "#Reels"
+ ]
+}
