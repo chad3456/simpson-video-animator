@@ -1,0 +1,275 @@
+# THE WHOLE DECK — a short history of card games
+# Format:  narration :: visual ; visual ; ...      (visuals split the line's time evenly)
+#          - :: visual dur=SECONDS                  (silent beat)
+#          ## chapter marker (comment only)
+# Visual kinds: big, line, sym, row, scatter, year, route, fan, cards, chap, count,
+#               quote, fig, hand, word, field, grid, split, title
+
+## COLD OPEN
+Here is a question. :: big what bg=ink ; big what_is bg=paper ; line what_is_in_your_hand? bg=paper
+How did a few scraps of painted paper :: sym leaf bg=ink
+become the most played game on Earth? :: scatter heart,spade,coin,cup,flower,sword,dice,crown,chip,star bg=paper
+Kings. :: sym crown bg=red
+Queens. :: sym queen bg=paper
+Jacks. :: sym jack bg=ink
+Hearts, and spades. :: row heart,spade bg=paper
+Every one of them was invented by somebody. :: fig question bg=ink
+And every one of them has travelled. :: route China,Persia,Cairo,Venice,Paris,London,New_Orleans bg=paper
+This is the story of the whole deck. :: hand bg=blue
+- :: title the_whole_deck a_short_history_of_card_games dur=3.6
+
+## 1 LEAVES
+- :: chap 1 leaves_of_paper dur=2.4
+Our story starts in China, more than a thousand years ago. :: year 868 Tang_China bg=ink
+During the Tang dynasty, people played something called the leaf game. :: big leaf bg=paper ; line the_leaf_game bg=paper
+A text from the ninth century says that a princess played it with her relatives, :: fig crown bg=ink
+deep into the night, by candlelight. :: sym candle bg=ink
+Nobody is quite sure what the leaves looked like. :: sym question bg=paper
+Some historians think they were slips of paper used like dice, :: row leaf,dice bg=paper
+a way to score a game without a board. :: sym board bg=ink
+What we do know is this. :: line what_we_know bg=ink
+China had two things nobody else had yet. :: big two bg=red
+Paper. :: sym scroll paper bg=paper
+And printing. :: sym block printing bg=ink
+Later Chinese cards were long and narrow, :: sym longcard bg=paper
+and their suits were money. :: line suits_were_money bg=paper
+Coins. :: sym cash coins bg=ink
+Strings of coins. :: sym strings strings bg=paper
+Myriads of strings. :: grid strings 24 bg=ink
+Tens of myriads. :: grid cash 60 bg=paper
+A game about wealth, printed on the same paper the empire used for money. :: split cash|note bg=paper
+Keep an eye on those coins. :: sym coin bg=yellow
+They are about to travel very far. :: route China,Samarkand,Persia,Cairo bg=paper
+
+## 2 SILK ROADS
+- :: chap 2 along_the_silk_roads dur=2.4
+Along the trade routes of Asia, ideas moved with silk and spices. :: scatter camel,coin,scroll,leaf,cup bg=ink
+And cards moved with them. :: fan 5 bg=paper
+In Persia and India, players shuffled round cards called ganjifa. :: big ganjifa bg=paper ; sym roundcard ganjifa bg=ink
+Babur, the first Mughal emperor, mentions them in his memoirs. :: fig crown bg=paper
+Ganjifa cards were painted by hand, on lacquered card or ivory. :: sym brush bg=ink
+Some decks had eight suits. :: grid roundcard 8 bg=paper
+Some had ten, :: grid roundcard 10 bg=ink
+one for each avatar of the god Vishnu, beginning with a fish. :: sym fish matsya bg=blue
+A full deck could hold a hundred and twenty cards. :: count 0 120 cards bg=paper
+Further west, in Egypt, the Mamluk sultans had their own deck. :: year 1400 Mamluk_Egypt bg=ink
+One surviving set, now in a palace museum in Istanbul, is one of the oldest of its kind. :: sym palace istanbul bg=paper
+It had fifty-two cards. :: count 0 52 cards bg=ink
+Four suits. :: big four bg=red
+Cups. :: sym cup cups bg=paper
+Coins. :: sym coin coins bg=ink
+Swords. :: sym sword swords bg=paper
+And polo sticks. :: sym polo polo_sticks bg=ink
+Each suit had ten number cards and three court cards. :: row card,card,card bg=paper
+A king, a deputy, and an under-deputy. :: row crown,deputy,deputy2 king|deputy|under-deputy bg=paper
+No faces. Only beautiful writing. :: sym calligraphy bg=ink
+Remember those four suits. :: row cup,coin,sword,polo bg=paper
+Europe is about to get them, and change them forever. :: route Cairo,Venice,Florence bg=paper
+
+## 3 EUROPE
+- :: chap 3 a_new_game_arrives dur=2.4
+Sometime in the late thirteen hundreds, cards reach Europe. :: year 1370 late_1300s,_europe bg=ink
+They arrive almost everywhere at once. :: route Venice,Florence,Barcelona,Paris,Bern bg=paper
+Spain. Italy. France. Switzerland. :: big spain bg=ink ; big italy bg=paper ; big france bg=ink ; big swiss bg=paper
+How do we know when? :: line how_do_we_know? bg=paper
+Because they got banned. :: big banned bg=red
+In thirteen seventy-seven, the city of Florence outlawed a new game called naibbe. :: year 1377 Florence bg=ink
+That word comes from the Mamluk deputy card, the naib. :: split deputy|card bg=paper
+In Spain, cards are still called naipes today. :: big naipes bg=paper
+The same year, a monk in Freiburg wrote that a game called the game of cards had come to his country. :: fig scroll bg=ink
+He thought it was good for teaching morals. :: line a_lesson_in_morals bg=ink
+The city councils did not agree. :: sym gavel bg=paper
+Bans came, and bans failed. :: grid ban 12 bg=ink
+Because the cards kept getting cheaper. :: sym block woodblock bg=paper
+At first, every deck was painted by hand, and only the rich could afford one. :: sym brush bg=ink
+Then came woodblock printing. :: sym block bg=paper
+Carve one block, print a hundred sheets, colour them with stencils. :: grid card 40 bg=ink
+Card makers formed guilds in cities like Ulm and Nuremberg. :: route Ulm,Nuremberg bg=paper
+And as cards spread, people changed the suits to fit their world. :: scatter cup,coin,sword,polo,heart,bell,acorn,leaf2,rose,shield bg=ink
+The polo stick meant nothing to Italians, so it became a baton. :: split polo|baton bg=paper
+Cups, coins, swords and batons. :: row cup,coin,sword,baton bg=paper
+These Latin suits are still used in Italy and Spain. :: line latin_suits bg=paper
+In the German lands, they invented their own. :: big german bg=ink
+Hearts, bells, acorns, and leaves. :: row heart,bell,acorn,leaf2 bg=paper
+The Swiss chose roses, shields, acorns, and bells. :: row rose,shield,acorn,bell bg=ink
+Early decks experimented wildly. :: line anything_goes bg=paper
+There were suits of dogs, birds, flowers, even parrots. :: scatter dog,bird,flower,bird2,fish bg=paper
+The deck was a living thing. :: hand bg=yellow
+And then the French simplified it. :: big simplify bg=ink
+
+## 4 THE FRENCH DECK
+- :: chap 4 four_simple_shapes dur=2.4
+Around fourteen eighty, French card makers came up with four new suits. :: year 1480 France bg=ink
+Coeurs. Carreaux. Trèfles. Piques. :: sym heart coeurs bg=paper ; sym diamond carreaux bg=ink ; sym club trefles bg=paper ; sym spade piques bg=ink
+Hearts, tiles, clovers, and pikes. :: row heart,diamond,club,spade hearts|tiles|clovers|pikes bg=paper
+Two red. Two black. :: split heart|spade bg=paper
+That was the genius. :: big genius bg=red
+Flat shapes, in one colour each. :: sym stencil bg=paper
+You could stencil them in seconds. :: grid heart 30 bg=ink
+The French deck was the cheapest deck in Europe to make. :: line cheap_wins bg=paper
+And cheap things travel. :: route Paris,Rouen,London,Amsterdam bg=paper
+When the English took it, they kept some of the old Spanish names. :: fig spade bg=ink
+Spade comes from espada, the Spanish word for sword. :: split sword|spade bg=paper
+Club comes from basto, the Spanish club, even though the shape is a clover. :: split baton|club bg=paper
+The names remember the swords and sticks. :: row sword,baton bg=ink
+The shapes forgot them. :: row spade,club bg=paper
+The French also gave the court cards names. :: row king,queen,jack bg=ink
+In the Paris pattern, the king of hearts was Charlemagne. :: sym king charlemagne bg=paper
+The king of spades was David, the king of diamonds was Julius Caesar, :: row king,king david|caesar bg=ink
+and the king of clubs was Alexander the Great. :: sym king alexander bg=paper
+The queens were Judith, Rachel, Argine, and Pallas. :: row queen,queen,queen,queen judith|rachel|argine|pallas bg=ink
+The jacks were heroes and knights, like Lancelot and Hector. :: row jack,jack lancelot|hector bg=paper
+Those names faded. :: line the_names_faded bg=ink
+But the faces you hold today descend from those French cards. :: cards KH,QS,JD bg=paper
+
+## 5 TRIUMPHS
+- :: chap 5 the_triumphs dur=2.4
+Meanwhile, in Italy, somebody added something new. :: year 1440 milan,_1440s bg=ink
+A fifth suit. :: big fifth bg=paper
+Twenty-one picture cards called trionfi, triumphs, plus a fool. :: count 0 21 triumphs bg=ink
+The Sun. The Moon. The Star. :: sym sun bg=yellow ; sym moon bg=ink ; sym star bg=blue
+The World. Death. The Wheel. :: sym globe bg=paper ; sym skull bg=ink ; sym wheel bg=paper
+Rich families in Milan commissioned decks painted with gold. :: sym gold bg=ink
+This was tarocchi. Tarot. :: big tarot bg=red
+And it was a game. :: line it_was_a_game bg=paper
+The triumphs were trumps, cards that beat every other card. :: split star|card bg=paper
+In fact, the word trump comes from triumph. :: big trump bg=ink
+For more than three hundred years, tarot was just that: a game. :: grid card 78 bg=paper
+Then, in seventeen eighty-one, a French scholar made a bold claim. :: year 1781 Paris bg=ink
+He said tarot held the secret wisdom of ancient Egypt. :: sym eye bg=ink
+There was no evidence. :: big no_evidence bg=red
+But the idea stuck, and fortune telling with tarot took off. :: scatter eye,star,moon,sun,crystal bg=ink
+Today most people know tarot as a mystic tool. :: sym crystal bg=paper
+But in France, millions still play it as a card game. :: hand bg=paper
+The fortune came later. The game came first. :: split crystal|dice bg=ink
+
+## 6 EAST AGAIN
+- :: chap 6 the_cards_come_home dur=2.4
+In the fifteen-forties, Portuguese sailors reached Japan. :: year 1543 Japan bg=ink
+They brought guns, bread, and cards. :: row cannon,bread,card bg=paper
+The Japanese called them karuta, from the Portuguese word carta. :: big karuta bg=ink
+Then the shoguns banned gambling cards. :: sym gavel bg=paper
+Again and again. :: grid ban 9 bg=ink
+So card makers kept changing the designs to dodge the law. :: line change_the_design bg=paper
+The most famous result was hanafuda. :: big hanafuda bg=red
+Flower cards. :: sym flower bg=paper
+Forty-eight of them, :: count 0 48 cards bg=ink
+twelve suits for the twelve months of the year. :: grid flower 12 bg=paper
+Pine for January. Plum blossom for February. Cherry blossom for March. :: sym pine january bg=ink ; sym plum february bg=paper ; sym blossom march bg=ink
+No numbers at all. Only flowers, birds, and the moon. :: row flower,bird,moon bg=paper
+In eighteen eighty-nine, a small company in Kyoto began making hanafuda by hand. :: year 1889 Kyoto bg=ink
+It was called Nintendo. :: big nintendo bg=paper
+A century later, the card company would make video games. :: split flower|controller bg=ink
+In Korea, players used long, thin cards called tujeon. :: sym longcard tujeon bg=paper
+And when hanafuda reached Korea, it became hwatu, a game still played at family holidays. :: scatter flower,blossom,pine,moon,bird bg=ink
+The cards had come back east, :: route Lisbon,Goa,Nagasaki,Kyoto bg=paper
+wearing completely new clothes. :: hand bg=blue
+
+## 7 THE MODERN DECK
+- :: chap 7 the_modern_deck dur=2.4
+Back in Europe, governments found a new use for cards. :: big money bg=ink
+Tax. :: big tax bg=red
+In England, every deck had to carry proof that tax had been paid. :: sym stamp bg=paper
+That proof was printed on one card. :: line one_card bg=paper
+The ace of spades. :: cards AS bg=ink
+That is why the ace of spades is the fanciest card in the deck. :: sym spade ace_of_spades bg=paper
+For a time, the government itself printed it. :: sym block bg=ink
+Forging it was a serious crime. In eighteen-oh-five, one forger was hanged. :: year 1805 London bg=ink
+Then came America. :: big america bg=paper
+In the eighteen-hundreds, American printers raced to improve the deck. :: year 1800 the_1800s,_usa bg=ink
+First, corner indices. :: cards 7H bg=paper
+Small numbers in the corners, so you can fan your cards and read them all at once. :: fan 7 bg=ink
+Then rounded corners, so cards would not fray. :: sym roundcorner bg=paper
+Then double-headed court cards, so a king is never upside down. :: sym king double-headed bg=ink
+And then a strange new card. :: line a_new_card bg=paper
+Americans were playing a game called euchre, and they wanted an extra trump. :: fig card bg=ink
+So printers added a bonus card. :: sym card bg=paper
+They called it the best bower. :: line the_best_bower bg=paper
+Soon it wore a jester's hat. :: sym joker bg=yellow
+The joker. :: big joker bg=red
+It is the youngest card in the deck, and it still has no fixed job. :: grid joker 16 bg=ink
+In the Second World War, cards went to war too. :: year 1943 WW2 bg=ink
+Some special decks were sent to prisoners of war. :: sym card bg=paper
+When soaked in water, they peeled apart, revealing hidden escape maps. :: split card|map bg=paper
+Fifty-two cards. Thirteen ranks. Four suits. :: count 0 52 cards bg=ink ; count 0 13 ranks bg=paper ; count 0 4 suits bg=ink
+The modern deck was finished. :: cards AS,KH,QD,JC bg=paper
+Now, what could you play with it? :: big play? bg=ink
+
+## 8 THE GAMES
+- :: chap 8 what_we_played dur=2.4
+A deck is not a game. A deck is a toolkit. :: split card|wrench bg=paper
+And people built thousands of games with it. :: grid card 90 bg=ink
+In the fifteen-hundreds, Europe's high rollers played primero. :: year 1500 the_1500s,_primero bg=paper
+You bluffed. You bet. You hid your hand. :: sym chip bg=ink ; sym coin bg=paper ; sym hand2 bg=ink
+Sound familiar? :: line sound_familiar? bg=paper
+In the early eighteen-hundreds, on the Mississippi, a game appeared with a twenty-card deck. :: year 1820 mississippi,_early_1800s bg=ink
+Riverboat gamblers called it poker. :: big poker bg=red
+It grew to the full deck, then added the draw, then the straight, then the flush. :: row card,card,card,card,card bg=paper
+Meanwhile, polite society played whist. :: big whist bg=ink
+In seventeen forty-two, a man named Edmond Hoyle wrote a short book about it. :: sym book hoyle bg=paper
+It sold so well that people still say, according to Hoyle. :: quote according_to_hoyle bg=paper
+Whist became bridge. :: big bridge bg=ink
+And in nineteen twenty-five, on a cruise ship, a millionaire named Harold Vanderbilt perfected contract bridge. :: sym ship bg=paper
+Bridge became a sport, with world championships. :: sym trophy bg=ink
+Then there were the games you played alone. :: line alone bg=paper
+Patience, first written down in the late seventeen-hundreds. :: fig candle bg=ink
+Today we call it solitaire. :: big solitaire bg=paper
+Rummy, from the early nineteen-hundreds. :: row card,card,card bg=ink
+Blackjack, a cousin of the old French game twenty-one. :: count 0 21 vingt-et-un bg=paper
+Crazy eights. Go fish. Old maid. Snap. :: sym fish go_fish bg=ink ; sym card crazy_eights bg=paper ; sym queen old_maid bg=ink ; big snap bg=paper
+Fifty-two cards, and endless rules. :: scatter heart,spade,diamond,club,chip,crown,dice bg=ink
+
+## 9 NEW DECKS
+- :: chap 9 decks_of_our_own dur=2.4
+In the twentieth century, people started inventing new decks from scratch. :: big new bg=paper
+In nineteen seventy-one, a barber in Ohio made up a game with his family. :: year 1971 Ohio bg=ink
+He sold copies from his barbershop. :: sym scissors bg=paper
+He called it Uno. :: big uno bg=red
+Four colours, numbers, and cards that skip, reverse, and draw. :: row skip,reverse,draw2 bg=paper
+It would sell hundreds of millions of copies. :: grid card 120 bg=ink
+Then in nineteen ninety-three, a mathematician named Richard Garfield had a different idea. :: year 1993 Seattle bg=ink
+What if every player built their own deck? :: line build_your_own_deck bg=paper
+What if you never knew what cards existed? :: sym question bg=ink
+That game was Magic: The Gathering. :: big magic bg=paper
+It invented a new kind of game, the collectible card game. :: scatter flame,shield,sword,star,crown bg=ink
+You bought sealed packs. You traded. You collected. :: row pack,pack,pack bg=paper
+In Japan, nineteen ninety-six brought another giant. :: year 1996 Japan bg=ink
+The Pokémon trading card game. :: sym bolt bg=yellow
+Kids traded at lunch. Collectors paid fortunes for rare cards. :: split card|coin bg=paper
+And the card was no longer just a piece of a game. :: line not_just_a_game bg=paper
+It was a collectible object. :: sym gold bg=ink
+
+## 10 SCREENS
+- :: chap 10 cards_on_screen dur=2.4
+Then cards moved onto screens. :: sym monitor bg=paper
+In nineteen ninety, Windows shipped with a free solitaire game. :: year 1990 Windows bg=ink
+It was there to teach people how to use a mouse. :: sym cursor bg=paper
+Drag. And drop. :: big drag bg=ink ; big drop bg=paper
+Millions of office workers learned the computer by playing patience. :: grid monitor 24 bg=ink
+In two thousand and three, an amateur won the world poker championship, after qualifying online for less than a hundred dollars. :: year 2003 Las_Vegas bg=paper
+Online poker exploded. :: grid chip 40 bg=ink
+Then came digital collectible games, played by millions on phones. :: sym phone bg=paper
+And in twenty twenty-four, a game made by one developer became a hit. :: year 2024 Balatro bg=ink
+It was poker, turned into a puzzle. :: cards AH,KH,QH,JH,10H bg=paper
+The oldest deck, and the newest screen. :: split card|phone bg=ink
+
+## OUTRO
+- :: chap 11 why_cards_last dur=2.4
+So why have cards lasted more than a thousand years? :: big why bg=ink ; line why_do_cards_last? bg=paper
+They are cheap. :: sym coin cheap bg=paper
+They are small. :: sym card small bg=ink
+They hide information, so they create suspense. :: sym card hidden bg=paper
+And they are blank enough to hold any world. :: scatter leaf,coin,cup,flower,heart,joker,star,bolt bg=ink
+Coins in China. :: sym cash bg=paper
+Polo sticks in Cairo. :: sym polo bg=ink
+Acorns in Germany. :: sym acorn bg=paper
+Flowers in Japan. :: sym flower bg=ink
+Hearts in Paris. :: sym heart bg=paper
+A thousand years of people, sitting around a table, :: fig card bg=ink
+deciding what the little pictures mean. :: hand bg=paper
+The deck in your hand is a map of everywhere it has been. :: route China,Persia,Cairo,Venice,Paris,Kyoto,Ohio bg=ink
+So shuffle it. Deal it. :: fan 9 bg=paper
+And :: line and bg=paper
+play. :: word play bg=paper dur=4.0
+- :: field dur=3.4
+- :: title the_whole_deck shuffle._deal._play. dur=4.0
