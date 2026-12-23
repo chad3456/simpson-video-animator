@@ -1,0 +1,996 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "Quiet Reforms D18",
+  "title": "The Paperless Locker: DigiLocker",
+  "format": "explainer",
+  "look": "collage",
+  "category": "The Quiet Reforms: India 2014-2026",
+  "rating": "general",
+  "music": "collage",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "logline": "Day 18 of The Quiet Reforms. DigiLocker holds documents pushed by the issuer and legally equal to originals: 72 crore users and 934 crore documents. But use per user is thin, offices still demand paper, a 2020 flaw exposed accounts, and data protection rules only arrived in 2025.",
+  "source": "Rajya Sabha (Aug 2026); PIB (Aug 2026); NeGD (2018, 2025); The Hacker News (2020); Outlook Business (2025).",
+  "disclaimer": "Original animation, voice and music. Figures as of the dates cited. Not affiliated with any government body or channel.",
+  "width": 1280,
+  "height": 720
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "role": "Calm, curious guide",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-phone",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "sheet",
+     "kind": "clip",
+     "x": 360,
+     "y": 340,
+     "w": 420,
+     "h": 460,
+     "rot": -2,
+     "head": "In your phone",
+     "text": "Driving licence.\nMark sheets.\nVehicle papers.\nAll counted as [[originals]].",
+     "size": 24,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 930,
+     "y": 280,
+     "text": "NO MORE PHOTOCOPIES",
+     "size": 42,
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 930,
+     "y": 460,
+     "text": "Sent by the office that\n[[issued]] the document",
+     "size": 30,
+     "card": true,
+     "in": 1,
+     "d": 1.8,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "NeGD, MeitY; Rule 9A, IT Rules",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Every Indian knows the ritual: the file of photocopies, the attested copies, the rush to find an original mark sheet from fifteen years ago."
+    },
+    {
+     "text": "Since twenty fifteen, there has been another way. A government app called DigiLocker holds documents sent straight from the office that issued them, and the law treats them as originals."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-q",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 640,
+     "y": 230,
+     "value": 0,
+     "dp": 2,
+     "suffix": " crore",
+     "size": 110,
+     "color": "#ffd23f",
+     "label": "registered users, Aug 2026",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 72.43,
+       "d": 0.3,
+       "t": 1.8
+      }
+     }
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 520,
+     "text": "BUT DOES ANYONE ACCEPT IT?",
+     "size": 46,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Rajya Sabha reply, 12 Aug 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "It now has more than seventy two crore registered users, more people than live in the European Union."
+    },
+    {
+     "text": "The question is whether the clerk across the counter will accept what's on your phone."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "ctitle",
+   "kicker": "The Quiet Reforms · Day 18",
+   "title": "THE PAPERLESS LOCKER",
+   "sub": "Documents that count as originals",
+   "by": "An explainer on DigiLocker, 2015-2026",
+   "dur": 5.5,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "cchapter",
+   "num": 1,
+   "kicker": "Part one",
+   "title": "Paper,\nstamps, queues",
+   "sub": "Why a locker",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p1-why",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": " lakh",
+     "size": 90,
+     "color": "#5ec8e5",
+     "label": "users in the first year",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 10,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": " lakh",
+     "size": 90,
+     "color": "#ffd23f",
+     "label": "a week after CBSE joined, 2016",
+     "in": 0,
+     "d": 1.8,
+     "keys": {
+      "0": {
+       "value": 35,
+       "d": 1.8,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "Launched 1 July 2015, under Digital India",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Malhotra, DigiLocker: the Digital Vault of India, NeGD, 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The problem was trust. A photocopy can be faked, so every office wanted originals, or a gazetted officer's stamp, and citizens spent days collecting both."
+    },
+    {
+     "text": "DigiLocker launched on the first of July, twenty fifteen. It started slowly, with about ten lakh users in its first year. Then in twenty sixteen, the CBSE school board put its results in it, and users jumped from ten lakh to thirty five lakh in a single week."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "cchapter",
+   "num": 2,
+   "kicker": "Part two",
+   "title": "Pulled from\nthe source",
+   "sub": "How it works",
+   "color": "#2f6f8f",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p2-how",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "THE TRICK",
+     "head": "Not a scan",
+     "text": "The board, the transport\noffice, the [[issuer]] itself\npushes the document.\nA link proves it's [[genuine]].",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 230,
+     "text": "2016: transport ministry\naccepts [[digital licences]]",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 410,
+     "text": "2017: [[Rule 9A]] makes them\nequal to originals",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 1.8,
+     "anim": "rise"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 920,
+     "y": 580,
+     "text": "You [[consent]] before\nanyone sees a file",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "NeGD letter to states, 22 Jan 2018; Malhotra, NeGD, 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The trick is that DigiLocker isn't a folder of scans. The issuer itself, a school board or a transport office, pushes the document into your account, and anyone checking it can follow a link back to the source. A fake would fail that check."
+    },
+    {
+     "text": "In twenty sixteen, the road transport ministry recognised digital driving licences and vehicle papers. In February twenty seventeen, a new rule declared DigiLocker documents at par with physical originals."
+    },
+    {
+     "text": "And in principle, a bank or a university can only see your file after you consent."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "cchapter",
+   "num": 3,
+   "kicker": "Part three",
+   "title": "What it\ndelivered",
+   "sub": "The numbers",
+   "color": "#3f7a4a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p3-numbers",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "g",
+     "type": "gbars",
+     "x": 400,
+     "y": 380,
+     "w": 460,
+     "h": 300,
+     "max": 80,
+     "unit": "",
+     "grow": 0,
+     "anim": "fade",
+     "series": [
+      {
+       "name": "",
+       "color": "#7bdc8c"
+      }
+     ],
+     "groups": [
+      {
+       "label": "2020",
+       "vals": [
+        3.8
+       ]
+      },
+      {
+       "label": "Aug 2025",
+       "vals": [
+        57
+       ]
+      },
+      {
+       "label": "Aug 2026",
+       "vals": [
+        72.4
+       ]
+      }
+     ],
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "grow": 1.3,
+       "d": 0.4,
+       "t": 2.5
+      }
+     }
+    },
+    {
+     "id": "gl",
+     "type": "text",
+     "x": 400,
+     "y": 140,
+     "text": "Registered users, crore",
+     "size": 24,
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade"
+    },
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 960,
+     "y": 250,
+     "value": 0,
+     "suffix": " crore",
+     "size": 64,
+     "color": "#ffd23f",
+     "label": "documents issued",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 934,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "t",
+     "type": "stat",
+     "x": 960,
+     "y": 480,
+     "value": 0,
+     "suffix": "",
+     "size": 64,
+     "color": "#5ec8e5",
+     "label": "document types on offer",
+     "in": 1,
+     "d": 1.6,
+     "keys": {
+      "1": {
+       "value": 5437,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "The Hacker News, Jun 2020; NeGD, 2025; PIB and Rajya Sabha, Aug 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Growth took off after twenty twenty. Nearly four crore users in twenty twenty, fifty seven crore by August twenty twenty-five, and more than seventy two crore now."
+    },
+    {
+     "text": "More than nine hundred and thirty four crore documents have been issued into those lockers, across more than five thousand four hundred types, from central and state governments."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-side",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": "",
+     "size": 80,
+     "color": "#7bdc8c",
+     "label": "central government document types",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 661,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": "",
+     "size": 80,
+     "color": "#ffd23f",
+     "label": "state government document types",
+     "in": 0,
+     "d": 1.8,
+     "keys": {
+      "0": {
+       "value": 4776,
+       "d": 1.8,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "Mark sheets, licences, ration cards, caste certificates",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Rajya Sabha reply, 12 Aug 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Most of that variety comes from the states: more than four thousand seven hundred types of state documents, against about six hundred and sixty from the centre."
+    },
+    {
+     "text": "So a student's mark sheet, a driver's licence or a caste certificate can now arrive in a phone, not in a queue."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch4",
+   "style": "cchapter",
+   "num": 4,
+   "kicker": "Part four",
+   "title": "The catch",
+   "sub": "Paper still wins",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p4-use",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "dp": 2,
+     "suffix": " crore",
+     "size": 80,
+     "color": "#ff8fab",
+     "label": "document accesses in three years",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 72.86,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": "",
+     "size": 80,
+     "color": "#5ec8e5",
+     "label": "per registered user, roughly",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 1,
+       "d": 1.6,
+       "t": 1.0
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 640,
+     "y": 510,
+     "text": "Universities and inspectors still ask\nfor [[the paper copy]]",
+     "size": 28,
+     "card": "#fbf7ee",
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Rajya Sabha reply, Aug 2026; Outlook Business, Oct 2025; Malhotra, NeGD, 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Now the catch. Registered isn't the same as used. The government told Parliament there were about seventy three crore document accesses over three years. That's roughly one per registered user, in three years."
+    },
+    {
+     "text": "And the law on paper isn't always the law at the counter. Even a paper published by the agency that runs DigiLocker says officials often insisted on physical copies, and frontline staff like traffic inspectors rejected valid documents. Reporters found universities doing the same."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p4-audit",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "READ THE FINE PRINT",
+     "head": "May 2020 flaw",
+     "text": "Researchers found they\ncould [[bypass the OTP]]\nand reset the app PIN.\nFixed in [[about 18 days]].",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 260,
+     "text": "Data protection rules:\nnotified [[Nov 2025]]",
+     "size": 28,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 470,
+     "text": "Some checkers skip\n[[consent logs]]",
+     "size": 28,
+     "card": true,
+     "in": 1,
+     "d": 2.5,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "The Hacker News, 8 Jun 2020; MeitY, 13 Nov 2025; Malhotra, NeGD, 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Then there's security. In May twenty twenty, two independent researchers showed they could bypass the one-time password check and reset the app's PIN for another user's account, given details like their Aadhaar number. It was fixed about eighteen days after it was first reported."
+    },
+    {
+     "text": "And for a decade, the locker ran without a full data protection law. Rules under India's new data protection act were only notified in November twenty twenty-five, with an eighteen month rollout, and some verifiers still don't fully use the consent and audit features."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 200,
+     "text": "A LOCKER IS ONLY AS GOOD AS THE COUNTER",
+     "size": 40,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q1",
+     "type": "label",
+     "x": 640,
+     "y": 380,
+     "text": "How many users are active?",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q2",
+     "type": "label",
+     "x": 640,
+     "y": 470,
+     "text": "Who enforces acceptance?",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q3",
+     "type": "label",
+     "x": 640,
+     "y": 560,
+     "text": "Who audits who saw your files?",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 3.2,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "DigiLocker quietly solved a hard problem: proving a document is real without a stamp or a photocopy. Seventy two crore people have signed up."
+    },
+    {
+     "text": "The open questions are about everyday use. How many of those accounts are active? Who makes sure offices actually accept them? And who checks the logs of who has looked at your files?"
+    },
+    {
+     "text": "",
+     "dur": 2.0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "cend",
+   "title": "THE QUIET REFORMS",
+   "dur": 12,
+   "credits": [
+    "# Day 18: DigiLocker",
+    "",
+    "# Sources",
+    "Rajya Sabha reply via Free Press Journal, 12 August 2026; PIB factsheet, 12 August 2026",
+    "Charru Malhotra, DigiLocker: the Digital Vault of India, NeGD, 2025",
+    "NeGD letter to States/UTs on Rule 9A, 22 January 2018",
+    "The Hacker News, 8 June 2020; Outlook Business, October 2025; MeitY DPDP Rules, November 2025",
+    "",
+    "# Made with",
+    "Original paper-collage animation, voice and music",
+    "Figures as of the dates cited. Not affiliated with any government body or channel."
+   ]
+  }
+ ]
+}
