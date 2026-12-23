@@ -1,0 +1,283 @@
+{
+ "day": 41,
+ "slug": "d041-sahi-waqt-sahi-jagah-hinglish",
+ "format": "Hinglish storytime",
+ "lesson_id": "read-the-room",
+ "title": "Sahi waqt, sahi jagah",
+ "tag": "RAM SE SEEKH",
+ "cta_sub": "KAL AGLA EPISODE",
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.08,
+ "bpm": 140,
+ "raga": "desh",
+ "seed": 241,
+ "verse": {
+  "kanda": "ayodhya",
+  "sarga": 1,
+  "shloka": 18,
+  "sanskrit": "अरोगस्तरुणो वाग्मी वपुष्मान्देशकालवित् ।\nलोके पुरुषसारज्ञः साधुरेको विनिर्मितः ॥",
+  "iast": "arogas taruṇo vāgmī vapuṣmān deśakālavit |\nloke puruṣasārajñaḥ sādhur eko vinirmitaḥ ||",
+  "translation": "Healthy, young, eloquent, handsome, knowing the right place and time, a judge of people's true worth: he was the one good man made for the world."
+ },
+ "art": {
+  "court": {
+   "lib": "coronation_kangra",
+   "path": "art/court.jpg"
+  },
+  "alliance": {
+   "lib": "sugriva_alliance",
+   "path": "art/alliance.jpg"
+  },
+  "rama": {
+   "lib": "rama_panchayan",
+   "path": "art/rama.jpg"
+  },
+  "milap": {
+   "lib": "bharat_milap",
+   "path": "art/milap.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "court",
+   "cam": [
+    [
+     0.5,
+     0.6,
+     1.4
+    ],
+    [
+     0.5,
+     0.55,
+     1.2
+    ]
+   ],
+   "top": "Sahi baat,",
+   "title": "GALAT waqt",
+   "hl": "GALAT",
+   "lines": [
+    {
+     "hi": "शादी में किसी की ब्रेकअप स्टोरी सुनाना. मीटिंग में मीम भेजना. सही बात, गलत टाइम.",
+     "cap": "Shaadi mein kisi ki breakup story sunaana. Meeting mein meme bhejna. Sahi baat, galat time."
+    }
+   ],
+   "pops": [
+    {
+     "at": "meme",
+     "sticker": "😬",
+     "sfx": "boom"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.3,
+     1.5
+    ],
+    [
+     0.43,
+     0.28,
+     1.7
+    ]
+   ],
+   "title": "PLOT TWIST",
+   "lines": [
+    {
+     "hi": "वाल्मीकि राम की तारीफ़ में एक ऐसा गुण गिनाते हैं, जो हम अक्सर भूल जाते हैं.",
+     "cap": "Valmiki Rama ki taareef mein ek aisa gun ginaate hain, jo hum aksar bhool jaate hain."
+    }
+   ],
+   "pops": [],
+   "sfx": [
+    "scratch"
+   ],
+   "fx": [
+    "glitch"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "alliance",
+   "cam": [
+    [
+     0.2,
+     0.32,
+     1.8
+    ],
+    [
+     0.3,
+     0.5,
+     2.0
+    ]
+   ],
+   "lines": [
+    {
+     "hi": "राम जानते थे कब बोलना है, कहाँ बोलना है. और लोगों को उनकी असली कीमत से पहचानते थे.",
+     "cap": "Rama jaante the kab bolna hai, kahaan bolna hai. Aur logon ko unki asli keemat se pehchaante the."
+    }
+   ],
+   "pops": [],
+   "fx": [
+    "rays"
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.15
+    ],
+    [
+     0.5,
+     0.4,
+     1.3
+    ]
+   ],
+   "lines": [
+    {
+     "hi": "स्वस्थ, युवा, अच्छे वक्ता, सही जगह और सही समय को जानने वाले, और लोगों का सार पहचानने वाले.",
+     "cap": "Swasth, yuva, achhe vakta, sahi jagah aur sahi samay ko jaanne waale, aur logon ka saar pehchaanne waale."
+    }
+   ],
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.3,
+     1.25
+    ],
+    [
+     0.43,
+     0.27,
+     1.6
+    ]
+   ],
+   "badge": {
+    "text": "Read the room",
+    "emoji": "👀",
+    "color": "saffron",
+    "ref": "Ayodhya Kanda 1.18"
+   },
+   "lines": [
+    {
+     "hi": "क्या कहना है, ये आधा गेम है. कब और कहाँ कहना है, ये बाकी आधा.",
+     "cap": "Kya kehna hai, ye aadha game hai. Kab aur kahaan kehna hai, ye baaki aadha."
+    }
+   ],
+   "pops": [],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "flex",
+   "art": "milap",
+   "cam": [
+    [
+     0.45,
+     0.35,
+     1.4
+    ],
+    [
+     0.45,
+     0.3,
+     1.7
+    ]
+   ],
+   "lines": [
+    {
+     "hi": "तो अगली बार बोलने से पहले, एक सेकंड रुको, और रूम को पढ़ो.",
+     "cap": "Toh agli baar bolne se pehle, ek second ruko, aur room ko padho."
+    }
+   ],
+   "pops": [
+    {
+     "at": "ruko",
+     "sticker": "✋"
+    }
+   ],
+   "fx": [
+    "ink"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "title": "Ram se seekh #41",
+   "lines": [
+    {
+     "hi": "राम से सीख, दिन इकतालीस. उस दोस्त को भेजो जो हमेशा गलत टाइम पर बोलता है.",
+     "cap": "Ram se seekh, Day 41. Us dost ko bhejo jo hamesha galat time par bolta hai."
+    }
+   ],
+   "pops": [
+    {
+     "at": "bhejo",
+     "sticker": "📩"
+    }
+   ],
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "A light, playful sitar-and-beat track from Instagram's library",
+  "Any trending 'read the room' audio"
+ ],
+ "caption": "Sahi baat, galat waqt 😬👀\n\nAt the start of the Ayodhya Kanda, Valmiki lists what made Rama special. Alongside being eloquent, he was deśakālavit, someone who knew the right place and the right time, and puruṣasārajña, someone who could see people's true worth.\n\n“अरोगस्तरुणो वाग्मी वपुष्मान्देशकालवित् । लोके पुरुषसारज्ञः साधुरेको विनिर्मितः ॥”\nValmiki Ramayana, Ayodhya Kanda 1.18\n\nRead the room. Day 41 of learning from Rama.",
+ "hashtags": [
+  "#Ramayana",
+  "#Valmiki",
+  "#ShriRam",
+  "#JaiShriRam",
+  "#RamSeSeekh",
+  "#ReadTheRoom",
+  "#LifeLessons",
+  "#Reels",
+  "#SanskritShloka"
+ ]
+}
