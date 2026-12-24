@@ -13,6 +13,8 @@ Three shows share one pipeline (Kokoro voices, numpy score and SFX, headless Chr
 
 - **Dostoevsky at the Coin Laundry** (`anime/`): a quiet, hand-painted-look anime in twelve 15-minute episodes. A shy 28-year-old proofreader and a teasing 17-year-old who inherited her grandfather's Dostoevsky books meet every Thursday night in a 24-hour coin laundry by a canal, and talk about one book or character per episode, from *White Nights* to the last page of *The Brothers Karamazov*. Original story, designs and score; the friendship stays tender and unspoken. See `anime/SERIES.md` (bible), `anime/STYLE.md` and `anime/SKILL.md`. Episodes are written as `anime/episodes/<slug>/screenplay.txt` and built with `anime/engine/screenplay.py` and `anime/engine/build_audio.py`, then rendered with `node engine/render.mjs anime/episodes/<slug> --player anime/engine/player.html`.
 
+- **Style Match** (`style-match/`, and the **Style Match** tab of the gallery at `index.html#style-match`): give it a reference video and it dissects the cutting rhythm, drawn frame rate (holds on ones, twos, threes), every shot's camera path and easing, palette, texture and tempo into a `profile.json`, then renders a new original piece in the same motion and look and scores the match. Skill: `style-match/SKILL.md`. Tools: `python3 style-match/tools/dissect.py ref.mp4`, `node style-match/engine/render.mjs --profile ... --piece ...`, `python3 style-match/tools/compare.py ref.json out.json`.
+
 - `SKILL.md`: the full workflow (ingest, study, brainstorm, script, fairness guardrails, production).
 - `engine/`: the renderer and pipeline.
 - `index.html`: the episode gallery (static, deploys to Vercel with zero config).

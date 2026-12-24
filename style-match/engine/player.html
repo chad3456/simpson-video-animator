@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Style Match Player</title>
+<style>
+  @font-face { font-family: Nunito; src: url(../../engine/fonts/Nunito.ttf); font-weight: 200 1000; }
+  @font-face { font-family: Bangers; src: url(../../engine/fonts/Bangers-Regular.ttf); }
+  html, body { margin: 0; background: #111; color: #eee; font-family: Nunito, sans-serif; }
+  canvas { display: block; width: 100%; max-width: 1280px; margin: 0 auto; background: #000; }
+  .bar { max-width: 1280px; margin: 8px auto; display: flex; gap: 12px; align-items: center; padding: 0 16px; box-sizing: border-box; }
+  button { font: 800 16px Nunito, sans-serif; padding: 8px 18px; border-radius: 8px; border: 0; background: #ffd43b; cursor: pointer; }
+  input[type=range] { flex: 1; }
+  body.render .bar { display: none; }
+  body.render canvas { width: auto; max-width: none; margin: 0; }
+</style>
+</head>
+<body>
+<canvas id="stage" width="1280" height="720"></canvas>
+<div class="bar"><button id="play">Play</button><input id="seek" type="range" min="0" max="1000" value="0"><span id="clock">0:00</span></div>
+<script src="styler.js"></script>
+<script>
+  // ?profile=<path to profile.json>&piece=<path to piece.json>[&w=1280][&render=1]
+  const q = new URLSearchParams(location.search);
+  if (q.has('render')) document.body.classList.add('render');
+  (async () => {
+    const pieceUrl = q.get('piece') || '../pieces/demo.json';
+    const [profile, piece] = await Promise.all([fetch(q.get('profile') || '../pieces/demo-profile.json').then(r => r.json()), fetch(pieceUrl).then(r => r.json())]);
+    const cv = document.getElementById('stage');
+    const aspect = piece.aspect || (profile.source && profile.source.aspect) || 16 / 9;
+    const w = Number(q.get('w') || piece.width || 1280);
+    cv.width = w; cv.height = Math.round(w / aspect / 2) * 2;
+    await document.fonts.load('800 40px Nunito');
+    const sm = StyleMatch.create(cv, profile, piece, { base: pieceUrl.replace(/[^/]*$/, '') });
+    await sm.ready;
+    window.SM = sm; sm.renderAt(0);
+    window.__ready = true;
+    if (q.has('render')) return;
+    let playing = false, t0 = 0, start = 0;
+    const seek = document.getElementById('seek'), clock = document.getElementById('clock');
+    document.getElementById('play').onclick = e => { playing = !playing; e.target.textContent = playing ? 'Pause' : 'Play'; start = performance.now() / 1000 - t0; };
+    seek.oninput = () => { t0 = seek.value / 1000 * sm.duration; start = performance.now() / 1000 - t0; sm.renderAt(t0); };
+    (function tick() {
+      if (playing) { t0 = performance.now() / 1000 - start; if (t0 >= sm.duration) { t0 = 0; start = performance.now() / 1000; } sm.renderAt(t0); seek.value = t0 / sm.duration * 1000; }
+      clock.textContent = `${Math.floor(t0 / 60)}:${String(Math.floor(t0 % 60)).padStart(2, '0')} / ${Math.floor(sm.duration / 60)}:${String(Math.floor(sm.duration % 60)).padStart(2, '0')}`;
+      requestAnimationFrame(tick);
+    })();
+  })();
+</script>
+</body>
+</html>

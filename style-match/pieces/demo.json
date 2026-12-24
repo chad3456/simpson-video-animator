@@ -1,0 +1,16 @@
+{
+  "title": "Demo: a studio reel, retold",
+  "note": "Recreates the rhythm, holds, camera paths and look of studio-reel-profile.json with original content.",
+  "style": { "background": "#fdfdfd", "ink": "#0b2a12", "accents": ["#0f3d1a", "#4fa35a", "#d5e8d4"], "font": "Nunito, system-ui, sans-serif" },
+  "scenes": [
+    { "kind": "type", "text": "make_", "reveal": "type", "size": 0.08 },
+    { "kind": "type", "text": "We make quiet things loud", "reveal": "words" },
+    { "kind": "lines", "text": "outline", "color": "#2f8f3f" },
+    { "kind": "type", "text": "draft", "reveal": "letters", "background": "#0b2a12", "color": "#fdfdfd", "size": 0.3, "shots": 6 },
+    { "kind": "grid", "under": { "kind": "strokes", "background": "#2a2f5a", "colors": ["#ff4fd8", "#5cff8a", "#b06bff", "#ffe066"] }, "labels": ["MAKE", "IT", "MOVE"], "color": "#ffffff" },
+    { "kind": "blobs", "background": "#0b2a12", "colors": ["#4fa35a", "#d5e8d4", "#9bc59d"] },
+    { "kind": "type", "text": "Reach the next peak", "background": "#0b2a12", "color": "#fdfdfd" },
+    { "kind": "particles", "background": "#151515", "colors": ["#dddddd", "#9a9a9a"], "text": "craft, then speed" },
+    { "kind": "type", "text": "Innovation is a process", "reveal": "words", "size": 0.06 }
+  ]
+}
