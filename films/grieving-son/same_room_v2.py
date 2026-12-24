@@ -821,8 +821,9 @@ def boy_on_bed(d, img, k, t, wave=0.0, seed=0):
 # ---------------------------------------------------------------- shots
 class Voicemail(Shot):
     """close: his hand, the phone, her last voicemail. thumb finds play."""
-    def __init__(self, dur, calling=False):
+    def __init__(self, dur, calling=False, mode=None):
         self.dur = dur; self.calling = calling
+        self.mode = mode or ('calling' if calling else 'vm')
         r = np.random.RandomState(31)
         self.wave = r.uniform(0.15, 1, 60) * np.hanning(60) ** 0.3
     def static(self):
@@ -856,13 +857,15 @@ class Voicemail(Shot):
         ui = Image.new('RGBA', (420 * S, 880 * S), (0, 0, 0, 0)); u = ImageDraw.Draw(ui)
         def tx(x, y, s, sz, col=(230, 232, 255, 255), f=INTER, anchor='la'): u.text((x * S, y * S), s, fill=col, font=ImageFont.truetype(f, int(sz * S)), anchor=anchor)
         tx(210, 40, '9:12', 30, (230, 232, 255, 255), INTERB, 'ma')
-        if not self.calling:
+        if self.mode == 'incoming':
+            self._incoming(u, tx, t)
+        elif not self.calling:
             tx(30, 120, 'Voicemail', 40, (230, 232, 255, 255), INTERB)
             u.ellipse([150 * S, 210 * S, 270 * S, 330 * S], fill=(60, 64, 170, 255))
             tx(210, 270, 'M', 56, (230, 232, 255, 255), INTERB, 'mm')
             tx(210, 370, 'Ma', 44, (240, 240, 255, 255), INTERB, 'ma')
             tx(210, 430, 'Sunday, 9:12 PM', 24, (150, 156, 230, 255), INTER, 'ma')
-            play_t = 1.5
+            play_t = 1.0
             prog = 0 if t < play_t else min(1, (t - play_t) / 9.0)
             for i, v in enumerate(self.wave):
                 x = 40 + i * 5.7; h_ = v * 70 * (1 + 0.25 * math.sin(t * 14 + i) if t > play_t else 1)
@@ -881,7 +884,7 @@ class Voicemail(Shot):
                 u.ellipse([140 * S, 670 * S, 280 * S, 810 * S], outline=(232, 3, 6, 200), width=6 * S)
         else:
             dots = '.' * (1 + int(t * 2) % 3)
-            ended = t > self.dur - 1.6
+            ended = t > self.dur - 1.0
             u.ellipse([130 * S, 180 * S, 290 * S, 340 * S], fill=(60, 64, 170, 255))
             tx(210, 260, 'M', 72, (230, 232, 255, 255), INTERB, 'mm')
             if not ended:
@@ -897,12 +900,18 @@ class Voicemail(Shot):
         dst = sc(scr)
         img.alpha_composite(ui.transform(img.size, Image.PERSPECTIVE, _persp(dst, src), Image.BICUBIC))
         # thumb: reaches over to the play button and presses
-        if not self.calling:
-            reach = kf(t, [(0, 0.0), (0.7, 0.0), (1.4, 1.0), (1.5, 1.08), (1.8, 1.0), (2.6, 0.3), (self.dur, 0.25)])
+        if self.mode == 'vm':
+            reach = kf(t, [(0, 0.0), (0.3, 0.0), (0.9, 1.0), (1.0, 1.08), (1.3, 1.0), (2.0, 0.3), (self.dur, 0.25)])
+        elif self.mode == 'incoming':
+            reach = kf(t, [(0, 0.0), (0.6, 0.0), (1.2, 1.0), (1.3, 1.08), (1.6, 1.0), (2.4, 0.3), (self.dur, 0.25)])
         else:
-            reach = kf(t, [(0, 0.2), (self.dur - 1.8, 0.2), (self.dur - 1.3, 1.0), (self.dur - 1.0, 0.4)])
+            reach = kf(t, [(0, 0.2), (self.dur - 1.4, 0.2), (self.dur - 1.0, 1.0), (self.dur - 0.7, 0.4)])
+        bu = 110 if self.mode == 'incoming' else 210
+        def scrpt(uu, vv):
+            return (scr[0][0] + (scr[1][0] - scr[0][0]) * uu / 420 + (scr[3][0] - scr[0][0]) * vv / 880,
+                    scr[0][1] + (scr[1][1] - scr[0][1]) * uu / 420 + (scr[3][1] - scr[0][1]) * vv / 880)
         base = (240, 1340 + trem)
-        tip_rest = (300, 1260 + trem); tip_go = xf([(cx, cy + 760 / 2 * 0.86 * (1 if not self.calling else 1))], cx, cy, ang)[0]
+        tip_rest = (300, 1260 + trem); tip_go = scrpt(bu, 760)
         tip_go = (tip_go[0] - 10, tip_go[1] - 20 + (reach - 1) * 40 if reach > 1 else tip_go[1] - 20)
         tip = (tip_rest[0] + (tip_go[0] - tip_rest[0]) * min(reach, 1), tip_rest[1] + (tip_go[1] - tip_rest[1]) * min(reach, 1))
         mid = ik2(base, tip, 150, 140, 1)
@@ -912,12 +921,29 @@ class Voicemail(Shot):
         poly(d, ell(*pol(tip, a_ - 170, 14), 24, 16, math.radians(a_)), R2, 2.2, K, 0.3, 3122)
         ln(d, [pol(mid, a_ + 90, 30), pol(mid, a_ + 60, 40)], 2, K, 0.3, 3123)
         # her words
-        if not self.calling:
-            subtitle(d, '"Beta... did you eat?"', t, 2.0, self.dur, (200, 206, 255, 255), 1640)
-        else:
-            if t > self.dur - 1.6:
-                pass
+        if self.mode == 'vm':
+            subtitle(d, '"Beta... did you eat?"', t, 1.2, self.dur, (200, 206, 255, 255), 1640)
+        elif self.mode == 'incoming':
+            subtitle(d, '"Not now, Ma."', t, 1.5, self.dur, (255, 120, 120, 255), 1640)
+    def _incoming(self, u, tx, t):
+        declined = t > 1.3
+        u.ellipse([130 * S, 180 * S, 290 * S, 340 * S], fill=(60, 64, 170, 255))
+        tx(210, 260, 'M', 72, (230, 232, 255, 255), INTERB, 'mm')
+        if not declined:
+            for rr in range(3):
+                q = ((t * 1.2 + rr / 3) % 1); a = int(180 * (1 - q))
+                u.ellipse([(130 - q * 120) * S, (180 - q * 120) * S, (290 + q * 120) * S, (340 + q * 120) * S], outline=(110, 116, 230, a), width=3 * S)
+        tx(210, 400, 'Ma', 52, (240, 240, 255, 255), INTERB, 'ma')
+        tx(210, 470, 'Call declined' if declined else 'incoming call', 28, (232, 3, 6, 255) if declined else (150, 156, 230, 255), INTER, 'ma')
+        if not declined:
+            u.ellipse([60 * S, 690 * S, 160 * S, 790 * S], fill=(232, 3, 6, 255)); u.rectangle([85 * S, 735 * S, 135 * S, 748 * S], fill=K)
+            u.ellipse([260 * S, 690 * S, 360 * S, 790 * S], fill=(110, 116, 230, 255)); u.rectangle([285 * S, 735 * S, 335 * S, 748 * S], fill=K); u.rectangle([304 * S, 716 * S, 317 * S, 767 * S], fill=K)
+            tx(110, 805, 'Decline', 20, (200, 206, 255, 255), INTER, 'ma'); tx(310, 805, 'Accept', 20, (200, 206, 255, 255), INTER, 'ma')
+        if 1.2 <= t < 1.45:
+            u.ellipse([40 * S, 670 * S, 180 * S, 810 * S], outline=(232, 3, 6, 200), width=6 * S)
     def post(self, arr, t):
+        if self.mode == 'incoming':
+            return memory_grade(arr)
         if self.calling and t > self.dur - 0.5:
             f = max(0.0, (self.dur - t) / 0.5)
             arr = (arr.astype(np.uint16) * int(f * 256) >> 8).astype(np.uint8)
@@ -963,17 +989,17 @@ class RoomMemory(Shot):
     def __init__(self, dur): self.dur = dur
     def static(self): return room_static(True)
     def anim(self, img, d, t, k):
-        offer = kf(t, [(0, 0.0), (0.8, 1.0), (2.2, 1.0), (3.0, 0.2)])
-        smile = kf(t, [(0, 1.0), (2.0, 1.0), (2.8, 0.2)])
-        wave = kf(t, [(0, 0.0), (1.2, 0.0), (1.6, 1.0), (2.4, 1.0), (2.9, 0.0)])
-        step = kf(t, [(0, 0.0), (2.9, 0.0), (self.dur, 1.0)])
+        offer = kf(t, [(0, 0.0), (0.6, 1.0), (1.8, 1.0), (2.5, 0.2)])
+        smile = kf(t, [(0, 1.0), (1.5, 1.0), (2.1, 0.2)])
+        wave = kf(t, [(0, 0.0), (0.7, 0.0), (1.0, 1.0), (1.9, 1.0), (2.3, 0.0)])
+        step = kf(t, [(0, 0.0), (2.4, 0.0), (self.dur, 1.0)])
         mother_standing(d, img, (275 - step * 30, 1290), 0.9 - step * 0.05, t, smile, offer, step, 4500)
         bl = layer(); bd = ImageDraw.Draw(bl)
         boy_on_bed(bd, bl, 1.0, t, wave, 4600)
         img.alpha_composite(place(bl, (700, 1420), 0.0, 1.35, (700, 1520)))
-        subtitle(d, '"Later, Ma. I\'m busy."', t, 1.3, 3.4, (255, 120, 120, 255), 1640, 46)
-        if t > 2.9:
-            subtitle(d, '"Okay, beta. It\'s getting cold..."', t, 3.0, self.dur, (200, 210, 255, 255), 1720, 42)
+        subtitle(d, '"Later, Ma. I\'m busy."', t, 0.8, 2.4, (255, 120, 120, 255), 1640, 50)
+        if t > 2.2:
+            subtitle(d, '"Okay, beta. It\'s getting cold..."', t, 2.25, self.dur, (200, 210, 255, 255), 1720, 46)
     def post(self, arr, t):
         return memory_grade(arr)
 
@@ -1009,7 +1035,7 @@ class FaceClose(Shot):
                 y = 1124 + (t - t0) ** 2 * 3000
                 poly(d, chain(bez((392, y - 18), (400, y - 4), (402, y + 6), (392, y + 10)), bez((392, y + 10), (382, y + 6), (384, y - 4), (392, y - 18))), B2, 1.8, K, 0.2, 5200)
         # his hand rises to cover his mouth
-        up = kf(t, [(0, 0.0), (2.9, 0.0), (3.7, 1.0)])
+        up = kf(t, [(0, 0.0), (2.1, 0.0), (2.9, 1.0)])
         if up > 0:
             wr = (320 - 40 + 140 * (1 - up), 1500 - 420 * up)
             el = (520, 1900)
@@ -1043,7 +1069,7 @@ class Shawl(Shot):
         poly(d, [(0, 1100), (1080, 700), (1080, 820), (0, 1220)], (232, 3, 6, 22), 0, K, 0, 5510)
         return img
     def anim(self, img, d, t, k):
-        pull = kf(t, [(0, 0.0), (2.6, 0.0), (4.2, 1.0)])
+        pull = kf(t, [(0, 0.0), (1.8, 0.0), (3.2, 1.0)])
         n = 160
         A_ = resample(self.drape, 1, True); B_ = resample(self.pulled, 1, True)
         A_ = [A_[int(i * len(A_) / n)] for i in range(n)]; B_ = [B_[int(i * len(B_) / n)] for i in range(n)]
@@ -1068,8 +1094,8 @@ class Shawl(Shot):
             a = sh[int(n * 0.5) + i * 2 - 14]
             ln(d, [a, (a[0] + 4, a[1] + 40)], 2, R3, 0.6, 5650 + i)
         # his hand
-        reach = kf(t, [(0, 0.0), (0.4, 0.0), (1.8, 1.0)])
-        hold = kf(t, [(0, 0.0), (1.9, 0.0), (2.5, 1.0)])
+        reach = kf(t, [(0, 0.0), (0.2, 0.0), (1.2, 1.0)])
+        hold = kf(t, [(0, 0.0), (1.2, 0.0), (1.7, 1.0)])
         tgt = (600 + pull * 300, 1050 - pull * 40)
         wr = (1200 + (tgt[0] + 120 - 1200) * reach, 1500 + (tgt[1] + 60 - 1500) * reach)
         if reach > 0:
@@ -1187,17 +1213,245 @@ class ExteriorV2(Exterior):
                 text(d, (540, 990), 'except her.', 52, (232, 3, 6, int(255 * min(1, (t - (self.dur - 0.9)) / 0.4))), ITAL, 'mm')
 
 
+def photo(img, d, cx, cy, ang, s=1.0, seed=0, wet=None):
+    """a small printed photo of the mother, white-ish (blue) border"""
+    pw, ph = 300 * s, 380 * s
+    corners = [(-pw / 2, -ph / 2), (pw / 2, -ph / 2), (pw / 2, ph / 2), (-pw / 2, ph / 2)]
+    c = xf([(cx + x, cy + y) for x, y in corners], cx, cy, ang)
+    poly(d, c, B2, 3, K, 0.6, seed)
+    inner = xf([(cx + x * 0.86, cy + y * 0.86 - 16 * s) for x, y in corners], cx, cy, ang)
+    # draw portrait into temp then rotate
+    t = layer(); td = ImageDraw.Draw(t)
+    ix0, iy0 = cx - pw * 0.43, cy - ph * 0.43 - 16 * s
+    box = [(ix0, iy0), (ix0 + pw * 0.86, iy0), (ix0 + pw * 0.86, iy0 + ph * 0.86), (ix0, iy0 + ph * 0.86)]
+    grad(t, box, N4, N2, (cx, iy0), (cx, iy0 + ph * 0.86))
+    mother_portrait(td, t, cx, cy - 6 * s, 0.95 * s, skin=B, hair=K, seed=seed + 50)
+    m = mask_of(box); t.putalpha(Image.fromarray(np.minimum(np.array(t.getchannel('A')), np.array(m))))
+    t = t.rotate(-math.degrees(ang), resample=Image.BICUBIC, center=(cx * S, cy * S))
+    img.alpha_composite(t)
+    ln(d, inner + [inner[0]], 2.4, K, 0.5, seed + 3)
+    if wet:
+        for (wx, wy, wr) in wet:
+            p = xf([(cx + wx * s, cy + wy * s)], cx, cy, ang)[0]
+            poly(d, ell(p[0], p[1], wr, wr * 0.8, 0.3), (110, 120, 240, 150), 1.4, K, 0.6, seed + 9)
+
+
+def hand_pinch(d, x, y, ang, s=1.0, skin=R, seed=0):
+    """a big hand entering from bottom-right, thumb and index pinching a point at (x,y)"""
+    def P(pts): return xf([(x + px * s, y + py * s) for px, py in pts], x, y, ang)
+    back = chain(bez((-20, 20), (-40, 60), (-30, 110), (10, 140)), bez((10, 140), (60, 190), (150, 200), (230, 210)),
+                 [(330, 300), (420, 700), (900, 900), (900, 420)], bez((520, 200), (420, 120), (330, 40), (260, -10)),
+                 bez((260, -10), (170, -70), (60, -40), (10, -10)))
+    poly(d, P(back), skin, 3.6, K, 1.4, seed)
+    # index finger curling over the top
+    poly(d, P(chain(bez((10, -10), (40, -60), (160, -90), (250, -20)), bez((250, -20), (200, -50), (90, -40), (14, 6)))), skin, 3.2, K, 1.0, seed + 1)
+    # thumb under
+    poly(d, P(chain(bez((-14, 18), (30, 70), (120, 110), (210, 140)), bez((210, 140), (130, 150), (40, 120), (-14, 18)))), skin, 3.0, K, 1.0, seed + 2)
+    # nails
+    poly(d, P(ell(4, -6, 22, 13, 0.5)), R2, 2.2, K, 0.6, seed + 3)
+    poly(d, P(ell(-4, 26, 18, 11, 0.9)), R2, 2.0, K, 0.6, seed + 4)
+    # knuckle lines and the dark hollow between finger and thumb (like the reference hand)
+    poly(d, P(chain(bez((60, 30), (110, -10), (190, 0), (230, 60)), bez((230, 60), (200, 110), (110, 100), (60, 30)))), K, 0, K, 1.0, seed + 5)
+    for i, (a, b) in enumerate([((280, 30), (300, 70)), ((300, 110), (320, 140)), ((140, -40), (160, -30))]):
+        ln(d, P([a, b]), 2.2, K, 0.6, seed + 6 + i)
+    ln(d, P(bez((380, 180), (420, 300), (470, 420), (520, 600))), 2.0, K, 1.2, seed + 9)
+
+
+class HandPhoto(Shot):
+    def __init__(self, dur, ending=False):
+        self.dur = dur; self.ending = ending
+    def static(self):
+        img = layer(K); d = ImageDraw.Draw(img)
+        grad(img, FULL, (20, 12, 22, 255), (6, 3, 6, 255), (540, 0), (540, 1920))
+        r = np.random.RandomState(3)
+        for i in range(60):  # faint vertical streaks like the reference's black card
+            x = r.uniform(0, W)
+            ln(d, [(x, 0), (x + r.uniform(-30, 30), H)], r.uniform(1, 4), (28, 16, 30, 255), 6, i)
+        return img
+    def anim(self, img, d, t, k):
+        trem = math.sin(k * 1.7) * 0.006 + math.sin(k * 0.53) * 0.004
+        cx, cy = 470, 760
+        wet = None
+        if self.ending:
+            wet = [(30, 40, 26), (-60, -90, 18)][: (1 if t > 0.75 else 0) + (1 if t > 1.85 else 0)]
+        photo(img, d, cx, cy, -0.12 + trem, 1.25, 5, wet)
+        hand_pinch(d, cx + 150, cy + 210, 0.5 + trem, 1.0, R, 8)
+        if self.ending:
+            # tear drops falling onto the print
+            for t0, (px, py) in ((0.7, (500, 820)), (1.8, (400, 640))):
+                if t0 - 0.6 < t < t0:
+                    y = py - (t0 - t) / 0.6 * 900
+                    poly(d, chain(bez((px, y - 26), (px + 10, y - 6), (px + 12, y + 6), (px, y + 12)), bez((px, y + 12), (px - 12, y + 6), (px - 10, y - 6), (px, y - 26))), B2, 2, K, 0.3, 90)
+                elif t0 <= t < t0 + 0.25:
+                    for a in range(6):
+                        aa = a * 1.05; rr = 20 + (t - t0) * 160
+                        ln(d, [(px + math.cos(aa) * rr * 0.5, py + math.sin(aa) * rr * 0.3), (px + math.cos(aa) * rr, py + math.sin(aa) * rr * 0.6)], 2.4, B2, 0.3, 91 + a)
+    def post(self, arr, t):
+        if False:
+            f = max(0.0, (self.dur - t - 0.3) / 1.1)
+            arr = (arr.astype(np.uint16) * int(f * 256) >> 8).astype(np.uint8)
+        return arr
+
+
+class Bedside(Shot):
+    """the nightstand: her missed calls, his unsent reply, a cold cup, the clock ticking"""
+    def __init__(self, dur):
+        self.dur = dur
+        r = np.random.RandomState(8)
+        self.rain = [(r.uniform(0, W), r.uniform(0, H), r.uniform(10, 26), r.uniform(0.5, 1.2)) for _ in range(40)]
+    def static(self):
+        img = layer(N1); d = ImageDraw.Draw(img)
+        grad(img, FULL, N2, N1, (540, 0), (540, 600))
+        # table top seen from above, lit red like the reference's cafe table
+        top = chain(bez((-40, 520), (200, 470), (800, 440), (1120, 500)), [(1120, 1920), (-40, 1920)])
+        poly(d, top, R, 4, K, 1.4, 700)
+        grad(img, [(-40, 1500), (1120, 1500), (1120, 1920), (-40, 1920)], (232, 3, 6, 0), (150, 6, 10, 200), (540, 1500), (540, 1920))
+        stipple(img, top, 9000, R3, 0.5, 1.6, 701)
+        stipple(img, top, 2000, K, 0.4, 1.0, 702)
+        ln(d, bez((-40, 560), (200, 520), (800, 490), (1120, 550)), 2, K, 1.4, 703)
+        # phone, face up
+        ph = [(170, 820), (560, 760), (640, 1440), (250, 1500)]
+        d.polygon(sc(xf(ph, 400, 1130, 0, 1, 18, 24)), fill=R4)
+        poly(d, ph, K, 4, K, 0.6, 704)
+        scr = [(200, 850), (540, 798), (612, 1408), (272, 1460)]
+        grad(img, scr, B2, N4, (380, 820), (440, 1440))
+        ln(d, scr + [scr[0]], 2, K, 0.4, 705)
+        # clock (body), cup, her bangle
+        poly(d, ell(840, 760, 140, 140), K, 4, K, 0.8, 706)
+        poly(d, ell(840, 760, 118, 118), N4, 3, K, 0.6, 707)
+        for i in range(12):
+            a = i * math.pi / 6
+            ln(d, [(840 + math.cos(a) * 96, 760 + math.sin(a) * 96), (840 + math.cos(a) * 110, 760 + math.sin(a) * 110)], 3, K, 0.2, 708 + i)
+        poly(d, ell(860, 1260, 130, 120), N3, 4, K, 1.0, 730)
+        poly(d, ell(860, 1260, 100, 92), R4, 3, K, 0.8, 731)  # cold tea, flat
+        poly(d, ell(845, 1245, 40, 18, 0.2), R3, 0, K, 0.6, 732)
+        ln(d, bez((985, 1220), (1050, 1200), (1060, 1300), (980, 1310)), 7, K, 0.8, 733)
+        poly(d, ell(760, 1600, 90, 52, 0.15), None, 6, K, 1.0, 734)
+        poly(d, ell(760, 1600, 76, 40, 0.15), None, 2, R4, 1.0, 735)
+        return img
+    def anim(self, img, d, t, k):
+        # phone UI (drawn flat then sheared onto the screen)
+        ui = Image.new('RGBA', (360 * S, 600 * S), (0, 0, 0, 0)); u = ImageDraw.Draw(ui)
+        def tx(x, y, s, sz, col=K, f=FONT): u.text((x * S, y * S), s, fill=col, font=ImageFont.truetype(f, int(sz * S)))
+        tx(130, 22, '9:41', 30, K, FONTB)
+        u.rounded_rectangle([14 * S, 90 * S, 346 * S, 230 * S], 18 * S, fill=(20, 18, 60, 200))
+        tx(34, 104, 'Ma', 30, B2, FONTB)
+        tx(34, 146, '3 missed calls', 24, (200, 205, 255, 255))
+        tx(34, 182, 'Sunday', 20, (140, 150, 240, 255))
+        # his reply, typed but never sent
+        u.rounded_rectangle([60 * S, 290 * S, 346 * S, 400 * S], 22 * S, fill=(232, 3, 6, 255))
+        msg = "will call you this weekend, ma"
+        n = len(msg) if t > 1.8 else int(len(msg) * min(1, t / 1.6))
+        lines = [msg[:18], msg[18:n] if n > 18 else ''] if n > 18 else [msg[:n], '']
+        tx(80, 308, lines[0], 22, K); tx(80, 344, lines[1], 22, K)
+        if t > 2.1:
+            tx(196, 410, 'not sent  (!)', 20, R)
+        if (k // 6) % 2 == 0 and t <= 1.8:
+            u.rectangle([(80 + 12 * len(lines[1] if n > 18 else lines[0])) * S, 344 * S if n > 18 else 308 * S, (82 + 12 * len(lines[1] if n > 18 else lines[0])) * S, (372 if n > 18 else 336) * S], fill=K)
+        src = [(0, 0), (360 * S, 0), (360 * S, 600 * S), (0, 600 * S)]
+        dst = sc([(206, 856), (534, 805), (604, 1400), (276, 1452)])
+        coeffs = _persp(dst, src)
+        warped = ui.transform(img.size, Image.PERSPECTIVE, coeffs, Image.BICUBIC)
+        img.alpha_composite(warped)
+        # clock hands: second hand ticks every second
+        sec = 37 + int(t)
+        a = sec / 60 * 2 * math.pi - math.pi / 2
+        ln(d, [(840, 760), (840 + math.cos(-math.pi / 2 + 2.1) * 60, 760 + math.sin(-math.pi / 2 + 2.1) * 60)], 7, K, 0.2, 800)
+        ln(d, [(840, 760), (840 + math.cos(-math.pi / 2 + 5.8) * 88, 760 + math.sin(-math.pi / 2 + 5.8) * 88)], 5, K, 0.2, 801)
+        ln(d, [(840, 760), (840 + math.cos(a) * 100, 760 + math.sin(a) * 100)], 2.4, R, 0.1, 802)
+        d.ellipse(sc([(832, 752), (848, 768)]), fill=R)
+        # rain shadows on the table
+        tl = layer(); td = ImageDraw.Draw(tl)
+        for (x, y, l, sp) in self.rain:
+            yy = (y + t * 120 * sp) % H
+            ln(td, [(x, yy), (x + 1, yy + l)], 2.4, K, 0.2, int(y))
+        img.alpha_composite(tl)
+
+
+class HandsMemory(Shot):
+    """a memory in blue: his small hand holding her finger. Then only his hand is left."""
+    def __init__(self, dur): self.dur = dur
+    def static(self):
+        img = layer(N2); d = ImageDraw.Draw(img)
+        radial(img, FULL, N4, N1, (540, 900), 1100)
+        stipple(img, FULL, 6000, K, 0.5, 1.8, 900)
+        r = np.random.RandomState(9)
+        for i in range(40):  # floating dust in old light
+            x, y = r.uniform(0, W), r.uniform(0, H)
+            d.ellipse(sc([(x - 2, y - 2), (x + 2, y + 2)]), fill=B2)
+        return img
+    def mom_hand(self, d, alpha):
+        col = (232, 3, 6, alpha); ink = (9, 4, 8, alpha)
+        # wrist + sleeve from the left, index finger reaching right
+        poly(d, [(-60, 600), (180, 640), (190, 900), (-60, 960)], (39, 43, 112, alpha), 3, ink, 1.0, 950)
+        hand = chain(bez((170, 640), (260, 600), (380, 640), (430, 700)), [(620, 720)], bez((620, 720), (660, 724), (664, 770), (620, 776)),
+                     [(440, 790)], bez((440, 790), (430, 860), (350, 900), (260, 900)), [(180, 890)])
+        poly(d, hand, col, 3.4, ink, 1.0, 951)
+        for i in range(3):  # curled fingers
+            poly(d, ell(400 - i * 10, 830 + i * 30, 50, 26, 0.2), col, 2.6, ink, 0.6, 952 + i)
+        ln(d, bez((260, 680), (300, 700), (330, 720), (360, 720)), 2, ink, 0.6, 960)
+        ln(d, bez((190, 650), (196, 720), (196, 800), (190, 880)), 7, (64, 72, 196, alpha), 0.6, 961)  # bangle
+        ln(d, bez((206, 650), (212, 720), (212, 800), (206, 880)), 5, (64, 72, 196, alpha), 0.6, 962)
+        poly(d, [(600, 726), (632, 728), (632, 768), (600, 770)], (192, 5, 10, alpha), 1.8, ink, 0.3, 963)  # nail
+    def child_hand(self, d, gripping, sway):
+        col = R; ink = K
+        oy = sway
+        # small arm from bottom right
+        poly(d, xf([(560, 1900), (760, 1900), (640, 1000), (520, 1000)], 0, 0, 0, 1, 0, oy), N4, 3, K, 1.2, 970)
+        palm = chain(bez((500, 1010), (470, 940), (480, 860), (530, 830)), bez((530, 830), (580, 810), (640, 830), (660, 880)), bez((660, 880), (680, 950), (660, 1010), (620, 1040)), [(520, 1040)])
+        poly(d, xf(palm, 0, 0, 0, 1, 0, oy), col, 3, K, 1.0, 971)
+        if gripping:   # tiny fingers wrapped over her finger
+            for i in range(4):
+                x = 500 + i * 34
+                poly(d, xf(chain(bez((x, 840), (x - 6, 760), (x + 6, 700), (x + 22, 698)), bez((x + 22, 698), (x + 34, 704), (x + 34, 760), (x + 30, 840))), 0, 0, 0, 1, 0, oy), col, 2.6, K, 0.5, 972 + i)
+            poly(d, xf(chain(bez((640, 880), (690, 860), (700, 800), (680, 776)), bez((680, 776), (660, 790), (650, 830), (630, 850))), 0, 0, 0, 1, 0, oy), col, 2.6, K, 0.5, 977)
+        else:          # open, reaching, nothing to hold
+            for i, a in enumerate((-0.5, -0.2, 0.08, 0.35)):
+                bx, by = 505 + i * 40, 840
+                tip = (bx + math.sin(a) * 120, by - math.cos(a) * 120)
+                poly(d, xf([(bx - 14, by), (tip[0] - 12, tip[1]), (tip[0] + 12, tip[1] - 2), (bx + 16, by)], 0, 0, 0, 1, 0, oy), col, 2.6, K, 0.6, 980 + i)
+            poly(d, xf([(650, 900), (740, 840), (756, 860), (664, 940)], 0, 0, 0, 1, 0, oy), col, 2.6, K, 0.6, 985)
+        for i in range(3):
+            ln(d, xf(bez((520 + i * 30, 960), (540 + i * 30, 980), (560 + i * 30, 990), (590 + i * 26, 990)), 0, 0, 0, 1, 0, oy), 1.6, K, 0.5, 986 + i)
+    def anim(self, img, d, t, k):
+        cut = 1.5
+        sway = math.sin(t * 2.2) * 6
+        big = layer(); img0, d0 = img, d
+        img, d = big, ImageDraw.Draw(big)
+        if t < cut + 1.0:
+            a = 255 if t < cut else int(255 * (1 - (t - cut)))
+            # dissolve her hand in grain instead of a soft fade
+            hl = layer(); hd = ImageDraw.Draw(hl)
+            self.mom_hand(hd, 255)
+            if a < 255:
+                rr = np.random.RandomState(k).rand(H * S // 8, W * S // 8)
+                keep = Image.fromarray(((rr < a / 255) * 255).astype(np.uint8)).resize((W * S, H * S), Image.NEAREST)
+                al = np.minimum(np.array(hl.getchannel('A')), np.array(keep))
+                hl.putalpha(Image.fromarray(al))
+            img.alpha_composite(hl)
+        self.child_hand(d, t < cut + 0.3, sway)
+        img0.alpha_composite(place(big, (430, 860), 0.0, 1.45, (540, 900)))
+
+
+
+class HandsMemoryBlue(HandsMemory):
+    def post(self, arr, t): return memory_grade(arr)
+
 SHOTS = [
-    Voicemail(4.5),             # her last voicemail. thumb presses play: "Beta... did you eat?"
-    RoomNow(5.5, 'listen'),     # same room, he sits on the floor listening. "...call me when you are free"
-    RoomMemory(5.0),            # a year ago, same frame, in blue: "Later, Ma. I'm busy."
-    RoomNow(3.5, 'look'),       # now: he looks up at the empty doorway
-    FaceClose(5.0),             # it lands. tears, sob, hand to mouth
-    WindowV2(4.5),              # outside, a mother and son pass under one umbrella. the world goes on
-    Shawl(4.5),                 # her shawl on her chair. he takes it
-    Curled(5.0),                # from above: curled on the floor around it
-    Voicemail(3.5, True),       # he calls her. calling... call ended
-    ExteriorV2(4.0),            # one red window. "everything is where she left it. except her."
+    Voicemail(2.5),                       # her last voicemail. "Beta... did you eat?"
+    RoomNow(3.5, 'listen'),               # on the floor, phone to his ear. "...call me when you are free"
+    RoomMemory(4.0),                      # flashback, same frame: "Later, Ma. I'm busy."
+    RoomNow(3.0, 'look'),                 # now: he looks up at the empty doorway
+    Voicemail(3.0, mode='incoming'),      # flashback: her call. his thumb hits Decline. "Not now, Ma."
+    FaceClose(3.5),                       # it lands: tears, sob, hand to mouth
+    Bedside(3.5),                         # her 3 missed calls, his reply never sent, the clock ticking
+    WindowV2(3.0),                        # outside a mother and son pass under one umbrella
+    HandsMemoryBlue(3.5),                 # flashback: his small hand around her finger. her hand crumbles away
+    Shawl(3.5),                           # her shawl on her chair. he takes it
+    Curled(3.5),                          # from above: curled on the floor around it
+    HandPhoto(3.0, True),                 # her photo trembling in his hand; tears fall on it
+    Voicemail(2.5, True),                 # he calls her. calling... call ended
+    ExteriorV2(3.5),                      # one red window. "everything is where she left it. except her."
 ]
 TOTAL = sum(s.dur for s in SHOTS)
 
@@ -1233,8 +1487,9 @@ def make_audio(path):
     rain = noise - np.convolve(noise, np.ones(40) / 40, 'same')
     rain = np.convolve(rain, np.ones(4) / 4, 'same') * (0.045 + 0.02 * np.sin(t * 0.4))
     # muffle the rain during the memory
-    m0, m1 = int(starts[2] * sr), int(starts[3] * sr)
-    rain[m0:m1] *= 0.35
+    for si, sh_ in enumerate(SHOTS):
+        if type(sh_).__name__ in ('RoomMemory', 'HandsMemoryBlue') or getattr(sh_, 'mode', '') == 'incoming':
+            rain[int(starts[si] * sr):int(starts[si + 1] * sr)] *= 0.35
     drone = sum(a * np.sin(2 * np.pi * f * t + p) for f, a, p in [(73.42, .05, 0), (110.0, .028, 1), (146.83, .016, 2), (174.61, .010, 3)])
     drone *= np.clip(t / 3, 0, 1) * (0.7 + 0.3 * np.clip((t - starts[4]) / 3, 0, 1))
     out = rain + drone
@@ -1257,15 +1512,23 @@ def make_audio(path):
     pt = starts[0] + 1.5
     i0 = int(pt * sr); L = int(0.04 * sr); out[i0:i0 + L] += r.normal(0, 1, L) * np.exp(-np.arange(L) / (0.005 * sr)) * 0.2
     # phone ringing out (two-tone), then the hang-up beeps
-    c0 = starts[8]
-    for k_ in range(2):
+    ci = [i for i, sh_ in enumerate(SHOTS) if getattr(sh_, 'mode', '') == 'calling'][0]; c0 = starts[ci]
+    for k_ in range(1):
         a = int((c0 + 0.3 + k_ * 1.3) * sr); L = int(0.9 * sr)
         tt = np.arange(L) / sr
         out[a:a + L] += (np.sin(2 * np.pi * 440 * tt) + np.sin(2 * np.pi * 480 * tt)) * 0.05 * np.clip(tt / 0.02, 0, 1) * np.clip((0.9 - tt) / 0.02, 0, 1)
     for k_ in range(3):
-        a = int((c0 + SHOTS[8].dur - 1.5 + k_ * 0.28) * sr); L = int(0.16 * sr)
+        a = int((c0 + SHOTS[ci].dur - 1.0 + k_ * 0.28) * sr); L = int(0.16 * sr)
         tt = np.arange(L) / sr
         out[a:a + L] += np.sin(2 * np.pi * 620 * tt) * 0.06
+    for si, sh_ in enumerate(SHOTS):
+        if type(sh_).__name__ == 'Bedside':
+            for sec in np.arange(starts[si] + 0.02, starts[si + 1], 1.0):
+                i0 = int(sec * sr); L = int(0.03 * sr)
+                out[i0:i0 + L] += r.normal(0, 1, L) * np.exp(-np.arange(L) / (0.004 * sr)) * 0.25
+        if getattr(sh_, 'mode', '') == 'incoming':
+            a = int((starts[si] + 0.05) * sr); L = int(1.25 * sr); tt = np.arange(L) / sr
+            out[a:a + L] += np.sin(2 * np.pi * 880 * tt) * (np.sin(2 * np.pi * 8 * tt) > 0) * 0.035
     out *= np.clip((TOTAL - t) / 2.0, 0, 1)
     out = np.tanh(out * 1.4) * 0.6
     pcm = (out * 32767).astype(np.int16)
