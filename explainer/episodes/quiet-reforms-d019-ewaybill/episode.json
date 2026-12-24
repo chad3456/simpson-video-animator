@@ -1,0 +1,997 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "Quiet Reforms D19",
+  "title": "The Open Road: E-way Bills and E-invoicing",
+  "format": "explainer",
+  "look": "collage",
+  "category": "The Quiet Reforms: India 2014-2026",
+  "rating": "general",
+  "music": "collage",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "logline": "Day 19 of The Quiet Reforms. GST removed state checkposts and the e-way bill replaced them with a digital permit: a record 15.6 crore in October 2026. But the speed-up was smaller than claimed, flying squads still stop trucks, and fake-invoice fraud hit Rs 61,545 crore in a year.",
+  "source": "GST Council (2018); GSTN via IBEF (2026); MoRTH (2017); CRISIL (2017); Lok Sabha; PTI (2025).",
+  "disclaimer": "Original animation, voice and music. Figures as of the dates cited. Not affiliated with any government body or channel.",
+  "width": 1280,
+  "height": 720
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "role": "Calm, curious guide",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-border",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "sheet",
+     "kind": "clip",
+     "x": 360,
+     "y": 340,
+     "w": 420,
+     "h": 460,
+     "rot": -2,
+     "head": "Before 2017",
+     "text": "Every state border:\na [[checkpost]], a queue,\npapers, and often\na [[bribe]].",
+     "size": 24,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 930,
+     "y": 280,
+     "text": "THE BORDER QUEUE",
+     "size": 46,
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 930,
+     "y": 460,
+     "text": "About [[20%]] of a truck's\nrunning time, stopped",
+     "size": 30,
+     "card": true,
+     "in": 1,
+     "d": 1.8,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "MoRTH report via Business Standard, 30 Jul 2017",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "For decades, a truck crossing India stopped at almost every state border. A checkpost, a queue, a stack of papers, and often a payment to move along."
+    },
+    {
+     "text": "The road transport ministry estimated that a typical long-haul truck spent about a fifth of its running time stopped at those checkposts."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-q",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 640,
+     "y": 230,
+     "value": 0,
+     "dp": 1,
+     "suffix": " crore",
+     "size": 110,
+     "color": "#ffd23f",
+     "label": "e-way bills in October 2026, a record",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 15.6,
+       "d": 0.3,
+       "t": 1.8
+      }
+     }
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 520,
+     "text": "A RECEIPT FOR EVERY LOAD",
+     "size": 46,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "GSTN data via IBEF, 9 Nov 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Today, the checkposts are gone. Instead, every big consignment carries a digital permit called an e-way bill. In October twenty twenty-six alone, more than fifteen and a half crore of them were generated."
+    },
+    {
+     "text": "It's one of the least glamorous reforms in India, and one of the most used."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "ctitle",
+   "kicker": "The Quiet Reforms · Day 19",
+   "title": "THE OPEN ROAD",
+   "sub": "E-way bills and GST e-invoicing",
+   "by": "An explainer on India's digital freight paperwork, 2017-2026",
+   "dur": 5.5,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "cchapter",
+   "num": 1,
+   "kicker": "Part one",
+   "title": "Stuck at\nthe border",
+   "sub": "Why it mattered",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p1-why",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": "%",
+     "size": 90,
+     "color": "#ff8fab",
+     "label": "of a truck's run spent at checkposts",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 20,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": "",
+     "size": 90,
+     "color": "#ffd23f",
+     "label": "hours, Chennai to Kolkata",
+     "in": 0,
+     "d": 1.8,
+     "keys": {
+      "0": {
+       "value": 65,
+       "d": 1.8,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "July 2017: GST arrives, state checkposts come down",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "MoRTH report via Business Standard, 30 Jul 2017",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Before GST, every state ran its own taxes on goods, so every state had a reason to stop trucks at its border and check them."
+    },
+    {
+     "text": "A Chennai to Kolkata run could take fifty to sixty five hours. When GST arrived in July twenty seventeen, one national tax removed the reason for those checkposts, and states took them down. But that raised a new problem: how do you stop goods moving without tax being paid?"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "cchapter",
+   "num": 2,
+   "kicker": "Part two",
+   "title": "A permit\nin the cab",
+   "sub": "How it works",
+   "color": "#2f6f8f",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p2-how",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "THE E-WAY BILL",
+     "head": "One number per load",
+     "text": "Goods worth over [[₹50,000]]?\nLog it online first.\nChecked once on the road,\n[[not again]] in any state.",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 230,
+     "text": "[[1 April 2018]]: across\nstate lines",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 410,
+     "text": "2020: big firms must\n[[e-invoice]] too",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 1.8,
+     "anim": "rise"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 920,
+     "y": 580,
+     "text": "Threshold: [[₹500 crore]]\nto [[₹5 crore]] by 2023",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "GST Council press note, 10 Mar 2018; Lok Sabha reply on e-invoicing",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The answer was the e-way bill. Before moving goods worth more than fifty thousand rupees, the seller or transporter logs the load online and gets a number. A tax officer can check it on the road, but once checked, the truck isn't supposed to be stopped again in any other state."
+    },
+    {
+     "text": "It went live for inter-state trips on the first of April, twenty eighteen. Then came a second layer: e-invoicing. From October twenty twenty, the biggest companies had to register every business invoice on a government portal as they issued it."
+    },
+    {
+     "text": "The turnover threshold was cut step by step, from five hundred crore rupees down to five crore by August twenty twenty-three."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "cchapter",
+   "num": 3,
+   "kicker": "Part three",
+   "title": "What it\ndelivered",
+   "sub": "The numbers",
+   "color": "#3f7a4a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p3-numbers",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "g",
+     "type": "gbars",
+     "x": 400,
+     "y": 380,
+     "w": 460,
+     "h": 300,
+     "max": 1700,
+     "unit": "",
+     "grow": 0,
+     "anim": "fade",
+     "series": [
+      {
+       "name": "",
+       "color": "#7bdc8c"
+      }
+     ],
+     "groups": [
+      {
+       "label": "Jan 2025",
+       "vals": [
+        960
+       ]
+      },
+      {
+       "label": "Oct 2025",
+       "vals": [
+        1269
+       ]
+      },
+      {
+       "label": "Oct 2026",
+       "vals": [
+        1562
+       ]
+      }
+     ],
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "grow": 1.3,
+       "d": 0.4,
+       "t": 2.5
+      }
+     }
+    },
+    {
+     "id": "gl",
+     "type": "text",
+     "x": 400,
+     "y": 140,
+     "text": "E-way bills a month, lakh",
+     "size": 24,
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade"
+    },
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 960,
+     "y": 250,
+     "value": 0,
+     "dp": 2,
+     "suffix": "%",
+     "size": 64,
+     "color": "#ffd23f",
+     "label": "year-on-year rise, Oct 2026",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 23.14,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "t",
+     "type": "stat",
+     "x": 960,
+     "y": 480,
+     "value": 0,
+     "suffix": " lakh",
+     "size": 64,
+     "color": "#5ec8e5",
+     "label": "generated in the first 3 days, 2018",
+     "in": 1,
+     "d": 1.6,
+     "keys": {
+      "1": {
+       "value": 17,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "GSTN via IBEF, Nov 2026, and Business Standard, Feb 2026 and Apr 2018",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "In its first three days in twenty eighteen, about seventeen lakh e-way bills were generated. Now it's more than fifteen crore in a single month."
+    },
+    {
+     "text": "Because almost every big load is logged, e-way bills have become one of India's best real-time signals of how much stuff is moving. October twenty twenty-six was up twenty three percent on a year earlier."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-side",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": "%",
+     "size": 80,
+     "color": "#7bdc8c",
+     "label": "less travel time, government's estimate",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 20,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": " km",
+     "size": 80,
+     "color": "#ffd23f",
+     "label": "more per day, CRISIL's estimate",
+     "in": 0,
+     "d": 1.8,
+     "keys": {
+      "0": {
+       "value": 25,
+       "d": 1.8,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "Same reform, two very different speed-ups (2017)",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "MoRTH via Business Standard, Jul 2017; CRISIL via Autocar Pro, Nov 2017",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "But how much faster did trucks really get? Weeks after GST, the road ministry said long-haul travel times fell by at least a fifth."
+    },
+    {
+     "text": "The ratings agency CRISIL looked a few months later and found something more modest: about twenty five kilometres more per day, or roughly ninety minutes saved."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch4",
+   "style": "cchapter",
+   "num": 4,
+   "kicker": "Part four",
+   "title": "The catch",
+   "sub": "Fake firms, real stops",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p4-fraud",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": "",
+     "size": 90,
+     "color": "#ff8fab",
+     "label": "fake firms caught, 2024-25",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 25009,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": " crore",
+     "prefix": "₹",
+     "size": 80,
+     "color": "#5ec8e5",
+     "label": "in fake tax credits passed on",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 61545,
+       "d": 1.6,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 640,
+     "y": 510,
+     "text": "Recovered by blocking credits:\nabout [[₹1,924 crore]]",
+     "size": 28,
+     "card": "#fbf7ee",
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "GST officials via PTI, Deccan Herald, 21 Apr 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Now the catch. Digital paperwork was supposed to choke off fake invoices. It hasn't. In twenty twenty-four to twenty-five alone, tax officers found more than twenty five thousand fake firms, which had passed on about sixty one thousand crore rupees of fraudulent tax credit."
+    },
+    {
+     "text": "Only about nineteen hundred crore rupees was recovered by blocking credits. The fraudsters simply generate convincing digital paperwork for goods that never move."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p4-audit",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "READ THE FINE PRINT",
+     "head": "On the road",
+     "text": "States still send\n[[flying squads]] to stop\ntrucks on highways.\nWaits moved, not ended.",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 260,
+     "text": "E-invoicing now hits\n[[₹5 crore]] small firms",
+     "size": 28,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 470,
+     "text": "Extra revenue from\ne-invoicing: [[not estimated]]",
+     "size": 28,
+     "card": true,
+     "in": 1,
+     "d": 2.5,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "CRISIL via Autocar Pro, 2017; Lok Sabha reply on e-invoicing",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "On the road, CRISIL found that states, now short of their own tax levers, sent flying squads to stop and inspect trucks on highways, so some of the waiting simply moved."
+    },
+    {
+     "text": "And e-invoicing, built for giant companies, now applies to firms with just five crore rupees of turnover, adding software and compliance costs for small businesses. Asked in Parliament how much extra revenue e-invoicing has brought in, the government said no such estimate could be made."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 200,
+     "text": "THE QUEUE MOVED ONLINE",
+     "size": 46,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q1",
+     "type": "label",
+     "x": 640,
+     "y": 380,
+     "text": "How fast do trucks move today?",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q2",
+     "type": "label",
+     "x": 640,
+     "y": 470,
+     "text": "Why is fake-invoice fraud still so large?",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q3",
+     "type": "label",
+     "x": 640,
+     "y": 560,
+     "text": "What does compliance cost a small firm?",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 3.2,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The e-way bill turned India's state borders from walls into lines on a map, and gave the country a live count of goods on the move."
+    },
+    {
+     "text": "The open questions are about what came after. How fast do trucks really move today? Why is fake-invoice fraud still so large? And what does all this digital compliance cost a small trader?"
+    },
+    {
+     "text": "",
+     "dur": 2.0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "cend",
+   "title": "THE QUIET REFORMS",
+   "dur": 12,
+   "credits": [
+    "# Day 19: E-way bill and GST e-invoicing",
+    "",
+    "# Sources",
+    "GST Council press note, 10 March 2018; Lok Sabha reply on e-invoicing thresholds",
+    "GSTN data via IBEF (9 November 2026) and Business Standard (February 2026, April 2018)",
+    "MoRTH report via Business Standard, 30 July 2017; CRISIL via Autocar Pro, 9 November 2017",
+    "GST officials via PTI and Deccan Herald, 21 April 2025",
+    "",
+    "# Made with",
+    "Original paper-collage animation, voice and music",
+    "Figures as of the dates cited. Not affiliated with any government body or channel."
+   ]
+  }
+ ]
+}
