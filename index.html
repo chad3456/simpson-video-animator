@@ -50,6 +50,12 @@
   .row { display: flex; gap: 10px; flex-wrap: wrap; }
   .btn { font: 800 15px Nunito, sans-serif; padding: 8px 16px; border-radius: 8px; border: 0; background: var(--toon); color: var(--ink); text-decoration: none; cursor: pointer; }
   .btn.ghost { background: transparent; color: var(--fg); border: 2px solid var(--line); }
+  .tabs { display: flex; gap: 6px; border-bottom: 2px solid var(--line); }
+  .tabs button { font: 400 26px/1 Bangers, Impact, sans-serif; letter-spacing: .04em; padding: 10px 18px 8px; border: 2px solid transparent; border-bottom: 0; border-radius: 10px 10px 0 0; background: transparent; color: var(--muted); cursor: pointer; margin-bottom: -2px; }
+  .tabs button[aria-selected="true"] { background: var(--surface); color: var(--fg); border-color: var(--line); border-bottom: 2px solid var(--surface); }
+  .tabs button .new { font: 800 11px Nunito, sans-serif; background: var(--hot); color: var(--ink); border-radius: 99px; padding: 2px 6px; margin-left: 6px; vertical-align: middle; letter-spacing: 0; }
+  #tab-episodes[hidden], #tab-style[hidden] { display: none; }
+  #tab-episodes { display: grid; gap: 28px; }
   footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); padding-top: 16px; }
 </style>
 </head>
@@ -59,6 +65,11 @@
     <h1><span>KINDLETON</span></h1>
     <p>Animated parody sitcoms, calm illustrated explainers, a quiet literary anime and two mythology series that turn books and big arguments into episodes. Original characters, open-source voices, rendered in the browser.</p>
   </header>
+  <nav class="tabs" role="tablist" aria-label="Sections">
+    <button role="tab" id="t-episodes" aria-selected="true" aria-controls="tab-episodes">Episodes</button>
+    <button role="tab" id="t-style" aria-selected="false" aria-controls="tab-style">Style Match<span class="new">NEW</span></button>
+  </nav>
+  <div id="tab-episodes" role="tabpanel" aria-labelledby="t-episodes">
   <section id="watch" hidden>
     <div class="row"><button class="btn ghost" id="back">&larr; All episodes</button></div>
     <div id="screen"></div>
@@ -68,9 +79,29 @@
   </section>
   <nav id="chips" aria-label="Categories"></nav>
   <div id="grid"></div>
+  </div>
+  <div id="tab-style" role="tabpanel" aria-labelledby="t-style" hidden></div>
   <footer>Parody, commentary and homage. Original characters, designs and music. Not affiliated with any author, network, channel or show.</footer>
 </div>
 <script>
+  // Tabs: Episodes (the gallery) and Style Match (style-match/app/), which loads its scripts on first open.
+  const SM_BASE = 'style-match/';
+  let smLoaded = null;
+  const loadScript = src => new Promise((res, rej) => { const s = document.createElement('script'); s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s); });
+  function showTab(name) {
+    const style = name === 'style';
+    document.getElementById('t-episodes').setAttribute('aria-selected', String(!style));
+    document.getElementById('t-style').setAttribute('aria-selected', String(style));
+    document.getElementById('tab-episodes').hidden = style; document.getElementById('tab-style').hidden = !style;
+    if (style) {
+      if (location.hash !== '#style-match') history.replaceState(null, '', '#style-match');
+      smLoaded = smLoaded || ['engine/styler.js', 'app/analyse.js', 'app/tab.js'].reduce((p, f) => p.then(() => loadScript(SM_BASE + f)), Promise.resolve());
+      smLoaded.then(() => StyleMatchTab.mount(document.getElementById('tab-style'), SM_BASE));
+    } else if (location.hash === '#style-match') history.replaceState(null, '', location.pathname);
+  }
+  document.getElementById('t-episodes').onclick = () => showTab('episodes');
+  document.getElementById('t-style').onclick = () => showTab('style');
+  if (location.hash === '#style-match') showTab('style');
   const fmt = s => s ? `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}` : '';
   const esc = s => String(s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   let EPS = [];
@@ -133,7 +164,7 @@
     chips.onclick = ev => { const b = ev.target.closest('button'); if (b) pick(b.dataset.cat); };
     if (cats.length > 1) pick('');
     grid.onclick = ev => { const b = ev.target.closest('.card'); if (b) open(b.dataset.slug); };
-    if (location.hash) open(location.hash.slice(1));
+    if (location.hash && location.hash !== '#style-match') open(location.hash.slice(1));
   });
 </script>
 </body>
