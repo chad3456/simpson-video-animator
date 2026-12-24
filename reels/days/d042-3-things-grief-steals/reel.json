@@ -1,0 +1,260 @@
+{
+ "day": 42,
+ "slug": "d042-3-things-grief-steals",
+ "format": "numbered listicle",
+ "lesson_id": "grief-is-the-enemy",
+ "title": "3 things sadness steals",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "bpm": 140,
+ "raga": "yaman",
+ "seed": 257,
+ "verse": {
+  "kanda": "ayodhya",
+  "sarga": 62,
+  "shloka": 15,
+  "sanskrit": "शोको नाशयते धैर्यं शोको नाशयते श्रुतम् ।\nशोको नाशयते सर्वं नास्ति शोकसमो रिपुः ॥",
+  "iast": "śoko nāśayate dhairyaṃ śoko nāśayate śrutam |\nśoko nāśayate sarvaṃ nāsti śokasamo ripuḥ ||",
+  "translation": "Grief destroys courage, grief destroys learning, grief destroys everything; there is no enemy equal to grief."
+ },
+ "art": {
+  "exile": {
+   "lib": "exile_orchha",
+   "path": "art/exile.jpg"
+  },
+  "palace": {
+   "lib": "dasharatha_death",
+   "path": "art/palace.jpg"
+  },
+  "chariot": {
+   "lib": "exile_chariot",
+   "path": "art/chariot.jpg"
+  },
+  "mountain": {
+   "lib": "bharat_milap",
+   "path": "art/mountain.jpg"
+  },
+  "rama": {
+   "lib": "rama_panchayan",
+   "path": "art/rama.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "exile",
+   "cam": [
+    [
+     0.5,
+     0.6,
+     1.5
+    ],
+    [
+     0.5,
+     0.58,
+     1.3
+    ]
+   ],
+   "top": "Per Valmiki,",
+   "title": "3 things sadness STEALS",
+   "hl": "STEALS",
+   "vo": "Rama has just left for the forest. Ayodhya is heartbroken. And his mother Kausalya says one line that hits way too hard.",
+   "pops": [],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "desat"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "palace",
+   "cam": [
+    [
+     0.5,
+     0.72,
+     1.5
+    ],
+    [
+     0.48,
+     0.7,
+     1.7
+    ]
+   ],
+   "badge": {
+    "text": "#1 🦁 Courage",
+    "emoji": "",
+    "color": "gold",
+    "ref": "Ayodhya Kanda 62.15"
+   },
+   "vo": "Number one: your courage. Suddenly the brave thing feels impossible.",
+   "fx": [
+    "ink"
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "chariot",
+   "cam": [
+    [
+     0.3,
+     0.5,
+     1.4
+    ],
+    [
+     0.42,
+     0.55,
+     1.7
+    ]
+   ],
+   "badge": {
+    "text": "#2 📚 Wisdom",
+    "emoji": "",
+    "color": "gold",
+    "ref": "Ayodhya Kanda 62.15"
+   },
+   "vo": "Number two: everything you've learned. You know what to do, you just can't think straight.",
+   "pops": [
+    {
+     "at": "straight.",
+     "sticker": "🌀"
+    }
+   ],
+   "fx": [
+    "ink"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "mountain",
+   "cam": [
+    [
+     0.97,
+     0.2,
+     3.0
+    ],
+    [
+     0.95,
+     0.22,
+     2.6
+    ]
+   ],
+   "badge": {
+    "text": "#3 🌍 Everything",
+    "emoji": "",
+    "color": "gold",
+    "ref": "Ayodhya Kanda 62.15"
+   },
+   "vo": "Number three: everything else. Sleep, appetite, the group chat, all of it.",
+   "pops": [
+    {
+     "at": "chat,",
+     "sticker": "📱",
+     "sfx": "boom"
+    }
+   ],
+   "fx": [
+    "rays"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.15
+    ],
+    [
+     0.5,
+     0.4,
+     1.3
+    ]
+   ],
+   "vo": "Grief destroys courage. Grief destroys learning. Grief destroys everything. There is no enemy equal to grief.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.3,
+     1.25
+    ],
+    [
+     0.43,
+     0.27,
+     1.6
+    ]
+   ],
+   "top": "Feel it, but",
+   "title": "Don't let it win",
+   "hl": "WIN",
+   "vo": "Being sad is human. But treat endless grief like an enemy: talk to someone, take a step, and don't let it run your life.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "title": "Check on your people",
+   "vo": "Send this to someone going through it. Day forty two of learning from Rama.",
+   "pops": [
+    {
+     "at": "Send",
+     "sticker": "📩"
+    }
+   ],
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "A soft, hopeful piano-and-flute track from Instagram's library",
+  "Any trending gentle 'it gets better' audio"
+ ],
+ "caption": "3 things sadness steals 💔\n\nAfter Rama leaves for exile, his mother Kausalya says one of the most relatable lines in the whole Ramayana: grief destroys courage, grief destroys learning, grief destroys everything. There is no enemy equal to grief.\n\n“शोको नाशयते धैर्यं शोको नाशयते श्रुतम् । शोको नाशयते सर्वं नास्ति शोकसमो रिपुः ॥”\nValmiki Ramayana, Ayodhya Kanda 62.15\n\nFeel it, but don't let it win. If you're going through it, talk to someone you trust. Day 42 of learning from Rama.",
+ "hashtags": [
+  "#Ramayana",
+  "#Valmiki",
+  "#ShriRam",
+  "#JaiShriRam",
+  "#MentalHealth",
+  "#Healing",
+  "#LifeLessons",
+  "#Reels",
+  "#SanskritShloka"
+ ]
+}
