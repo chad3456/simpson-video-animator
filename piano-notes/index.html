@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piano notes for any song</title>
+<meta name="claude:search" content="A web app that turns a song into the exact keys to press on a piano or Casio keyboard. Paste a song name, a Spotify, YouTube or Apple Music link, typed notes or sargam, or upload audio or a MIDI file, and it shows the melody on a lit-up keyboard with note names, sargam and key numbers, plays it back and has a practice mode. Felt red header, ivory keys and blue lit keys. Also called keyboard notes finder, piano tutorial maker, song to sargam.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbf8f1,#141012);--ink:light-dark(#1b1416,#f3ece6);--soft:light-dark(#6b5c5f,#b9aaa5);
+--panel:light-dark(#ffffff,#1f191b);--line:light-dark(#e6ddd2,#3a3033);
+--felt:light-dark(#7a1022,#5a0a19);--feltdeep:light-dark(#5a0a19,#3d0610);
+--lit:#1aa3ff;--litdeep:#0a6fc2;--bad:#e8452c;--ivory:#fffdf7;--ebony:#161214}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Figtree,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,6vw,52px);font-weight:800}
+h2{font-size:clamp(22px,3.4vw,30px);font-weight:800}
+h3{font-size:18px;font-weight:600}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,3vw,32px)}
+button,select,input,textarea{font:inherit;font-size:16px;color:inherit}
+button{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--panel);cursor:pointer;font-weight:600}
+button:hover{border-color:var(--soft)}
+button.main{background:var(--lit);border-color:var(--lit);color:#fff}
+button.main:hover{background:var(--litdeep)}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,.chip:focus-visible,.key:focus-visible{outline:3px solid var(--lit);outline-offset:2px}
+select,input[type=text],input[type=password],input[type=number]{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--panel);padding:0 12px}
+textarea{width:100%;border-radius:10px;border:1px solid var(--line);background:var(--panel);padding:12px;font-family:ui-monospace,Menlo,monospace;font-size:15px}
+label{font-size:14px;color:var(--soft);display:grid;gap:4px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.small{font-size:14px;color:var(--soft)}
+
+header{background:var(--felt);color:#fff8f2;padding:28px 0 26px}
+header p{margin:8px 0 18px;max-width:62ch;color:#f6dcd9}
+#ask{display:flex;gap:10px;flex-wrap:wrap}
+#q{flex:1 1 320px;min-height:52px;border-radius:12px;border:0;padding:0 16px;font-size:17px;background:#fff;color:#1b1416}
+#ask button{min-height:52px;border:0}
+#ask .ghost{background:var(--feltdeep);color:#fff}
+#status{margin-top:12px;min-height:24px;font-size:15px;color:#ffe9e5}
+#bar{height:4px;background:#ffffff33;border-radius:4px;overflow:hidden;display:none;margin-top:6px;max-width:520px}
+#bar i{display:block;height:100%;width:0;background:var(--lit);transition:width .2s}
+
+#stage{background:var(--feltdeep);padding:0 0 18px}
+#songhead{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;padding:16px 0 12px;color:#fff}
+#songhead h2{color:#fff}
+#songmeta{color:#f0cfcb;font-size:15px}
+.badge{display:inline-block;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:700;margin-top:6px}
+.badge.exact{background:#fff;color:var(--felt)}
+.badge.est{background:var(--lit);color:#fff}
+#controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#controls button,#controls select{background:#ffffff14;border-color:#ffffff30;color:#fff}
+#controls select option{color:#1b1416}
+#controls .main{background:var(--lit);border-color:var(--lit)}
+#controls .on{background:#fff;color:var(--felt)}
+.tp{display:flex;align-items:center;gap:4px;color:#fff;font-size:14px}
+.tp b{min-width:36px;text-align:center}
+
+#kbscroll{overflow-x:auto;padding-bottom:6px;scrollbar-color:#ffffff40 transparent}
+#kb{position:relative;height:clamp(150px,22vw,230px);margin:0 auto}
+.key{position:absolute;top:0;border-radius:0 0 6px 6px;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;user-select:none;-webkit-user-select:none;font-size:11px;font-weight:700;padding-bottom:6px;transition:background .08s}
+.key.w{height:100%;background:var(--ivory);color:#8a7a78;border:1px solid #2a1d20;border-top:0}
+.key.b{height:62%;background:var(--ebony);color:#bbb;z-index:2;border:1px solid #000;border-top:0;padding-bottom:4px;font-size:10px}
+.key .num{font-size:10px;font-weight:600;opacity:.75}
+.key.next{background:#bfe6ff}
+.key.b.next{background:#24527a}
+.key.lit{background:var(--lit)!important;color:#fff}
+.key.press{background:#ffd9a8!important}
+.key.wrong{background:var(--bad)!important;color:#fff}
+.key.out{opacity:.45}
+#kbnote{color:#f0cfcb;font-size:14px;margin:8px 0 0;min-height:22px}
+
+main section{padding:28px 0;border-bottom:1px solid var(--line)}
+#sheet{display:grid;gap:10px;margin-top:14px}
+.phrase{display:flex;flex-wrap:wrap;gap:6px;align-items:stretch}
+.chip{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:6px 8px 5px;min-width:52px;text-align:center;cursor:pointer;line-height:1.15}
+.chip b{display:block;font-size:20px;font-family:Archivo,sans-serif}
+.chip b sub{font-size:12px;font-weight:600;color:var(--soft)}
+.chip span{font-size:12px;color:var(--soft)}
+.chip.blk{border-color:#776}
+.chip.blk b{color:var(--felt)}
+.chip.rest{opacity:.5;cursor:default}
+.chip.cur{background:var(--lit);border-color:var(--lit);color:#fff}
+.chip.cur b sub,.chip.cur span,.chip.cur b{color:#fff}
+.chip .len{display:block;height:3px;background:var(--line);border-radius:3px;margin-top:4px}
+.chip.cur .len{background:#fff}
+#empty{color:var(--soft)}
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+#results{display:grid;gap:10px;margin-top:12px}
+.res{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px}
+.res .art{width:56px;height:56px;border-radius:8px;background:var(--felt);display:grid;place-items:center;color:#fff;font-family:Archivo;font-weight:800;font-size:22px;overflow:hidden}
+.res .art img{width:100%;height:100%;object-fit:cover}
+.res h3{font-size:16px}
+.res .acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.res .acts button,.res .acts a{min-height:36px;font-size:14px;padding:0 10px;display:inline-flex;align-items:center;border-radius:8px;border:1px solid var(--line);text-decoration:none;background:var(--bg)}
+.res .acts .main{background:var(--lit);color:#fff;border-color:var(--lit)}
+#libgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin-top:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;text-align:left;min-height:auto;font-weight:400;display:block;width:100%}
+.card h3{font-size:16px;margin-bottom:4px}
+.card .small{font-size:13px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.tabs button.on{background:var(--felt);color:#fff;border-color:var(--felt)}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:14px}
+.how div{border-left:4px solid var(--felt);padding:2px 0 2px 14px}
+.how b{display:block;font-family:Archivo;font-size:17px;margin-bottom:4px}
+footer{padding:24px 0 40px;font-size:14px;color:var(--soft)}
+details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+dialog{border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--ink);max-width:min(640px,92vw);width:100%}
+dialog::backdrop{background:#0008}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Piano notes for any song</h1>
+    <p>Paste a song name, a Spotify, YouTube or Apple Music link, or notes you already have. You get the keys to press on a piano or Casio keyboard, in letters, sargam or key numbers.</p>
+    <form id="ask">
+      <input id="q" type="text" autocomplete="off" placeholder="Try: Jingle Bells, a Spotify link, or  Sa Re Ga Ma Pa" aria-label="Song name, link or notes">
+      <button class="main" type="submit">Find notes</button>
+      <button class="ghost" type="button" id="upbtn">Upload audio or MIDI</button>
+      <button class="ghost" type="button" id="recbtn">Record humming</button>
+      <input id="file" type="file" accept="audio/*,.mid,.midi,.mp3,.wav,.m4a,.ogg" hidden>
+    </form>
+    <div id="status" role="status"></div>
+    <div id="bar"><i></i></div>
+  </div>
+</header>
+
+<div id="stage">
+  <div class="wrap">
+    <div id="songhead">
+      <div>
+        <h2 id="title">Jingle Bells</h2>
+        <div id="songmeta"></div>
+        <span id="badge" class="badge exact">Exact notes</span>
+      </div>
+      <div id="controls">
+        <button id="play" class="main" type="button">Play</button>
+        <button id="practice" type="button" aria-pressed="false">Practice</button>
+        <span class="tp">Key <button id="tdown" type="button" aria-label="Transpose down">−</button><b id="tval">0</b><button id="tup" type="button" aria-label="Transpose up">+</button></span>
+        <button id="easy" type="button" title="Move the song to the key with the fewest black keys">Easiest key</button>
+        <select id="notation" aria-label="Notation">
+          <option value="letters">Letters (C D E)</option>
+          <option value="octave">Letters with octave (C4)</option>
+          <option value="sargam">Sargam (Sa Re Ga)</option>
+          <option value="keys">Key numbers (1 to 61)</option>
+        </select>
+        <select id="kbsize" aria-label="Keyboard size"></select>
+        <select id="speed" aria-label="Speed">
+          <option value="0.5">Speed 50%</option><option value="0.75">Speed 75%</option>
+          <option value="1" selected>Speed 100%</option><option value="1.25">Speed 125%</option>
+        </select>
+      </div>
+    </div>
+    <div id="kbscroll"><div id="kb" role="group" aria-label="Keyboard"></div></div>
+    <p id="kbnote"></p>
+  </div>
+</div>
+
+<main>
+  <section>
+    <div class="wrap">
+      <div class="row" style="justify-content:space-between">
+        <h2>Notes to play</h2>
+        <div class="row">
+          <label>Sa is on
+            <select id="sa"></select>
+          </label>
+          <button id="copy" type="button">Copy notes</button>
+          <button id="edit" type="button">Edit notes</button>
+          <button id="save" type="button">Save to my library</button>
+        </div>
+      </div>
+      <p class="small" id="sheetnote">Click any note to hear it. Each bar under a note shows how long to hold it. Black keys are marked in red.</p>
+      <div id="sheet"></div>
+      <div id="editbox" hidden style="margin-top:16px">
+        <label for="notesText">Notes, one token each: C4, D#4, Bb3, Sa, Re(k), Ma(t), Sa', .Ni. Add :2 for two beats, - to hold one more beat, r for a rest.</label>
+        <textarea id="notesText" rows="7" spellcheck="false"></textarea>
+        <div class="row" style="margin-top:8px"><button id="apply" class="main" type="button">Use these notes</button><span class="small" id="parsemsg"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap two">
+      <div>
+        <h2>Search results</h2>
+        <p class="small" id="resnote">Songs from the library appear first with exact notes. Songs from the online catalogue come with a 30-second preview that the app can listen to and turn into an estimated melody.</p>
+        <div id="results"></div>
+      </div>
+      <div>
+        <h2>Settings</h2>
+        <div class="box" style="display:grid;gap:12px;margin-top:12px">
+          <label>Listening engine
+            <select id="engine">
+              <option value="bp">AI transcription (Spotify Basic Pitch), for full songs</option>
+              <option value="yin">Simple pitch tracker, for humming or one instrument</option>
+            </select>
+          </label>
+          <label>Where the melody sits
+            <select id="range">
+              <option value="55-88">Singing range (G3 to E6)</option>
+              <option value="48-96">Wide (C3 to C7)</option>
+              <option value="60-96">High lead (C4 to C7)</option>
+              <option value="36-72">Low (C2 to C5)</option>
+            </select>
+          </label>
+          <label>MIDI track <select id="track" disabled><option>Upload a MIDI file to pick a track</option></select></label>
+          <label>Genius access token (optional, finds the exact lyrics page)
+            <input id="genius" type="password" autocomplete="off" placeholder="Paste a token from genius.com/api-clients">
+          </label>
+          <p class="small" style="margin:0">The token stays in this browser. Without one, a plain Genius search link is shown.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="row" style="justify-content:space-between">
+        <h2>Music library</h2>
+        <div class="row">
+          <input id="libq" type="text" placeholder="Filter the library" aria-label="Filter the library">
+          <button id="export" type="button">Export</button>
+          <button id="import" type="button">Import</button>
+        </div>
+      </div>
+      <div class="tabs" role="tablist">
+        <button type="button" data-tab="all" class="on">All</button>
+        <button type="button" data-tab="starter">Starter songs (exact)</button>
+        <button type="button" data-tab="mine">My songs</button>
+      </div>
+      <div id="libgrid"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>How exact are the notes?</h2>
+      <div class="how">
+        <div><b>Exact</b>Starter songs were written out note by note, and MIDI files hold the real notes, so both are exact. Notes you type are shown exactly as typed.</div>
+        <div><b>Estimated</b>Audio, previews and humming are turned into notes by listening. The pitch is usually right for a clear lead voice, but timing is rounded and extra or missing notes happen in busy mixes. Play it back, fix any note with Edit notes, then save it.</div>
+        <div><b>Why not lyrics sites?</b>Spotify, Genius and Apple give titles, artists, lyrics pages and short previews, but none of them publish the notes of a song. The notes come from listening to the preview or from your own file.</div>
+        <div><b>Practice</b>Turn on Practice and press the lit key. It waits for you. Use the on-screen keys, your computer keys (A W S E D F T G Y H U J K), or a Casio plugged in by USB in Chrome or Edge.</div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">Song search by the iTunes Search API. Links read with Spotify and YouTube oEmbed. Audio transcription by <a href="https://github.com/spotify/basic-pitch-ts">Basic Pitch</a> from Spotify (Apache-2.0), running in your browser: your audio is not uploaded anywhere.</div></footer>
+
+<dialog id="dlg">
+  <h3 id="dlgtitle">Library</h3>
+  <p class="small" id="dlgnote"></p>
+  <textarea id="dlgtext" rows="10" spellcheck="false"></textarea>
+  <div class="row" style="margin-top:10px;justify-content:flex-end">
+    <button id="dlgcopy" type="button">Copy</button>
+    <button id="dlgok" class="main" type="button">Done</button>
+  </div>
+</dialog>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
