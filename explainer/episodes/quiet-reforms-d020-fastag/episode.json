@@ -1,0 +1,996 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "Quiet Reforms D20",
+  "title": "The Toll Tag: FASTag",
+  "format": "explainer",
+  "look": "collage",
+  "category": "The Quiet Reforms: India 2014-2026",
+  "rating": "general",
+  "music": "collage",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "logline": "Day 20 of The Quiet Reforms. FASTag made 98% of highway tolls electronic and collections hit Rs 70,278 crore in 2025-26; the government says waits fell from 714 to 47 seconds. But half of all tags are inactive, false deductions led to fines, and barrier-free trials leave one in ten crossings unpaid.",
+  "source": "Rajya Sabha (2026); Lok Sabha (2021); PIB (2025); IMPRI (2026); IBEF (2023); HT (2020); Business Standard (2025); Open (2026).",
+  "disclaimer": "Original animation, voice and music. Figures as of the dates cited. Not affiliated with any government body or channel.",
+  "width": 1280,
+  "height": 720
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "role": "Calm, curious guide",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-sticker",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "sheet",
+     "kind": "clip",
+     "x": 360,
+     "y": 340,
+     "w": 420,
+     "h": 460,
+     "rot": -2,
+     "head": "A sticker on the glass",
+     "text": "A tiny radio chip.\nThe barrier reads it,\ntakes the toll from\nyour [[account]], and lifts.",
+     "size": 24,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 930,
+     "y": 280,
+     "text": "NO CASH, NO CHANGE",
+     "size": 44,
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 930,
+     "y": 460,
+     "text": "[[98%]] of highway tolls\nnow paid this way",
+     "size": 30,
+     "card": true,
+     "in": 1,
+     "d": 1.8,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, 11 Nov 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "On the windscreen of almost every car and truck on an Indian highway, there's a small sticker with a radio chip inside."
+    },
+    {
+     "text": "As the vehicle rolls up to a toll plaza, a reader picks up the chip, takes the toll from a linked account, and lifts the barrier. It's called FASTag, and about ninety eight percent of highway tolls are now paid this way."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-q",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 640,
+     "y": 230,
+     "value": 0,
+     "suffix": " sec",
+     "size": 110,
+     "color": "#ffd23f",
+     "label": "average wait at a toll plaza, government figure",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 47,
+       "d": 0.3,
+       "t": 1.8
+      }
+     }
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 520,
+     "text": "DOWN FROM 12 MINUTES?",
+     "size": 46,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Government to World Bank, via IBEF, 12 Dec 2023",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The government says the average wait at a toll plaza fell from about twelve minutes to forty seven seconds."
+    },
+    {
+     "text": "That's a remarkable claim. Let's see how it happened, and what the fine print says."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "ctitle",
+   "kicker": "The Quiet Reforms · Day 20",
+   "title": "THE TOLL TAG",
+   "sub": "Minutes to seconds at the barrier",
+   "by": "An explainer on FASTag, 2016-2026",
+   "dur": 5.5,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "cchapter",
+   "num": 1,
+   "kicker": "Part one",
+   "title": "Cash at\nthe window",
+   "sub": "Why a tag",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p1-why",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": "+ sec",
+     "size": 90,
+     "color": "#ff8fab",
+     "label": "to pay one toll in cash",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 40,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": " sec",
+     "size": 90,
+     "color": "#7bdc8c",
+     "label": "with a FASTag, ministry says",
+     "in": 0,
+     "d": 1.8,
+     "keys": {
+      "0": {
+       "value": 5,
+       "d": 1.8,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "Multiply by every vehicle in the queue",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Lok Sabha reply, 4 Feb 2021",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The problem with cash tolls is arithmetic. The road ministry told Parliament a cash payment usually takes more than forty seconds: count the notes, find the change, print the slip."
+    },
+    {
+     "text": "A tag read takes about five seconds. Multiply that difference by every vehicle in a holiday queue, and you get the kilometre-long jams that defined Indian highways."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "cchapter",
+   "num": 2,
+   "kicker": "Part two",
+   "title": "From optional\nto compulsory",
+   "sub": "How it was rolled out",
+   "color": "#2f6f8f",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p2-how",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "THE STICK",
+     "head": "Pay double without it",
+     "text": "No tag, or a tag that\ndoesn't work?\nPay [[double]] the toll\nin cash.",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 230,
+     "text": "[[2016]]: national rollout,\nmostly optional",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 410,
+     "text": "[[Dec 2017]]: fitted on\nevery new car",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 1.8,
+     "anim": "rise"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 920,
+     "y": 580,
+     "text": "[[Feb 2021]]: compulsory\nat national highway plazas",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "IMPRI, 2026; National Highways Fee Rules, 2008, as amended",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Electronic tolling had existed for years, but almost nobody used it. FASTag went national in twenty sixteen, and for a while it stayed optional."
+    },
+    {
+     "text": "From December twenty seventeen, every new four-wheeler had to come with a tag fitted. Then in February twenty twenty-one, the tag became compulsory at national highway plazas."
+    },
+    {
+     "text": "The stick was simple: drive in without a working tag, and you pay double the toll in cash."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "cchapter",
+   "num": 3,
+   "kicker": "Part three",
+   "title": "What it\ndelivered",
+   "sub": "The numbers",
+   "color": "#3f7a4a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p3-numbers",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "g",
+     "type": "gbars",
+     "x": 400,
+     "y": 380,
+     "w": 460,
+     "h": 300,
+     "max": 75000,
+     "unit": "",
+     "grow": 0,
+     "anim": "fade",
+     "series": [
+      {
+       "name": "",
+       "color": "#7bdc8c"
+      }
+     ],
+     "groups": [
+      {
+       "label": "2023-24",
+       "vals": [
+        55882
+       ]
+      },
+      {
+       "label": "2024-25",
+       "vals": [
+        61408
+       ]
+      },
+      {
+       "label": "2025-26",
+       "vals": [
+        70278
+       ]
+      }
+     ],
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "grow": 1.3,
+       "d": 0.4,
+       "t": 2.5
+      }
+     }
+    },
+    {
+     "id": "gl",
+     "type": "text",
+     "x": 400,
+     "y": 140,
+     "text": "FASTag tolls on national highways, ₹ crore",
+     "size": 24,
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade"
+    },
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 960,
+     "y": 250,
+     "value": 0,
+     "suffix": " lakh",
+     "size": 64,
+     "color": "#ffd23f",
+     "label": "tag transactions a day",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 105,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "t",
+     "type": "stat",
+     "x": 960,
+     "y": 480,
+     "value": 0,
+     "suffix": " lakh",
+     "size": 64,
+     "color": "#5ec8e5",
+     "label": "₹3,000 annual passes, by June 2026",
+     "in": 1,
+     "d": 1.6,
+     "keys": {
+      "1": {
+       "value": 77,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Rajya Sabha replies, Feb and Jul 2026; IMPRI citing PIB, 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The money now flows almost entirely through tags. FASTag collections on national highways rose to a record seventy thousand two hundred and seventy eight crore rupees in twenty twenty-five to twenty-six."
+    },
+    {
+     "text": "That's about one hundred and five lakh tag transactions every day. And since August twenty twenty-five, about seventy seven lakh drivers have bought a three thousand rupee annual pass, which covers two hundred crossings."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-side",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": " sec",
+     "size": 80,
+     "color": "#ff8fab",
+     "label": "average wait before, government figure",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 714,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": " sec",
+     "size": 80,
+     "color": "#7bdc8c",
+     "label": "average wait after",
+     "in": 0,
+     "d": 1.8,
+     "keys": {
+      "0": {
+       "value": 47,
+       "d": 1.8,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "Now testing: no barriers at all, at 5 plazas",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Govt via IBEF, Dec 2023; Rajya Sabha reply, Jul 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The government's headline number is the waiting time: from seven hundred and fourteen seconds to forty seven. A later ministry assessment put it at about forty seconds."
+    },
+    {
+     "text": "The next step is to remove the barrier altogether. At five plazas, cameras and tag readers now charge vehicles as they drive through at speed."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch4",
+   "style": "cchapter",
+   "num": 4,
+   "kicker": "Part four",
+   "title": "The catch",
+   "sub": "When the tag fails",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p4-tags",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "dp": 2,
+     "suffix": " crore",
+     "size": 80,
+     "color": "#ff8fab",
+     "label": "tags issued",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 11.86,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "dp": 1,
+     "suffix": " crore",
+     "size": 80,
+     "color": "#5ec8e5",
+     "label": "still active, Dec 2025",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 5.9,
+       "d": 1.6,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 640,
+     "y": 510,
+     "text": "First month of the push: average wait\n[[up 29%]] (Dec 2019)",
+     "size": 28,
+     "card": "#fbf7ee",
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Rajya Sabha reply, Feb 2026; toll monitoring data via Hindustan Times, Jan 2020",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Now the catch. Of nearly twelve crore tags ever issued, only about half were still active at the end of twenty twenty-five. Tags can lapse when a vehicle is sold or scrapped, or when a new tag replaces an old one, so the government's ninety eight percent sits on a messier base."
+    },
+    {
+     "text": "And the switch wasn't smooth. In the first month after the big push in December twenty nineteen, toll monitoring data showed average waits rose by about twenty nine percent, as drivers and toll staff got used to the new readers, and many vehicles still had no tag."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p4-audit",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "READ THE FINE PRINT",
+     "head": "Charged when you weren't there",
+     "text": "False deductions:\ntoll firms fined [[₹1 lakh]]\nper case, [[250+]] cases.\nThe 714-second figure:\n[[not independently checked]].",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 260,
+     "text": "Barrier-free trial: about\n[[1 in 10]] crossings unpaid",
+     "size": 28,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 470,
+     "text": "Faulty tag? You still\npay [[double]]",
+     "size": 28,
+     "card": true,
+     "in": 1,
+     "d": 2.5,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Business Standard, 3 Mar 2025; Open, Nov 2026; IBEF, Dec 2023",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Some drivers got charged at plazas they never crossed. The toll agency now fines operators one lakh rupees per false deduction, and by early twenty twenty-five it had imposed that fine in more than two hundred and fifty cases."
+    },
+    {
+     "text": "The famous waiting time figure came from the government itself, and we couldn't find the underlying study published. At the first barrier-free plazas, about one in ten crossings ended in an unpaid toll notice. And if your tag fails to read, you can still be charged double."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 200,
+     "text": "A STICKER THAT MOVED A NATION",
+     "size": 44,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q1",
+     "type": "label",
+     "x": 640,
+     "y": 380,
+     "text": "Who checks the waiting-time numbers?",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q2",
+     "type": "label",
+     "x": 640,
+     "y": 470,
+     "text": "How fast are refunds for wrong charges?",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q3",
+     "type": "label",
+     "x": 640,
+     "y": 560,
+     "text": "Can barrier-free tolling collect fairly?",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 3.2,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "FASTag turned the toll plaza from a cash counter into a sensor, and it made every highway toll in India traceable."
+    },
+    {
+     "text": "The open questions are about trust. Who independently checks the waiting time numbers? How quickly do drivers get refunds for wrong charges? And can barrier-free tolling collect fairly when one in ten crossings goes unpaid?"
+    },
+    {
+     "text": "",
+     "dur": 2.0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "cend",
+   "title": "THE QUIET REFORMS",
+   "dur": 12,
+   "credits": [
+    "# Day 20: FASTag",
+    "",
+    "# Sources",
+    "Rajya Sabha replies, 4 February 2026 and July 2026; Lok Sabha reply, 4 February 2021",
+    "PIB, 11 November 2025; IMPRI, FASTag (2016), 2026",
+    "IBEF, 12 December 2023; Hindustan Times, January 2020",
+    "Business Standard, 3 March 2025; Open magazine, November 2026",
+    "",
+    "# Made with",
+    "Original paper-collage animation, voice and music",
+    "Figures as of the dates cited. Not affiliated with any government body or channel."
+   ]
+  }
+ ]
+}
