@@ -1,0 +1,385 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "KAL EPISODE 21",
+ "day": 20,
+ "ep": 20,
+ "slug": "shiva-e020-jaisa-bhi-hoon-tera-hoon-hinglish",
+ "purana": "shiva",
+ "title": "Episode 20 (Hinglish): jaisa bhi hoon, tera hoon",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "journey": {
+  "label": "Vidyeshvara Samhita",
+  "chapter": 20,
+  "of": 25
+ },
+ "bpm": 92,
+ "raga": "bhairavi",
+ "seed": 2001,
+ "verse": {
+  "purana": "shiva",
+  "book": "1",
+  "chapter": 20,
+  "verse": 60,
+  "sanskrit": "यथा तथा त्वदीयोऽस्मि सर्वभावैर्महेश्वर ।\nरक्षणीयस्त्वयाहं वै प्रसीद परमेश्वर ॥",
+  "iast": "yathā tathā tvadīyo 'smi sarvabhāvair maheśvara |\nrakṣaṇīyas tvayāhaṃ vai prasīda parameśvara ||",
+  "translation": "Whatever I am, I am yours in every way, O Maheshvara. I am the one you must protect; be gracious, O supreme lord.",
+  "hindi": "हे महेश्वर! जैसा भी हूँ, सब भावों से मैं आपका हूँ। आप ही को मेरी रक्षा करनी है; हे परमेश्वर, प्रसन्न होइए।",
+  "claim": "SHIVA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "SHIVA PURANA · VIDYESHVARA SAMHITA 20.60",
+  "ref": "Shiva Purana, Vidyeshvara Samhita 20.60"
+ },
+ "art": {
+  "ekamukha": {
+   "lib": "ekamukhalinga",
+   "path": "art/ekamukha.jpg"
+  },
+  "ganga": {
+   "lib": "ganga_descent",
+   "path": "art/ganga.jpg"
+  },
+  "women": {
+   "lib": "women_linga_ragamala",
+   "path": "art/women.jpg"
+  },
+  "night": {
+   "lib": "shiva_puja_night",
+   "path": "art/night.jpg"
+  },
+  "kashmir": {
+   "lib": "shiva_mahadeva_kashmir",
+   "path": "art/kashmir.jpg"
+  },
+  "hermit": {
+   "lib": "bharadvaja_hermitage",
+   "path": "art/hermit.jpg"
+  },
+  "sculpt": {
+   "lib": "shiva_temple_sculptures",
+   "path": "art/sculpt.jpg"
+  },
+  "couple": {
+   "lib": "divine_couple_lotus",
+   "path": "art/couple.jpg"
+  },
+  "linga": {
+   "lib": "linga_banyan",
+   "path": "art/linga.jpg"
+  },
+  "trees": {
+   "lib": "shiva_under_trees",
+   "path": "art/trees.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "ekamukha",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "ekamukha",
+    "text": "Kalyug ka Shivling: mitti, number one."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: मिट्टी का शिवलिंग. आज: उसकी पूजा की वैदिक विधि.",
+     "cap": "Pichhli baar: mitti ka Shivling. Aaj: uski puja ki Vedic vidhi."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "ganga",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.45
+    ]
+   ],
+   "caps": "type",
+   "trans": "whip",
+   "lines": [
+    {
+     "hi": "नदी किनारे से मिट्टी. हर स्टेप पर एक रुद्र मंत्र: स्नान, दूध, दही, घी.",
+     "cap": "Nadi kinaare se mitti. Har step par ek Rudra mantra: snaan, doodh, dahi, ghee."
+    }
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "sculpt",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "riser"
+   ],
+   "quiz": {
+    "q": "Mitti laana: Sadyojaat mantra. Ling banana kis mantra se?",
+    "options": [
+     "Aghor",
+     "Ishaan"
+    ],
+    "answer": 0,
+    "reveal": 0.6
+   },
+   "lines": [
+    {
+     "hi": "क्विज़: मिट्टी लाना सद्योजात मंत्र से. लिंग बनाना? अघोर से. पाँच मुख, याद है?",
+     "cap": "Quiz: mitti laana Sadyojaat mantra se. Ling banana? Aghor se. Paanch mukh, yaad hai?"
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "night",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.5
+    ],
+    [
+     0.5,
+     0.5,
+     1.2
+    ]
+   ],
+   "trans": "zoom",
+   "top": "PUJA KE BAAD",
+   "title": "EK CHITTHI SHIVA KO",
+   "hl": "CHITTHI",
+   "fx": [
+    "moon"
+   ],
+   "pops": [
+    {
+     "at": "chitthi",
+     "sticker": "💌",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "और पूजा के आख़िर में, भक्त की एक चिट्ठी, शिव के नाम.",
+     "cap": "Aur puja ke aakhir mein, bhakt ki ek chitthi, Shiva ke naam."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "hermit",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.45
+    ]
+   ],
+   "caps": "type",
+   "lines": [
+    {
+     "hi": "मैं बड़ा पापी, आप बड़े पावन. वेद भी आपको नहीं जान पाए, तो मैं कौन?",
+     "cap": "Main bada paapi, aap bade paavan. Ved bhi aapko nahi jaan paaye, toh main kaun?"
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "kashmir",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "lines": [
+    {
+     "hi": "जैसा भी हूँ, पूरी तरह आपका हूँ, महेश्वर.",
+     "cap": "Jaisa bhi hoon, poori tarah aapka hoon, Maheshvar."
+    },
+    {
+     "hi": "मेरी रक्षा अब आपको ही करनी है, प्रभु. बस प्रसन्न हो जाइए.",
+     "cap": "Meri raksha ab aapko hi karni hai, Prabhu. Bas prasann ho jaiye."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "couple",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "box",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "यथा तथा",
+     "en": "jaisa bhi"
+    },
+    {
+     "sa": "त्वदीयः",
+     "en": "aapka"
+    },
+    {
+     "sa": "सर्वभावैः",
+     "en": "har tarah se"
+    },
+    {
+     "sa": "रक्षणीयः",
+     "en": "raksha ke laayak"
+    },
+    {
+     "sa": "प्रसीद",
+     "en": "prasann hoiye"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "यथा तथा: जैसा भी. परफ़ेक्ट होना ज़रूरी नहीं.",
+     "cap": "Yatha tatha: jaisa bhi. Perfect hona zaroori nahi."
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "women",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "badge": {
+    "text": "Phal deta hai: sirf bhakti",
+    "emoji": "🙏",
+    "color": "green",
+    "ref": "20.44"
+   },
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "rays"
+   ],
+   "lines": [
+    {
+     "hi": "और यही इस चैप्टर का निचोड़: शिव फल देते हैं, भक्ति से.",
+     "cap": "Aur yahi is chapter ka nichod: Shiva phal dete hain, bhakti se."
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "linga",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Kitne Shivling, kaunsi wish?",
+    "art": "trees"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "अगला एपिसोड: कितने शिवलिंग, कौन सी विश? फ़ॉलो करो.",
+     "cap": "Agla episode: kitne Shivling, kaun si wish? Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "A tender Raga Bhairavi bansuri track from Instagram's library",
+  "Any trending soft 'letter' or confession audio"
+ ],
+ "caption": "Jaisa bhi hoon, Mahadev, tera hoon. 💌\n\nShiva Purana, Episode 20: jaisa bhi hoon, tera hoon. Chapter 20 of the Vidyeshvara Samhita, the Vedic method of worshipping the earthen linga. Clay from a clean place by a river (20.5-6), each step with its Rudra mantra: sprinkling, seat, invocation, foot-water, baths of milk, curd and ghee (20.11-22). In the short method, clay is fetched with the Sadyojata mantra and the linga shaped with Aghora (20.39-40). Shiva gives the fruit through devotion alone (20.44). At the end the devotee prays: I am a great sinner and you the great purifier (20.58); the Vedas could not know you, how can I (20.59); whatever I am, I am yours (20.60).\n\n“यथा तथा त्वदीयोऽस्मि सर्वभावैर्महेश्वर । रक्षणीयस्त्वयाहं वै प्रसीद परमेश्वर ॥”\nShiva Purana, Vidyeshvara Samhita 20.60\n\n“Whatever I am, I am yours in every way, O Maheshvara. I am the one you must protect; be gracious, O supreme lord.”\n\nKal Episode 21: kitne Shivling, kaun si wish?",
+ "hashtags": [
+  "#ShivaPurana",
+  "#Mahadev",
+  "#Bhakti",
+  "#ParthivaPuja",
+  "#Hinglish",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode20",
+  "#Reels"
+ ]
+}
