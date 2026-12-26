@@ -1,0 +1,996 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "Quiet Reforms D21",
+  "title": "The Pond Mission: Mission Amrit Sarovar",
+  "format": "explainer",
+  "look": "collage",
+  "category": "The Quiet Reforms: India 2014-2026",
+  "rating": "general",
+  "music": "collage",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "logline": "Day 21 of The Quiet Reforms. Since 2022, 68,842 village ponds have been dug or revived, mostly with rural jobs money and maintained by user groups. Well-built ponds hold water for about 140 days. But researchers found failing ponds and almost no maintenance, and reporters found dry or alleged fake ones.",
+  "source": "PIB/MoRD (Apr 2025); Lok Sabha (Mar 2025); IWMI (Feb 2026); 101Reporters (Jan 2026); Business Today (Jul 2026).",
+  "disclaimer": "Original animation, voice and music. Figures as of the dates cited. Not affiliated with any government body or channel.",
+  "width": 1280,
+  "height": 720
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "role": "Calm, curious guide",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-pond",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "sheet",
+     "kind": "clip",
+     "x": 360,
+     "y": 340,
+     "w": 420,
+     "h": 460,
+     "rot": -2,
+     "head": "One village pond",
+     "text": "About [[1 acre]] of water.\nAbout [[10,000]] cubic metres.\nAt least [[75]] in every\ndistrict.",
+     "size": 24,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 930,
+     "y": 280,
+     "text": "75 PONDS A DISTRICT",
+     "size": 44,
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 930,
+     "y": 460,
+     "text": "Target: [[50,000]] ponds\nby 15 August 2023",
+     "size": 30,
+     "card": true,
+     "in": 1,
+     "d": 1.8,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, Ministry of Rural Development, Apr 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "In April twenty twenty-two, the government set an unusual target: at least seventy five ponds in every district of India, each about an acre in size, holding around ten thousand cubic metres of water."
+    },
+    {
+     "text": "The goal was fifty thousand ponds by Independence Day twenty twenty-three. It was called Mission Amrit Sarovar."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-q",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 640,
+     "y": 230,
+     "value": 0,
+     "suffix": "",
+     "size": 110,
+     "color": "#ffd23f",
+     "label": "ponds built or revived, Mar 2025",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 68842,
+       "d": 0.3,
+       "t": 1.8
+      }
+     }
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 520,
+     "text": "BUT DO THEY HOLD WATER?",
+     "size": 46,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Lok Sabha reply via DD News, 26 Mar 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "By March twenty twenty-five, the government counted sixty eight thousand eight hundred and forty two ponds built or revived, well past the target."
+    },
+    {
+     "text": "Counting ponds is easy. The harder question is how many of them still hold water a month after the rains."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "ctitle",
+   "kicker": "The Quiet Reforms · Day 21",
+   "title": "THE POND MISSION",
+   "sub": "Mission Amrit Sarovar",
+   "by": "An explainer on India's village pond drive, 2022-2026",
+   "dur": 5.5,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "cchapter",
+   "num": 1,
+   "kicker": "Part one",
+   "title": "Wells running\ndry",
+   "sub": "Why ponds",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p1-why",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": "%+",
+     "size": 90,
+     "color": "#ff8fab",
+     "label": "of groundwater units over-exploited",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 11,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": "",
+     "size": 90,
+     "color": "#ffd23f",
+     "label": "assessment units nationwide",
+     "in": 0,
+     "d": 1.8,
+     "keys": {
+      "0": {
+       "value": 6553,
+       "d": 1.8,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "Most rain recharges the ground in 20 to 30 days",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "CGWB data via 101Reporters, Jan 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "India pumps more groundwater than any other country. Of the six thousand five hundred and fifty three blocks the government assesses, more than eleven percent are over-exploited, drawing out more than the rain puts back."
+    },
+    {
+     "text": "Most natural recharge happens in the twenty or thirty days after the monsoon. A pond holds rainwater longer, so more of it can seep down. But many old village ponds had silted up or been built over."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "cchapter",
+   "num": 2,
+   "kicker": "Part two",
+   "title": "A pond in\nevery village",
+   "sub": "How it works",
+   "color": "#2f6f8f",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p2-how",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "THE RECIPE",
+     "head": "Dig, line, hand over",
+     "text": "Pick a site, dig or desilt.\nMostly paid by the\n[[rural jobs scheme]].\nA village [[user group]]\nlooks after it.",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 230,
+     "text": "[[46,000+]] ponds built with\nrural jobs money",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 410,
+     "text": "[[65,285]] user groups\nformed to maintain them",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 1.8,
+     "anim": "rise"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 920,
+     "y": 580,
+     "text": "Phase two since\n[[September 2023]]",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, Ministry of Rural Development, Apr 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The mission didn't come with a big new budget. It stitched together money that already existed: mostly the rural employment guarantee scheme, plus Finance Commission grants and watershed funds."
+    },
+    {
+     "text": "More than forty six thousand ponds were built or revived with rural jobs money, which also paid local workers to dig them. Each pond was handed to a village user group, often women's self-help groups, to desilt and maintain."
+    },
+    {
+     "text": "A second phase began in September twenty twenty-three."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "cchapter",
+   "num": 3,
+   "kicker": "Part three",
+   "title": "What it\ndelivered",
+   "sub": "The numbers",
+   "color": "#3f7a4a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p3-numbers",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "g",
+     "type": "gbars",
+     "x": 400,
+     "y": 380,
+     "w": 460,
+     "h": 300,
+     "max": 18000,
+     "unit": "",
+     "grow": 0,
+     "anim": "fade",
+     "series": [
+      {
+       "name": "",
+       "color": "#7bdc8c"
+      }
+     ],
+     "groups": [
+      {
+       "label": "UP",
+       "vals": [
+        16630
+       ]
+      },
+      {
+       "label": "MP",
+       "vals": [
+        5839
+       ]
+      },
+      {
+       "label": "Karnataka",
+       "vals": [
+        4056
+       ]
+      }
+     ],
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "grow": 1.3,
+       "d": 0.4,
+       "t": 2.5
+      }
+     }
+    },
+    {
+     "id": "gl",
+     "type": "text",
+     "x": 400,
+     "y": 140,
+     "text": "Amrit Sarovars completed, top states",
+     "size": 24,
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade"
+    },
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 960,
+     "y": 250,
+     "value": 0,
+     "dp": 2,
+     "suffix": " BCM",
+     "size": 64,
+     "color": "#ffd23f",
+     "label": "recharge from ponds and tanks, 2017",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 13.98,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "t",
+     "type": "stat",
+     "x": 960,
+     "y": 480,
+     "value": 0,
+     "dp": 2,
+     "suffix": " BCM",
+     "size": 64,
+     "color": "#5ec8e5",
+     "label": "in 2024",
+     "in": 1,
+     "d": 1.6,
+     "keys": {
+      "1": {
+       "value": 25.34,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Lok Sabha via DD News, Mar 2025; CGWB via PIB, Apr 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Uttar Pradesh alone accounts for more than sixteen thousand ponds, followed by Madhya Pradesh and Karnataka."
+    },
+    {
+     "text": "And the national groundwater board says recharge from tanks, ponds and other water conservation structures rose from about fourteen billion cubic metres in twenty seventeen to more than twenty five billion in twenty twenty-four."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-side",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": " days",
+     "size": 80,
+     "color": "#7bdc8c",
+     "label": "water held per season, on average",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 140,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": "",
+     "size": 80,
+     "color": "#ffd23f",
+     "label": "ponds monitored in UP's Ramganga basin",
+     "in": 0,
+     "d": 1.8,
+     "keys": {
+      "0": {
+       "value": 23,
+       "d": 1.8,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "Desilting one pond more than tripled its recharge",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "IWMI, Ramganga basin study, Feb 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "When ponds are built well, they do work. Researchers from the International Water Management Institute monitored twenty three revived village ponds in western Uttar Pradesh, only one of them formally an Amrit Sarovar, but the same kind of pond. On average, they held water for about one hundred and forty days a season."
+    },
+    {
+     "text": "And maintenance mattered enormously: desilting one pond more than tripled how fast it recharged the ground."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch4",
+   "style": "cchapter",
+   "num": 4,
+   "kicker": "Part four",
+   "title": "The catch",
+   "sub": "Built is not working",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p4-dry",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": " of 23",
+     "size": 80,
+     "color": "#ff8fab",
+     "label": "ponds with persistent problems",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 4,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": " sites",
+     "size": 80,
+     "color": "#5ec8e5",
+     "label": "where any maintenance was seen",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 3,
+       "d": 1.6,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 640,
+     "y": 510,
+     "text": "Recharge rates: \"consistently low\nand [[declining]]\"",
+     "size": 28,
+     "card": "#fbf7ee",
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "IWMI, Ramganga basin study, Feb 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Now the catch. In that same study, four of the twenty three ponds had persistent problems: two stayed dry, one was filled only with pumped groundwater, and one held water for less than a month."
+    },
+    {
+     "text": "Recharge rates were low and falling as silt built up, and maintenance was seen at just three sites. The government counts ponds completed. It doesn't publish how many still work."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p4-audit",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "READ THE FINE PRINT",
+     "head": "Gunga village, near Bhopal",
+     "text": "Cost: [[₹21.4 lakh]].\nDry [[25 to 30 days]]\nafter the monsoon.\nLeaking wall, no clay\nlining.",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 260,
+     "text": "Reporters in MP: road pits\nlogged as [[ponds]] (alleged)",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 470,
+     "text": "Recharge gains: from\n[[all]] structures, not just these",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 2.5,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "101Reporters, 16 Jan 2026; Business Today, 9 Jul 2026; CGWB via PIB",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "On the ground, reporters found ponds that look finished but don't do the job. In Gunga village near Bhopal, a twenty one lakh rupee pond dries up within a month of the monsoon, with a leaking wall and no clay lining. A repair proposal has waited months for approval."
+    },
+    {
+     "text": "In July twenty twenty-six, reporters in three Madhya Pradesh districts alleged that road construction pits had been logged as ponds. And that rise in national recharge comes from all conservation structures, so it can't be credited to Amrit Sarovar alone."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 200,
+     "text": "A POND NEEDS A KEEPER",
+     "size": 46,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q1",
+     "type": "label",
+     "x": 640,
+     "y": 380,
+     "text": "How many ponds still hold water?",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q2",
+     "type": "label",
+     "x": 640,
+     "y": 470,
+     "text": "Who pays for desilting every few years?",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q3",
+     "type": "label",
+     "x": 640,
+     "y": 560,
+     "text": "Who checks the ones that only exist on paper?",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 3.2,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Mission Amrit Sarovar got tens of thousands of village ponds dug or revived in under three years, using money that already existed and labour from the villages themselves."
+    },
+    {
+     "text": "The open questions are about year five, not year one. How many ponds still hold water? Who pays to desilt them every few years? And who checks the ones that might only exist on paper?"
+    },
+    {
+     "text": "",
+     "dur": 2.0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "cend",
+   "title": "THE QUIET REFORMS",
+   "dur": 12,
+   "credits": [
+    "# Day 21: Mission Amrit Sarovar",
+    "",
+    "# Sources",
+    "PIB, Ministry of Rural Development, April 2025; Lok Sabha reply via DD News, 26 March 2025",
+    "Alam, Sharma, Pavelic and Sikka, IWMI, Ramganga basin managed aquifer recharge study, February 2026",
+    "101Reporters, Gunga village, 16 January 2026",
+    "Business Today, Madhya Pradesh investigation, 9 July 2026",
+    "",
+    "# Made with",
+    "Original paper-collage animation, voice and music",
+    "Figures as of the dates cited. Not affiliated with any government body or channel."
+   ]
+  }
+ ]
+}
