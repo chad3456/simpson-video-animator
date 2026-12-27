@@ -1,0 +1,981 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "Quiet Reforms D22",
+  "title": "The Soil Report: Soil Health Cards",
+  "format": "explainer",
+  "look": "collage",
+  "category": "The Quiet Reforms: India 2014-2026",
+  "rating": "general",
+  "music": "collage",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "logline": "Day 22 of The Quiet Reforms. Since 2015, 25 crore free soil test reports have told farmers what their land needs; the ministry's survey found 8-10% less fertiliser and 5-6% higher yields. But India still uses more than twice the recommended nitrogen, and researchers found farmers changed little.",
+  "source": "IANS (Aug 2025); NPC (2017); GIPE AERC (2017); Rajya Sabha via PIB (Mar 2026); IFPRI (Aug 2026).",
+  "disclaimer": "Original animation, voice and music. Figures as of the dates cited. Not affiliated with any government body or channel.",
+  "width": 1280,
+  "height": 720
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "role": "Calm, curious guide",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-card",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "sheet",
+     "kind": "clip",
+     "x": 360,
+     "y": 340,
+     "w": 420,
+     "h": 460,
+     "rot": -2,
+     "head": "Your field's report",
+     "text": "Nitrogen, phosphorus,\npotassium, zinc, boron...\n[[12 tests]] in all.\nAnd how much to apply.",
+     "size": 24,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 930,
+     "y": 280,
+     "text": "A BLOOD TEST FOR SOIL",
+     "size": 42,
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 930,
+     "y": 460,
+     "text": "Free, and repeated\nevery [[two years]]",
+     "size": 30,
+     "card": true,
+     "in": 1,
+     "d": 1.8,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Govt data via IANS, 17 Aug 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Imagine a doctor prescribing medicine without ever running a blood test. For most Indian farmers, that's how fertiliser worked."
+    },
+    {
+     "text": "Since twenty fifteen, the government has offered a fix: a free lab report for each farm, testing twelve things in the soil, and telling the farmer how much of each fertiliser to use. It's called the Soil Health Card."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-q",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 640,
+     "y": 230,
+     "value": 0,
+     "suffix": " crore",
+     "size": 110,
+     "color": "#ffd23f",
+     "label": "soil health cards handed out",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 25,
+       "d": 0.3,
+       "t": 1.8
+      }
+     }
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 520,
+     "text": "DID FARMERS LISTEN?",
+     "size": 46,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Govt data via IANS, 17 Aug 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "More than twenty five crore cards have been handed out."
+    },
+    {
+     "text": "Printing reports is the easy part. Changing what a farmer pours on the field is much harder."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "ctitle",
+   "kicker": "The Quiet Reforms · Day 22",
+   "title": "THE SOIL REPORT",
+   "sub": "Soil Health Cards",
+   "by": "An explainer on India's farm soil testing drive, 2015-2026",
+   "dur": 5.5,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "cchapter",
+   "num": 1,
+   "kicker": "Part one",
+   "title": "Guesswork\nby the sack",
+   "sub": "Why test soil",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p1-why",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": "%+",
+     "size": 90,
+     "color": "#ff8fab",
+     "label": "of farmers had never tested their soil",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 90,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": "%",
+     "size": 90,
+     "color": "#ffd23f",
+     "label": "didn't use balanced fertiliser",
+     "in": 0,
+     "d": 1.8,
+     "keys": {
+      "0": {
+       "value": 92,
+       "d": 1.8,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "Urea: cheap, subsidised, and poured on by the sack",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "National Productivity Council survey, 2017",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "When the National Productivity Council surveyed farmers for the ministry, more than ninety percent had never had their soil tested. Ninety two percent weren't using balanced fertiliser or micronutrients, because they didn't know what their soil lacked."
+    },
+    {
+     "text": "Instead, many relied on urea, which is heavily subsidised and cheap. Too much nitrogen, too little of everything else, and over years, the soil gets worse."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "cchapter",
+   "num": 2,
+   "kicker": "Part two",
+   "title": "From field\nto lab to card",
+   "sub": "How it works",
+   "color": "#2f6f8f",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p2-how",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "THE PROCESS",
+     "head": "Sample, test, prescribe",
+     "text": "Soil collected on a\n[[grid]] of fields.\nTested for 12 things.\nCard lists the [[dose]]\nfor each crop.",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 230,
+     "text": "Launched [[19 Feb 2015]],\nSuratgarh, Rajasthan",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 410,
+     "text": "[[₹1,706 crore]] released\nto states by Feb 2025",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 1.8,
+     "anim": "rise"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 920,
+     "y": 580,
+     "text": "[[1,987]] village soil\nfertility maps",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Govt data via IANS, 17 Aug 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The scheme was launched in February twenty fifteen in Suratgarh, Rajasthan. Field staff collect soil samples, not from every farm, but from a grid of plots, and send them to a lab."
+    },
+    {
+     "text": "The lab tests for twelve things, from nitrogen and phosphorus to zinc, boron and acidity. Then the card tells the farmer how much of each fertiliser to apply for each crop."
+    },
+    {
+     "text": "By February twenty twenty-five, about seventeen hundred crore rupees had been released to the states, and nearly two thousand village soil fertility maps had been drawn."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "cchapter",
+   "num": 3,
+   "kicker": "Part three",
+   "title": "What it\ndelivered",
+   "sub": "The numbers",
+   "color": "#3f7a4a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p3-numbers",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 230,
+     "value": 0,
+     "prefix": "8-",
+     "suffix": "%",
+     "size": 72,
+     "color": "#7bdc8c",
+     "label": "less chemical fertiliser",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 10,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 230,
+     "value": 0,
+     "prefix": "5-",
+     "suffix": "%",
+     "size": 72,
+     "color": "#ffd23f",
+     "label": "higher yields",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 6,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "stat",
+     "x": 330,
+     "y": 470,
+     "value": 0,
+     "suffix": " lakh ha",
+     "size": 64,
+     "color": "#5ec8e5",
+     "label": "mapped at village scale",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 290,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "d",
+     "type": "stat",
+     "x": 950,
+     "y": 470,
+     "value": 0,
+     "suffix": "%",
+     "size": 64,
+     "color": "#ff8fab",
+     "label": "better nitrogen-to-potash ratio since 2022-23",
+     "in": 1,
+     "d": 1.6,
+     "keys": {
+      "1": {
+       "value": 21,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "NPC, 2017; IANS, Aug 2025; Rajya Sabha reply via PIB, 24 Mar 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The ministry's own impact survey said farmers who followed the card used eight to ten percent less chemical fertiliser, and got five to six percent higher yields."
+    },
+    {
+     "text": "Nearly two hundred and ninety lakh hectares have been mapped in detail. And nationally, the nitrogen-to-potash ratio has improved by about a fifth in two years, from nearly twelve to one, to just over nine to one, though prices and subsidies drive that too."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-side",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "dp": 2,
+     "suffix": " q",
+     "size": 80,
+     "color": "#ff8fab",
+     "label": "wheat per acre, before the card",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 5.98,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "dp": 2,
+     "suffix": " q",
+     "size": 80,
+     "color": "#7bdc8c",
+     "label": "after, soil-tested farmers",
+     "in": 0,
+     "d": 1.8,
+     "keys": {
+      "0": {
+       "value": 6.92,
+       "d": 1.8,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "Sangli and Osmanabad, Maharashtra, rabi 2015-16",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Gokhale Institute AERC for the agriculture ministry, Jul 2017",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "A ministry-commissioned study in two Maharashtra districts compared farmers whose soil was tested with farmers whose soil wasn't."
+    },
+    {
+     "text": "Among the tested farmers, wheat yields rose from about six quintals an acre to nearly seven. Gram and jowar rose too."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch4",
+   "style": "cchapter",
+   "num": 4,
+   "kicker": "Part four",
+   "title": "The catch",
+   "sub": "A card isn't a change",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p4-ratio",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "dp": 1,
+     "suffix": " : 1",
+     "size": 90,
+     "color": "#ff8fab",
+     "label": "nitrogen to potash, 2024-25",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 9.3,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": " : 1",
+     "size": 90,
+     "color": "#7bdc8c",
+     "label": "the recommended balance",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 4,
+       "d": 1.6,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 640,
+     "y": 510,
+     "text": "Research review, 2026: farmers made\n[[few changes]] to fertiliser use",
+     "size": 28,
+     "card": "#fbf7ee",
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Rajya Sabha reply via PIB, 24 Mar 2026; IFPRI, Aug 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Now the catch. Ten years and twenty five crore cards later, India still uses more than twice the recommended amount of nitrogen relative to potash. In Rajasthan, the ratio is about forty six to one."
+    },
+    {
+     "text": "And a twenty twenty-six review of the research by IFPRI scientists found that despite high awareness, farmers made few changes to their fertiliser habits. They worried about losing yield, weren't sure their own field was sampled, and found the cards hard to read."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p4-audit",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "READ THE FINE PRINT",
+     "head": "Maharashtra study, 2017",
+     "text": "[[13%]]: soil wasn't from\ntheir own field.\n[[18%]]: couldn't read it.\n[[12%]]: report came\nafter sowing.",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 260,
+     "text": "National gains: [[self-reported]],\nno control group",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 470,
+     "text": "Income gains: mostly\nfrom [[prices]], not yield",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 2.5,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Gokhale Institute AERC, 2017; NPC, 2017; IFPRI, 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The Maharashtra study listed the practical problems. Some farmers said the soil wasn't sampled from their own land, because of the grid method. Some couldn't understand the card, and some got the report too late, after they'd already sown."
+    },
+    {
+     "text": "The headline national gains come from farmer recall, with no comparison group. Even in Maharashtra, the authors said income gains came mostly from higher crop prices, not yield. Where extension workers sat down with farmers, uptake was much higher."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 200,
+     "text": "A REPORT NEEDS A TRANSLATOR",
+     "size": 44,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q1",
+     "type": "label",
+     "x": 640,
+     "y": 380,
+     "text": "Can every field be tested, not just a grid?",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q2",
+     "type": "label",
+     "x": 640,
+     "y": 470,
+     "text": "Who explains the card to the farmer?",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q3",
+     "type": "label",
+     "x": 640,
+     "y": 560,
+     "text": "Will cheap urea keep winning?",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 3.2,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The Soil Health Card gave crores of farmers something they'd never had: a lab report on their own land."
+    },
+    {
+     "text": "The open questions are about the last mile. Can every field be tested, not just a sample from a grid? Who sits down and explains the card? And can any card compete with urea that stays so cheap?"
+    },
+    {
+     "text": "",
+     "dur": 2.0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "cend",
+   "title": "THE QUIET REFORMS",
+   "dur": 12,
+   "credits": [
+    "# Day 22: Soil Health Card",
+    "",
+    "# Sources",
+    "Government data via IANS, 17 August 2025",
+    "National Productivity Council, soil testing study for the agriculture ministry, 2017",
+    "Gokhale Institute AERC, Impact of Soil Health Card Scheme in Maharashtra, July 2017",
+    "Rajya Sabha reply via PIB, 24 March 2026; IFPRI blog (Ghosh et al.), 10 August 2026",
+    "",
+    "# Made with",
+    "Original paper-collage animation, voice and music",
+    "Figures as of the dates cited. Not affiliated with any government body or channel."
+   ]
+  }
+ ]
+}
