@@ -1,0 +1,358 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "KAL EPISODE 22",
+ "day": 21,
+ "ep": 21,
+ "slug": "garuda-e021-shri-hi-shri-hinglish",
+ "purana": "garuda",
+ "title": "Episode 21 (Hinglish): Shri hi Shri",
+ "tag": "GARUDA PURANA",
+ "icon": "🦅",
+ "journey": {
+  "label": "Achara Kanda",
+  "chapter": 30,
+  "of": 240
+ },
+ "bpm": 96,
+ "raga": "hamsadhwani",
+ "seed": 2102,
+ "verse": {
+  "purana": "garuda",
+  "book": "1",
+  "chapter": 30,
+  "verse": 15,
+  "sanskrit": "श्रीनिवासाय देवाय नमः श्रीपतये नमः ।\nश्रीधराय सशार्ङ्गाय श्रीप्रदाय नमो नमः ॥",
+  "iast": "śrīnivāsāya devāya namaḥ śrīpataye namaḥ |\nśrīdharāya saśārṅgāya śrīpradāya namo namaḥ ||",
+  "translation": "Salutations to the god in whom Shri dwells, salutations to the lord of Shri; to Shridhara, bearer of the Sharnga bow, the giver of Shri, salutations again and again.",
+  "hindi": "श्री के निवास देव को नमस्कार, श्रीपति को नमस्कार। शार्ङ्ग धनुषधारी श्रीधर, श्री देने वाले को बार-बार नमस्कार।",
+  "claim": "GARUDA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "GARUDA PURANA · ACHARA KANDA 30.15",
+  "ref": "Garuda Purana, Achara Kanda 30.15"
+ },
+ "art": {
+  "rukmini": {
+   "lib": "rukmini_marriage",
+   "path": "art/rukmini.jpg"
+  },
+  "mathura": {
+   "lib": "vishnu_mathura",
+   "path": "art/mathura.jpg"
+  },
+  "rumal": {
+   "lib": "vishnu_temple_rumal",
+   "path": "art/rumal.jpg"
+  },
+  "kashmir": {
+   "lib": "vishnu_kashmir_attendants",
+   "path": "art/kashmir.jpg"
+  },
+  "gaja": {
+   "lib": "gajalakshmi",
+   "path": "art/gaja.jpg"
+  },
+  "chola": {
+   "lib": "vishnu_chola",
+   "path": "art/chola.jpg"
+  },
+  "lakshmi": {
+   "lib": "lakshmi_sarasvati",
+   "path": "art/lakshmi.jpg"
+  },
+  "ananta": {
+   "lib": "vishnu_ananta",
+   "path": "art/ananta.jpg"
+  },
+  "shrine": {
+   "lib": "vishnu_shrine_visit",
+   "path": "art/shrine.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "rukmini",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "rukmini",
+    "text": "Gopal ki family: aath patraaniyaan."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: गोपाल की फ़ैमिली. आज: श्रीधर विष्णु की पूजा.",
+     "cap": "Pichhli baar: Gopal ki family. Aaj: Shreedhar Vishnu ki puja."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "rumal",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.2
+    ],
+    [
+     0.5,
+     0.5,
+     1.4
+    ]
+   ],
+   "caps": "type",
+   "trans": "whip",
+   "lines": [
+    {
+     "hi": "स्वस्तिक वाले मंडल में आसन, फिर कछुआ, अनंत, धरती, कमल. फिर विष्णु का आवाहन.",
+     "cap": "Swastik waale mandal mein aasan, phir kachhua, Anant, dharti, kamal. Phir Vishnu ka aavaahan."
+    }
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "chola",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.3
+    ],
+    [
+     0.5,
+     0.4,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "riser"
+   ],
+   "quiz": {
+    "q": "Dhyaan mein Vishnu kaise chamakte hain?",
+    "options": [
+     "Ek crore sooraj",
+     "Ek chaand"
+    ],
+    "answer": 0,
+    "reveal": 0.6
+   },
+   "lines": [
+    {
+     "hi": "क्विज़: ध्यान में विष्णु कितने चमकते हैं? करोड़ सूरज जितने! और रंग, साफ़ स्फटिक जैसा.",
+     "cap": "Quiz: dhyaan mein Vishnu kitne chamakte hain? Crore sooraj jitne! Aur rang, saaf sphatik jaisa."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "gaja",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.5
+    ],
+    [
+     0.5,
+     0.5,
+     1.2
+    ]
+   ],
+   "trans": "zoom",
+   "top": "FIR AATI HAI",
+   "title": "SHRI HI SHRI",
+   "hl": "SHRI",
+   "fx": [
+    "flash"
+   ],
+   "pops": [
+    {
+     "at": "stuti",
+     "sticker": "✨",
+     "sfx": "sparkle"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "और फिर एक स्तुति, जिसकी हर लाइन में श्री, श्री, श्री.",
+     "cap": "Aur phir ek stuti, jiski har line mein Shri, Shri, Shri."
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "mathura",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.4,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "lines": [
+    {
+     "hi": "श्री के घर, श्रीपति को नमस्कार.",
+     "cap": "Shri ke ghar, Shreepati ko namaskaar."
+    },
+    {
+     "hi": "शार्ङ्ग धनुष वाले श्रीधर, श्री देने वाले को बार बार नमस्कार.",
+     "cap": "Shaarng dhanush waale Shreedhar, Shri dene waale ko baar baar namaskaar."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "lakshmi",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "box",
+   "gloss_title": "Shri ka matlab",
+   "gloss": [
+    {
+     "sa": "श्रीनिवास",
+     "en": "jisme Lakshmi rehti"
+    },
+    {
+     "sa": "श्रीपति",
+     "en": "Lakshmi ke pati"
+    },
+    {
+     "sa": "श्रीधर",
+     "en": "Lakshmi ko dhaaran karne wale"
+    },
+    {
+     "sa": "सशार्ङ्ग",
+     "en": "Shaarng dhanush ke saath"
+    },
+    {
+     "sa": "श्रीप्रद",
+     "en": "Shri dene wale"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "श्री: यानी लक्ष्मी. शोभा, समृद्धि, सब कुछ.",
+     "cap": "Shri: yaani Lakshmi. Shobha, samriddhi, sab kuch."
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "kashmir",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "badge": {
+    "text": "Phal: Vishnu ka param pad",
+    "emoji": "🙏",
+    "color": "gold",
+    "ref": "30.19"
+   },
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "rays"
+   ],
+   "lines": [
+    {
+     "hi": "जो ये पूजा भक्ति से करे, वो विष्णु के परम पद तक पहुँचता है.",
+     "cap": "Jo yeh puja bhakti se kare, woh Vishnu ke param pad tak pahunchta hai."
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "ananta",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Sansaar-saagar paar karne wali puja",
+    "art": "shrine"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "अगला एपिसोड: संसार सागर पार करने वाली पूजा. फ़ॉलो करो.",
+     "cap": "Agla episode: sansaar saagar paar karne wali puja. Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "A bright Raga Hamsadhwani veena track from Instagram's library",
+  "Any trending soft chant audio"
+ ],
+ "caption": "Har line mein Shri. ✨\n\nGaruda Purana, Episode 21: Shri hi Shri. Chapters 29 and 30 of the Achara Kanda. Chapter 29 gives the Trailokyamohana mantras of Purushottama and Shridhara. Chapter 30 is the full worship of Shridhara: the seat in a swastika mandala with Dhata, Vidhata, Ganga, Yamuna, the tortoise, Ananta, earth and the lotus (30.4-6); the invocation (30.8); offerings of bath, cloth, sacred thread, scent, flowers, incense, lamp and food (30.10); the meditation on Vishnu clear as crystal and bright as a crore suns, with makara earrings and a forest garland (30.12-14); and a hymn where nearly every name carries 'Shri' (30.15-18). Whoever does this worship with devotion reaches Vishnu's highest abode (30.19).\n\n“श्रीनिवासाय देवाय नमः श्रीपतये नमः । श्रीधराय सशार्ङ्गाय श्रीप्रदाय नमो नमः ॥”\nGaruda Purana, Achara Kanda 30.15\n\n“Salutations to the god in whom Shri dwells, salutations to the lord of Shri; to Shridhara, bearer of the Sharnga bow, the giver of Shri, salutations again and again.”\n\nKal Episode 22: sansaar-saagar paar karne wali puja.",
+ "hashtags": [
+  "#GarudaPurana",
+  "#Vishnu",
+  "#Shridhara",
+  "#Lakshmi",
+  "#Hinglish",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode21",
+  "#Reels"
+ ]
+}

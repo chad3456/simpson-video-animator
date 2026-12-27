@@ -1,0 +1,407 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "KAL EPISODE 22",
+ "day": 21,
+ "ep": 21,
+ "slug": "shiva-e021-shivling-sabka-hai-hinglish",
+ "purana": "shiva",
+ "title": "Episode 21 (Hinglish): Shivling sabka hai",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "journey": {
+  "label": "Vidyeshvara Samhita",
+  "chapter": 21,
+  "of": 25
+ },
+ "bpm": 104,
+ "raga": "yaman",
+ "seed": 2101,
+ "verse": {
+  "purana": "shiva",
+  "book": "1",
+  "chapter": 21,
+  "verse": 40,
+  "sanskrit": "किं बहूक्तेन मुनयः स्त्रीणामपि तथान्यतः ।\nअधिकारोऽस्ति सर्वेषां शिवलिंगार्चने द्विजाः ॥",
+  "iast": "kiṃ bahūktena munayaḥ strīṇām api tathānyataḥ |\nadhikāro 'sti sarveṣāṃ śivaliṃgārcane dvijāḥ ||",
+  "translation": "O sages, what need to say more? Women too, and others likewise: everyone has the right to worship the Shiva linga, O brahmanas.",
+  "hindi": "हे मुनियो! अधिक क्या कहना? स्त्रियों का भी, और दूसरों का भी, शिवलिंग की पूजा में सबका अधिकार है।",
+  "claim": "SHIVA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "SHIVA PURANA · VIDYESHVARA SAMHITA 21.40",
+  "ref": "Shiva Purana, Vidyeshvara Samhita 21.40"
+ },
+ "art": {
+  "linga": {
+   "lib": "linga_banyan",
+   "path": "art/linga.jpg"
+  },
+  "throne": {
+   "lib": "shiva_throne",
+   "path": "art/throne.jpg"
+  },
+  "guard": {
+   "lib": "guardian_of_shiva",
+   "path": "art/guard.jpg"
+  },
+  "nataraja": {
+   "lib": "nataraja_chola",
+   "path": "art/nataraja.jpg"
+  },
+  "worship": {
+   "lib": "shiva_devi_worship",
+   "path": "art/worship.jpg"
+  },
+  "chola": {
+   "lib": "shiva_parvati_chola",
+   "path": "art/chola.jpg"
+  },
+  "nandi": {
+   "lib": "shiva_nandi_madhubani",
+   "path": "art/nandi.jpg"
+  },
+  "mahakala": {
+   "lib": "mahakala",
+   "path": "art/mahakala.jpg"
+  },
+  "trees": {
+   "lib": "shiva_under_trees",
+   "path": "art/trees.jpg"
+  },
+  "surya": {
+   "lib": "surya_kashmir",
+   "path": "art/surya.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "linga",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "linga",
+    "text": "Jaisa bhi hoon, Mahadev, tera hoon."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: भक्त की चिट्ठी शिव को. आज: शिवलिंग का मेन्यू कार्ड.",
+     "cap": "Pichhli baar: bhakt ki chitthi Shiva ko. Aaj: Shivling ka menu card."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "throne",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.4
+    ],
+    [
+     0.5,
+     0.45,
+     1.15
+    ]
+   ],
+   "trans": "zoom",
+   "top": "SHIVLING MENU",
+   "title": "KITNE LING, KAUNSI WISH?",
+   "hl": "WISH",
+   "fx": [
+    "flash"
+   ],
+   "sfx": [
+    "riser"
+   ],
+   "lines": [
+    {
+     "hi": "जैसी इच्छा, उतने मिट्टी के शिवलिंग. सच में, गिनती लिखी है.",
+     "cap": "Jaisi ichchha, utne mitti ke Shivling. Sach mein, ginti likhi hai."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "guard",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "caps": "box",
+   "trans": "whip",
+   "pops": [
+    {
+     "at": "Vidya",
+     "sticker": "📚",
+     "sfx": "pop"
+    },
+    {
+     "at": "Dhan",
+     "sticker": "💰",
+     "sfx": "pop"
+    },
+    {
+     "at": "Moksh",
+     "sticker": "🕉️",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "विद्या: एक हज़ार. धन: पाँच सौ. पुत्र: पंद्रह सौ. मोक्ष: करोड़ गुना!",
+     "cap": "Vidya: ek hazaar. Dhan: paanch sau. Putra: pandrah sau. Moksh: crore guna!"
+    }
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "nataraja",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "fx": [
+    "embers"
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "badge": {
+    "text": "1 crore ling = khud Shiva",
+    "emoji": "🤯",
+    "color": "red",
+    "ref": "21.21"
+   },
+   "lines": [
+    {
+     "hi": "और जो एक करोड़ बनाए? वो ख़ुद शिव हो जाता है.",
+     "cap": "Aur jo ek crore banaaye? Woh khud Shiva ho jaata hai."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "worship",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.5
+    ],
+    [
+     0.5,
+     0.5,
+     1.25
+    ]
+   ],
+   "top": "PAR SAWAAL",
+   "title": "PUJA KAUN KAR SAKTA HAI?",
+   "hl": "KAUN",
+   "trans": "zoom",
+   "sfx": [
+    "scratch"
+   ],
+   "fx": [
+    "glitch"
+   ],
+   "lines": [
+    {
+     "hi": "पर असली सवाल: पूजा कर कौन सकता है?",
+     "cap": "Par asli sawaal: puja kar kaun sakta hai?"
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "chola",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "lines": [
+    {
+     "hi": "ज़्यादा क्या कहूँ? स्त्रियाँ भी, और बाकी सब भी, शिवलिंग पूजा का अधिकार सबका है.",
+     "cap": "Zyaada kya kahoon? Striyaan bhi, aur baaki sab bhi, Shivling puja ka adhikaar sabka hai."
+    },
+    {
+     "hi": "ब्राह्मण, क्षत्रिय, वैश्य, शूद्र, सब अपने अपने मंत्र से.",
+     "cap": "Brahmin, Kshatriya, Vaishya, Shudra, sab apne apne mantra se."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "nandi",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "type",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "किं बहूक्तेन",
+     "en": "zyaada kya kahein"
+    },
+    {
+     "sa": "स्त्रीणाम् अपि",
+     "en": "striyon ka bhi"
+    },
+    {
+     "sa": "अधिकारः",
+     "en": "haq, right"
+    },
+    {
+     "sa": "सर्वेषाम्",
+     "en": "sabka"
+    },
+    {
+     "sa": "शिवलिंगार्चने",
+     "en": "Shivling puja mein"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "अधिकार: यानी हक़. किसी की परमिशन नहीं चाहिए.",
+     "cap": "Adhikaar: yaani haq. Kisi ki permission nahi chahiye."
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "surya",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "badge": {
+    "text": "Shiva ke 8 roop",
+    "emoji": "🌍",
+    "color": "saffron",
+    "ref": "21.46"
+   },
+   "fx": [
+    "rays"
+   ],
+   "sfx": [
+    "sparkle"
+   ],
+   "lines": [
+    {
+     "hi": "बोनस: शिव के आठ रूप. धरती, जल, अग्नि, वायु, आकाश, सूरज, चाँद, और पूजा करने वाला ख़ुद.",
+     "cap": "Bonus: Shiva ke aath roop. Dharti, jal, agni, vaayu, aakaash, sooraj, chaand, aur puja karne wala khud."
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "mahakala",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Shiva ka prasaad: khaayein ya nahi?",
+    "art": "trees"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "अगला एपिसोड: शिव का प्रसाद, खाएँ या नहीं? फ़ॉलो करो.",
+     "cap": "Agla episode: Shiva ka prasaad, khaayein ya nahi? Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "An upbeat Raga Yaman fusion track from Instagram's library",
+  "Any trending 'menu card' or price-list audio"
+ ],
+ "caption": "Shivling puja ka haq: sabka. 🔱\n\nShiva Purana, Episode 21: Shivling sabka hai. Chapter 21 of the Vidyeshvara Samhita gives the number of earthen lingas for each wish: a thousand for learning, five hundred for wealth, fifteen hundred for a son, a crore-fold for liberation (21.7-9); whoever makes a crore of them becomes Shiva himself (21.21). Then the key line: everyone, women and others, has the right to worship the linga (21.40). The next verse keeps a distinction: the Vedic rite is for the twice-born, others worship with their own mantras (21.39, 21.41). The chapter also names Shiva's eight forms: earth, water, fire, wind, space, sun, moon and the worshipper (21.46).\n\n“किं बहूक्तेन मुनयः स्त्रीणामपि तथान्यतः । अधिकारोऽस्ति सर्वेषां शिवलिंगार्चने द्विजाः ॥”\nShiva Purana, Vidyeshvara Samhita 21.40\n\n“O sages, what need to say more? Women too, and others likewise: everyone has the right to worship the Shiva linga, O brahmanas.”\n\nKal Episode 22: Shiva ka prasaad, khaayein ya nahi?",
+ "hashtags": [
+  "#ShivaPurana",
+  "#Mahadev",
+  "#Shivling",
+  "#Ashtamurti",
+  "#Hinglish",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode21",
+  "#Reels"
+ ]
+}
