@@ -1,0 +1,261 @@
+{
+ "day": 45,
+ "slug": "d045-red-flag-all-muscle",
+ "format": "Red flag",
+ "lesson_id": "brains-and-principles",
+ "title": "Red flag: all muscle, no mind",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "bpm": 140,
+ "raga": "darbari",
+ "seed": 293,
+ "verse": {
+  "kanda": "bala",
+  "sarga": 1,
+  "shloka": 9,
+  "sanskrit": "बुद्धिमान्नीतिमान्वाग्मी श्रीमाञ्छत्रुनिबर्हणः ।\nविपुलांसो महाबाहुः कम्बुग्रीवो महाहनुः ॥",
+  "iast": "buddhimān nītimān vāgmī śrīmāñ chatrunibarhaṇaḥ |\nvipulāṃso mahābāhuḥ kambugrīvo mahāhanuḥ ||",
+  "translation": "Intelligent, principled, eloquent, glorious, a destroyer of enemies; broad-shouldered, mighty-armed, with a neck like a conch and a strong jaw."
+ },
+ "art": {
+  "chaos": {
+   "lib": "battle_mewar",
+   "path": "art/chaos.jpg"
+  },
+  "court": {
+   "lib": "coronation_kangra",
+   "path": "art/court.jpg"
+  },
+  "sages": {
+   "lib": "vishvamitra",
+   "path": "art/sages.jpg"
+  },
+  "rama": {
+   "lib": "rama_panchayan",
+   "path": "art/rama.jpg"
+  },
+  "bridge": {
+   "lib": "bridge",
+   "path": "art/bridge.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "chaos",
+   "cam": [
+    [
+     0.27,
+     0.42,
+     2.2
+    ],
+    [
+     0.29,
+     0.4,
+     1.9
+    ]
+   ],
+   "top": "Red flag:",
+   "title": "ALL MUSCLE, NO MIND",
+   "hl": "MUSCLE",
+   "vo": "Big arms, big ego, zero patience, and a plan that's just: hit it harder. Red flag.",
+   "pops": [
+    {
+     "at": "harder.",
+     "sticker": "🚩",
+     "sfx": "boom"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "desat"
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "sages",
+   "cam": [
+    [
+     0.28,
+     0.62,
+     2.0
+    ],
+    [
+     0.3,
+     0.6,
+     1.7
+    ]
+   ],
+   "title": "PLOT TWIST",
+   "vo": "At the very start of the Ramayana, the sage Narada describes Rama to Valmiki. And the order of the list is the whole point.",
+   "pops": [
+    {
+     "at": "order",
+     "sticker": "📝",
+     "sfx": "scratch"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ],
+   "fx": [
+    "glitch"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "court",
+   "cam": [
+    [
+     0.5,
+     0.6,
+     1.4
+    ],
+    [
+     0.5,
+     0.55,
+     1.2
+    ]
+   ],
+   "vo": "Before the broad shoulders and the mighty arms, he lists the mind: intelligent, principled, and a great speaker.",
+   "pops": [
+    {
+     "at": "mind:",
+     "sticker": "🧠"
+    }
+   ],
+   "fx": [
+    "rays"
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.15
+    ],
+    [
+     0.5,
+     0.4,
+     1.3
+    ]
+   ],
+   "vo": "Intelligent, principled, eloquent, glorious, a destroyer of enemies. Broad shouldered, mighty armed, with a neck like a conch and a strong jaw.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.3,
+     1.25
+    ],
+    [
+     0.43,
+     0.27,
+     1.6
+    ]
+   ],
+   "badge": {
+    "text": "Mind first",
+    "emoji": "🧠",
+    "color": "gold",
+    "ref": "Bala Kanda 1.9"
+   },
+   "vo": "Strength is great. But strength with no brains and no principles is just a problem with arms.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "flex",
+   "art": "bridge",
+   "cam": [
+    [
+     0.45,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.1
+    ]
+   ],
+   "vo": "That's why Rama's biggest win started with a plan, not a punch. He built a bridge across the ocean.",
+   "pops": [
+    {
+     "at": "bridge",
+     "sticker": "🌉"
+    }
+   ],
+   "fx": [
+    "ink"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "title": "Day 45 of learning from Rama",
+   "vo": "Day forty five of learning from Rama. Send this to your gym bro who also reads.",
+   "pops": [
+    {
+     "at": "Send",
+     "sticker": "📩"
+    }
+   ],
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "A punchy, confident desi-trap beat from Instagram's library",
+  "Any trending 'brains over brawn' audio"
+ ],
+ "caption": "Red flag: all muscle, no mind 🚩🧠\n\nIn the very first sarga of the Ramayana, Narada describes Rama to Valmiki. Before the broad shoulders and mighty arms, the list starts with the mind: intelligent, principled, eloquent.\n\n“बुद्धिमान्नीतिमान्वाग्मी श्रीमाञ्छत्रुनिबर्हणः । विपुलांसो महाबाहुः कम्बुग्रीवो महाहनुः ॥”\nValmiki Ramayana, Bala Kanda 1.9\n\nMind first. Day 45 of learning from Rama.",
+ "hashtags": [
+  "#Ramayana",
+  "#Valmiki",
+  "#ShriRam",
+  "#JaiShriRam",
+  "#MindFirst",
+  "#Mindset",
+  "#LifeLessons",
+  "#Reels",
+  "#SanskritShloka"
+ ]
+}
