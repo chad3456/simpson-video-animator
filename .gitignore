@@ -5,3 +5,8 @@ still-*.png
 .style-study/
 explainer/episodes/_*/
 __pycache__/
+
+# rendered films stay in project files, not the public repo
+papercut/films/*/film.mp4
+papercut/films/*/poster.jpg
+papercut/films/*/stills/
