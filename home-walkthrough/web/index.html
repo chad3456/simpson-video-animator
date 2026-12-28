@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two-bedroom house walkthrough</title>
+<meta name="claude:search" content="An interactive 3D walkthrough of a renovated two-bedroom house with marble, onyx and walnut finishes. Walk through the rooms at eye level or orbit a cut-away dollhouse, open doors, change the time of day, switch the lights on and swap floor, wall and upholstery finishes. A dark full-screen 3D view with a floor plan minimap, like a real estate virtual tour.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--panel:light-dark(rgba(250,248,245,.92),rgba(24,22,22,.9));--ink:light-dark(#1e1a1a,#f1ece6);--mute:light-dark(#6d6461,#b5aca6);--line:light-dark(rgba(30,26,26,.12),rgba(255,255,255,.12));--acc:#7a2333;--acc2:light-dark(#7a2333,#e08a98)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;overflow:hidden;background:#141212;color:var(--ink);font:15px/1.45 Jost,system-ui,sans-serif}
+canvas#view{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:none}
+.panel{position:fixed;background:var(--panel);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+#top{top:14px;left:14px;padding:12px 16px;max-width:min(380px,calc(100vw - 28px))}
+#top h1{font-size:22px;line-height:1.1;margin:0;font-weight:600}
+#top p{margin:4px 0 0;color:var(--mute);font-size:14px}
+#where{color:var(--acc2);font-weight:500}
+#rooms{top:104px;left:14px;padding:8px;display:flex;flex-direction:column;gap:2px;max-height:calc(100vh - 260px);overflow:auto}
+#rooms button,.chip,#bar button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+#rooms button{text-align:left;padding:9px 12px;border-radius:9px;min-height:40px;font-size:15px}
+#rooms button:hover,#rooms button:focus-visible{background:var(--line)}
+#bar{left:50%;bottom:14px;transform:translateX(-50%);display:flex;align-items:center;gap:6px;padding:6px;flex-wrap:wrap;justify-content:center;width:max-content;max-width:calc(100vw - 28px)}
+#bar button{padding:0 14px;height:44px;border-radius:10px;font-weight:500}
+#bar button[aria-pressed=true]{background:var(--acc);color:#fff}
+#bar button:hover:not([aria-pressed=true]){background:var(--line)}
+#bar label{display:flex;align-items:center;gap:8px;padding:0 10px;height:44px;font-size:14px;color:var(--mute)}
+#bar output{color:var(--ink);font-variant-numeric:tabular-nums;width:3.2em}
+input[type=range]{width:150px;accent-color:var(--acc)}
+#fin{top:14px;right:14px;width:min(290px,calc(100vw - 28px));max-height:calc(100vh - 290px);overflow:auto;padding:12px 14px}
+#fin h2{font-size:17px;margin:0 0 8px;font-weight:600;display:flex;justify-content:space-between;align-items:center}
+#fin h2 button{font:inherit;font-size:14px;color:var(--acc2);background:none;border:0;cursor:pointer;padding:6px}
+#fin select{width:100%;font:inherit;font-size:16px;padding:8px 10px;border-radius:9px;border:1px solid var(--line);background:transparent;color:inherit;min-height:44px}
+#sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(54px,1fr));gap:8px;margin-top:10px}
+.chip{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;color:var(--mute);padding:0}
+.chip i{display:block;width:100%;aspect-ratio:1;border-radius:10px;background:#888 center/cover;border:2px solid transparent}
+.chip[aria-pressed=true] i{border-color:var(--acc2)}
+.chip[aria-pressed=true]{color:var(--ink)}
+.chip:focus-visible i{outline:2px solid var(--acc2);outline-offset:2px}
+#map{right:14px;bottom:14px;padding:6px;line-height:0}
+#map canvas{width:220px;height:auto;border-radius:9px;cursor:crosshair}
+#hint{left:50%;top:50%;transform:translate(-50%,-50%);padding:18px 22px;max-width:min(420px,calc(100vw - 28px));text-align:center}
+#hint h3{margin:0 0 6px;font-size:20px}
+#hint p{margin:4px 0;color:var(--mute)}
+#hint .go{margin-top:12px;font:inherit;font-weight:600;background:var(--acc);color:#fff;border:0;border-radius:10px;height:44px;padding:0 22px;cursor:pointer}
+#load{position:fixed;inset:0;display:grid;place-items:center;background:#141212;color:#f1ece6;z-index:9;text-align:center}
+#load b{display:block;font-size:26px;font-weight:500;margin-bottom:12px}
+#prog{width:240px;height:4px;background:rgba(255,255,255,.15);border-radius:4px;overflow:hidden;margin:0 auto}
+#prog div{height:100%;width:0;background:#e08a98;transition:width .2s}
+#ptxt{margin-top:10px;color:#b5aca6;font-size:14px;font-variant-numeric:tabular-nums}
+#cross{position:fixed;left:50%;top:50%;width:6px;height:6px;margin:-3px;border-radius:50%;background:rgba(255,255,255,.8);box-shadow:0 0 0 1px rgba(0,0,0,.3);pointer-events:none}
+#joy{position:fixed;left:24px;bottom:96px;width:120px;height:120px;border-radius:50%;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);display:none;touch-action:none}
+#joy div{position:absolute;left:35px;top:35px;width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.55)}
+#toast{left:50%;top:18px;transform:translateX(-50%);padding:8px 14px;font-size:14px;opacity:0;transition:opacity .3s;pointer-events:none}
+.hide{display:none!important}
+@media (max-width:760px){
+  #top{right:8px;left:8px;top:8px;padding:10px 14px;max-width:none}
+  #top h1{font-size:19px}
+  #bar{left:8px;right:8px;bottom:8px;transform:none;width:auto;max-width:none;flex-wrap:nowrap;gap:2px;padding:4px}
+  #bar button{padding:0 9px}
+  #bar label{padding:0 4px;flex:1}
+  #bar label span,#bar output{display:none}
+  input[type=range]{width:100%}
+  #rooms{top:auto;bottom:66px;left:8px;right:8px;flex-direction:row;overflow-x:auto;max-height:none;padding:4px}
+  #rooms button{white-space:nowrap;flex:none}
+  #fin{top:auto;bottom:122px;left:8px;right:8px;width:auto;max-height:42vh}
+  #fin.collapsed{max-height:54px;overflow:hidden}
+  #map{display:none}
+  #joy{bottom:190px}
+}
+@media (pointer:coarse){#joy.on{display:block}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="load"><div><b>Two-bedroom house</b><div id="prog"><div></div></div><div id="ptxt">Loading the house</div></div></div>
+<canvas id="view" tabindex="0" aria-label="3D view of the house"></canvas>
+<div id="cross" class="hide"></div>
+<div id="joy"><div></div></div>
+
+<div id="top" class="panel">
+  <h1>Two-bedroom house</h1>
+  <p><span id="where">Loading</span></p>
+</div>
+
+<nav id="rooms" class="panel" aria-label="Go to a room"></nav>
+
+<section id="fin" class="panel" aria-label="Finishes">
+  <h2>Finishes <button id="reset" type="button">Reset</button></h2>
+  <select id="surf" aria-label="Surface to restyle"></select>
+  <div id="sw" role="group" aria-label="Finish options"></div>
+</section>
+
+<div id="map" class="panel"><canvas id="mapc" width="440" height="410" aria-label="Floor plan, click to go there"></canvas></div>
+
+<div id="bar" class="panel" role="toolbar" aria-label="View controls">
+  <button id="mWalk" type="button" aria-pressed="false">Walk</button>
+  <button id="mDoll" type="button" aria-pressed="true">Dollhouse</button>
+  <label for="tod"><span>Time</span> <input id="tod" type="range" min="6" max="22" step="0.25" value="16.5"><output id="todv">16:30</output></label>
+  <button id="lights" type="button" aria-pressed="false">Lights</button>
+  <button id="tour" type="button" aria-pressed="false">Tour</button>
+</div>
+
+<div id="hint" class="panel hide" role="dialog" aria-label="How to move">
+  <h3>Walk the house</h3>
+  <p>Drag to look around. Move with W A S D or the arrow keys, hold Shift to go faster.</p>
+  <p>Click a door, or press E near one, to open or close it.</p>
+  <p>On a phone, use the circle at the bottom left to move.</p>
+  <button class="go" id="hintok" type="button">Start walking</button>
+</div>
+<div id="toast" class="panel"></div>
+
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}
+</script>
+<script type="module" src="viewer.js"></script>
+</body>
+</html>
