@@ -1,0 +1,37 @@
+kind,id,name_or_room,wall,x0,y0,x1,y1,thickness_m,length_or_width_m,sill_m,head_m,hinge,swing,source
+wall,W01,North exterior,,0.112,9.263,12.390,9.263,0.271,12.278,,,,,scaled
+wall,W02,West exterior,,0.112,9.263,0.112,2.543,0.223,6.720,,,,,scaled
+wall,W03,East exterior,,12.390,9.263,12.390,0.116,0.213,9.147,,,,,scaled
+wall,W04,South exterior (main),,0.112,2.543,10.333,2.543,0.213,10.221,,,,,scaled
+wall,W05,Laundry west exterior,,10.333,2.543,10.333,0.116,0.252,2.427,,,,,scaled
+wall,W06,Laundry south exterior,,10.333,0.116,12.390,0.116,0.232,2.057,,,,,scaled
+wall,W07,Dining / laundry,,10.333,2.591,12.390,2.591,0.116,2.057,,,,,scaled
+wall,I01,Bathrooms / living,,3.900,7.271,8.577,7.271,0.116,4.677,,,,,scaled
+wall,I02,"West partition (bed L, bath L / living, kitchen)",,3.900,9.263,3.900,2.543,0.116,6.720,,,,,scaled
+wall,I03,Bath / bath divider,,6.258,9.263,6.258,7.271,0.136,1.992,,,,,scaled
+wall,I04,"East partition (bath R, living / bed R)",,8.577,9.263,8.577,5.482,0.116,3.781,,,,,scaled
+wall,I05,Bedroom L / kitchen,,0.112,5.482,3.900,5.482,0.097,3.788,,,,,scaled
+wall,I06,Bedroom R / dining,,8.577,5.482,12.390,5.482,0.097,3.813,,,,,scaled
+wall,I07,"Closet end, bedroom L",,2.891,5.995,2.891,5.482,0.116,0.513,,,,,scaled; free end at start
+wall,I08,"Closet end W, bedroom R",,9.605,5.995,9.605,5.482,0.116,0.513,,,,,scaled; free end at start
+wall,I09,"Closet end E, bedroom R",,12.215,6.014,12.215,5.482,0.136,0.532,,,,,scaled; free end at start
+opening:window,N1,Bedroom L,W01,1.436,9.263,2.639,9.263,0.271,1.203,0.900,2.100,,,scaled (heights assumed)
+opening:window,N2,Bath L,W01,5.550,9.263,6.151,9.263,0.271,0.601,1.400,2.100,,,scaled (heights assumed)
+opening:window,N3,Bath R,W01,6.365,9.263,6.966,9.263,0.271,0.601,1.400,2.100,,,scaled (heights assumed)
+opening:window,N4,Bedroom R,W01,9.858,9.263,11.041,9.263,0.271,1.183,0.900,2.100,,,scaled (heights assumed)
+opening:window,W1,Bedroom L,W02,0.112,6.749,0.112,7.948,0.223,1.199,0.900,2.100,,,scaled (heights assumed)
+opening:window,W2,Kitchen,W02,0.112,3.577,0.112,4.506,0.223,0.929,1.050,2.100,,,scaled (heights assumed)
+opening:window,E1,Bedroom R,W03,12.390,6.749,12.390,7.948,0.213,1.199,0.900,2.100,,,scaled (heights assumed)
+opening:window,E2,Dining,W03,12.390,3.442,12.390,4.660,0.213,1.218,0.900,2.100,,,scaled (heights assumed)
+opening:window,E3,Laundry,W03,12.390,0.870,12.390,1.798,0.213,0.928,1.050,2.100,,,scaled (heights assumed)
+opening:window,S1,Kitchen,W04,1.611,2.543,2.484,2.543,0.213,0.873,1.050,2.100,,,scaled (heights assumed)
+opening:window,S2,Living,W04,4.269,2.543,4.871,2.543,0.213,0.602,0.900,2.100,,,scaled (heights assumed)
+opening:window,S3,Living,W04,7.626,2.543,8.228,2.543,0.213,0.602,0.900,2.100,,,scaled (heights assumed)
+opening:sliding_door,D1,Living -> Porch,W04,8.538,2.543,10.168,2.543,0.213,1.630,,2.100,,,scaled (heights assumed)
+opening:door,D2,Bedroom L -> Bath L,I02,3.900,8.431,3.900,9.127,0.116,0.696,,2.100,N,E,scaled (heights assumed)
+opening:door,D3,Living -> Bedroom L,I02,3.900,5.589,3.900,6.478,0.116,0.889,,2.100,S,W,scaled (heights assumed)
+opening:opening,O1,Kitchen <-> Living,I02,3.900,3.423,3.900,4.660,0.116,1.237,,2.100,,,scaled (heights assumed)
+opening:door,D4,Bedroom R -> Bath R,I04,8.577,8.412,8.577,9.127,0.116,0.715,,2.100,N,W,scaled (heights assumed)
+opening:door,D5,Living -> Bedroom R,I04,8.577,5.589,8.577,6.478,0.116,0.889,,2.100,S,E,scaled (heights assumed)
+opening:door,D6,Dining -> Laundry,W07,10.517,2.591,11.352,2.591,0.116,0.835,,2.100,W,S,scaled (heights assumed)
+opening:door,D7,Porch -> Laundry,W05,10.333,0.638,10.333,1.528,0.252,0.890,,2.100,S,E,scaled (heights assumed)
