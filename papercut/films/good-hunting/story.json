@@ -1,0 +1,117 @@
+{
+ "meta": {"title": "Good Hunting", "credit": "After the short story by Ken Liu", "scripts": ["wes.js", "../films/good-hunting/scenes.js"], "captionFont": "Jost", "fps": 24, "gap": 0.45, "musicLevel": 0.5},
+ "cast": {
+  "narr": {"voice": "bm_george", "speed": 0.92},
+  "liangk": {"voice": "am_puck", "speed": 1.0, "shift": 1.1},
+  "liang": {"voice": "am_michael", "speed": 0.95},
+  "father": {"voice": "bm_daniel", "speed": 0.9},
+  "yank": {"voice": "af_kore", "speed": 1.0, "shift": 1.1},
+  "yan": {"voice": "af_kore", "speed": 0.96},
+  "foxmother": {"voice": "af_aoede", "speed": 0.88},
+  "merchant": {"voice": "bm_lewis", "speed": 1.0},
+  "mandarin": {"voice": "am_eric", "speed": 1.05},
+  "thompson": {"voice": "bm_fable", "speed": 0.95},
+  "boss": {"voice": "bm_lewis", "speed": 0.95}
+ },
+ "shots": [
+  {"id": "title", "scene": "title_gh", "hold": 7, "music": "village", "sfx": "chime"},
+  {"id": "c1", "scene": "card", "kicker": "Part One", "title": "The First Hunt", "sub": "a half-moon, a sword, a clay pot", "pal": "blue", "hold": 4.5, "music": "unease", "sfx": "chime"},
+  {"id": "h1", "scene": "courtyard", "music": "unease", "amb": ["night"], "lines": [
+   {"who": "narr", "text": "On the night he turned thirteen, Liang crouched behind a scholar's rock with his father, the demon hunter, and waited."},
+   {"who": "narr", "text": "Inside the house, the merchant's son was tied to his bed, calling out a name, over and over, through the open window."},
+   {"who": "liangk", "text": "Will she really come?"},
+   {"who": "father", "text": "She will. A hulijing always comes when the one who loves her calls."},
+   {"who": "narr", "text": "A hulijing is a fox spirit, who can wear the shape of a woman. Father held Swallow Tail, a sword passed down through thirteen generations. Liang held a clay pot of something very smelly. If you splash a fox spirit with it, she cannot change her shape."}
+  ]},
+  {"id": "h2", "scene": "lady", "music": "wonder", "amb": ["night"], "lines": [
+   {"who": "narr", "text": "A cloud slid over the moon. When it slid away again, a lady in white silk stood in the courtyard, her hair falling past her waist.", "sfx": "breath"},
+   {"who": "narr", "text": "She was the most beautiful person Liang had ever seen. And she looked so sad that he wanted, more than anything, to make her smile."},
+   {"who": "narr", "text": "Father leapt out. The lady stepped aside as if she had eyes in the back of her head, and the sword stuck fast in the wooden door.", "sfx": "thump"},
+   {"who": "foxmother", "text": "You're a very brave boy."},
+   {"who": "narr", "text": "Her voice was cool and sweet, like lotus paste. The clay pot nearly slipped from Liang's fingers. At the last moment he threw it, and a little of it splashed her dress.", "sfx": "splash"},
+   {"who": "narr", "text": "She howled. Her face froze halfway between a woman and a fox, and she crashed through the gate and away into the fields.", "sfx": "crash"}
+  ]},
+  {"id": "h3", "scene": "temple_girl", "music": "unease", "amb": ["wind"], "lines": [
+   {"who": "narr", "text": "They chased her to an old, empty temple. Father went in at the front. Liang crept round the back, where a small white fox darted into a monk's cell."},
+   {"who": "narr", "text": "He grabbed it, and as they wrestled, the fox grew longer, and bigger, until Liang found he was holding on to a girl his own age.", "sfx": "rustle"},
+   {"who": "yank", "text": "Why are you hunting us? We never did anything to you."},
+   {"who": "liangk", "text": "Your mother put a spell on the merchant's son."},
+   {"who": "yank", "text": "A spell? He found her caught in a trap, and fell in love with her, and he won't leave her alone. She only visits him because his crying won't let her rest."},
+   {"who": "narr", "text": "This was not what Father had taught him. From the main hall came a crash, a cry, and then a terrible silence.", "sfx": "crash"},
+   {"who": "father", "text": "Liang! It's over. Search the temple. There may be young ones."},
+   {"who": "narr", "text": "The girl looked at Liang, with tears on her face."},
+   {"who": "liangk", "text": "Nothing here, Father. I didn't find anything."},
+   {"who": "narr", "text": "And a small white fox leapt over the broken wall and vanished into the night."}
+  ]},
+  {"id": "c2", "scene": "card", "kicker": "Part Two", "title": "The Iron Road", "sub": "five festivals later", "pal": "mint", "hold": 4.5, "music": "village", "sfx": "chime"},
+  {"id": "y1", "scene": "temple_meet", "music": "village", "amb": ["wind"], "lines": [
+   {"who": "narr", "text": "After that, every festival, when families gather to remember the people they have lost, Liang walked over the hill to the temple. And Yan was always there."},
+   {"who": "liang", "text": "I brought you a steamed chicken. How's hunting?"},
+   {"who": "yan", "text": "Not good. The magic animals are disappearing. And it's getting harder for me to turn back into a fox."},
+   {"who": "liang", "text": "It's the same for us. No ghosts, no snake spirits. Father worries we'll have no work."},
+   {"who": "yan", "text": "I think the magic is draining out of this land."}
+  ]},
+  {"id": "y2", "scene": "surveyors", "music": "march", "amb": ["wind"], "lines": [
+   {"who": "narr", "text": "Yan heard footsteps before Liang did. She pulled him behind the big Buddha statue, and they held their breath."},
+   {"who": "narr", "text": "In came a party of men with tripods and brass tubes, and an Englishman carried in a chair, Mister Thompson, who was planning a railway."},
+   {"who": "mandarin", "text": "Honoured sir, the villagers worry. They say the iron tracks block the land's breath, and bring bad luck. Could the line bend a little?"},
+   {"who": "thompson", "text": "Bend my railway, for your statues? Nonsense."},
+   {"who": "narr", "text": "He raised his cane and knocked the hands off the Buddha. Nothing happened. No lightning, no thunder. The surveyors went quietly back to work.", "sfx": "crash"},
+   {"who": "yan", "text": "The world is changing, Liang. Iron roads, machines that breathe smoke, wires that carry voices. A stronger kind of magic has come. The only thing we can do now is learn to survive."}
+  ]},
+  {"id": "y3", "scene": "train", "music": "sorrow", "amb": ["wind"], "lines": [
+   {"who": "narr", "text": "Soon the train came, black and puffing, through the green rice fields, like a dragon down from the mountains.", "sfx": "train"},
+   {"who": "narr", "text": "At first the children ran beside it, cheering. But the smoke darkened the rice near the tracks, and the young men rode it away to the cities, and did not come back."},
+   {"who": "narr", "text": "Nobody came to the demon hunter any more. Father sat by the door all day, Swallow Tail across his knees, still as a statue."},
+   {"who": "father", "text": "Did anyone ask for our help today?"},
+   {"who": "liang", "text": "Not today, Father. Maybe tomorrow."},
+   {"who": "narr", "text": "Father grew quieter and quieter, like a lamp running out of oil. One winter, he faded away altogether. He belonged to the old magic, and when it left, he could not find a way to live without it."},
+   {"who": "narr", "text": "Liang held the heavy sword and remembered what Yan had said. Learn to survive. He packed a bag, and bought a ticket for the train to Hong Kong.", "sfx": "train"}
+  ]},
+  {"id": "c3", "scene": "card", "kicker": "Part Three", "title": "The Peak Tram", "sub": "Hong Kong, a city of steam and brass", "pal": "yellow", "hold": 4.5, "music": "baroque", "sfx": "chime"},
+  {"id": "k1", "scene": "tram", "music": "baroque", "amb": ["city"], "lines": [
+   {"who": "narr", "text": "In Hong Kong, Liang worked in the engine room of the Peak Tram, which hauled carriages straight up the mountain, to where the rich foreigners lived."},
+   {"who": "narr", "text": "He learned the music of the pistons and the gears, the way he had once learned the old chants. And he grew strong.", "sfx": "steam"},
+   {"who": "narr", "text": "One night, on the Ghost Festival, he saw two men in fine coats blocking the way of a tired young woman by the station."},
+   {"who": "liang", "text": "Excuse me. That's my sister you're talking to."},
+   {"who": "narr", "text": "The men looked at his greasy hands and his strong shoulders, and decided to leave. The woman turned. It was Yan."}
+  ]},
+  {"id": "k2", "scene": "harbour", "music": "sorrow", "amb": ["sea"], "lines": [
+   {"who": "yan", "text": "One day, not long after we last met, the last of my magic left me. I can't be a fox any more. I have no claws, no teeth. I work long nights in a teahouse, for men who are rude to me."},
+   {"who": "liang", "text": "My father is gone too. He couldn't bear the world without the old magic."},
+   {"who": "narr", "text": "By the harbour, they set out food for the ghosts of the people they had loved, and burned paper offerings, and watched the sparks float up into the stars.", "sfx": "match"},
+   {"who": "yan", "text": "Do you think the ghosts can still come, now the magic is gone?"},
+   {"who": "liang", "text": "I think it's the same for ghosts as for people. Some will find a way to survive. Some won't."},
+   {"who": "yan", "text": "I dream of being a fox again. Running across these iron rooftops, all the way to the top of the Peak. Liang, in this city of steam, is anyone still in their true shape?"}
+  ]},
+  {"id": "c4", "scene": "card", "kicker": "Part Four", "title": "Clockwork", "sub": "ten years of gears", "pal": "lilac", "hold": 4.5, "music": "play", "sfx": "chime"},
+  {"id": "w1", "scene": "clockwork", "music": "play", "amb": ["hum"], "lines": [
+   {"who": "narr", "text": "Liang read every book about engines he could find. He made the old machines faster and stronger, and one morning two men in polished shoes came looking for him."},
+   {"who": "boss", "text": "He's clever, for one of them. And he'll be cheaper than an engineer from England."},
+   {"who": "narr", "text": "For ten years, Liang built clockwork arms and legs that served drinks, sewed clothes, and swept the great houses on the Peak, puffing little clouds of steam.", "sfx": "steam"}
+  ]},
+  {"id": "w2", "scene": "chrome", "music": "unease", "amb": ["room"], "lines": [
+   {"who": "narr", "text": "Then one night there was a knock at his door. It was Yan, wrapped in a long coat, and the whole city was looking for her.", "sfx": "thump"},
+   {"who": "yan", "text": "Look at me, Liang."},
+   {"who": "narr", "text": "Her arms and legs were made of shining chrome, the most beautiful machine parts Liang had ever seen.", "sfx": "chime"},
+   {"who": "yan", "text": "The Governor's son loved machines more than people. After an accident, he had me rebuilt, piece by piece, and kept me in a glass room like a prize. One night I found out how strong my new arms were. I broke the glass, and I ran."},
+   {"who": "liang", "text": "There must be doctors who can undo this."},
+   {"who": "yan", "text": "No. That's not what I want. I want you to help me finish it."}
+  ]},
+  {"id": "c5", "scene": "card", "kicker": "Part Five", "title": "Good Hunting", "sub": "under a full moon", "pal": "ice", "hold": 4.5, "music": "wonder", "sfx": "chime"},
+  {"id": "f1", "scene": "workshop", "music": "wonder", "amb": ["room"], "lines": [
+   {"who": "narr", "text": "For a whole year, Liang's little flat became a workshop. Every evening, they shaped metal, polished gears, and joined wires, following drawings Yan had made with ink on paper."},
+   {"who": "narr", "text": "Then, one night, the moon laid a white square of light on the floor, and Yan stood in the middle of it."},
+   {"who": "narr", "text": "She swallowed a bowl of fine black coal dust. The little boiler in her chest roared, and she lifted her head to the moon and howled, a howl of steam through brass pipes.", "sfx": "steam"},
+   {"who": "narr", "text": "Gears turned. Plates slid over plates. She folded and unfolded like silver paper, until a chrome fox stood before him, as beautiful as the oldest stories, with a tail of fine silver wire.", "sfx": "fold"}
+  ]},
+  {"id": "f2", "scene": "release", "music": "theme", "amb": ["night"], "lines": [
+   {"who": "yan", "text": "Thank you. Can you feel it, Liang? The old magic is back. Not fur and flesh any more. Metal and fire."},
+   {"who": "yan", "text": "I'll find others like me, and bring them here. And together we'll set them free."},
+   {"who": "narr", "text": "Liang opened the door, his father's old sword in his hand, just in case. Nobody was waiting. Yan leapt into the street like a bolt of lightning.", "sfx": "zap"},
+   {"who": "liang", "text": "Good hunting."},
+   {"who": "narr", "text": "Far off, she howled, and a puff of steam rose into the night. Liang imagined her racing up the tram tracks, up and up, to the very top of the mountain, towards a future as full of magic as the past."}
+  ], "hold": 3.5},
+  {"id": "end", "scene": "end_wes", "hold": 10, "music": "theme"}
+ ]
+}

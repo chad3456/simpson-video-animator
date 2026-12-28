@@ -1,0 +1,83 @@
+{
+ "meta": {"title": "The Regular", "credit": "After the short story by Ken Liu", "scripts": ["wes.js", "../films/the-regular/scenes.js"], "captionFont": "Jost", "fps": 24, "gap": 0.45, "musicLevel": 0.5},
+ "cast": {
+  "narr": {"voice": "bm_george", "speed": 0.92},
+  "ruth": {"voice": "af_alloy", "speed": 0.94},
+  "sarah": {"voice": "af_jessica", "speed": 0.9},
+  "luo": {"voice": "am_eric", "speed": 1.0},
+  "daniel": {"voice": "am_echo", "speed": 1.0},
+  "brennan": {"voice": "am_onyx", "speed": 0.92},
+  "gail": {"voice": "af_sarah", "speed": 1.0},
+  "carrie": {"voice": "af_bella", "speed": 1.0},
+  "watcher": {"voice": "am_fenrir", "speed": 0.92},
+  "jess": {"voice": "af_sky", "speed": 1.0, "shift": 1.1}
+ },
+ "shots": [
+  {"id": "title", "scene": "title_rg", "hold": 7, "music": "unease", "sfx": "chime"},
+  {"id": "c1", "scene": "card", "kicker": "Case File One", "title": "The Regulator", "sub": "a small brass dial, behind the left ear", "pal": "blue", "hold": 4.5, "music": "unease", "sfx": "chime"},
+  {"id": "o1", "scene": "office_rg", "music": "unease", "amb": ["city"], "lines": [
+   {"who": "narr", "text": "Ruth Law was a private detective. Her office was one small room above a butcher's shop in Boston's Chinatown, with roast ducks hanging in the window below."},
+   {"who": "narr", "text": "Behind her left ear, under her hair, was a tiny device called the Regulator. When it was switched on, it turned her feelings down, like a dial on a radio, so that her mind stayed clear and calm, no matter what."},
+   {"who": "narr", "text": "Ruth kept it on almost all the time. Because years ago, when she was a police officer, her daughter Jess had been caught in the middle of a robbery. Ruth had tried to save her. And she couldn't."},
+   {"who": "narr", "text": "Without the Regulator, the sadness was too heavy to carry. With it, she could work.", "sfx": "clink"}
+  ]},
+  {"id": "o2", "scene": "client", "music": "sorrow", "amb": ["city"], "lines": [
+   {"who": "sarah", "text": "My daughter's name was Mona. She died two weeks ago, in her apartment. The police say they have no leads."},
+   {"who": "sarah", "text": "She had a secret life. We didn't know. Please. I need to know what happened to my girl."},
+   {"who": "narr", "text": "Ruth felt something rise in her chest, and felt the Regulator press it gently back down. She took the photographs Sarah had brought: graduation, holidays, a birthday dinner, Mona laughing between her parents."},
+   {"who": "ruth", "text": "I'll find out. I promise."}
+  ]},
+  {"id": "c2", "scene": "card", "kicker": "Case File Two", "title": "Clues", "sub": "a hidden door, a lost umbrella, a backwards clock", "pal": "salmon", "hold": 4.5, "music": "play", "sfx": "chime"},
+  {"id": "i1", "scene": "tunnels", "music": "unease", "amb": ["hum"], "lines": [
+   {"who": "narr", "text": "Ruth went to see Luo, who knew everything that happened in Chinatown, in a room at the end of long tunnels and many locked doors."},
+   {"who": "luo", "text": "This girl? Not one of ours. Nobody here would hurt her. Whoever it was came from outside."}
+  ]},
+  {"id": "i2", "scene": "apartment_rg", "music": "unease", "amb": ["room"], "lines": [
+   {"who": "narr", "text": "Mona's apartment had been cleaned and emptied. A small TV. An old futon. And a second little room, with mirrors on the closet doors and a clock by the bed."},
+   {"who": "narr", "text": "Outside, a neighbour mentioned a wireless gadget in every flat in the building, the kind that watches how the air moves when people walk about, to switch the lights on and off."},
+   {"who": "ruth", "text": "If it can feel people moving, maybe it remembers who was here."}
+  ]},
+  {"id": "i3", "scene": "echo", "music": "wonder", "amb": ["hum"], "lines": [
+   {"who": "narr", "text": "Ruth hired Daniel, a shy student who was very good at taking gadgets apart."},
+   {"who": "daniel", "text": "It doesn't record pictures. Just numbers, from the way the signal bounces. But I turned the numbers into a little film. Look."},
+   {"who": "narr", "text": "Two ghostly shapes, made of dots. One was Mona. The other was a tall man. He moved slowly, carefully, like someone who had done this before.", "sfx": "chime"},
+   {"who": "daniel", "text": "He's about six foot one. And he walks with a tiny limp, on the left."}
+  ]},
+  {"id": "c3", "scene": "card", "kicker": "Case File Three", "title": "The Night Without the Dial", "sub": "an alarm, a dream, a backwards clock", "pal": "ice", "hold": 4.5, "music": "sorrow", "sfx": "chime"},
+  {"id": "n1", "scene": "nightmare", "music": "sorrow", "amb": ["night"], "lines": [
+   {"who": "narr", "text": "Every night, Ruth switched the Regulator off to sleep. And every night, the same dream came."},
+   {"who": "jess", "text": "Mom! Mom! Don't! Please!"},
+   {"who": "narr", "text": "She woke up with her heart pounding, the room spinning, everything she had pushed down all day crashing over her at once. Without the dial, it was hard even to think."},
+   {"who": "narr", "text": "But that morning, half awake, staring at a newspaper photograph of one of Mona's secrets, she noticed something the calm Ruth had missed. In the picture, the clock by the bed was backwards."},
+   {"who": "narr", "text": "Backwards, like a reflection. The picture had been taken in a mirror. By a camera that was looking out of Mona's own eye.", "sfx": "chime"}
+  ]},
+  {"id": "n2", "scene": "eyes", "music": "unease", "amb": ["office"], "lines": [
+   {"who": "gail", "text": "You're right. That little blue glint in her eye, in the birthday photo. It's a camera, built into the eye. Very new, very secret. Some people use them to record everything."},
+   {"who": "narr", "text": "Mona had been recording the important men she met. And someone wanted those recordings, to frighten those men and make them pay. Someone who called himself the Watcher."},
+   {"who": "narr", "text": "Ruth looked for other girls with the same blue glint. She found one. Her name was Carrie. And Ruth knew the Watcher would come for her next."}
+  ]},
+  {"id": "c4", "scene": "card", "kicker": "Case File Four", "title": "The Trap", "sub": "Carrie's apartment, eleven p.m.", "pal": "pink", "hold": 4.5, "music": "storm", "sfx": "chime"},
+  {"id": "t1", "scene": "trap", "music": "storm", "amb": ["room"], "lines": [
+   {"who": "carrie", "text": "You really think he's coming?"},
+   {"who": "ruth", "text": "I'm sure of it. Call the police the moment he walks in. I'll keep him busy."},
+   {"who": "narr", "text": "The door opened. A tall man stepped in, with a tiny limp on the left. Ruth moved faster than he could believe, and pinned him to the floor.", "sfx": "thump"},
+   {"who": "watcher", "text": "Clever. But not clever enough."},
+   {"who": "narr", "text": "He pressed something hidden in his jacket. There was a flash, and a crackle, and the smell of burned wires. Every gadget in the room went dark. The clock went dark. And the Regulator went dark too.", "sfx": "zap"}
+  ]},
+  {"id": "t2", "scene": "no_dial", "music": "sorrow", "amb": ["room"], "lines": [
+   {"who": "narr", "text": "All at once, Ruth felt everything. The fear. The pain in her shoulder. Every one of her forty-nine years. And underneath it all, the old grief, sharper than ever, because she had kept it hidden so long."},
+   {"who": "narr", "text": "The Watcher was up. He had Carrie by the arm, holding her in front of him like a shield, backing towards the door."},
+   {"who": "carrie", "text": "Please! Please don't let him take me!"},
+   {"who": "jess", "text": "Mom! Mom!"},
+   {"who": "narr", "text": "There was no calm now. No clear voice telling her what to do. Only Ruth, frightened and shaking, and a moment slipping away. This, she understood, was how it always was for everyone. You simply have to decide, and live with it."},
+   {"who": "narr", "text": "Ruth grabbed the dead clock from the nightstand and threw it, as hard as she had ever thrown anything. It struck the Watcher's bad knee. He cried out, and let go, and Carrie ran into Ruth's arms.", "sfx": "crash"},
+   {"who": "narr", "text": "Then the door burst open, and the police were there, and the Watcher was not going anywhere at all.", "sfx": "doors"}
+  ]},
+  {"id": "e1", "scene": "rain", "music": "letter", "amb": ["night"], "lines": [
+   {"who": "narr", "text": "Ruth sat on the floor, holding Carrie, who was crying. And Ruth was crying too. A deep pain flooded through her, like hard rain after a long drought. It hurt. It felt like forgiveness."},
+   {"who": "ruth", "text": "It's okay. It's okay. You're safe now."},
+   {"who": "narr", "text": "Later, she would call Sarah Ding, and tell her the truth about Mona. But right now, with no dial to turn anything down, Ruth let herself feel all of it, every bit, and she was thankful."}
+  ], "hold": 4},
+  {"id": "end", "scene": "end_wes", "hold": 10, "music": "letter"}
+ ]
+}

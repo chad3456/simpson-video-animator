@@ -1,0 +1,102 @@
+{
+ "meta": {"title": "The Litigation Master", "credit": "After the short story by Ken Liu", "scripts": ["wes.js", "../films/litigation-master/scenes.js"], "captionFont": "Jost", "fps": 24, "gap": 0.45, "musicLevel": 0.5},
+ "cast": {
+  "narr": {"voice": "bm_fable", "speed": 0.95},
+  "tian": {"voice": "zm_yunjian:0.5+bm_george:0.5", "speed": 0.92},
+  "monkey": {"voice": "am_puck", "speed": 1.08, "shift": 1.08},
+  "li": {"voice": "zf_xiaoyi:0.5+af_nicole:0.5", "speed": 0.95},
+  "yi": {"voice": "am_santa", "speed": 0.98, "shift": 0.94},
+  "jie": {"voice": "am_eric", "speed": 1.05},
+  "jing": {"voice": "zm_yunxi:0.5+am_liam:0.5", "speed": 0.94},
+  "falcon": {"voice": "bm_daniel", "speed": 0.88, "shift": 0.92},
+  "kid": {"voice": "af_sky", "speed": 1.0, "shift": 1.18},
+  "kids": {"voice": "af_sky:0.5+zf_xiaobei:0.5", "speed": 1.0, "shift": 1.2}
+ },
+ "shots": [
+  {"id": "title", "scene": "title_lm", "hold": 8, "music": "village", "sfx": "drum"},
+  {"id": "c1", "scene": "card", "kicker": "Part One", "title": "The Cottage by the Pond", "sub": "Sanli Village, in the reign of the Qianlong Emperor", "pal": "mint", "hold": 4.5, "music": "village", "sfx": "chime"},
+  {"id": "a1", "scene": "cottage", "music": "village", "amb": ["wind"], "lines": [
+   {"who": "narr", "text": "At the edge of Sanli Village, beside a pond full of pink lotus and lazy carp, stood a crooked little cottage with holes in its walls and a roof like a bad haircut. Its owner was much the same."},
+   {"who": "narr", "text": "Tian Haoli was thin, and old before his time, with a limp, a patched robe, and breath that smelled of cheap tea. He could read and write, which was rare in the village. And he had a very unusual friend."},
+   {"who": "monkey", "text": "That would be me! The Monkey King. Seventy-two transformations, rebel against Heaven, and the finest host of banquets you ever dreamed of."},
+   {"who": "narr", "text": "Ever since he was a boy, Tian had loved the stories of the Monkey King. Now Monkey visited him in his dreams, and talked to him inside his head, like an old friend. Which, by now, he was.", "sfx": "thump"},
+   {"who": "monkey", "text": "Knock, knock. You going to answer that? I think you have a client."}
+  ]},
+  {"id": "a2", "scene": "visit", "music": "unease", "amb": ["room"], "lines": [
+   {"who": "li", "text": "Master Tian, please help me. When my husband died, I borrowed money from his rich cousin, Jie, and gave him my land as a promise. I cannot read. I pressed my thumb to the paper he gave me."},
+   {"who": "li", "text": "I paid him back, every coin. But now he says the paper says the land is his forever. Tomorrow, he will throw my daughters and me out of our house."},
+   {"who": "tian", "text": "Then we'll go to court, and beat him."},
+   {"who": "monkey", "text": "You sure about this? You haven't even seen the contract."},
+   {"who": "tian", "text": "You worry about the banquets, Monkey. I'll worry about the law."},
+   {"who": "narr", "text": "To the poor, Tian was a litigation master, who helped them when they had nowhere else to go. To the rich and powerful, he was a litigation hooligan. A pest. A troublemaker. He was rather proud of both."}
+  ]},
+  {"id": "a3", "scene": "court", "music": "play", "amb": ["hum"], "lines": [
+   {"who": "narr", "text": "Tian beat the great Drum of Justice outside the courthouse, and Magistrate Yi, who had hoped for a day off, had to come and listen.", "sfx": "drum"},
+   {"who": "yi", "text": "You again! Why are you here? How many cousins can one man possibly have?"},
+   {"who": "tian", "text": "Most Honoured Magistrate, Confucius said that within the four seas, all men are brothers. Surely you do not think the family records know better than the Great Sage himself?"},
+   {"who": "narr", "text": "The magistrate turned red, but could think of no answer. Jie was fetched, with soup still on his chin, and he handed over the contract. Tian read it slowly, nodding, as if it were the finest poetry."},
+   {"who": "monkey", "text": "I always like to turn my enemies' own weapons against them."},
+   {"who": "tian", "text": "Interesting, most interesting. Your Honour must read it for himself."},
+   {"who": "yi", "text": "The crops above. But not the field. Not the field? The land is still hers! How dare you lie to me, Jie!", "sfx": "thump"},
+   {"who": "narr", "text": "Jie was hauled away, wailing. Tian's face stayed calm. But under his sleeve, he quietly wiped the ink from the tip of his finger. One tiny stroke of a brush, added at just the right moment, had changed everything."}
+  ]},
+  {"id": "c2", "scene": "card", "kicker": "Part Two", "title": "The Forbidden Book", "sub": "a week later, after dark", "pal": "lilac", "hold": 4.5, "music": "unease", "sfx": "chime"},
+  {"id": "b1", "scene": "hut", "music": "unease", "amb": ["night"], "lines": [
+   {"who": "li", "text": "Master Tian, please, come quickly. It's my brother."},
+   {"who": "narr", "text": "In Li's hut lay a man, hurt, with the face Tian had seen on the Emperor's wanted posters. Li's two little girls watched from the corner."},
+   {"who": "jing", "text": "I'm not asking you to save me. Long ago, my old master gave me a book, and told me it was more precious than his life. The Emperor's secret police, the Blood Drops, are hunting me for it. That's what I want you to save."},
+   {"who": "narr", "text": "Tian opened the book. It was written a hundred years before, by an ordinary man named Wang Xiuchu, who had lived through ten terrible days when the Emperor's army destroyed his city, Yangzhou. He had written down everything he saw, so that no one would ever forget."},
+   {"who": "jing", "text": "The Emperors say it never happened. Anyone who speaks of it is a traitor. But this is the truth, from a man who saw it."},
+   {"who": "narr", "text": "Tian's hands trembled as he closed the book. He thought of Yangzhou today, its teahouses, its singers, its rich merchants praising the golden age. All of them walking over a past that had been buried, and forgotten."},
+   {"who": "tian", "text": "I'm sorry. I'm just an old man who knows a few tricks. I can't help you."}
+  ]},
+  {"id": "b2", "scene": "noodles", "music": "sorrow", "amb": ["room"], "lines": [
+   {"who": "narr", "text": "That afternoon, Tian sat down to a bowl of noodles. And for once, the Monkey King sat down across from him, in his purple cape, with his fierce golden eyes."},
+   {"who": "monkey", "text": "You think you're not a hero."},
+   {"who": "tian", "text": "That's right. I'm an ordinary man, scraping for crumbs in the cracks of the law. You had magic, and gods to help you. Don't compare yourself to me."},
+   {"who": "monkey", "text": "What about Wang Xiuchu, who wrote the book? Was he a hero?"},
+   {"who": "tian", "text": "He was just an ordinary man like me. Hiding, and bribing, and trying to survive."},
+   {"who": "monkey", "text": "And yet he wrote down what he saw, so that the people who were lost could be remembered. A hundred years later, they are still hunting the book. That was brave."},
+   {"who": "monkey", "text": "There are no heroes, Tian Haoli. Just ordinary men, and ordinary demons, faced with extraordinary choices. Now that you know the truth, you are a witness too. You must decide if, on the last day of your life, you will regret your choice."}
+  ]},
+  {"id": "b3", "scene": "farewell", "music": "letter", "amb": ["night"], "lines": [
+   {"who": "tian", "text": "Take this letter to my friend in Ningbo. Then hire a boat to Japan. Only there will you, and the book, be safe. And take your sister and her girls. It won't be safe for them here."},
+   {"who": "jing", "text": "Here, please, take this silver, for your trouble."},
+   {"who": "tian", "text": "No, no. You'll need every coin. Here, take my savings too. It isn't much."},
+   {"who": "li", "text": "Won't you come with us?"},
+   {"who": "tian", "text": "With this leg? I'd only slow you down. Don't worry. I'll think of something. I always do."}
+  ]},
+  {"id": "c3", "scene": "card", "kicker": "Part Three", "title": "The Last Trick", "sub": "the courthouse, a few days later", "pal": "salmon", "hold": 4.5, "music": "storm", "sfx": "chime"},
+  {"id": "d1", "scene": "trial", "music": "unease", "amb": ["hum"], "lines": [
+   {"who": "narr", "text": "Soldiers came for Tian. This time, beside Magistrate Yi sat a thin, cold man from the capital, with the eyes of a falcon. A Blood Drop."},
+   {"who": "yi", "text": "Tian Haoli! You helped a traitor escape, and you read a forbidden book! Confess!"},
+   {"who": "tian", "text": "A book? Why yes, I read one. It was about herding sheep, and stringing pearls. Very boring. Can Your Honour tell me what is in the forbidden book, so I can check that it's not the same one?"},
+   {"who": "narr", "text": "The magistrate opened and closed his mouth like a fish. Of course, nobody had told him what was in the book. And the Blood Drop could not say either, without admitting he had read it himself."},
+   {"who": "falcon", "text": "Enough. The law does not matter for people like you. You are guilty. Tell me where the book is, or you will never leave this prison."},
+   {"who": "monkey", "text": "You've already made your choice, old friend. Now you just have to accept it."}
+  ]},
+  {"id": "d2", "scene": "cell", "music": "sorrow", "amb": ["night"], "lines": [
+   {"who": "narr", "text": "They kept him in a dark cell for many days, and asked him again and again. And each time, the Monkey King whispered a story to keep him strong, and Tian told them a story back. Every one of them untrue."},
+   {"who": "tian", "text": "Did I give in, Monkey? I can't remember everything I told them."},
+   {"who": "monkey", "text": "You told them many tales. None of them true. Did I ever tell you about the time I fooled Lord Erlang? I turned myself into a temple. My mouth was the door, my eyes were the windows. Nobody could see through my disguise."},
+   {"who": "narr", "text": "Tian thought: what if the boat sinks? What if the book is lost? He was clever with words. He was a hooligan, after all. And through the tiny window, he heard children, singing."},
+   {"who": "kid", "text": "We're not supposed to talk to you. My mother says you're crazy."},
+   {"who": "tian", "text": "I am crazy! But I know some very good songs. Silly ones, all about sheep, and pearls. Would you like to learn them?"},
+   {"who": "narr", "text": "And Tian took the words of the book, and twisted them, and turned them into puns and rhymes and nonsense, the way Monkey turned himself into a temple. Hiding the truth inside a silly song, where no soldier would think to look."},
+   {"who": "kids", "text": "Three tall shepherds, cap and tea, counted sheep and one two three. Pearls on a string, wood beat hum, walk too slow and here they come!"}
+  ]},
+  {"id": "d3", "scene": "square_lm", "music": "letter", "amb": ["city"], "lines": [
+   {"who": "narr", "text": "On the last morning, they led Tian out to the town square. A crowd had come to watch. Some looked at him with pity. Some with fear. Some, like cousin Jie, were glad."},
+   {"who": "tian", "text": "Have I given up everything, for nothing? Did I hide the truth too deep?"},
+   {"who": "kids", "text": "Three tall shepherds, cap and tea, counted sheep and one two three."},
+   {"who": "monkey", "text": "Not at all. Li Xiaojing is safe in Japan, with the book. And the children's song will spread from village to village, until the whole country is singing it. Someday, someone clever will see through the disguise. And the people of Yangzhou will be remembered."},
+   {"who": "monkey", "text": "You're an ordinary man who was given an extraordinary choice. Do you regret it?"},
+   {"who": "tian", "text": "No. Not at all."},
+   {"who": "narr", "text": "And the Monkey King, the Great Sage Equal to Heaven, who had never bowed to any Emperor, bowed down low before Tian Haoli. The way you bow, to a true hero."}
+  ], "hold": 3},
+  {"id": "d4", "scene": "epilogue_lm", "music": "theme", "amb": ["wind"], "lines": [
+   {"who": "narr", "text": "Tian Haoli never came home to his crooked cottage by the pond. But for more than two hundred years, the book was kept safe across the sea. And at last, it came home, and the truth was read again, and the city of Yangzhou was remembered."}
+  ], "hold": 4},
+  {"id": "end", "scene": "end_wes", "hold": 10, "music": "theme"}
+ ]
+}

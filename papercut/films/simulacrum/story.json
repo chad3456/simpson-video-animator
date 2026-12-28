@@ -1,0 +1,81 @@
+{
+ "meta": {"title": "Simulacrum", "credit": "After the short story by Ken Liu", "scripts": ["wes.js", "../films/simulacrum/scenes.js"], "captionFont": "Jost", "fps": 24, "gap": 0.5, "musicLevel": 0.5},
+ "cast": {
+  "narr": {"voice": "bm_george", "speed": 0.92},
+  "paul": {"voice": "am_eric", "speed": 0.9},
+  "anna": {"voice": "af_river", "speed": 0.95},
+  "annak": {"voice": "af_sky", "speed": 1.02, "shift": 1.16},
+  "erin": {"voice": "af_heart", "speed": 0.9}
+ },
+ "shots": [
+  {"id": "title", "scene": "title_sim", "hold": 7, "music": "lullaby", "sfx": "chime"},
+  {"id": "c1", "scene": "card", "kicker": "A Documentary", "title": "Interview One", "sub": "Paul Larimore, inventor", "pal": "lilac", "hold": 4.5, "music": "lullaby", "sfx": "chime"},
+  {"id": "p1", "scene": "interview_paul", "music": "lullaby", "amb": ["room"], "lines": [
+   {"who": "paul", "text": "Are we recording? All right. Anna was a surprise. We were both so busy. But when we found out, we were happy."},
+   {"who": "paul", "text": "She was a terrible sleeper. Every night I'd carry her round the living room, her head on my shoulder, lit only by the moon, and I'd sing to her. I wanted to be that close to her forever."},
+   {"who": "narr", "text": "Paul Larimore invented the simulacrum: a camera that takes not just a picture of a person, but a little copy of how they think and feel. Play it back, and the picture talks to you, the way they would."}
+  ]},
+  {"id": "p2", "scene": "sim_anna", "music": "wonder", "amb": ["room"], "lines": [
+   {"who": "paul", "text": "This is the first simulacrum I have of her. She's about seven. Hello, sweetheart."},
+   {"who": "annak", "text": "Dad! Can we go to the beach?"},
+   {"who": "paul", "text": "We can't today. It's too cold outside."},
+   {"who": "annak", "text": "Will you play dolls with me, then?"},
+   {"who": "paul", "text": "Of course. As long as you like."}
+  ]},
+  {"id": "c2", "scene": "card", "kicker": "A Documentary", "title": "Interview Two", "sub": "Anna Larimore, author", "pal": "ice", "hold": 4.5, "music": "unease", "sfx": "chime"},
+  {"id": "a1", "scene": "interview_anna", "music": "unease", "amb": ["room"], "lines": [
+   {"who": "anna", "text": "Everyone loves my father. Lonely inventor, wonderful idea, the world rewards him. It's a fairy tale. But I know the real Paul Larimore."},
+   {"who": "anna", "text": "When I was thirteen, I came home early from school, and found out that my father had broken a very big promise he'd made to my mother. A promise about being faithful. He had kept a secret from us, for years."},
+   {"who": "anna", "text": "He looked up, and our eyes met. And something between us broke, that afternoon, and it never mended."},
+   {"who": "anna", "text": "My mother chose to forgive him. I couldn't. People think photographs and simulacra capture what's real. But mostly, people use them to hide from what's real."}
+  ]},
+  {"id": "p3", "scene": "interview_paul", "music": "sorrow", "amb": ["room"], "lines": [
+   {"who": "paul", "text": "After that day, we only spoke about small things. Permission slips. Which college to choose. Never about her friends, her hopes, her heart."},
+   {"who": "paul", "text": "When she went to college, she stopped answering my calls altogether. When she needed money for tuition, she called my lawyer."}
+  ]},
+  {"id": "p4", "scene": "sim_grass", "music": "wonder", "amb": ["room"], "lines": [
+   {"who": "annak", "text": "Dad, why is the grass green?"},
+   {"who": "paul", "text": "Because the green from the leaves drips down with the spring rain."},
+   {"who": "annak", "text": "That's ridiculous."},
+   {"who": "paul", "text": "All right. It's chlorophyll. It soaks up every colour of light except green."},
+   {"who": "annak", "text": "You're not making it up?"},
+   {"who": "paul", "text": "Would I ever make anything up, sweetheart?"},
+   {"who": "annak", "text": "It's very hard to tell with you sometimes."},
+   {"who": "paul", "text": "I took this one the day we made the camera small enough to carry. She stood by the sun porch for two minutes, telling me about day camp, asking me to help her fly her new kite. Now I keep her on all the time. Every day."}
+  ]},
+  {"id": "c3", "scene": "card", "kicker": "A Documentary", "title": "The Hospital", "sub": "the last time they met", "pal": "mint", "hold": 4.5, "music": "sorrow", "sfx": "chime"},
+  {"id": "h1", "scene": "hospital_sim", "music": "sorrow", "amb": ["hospital"], "lines": [
+   {"who": "anna", "text": "The last time I saw my father was after my mother's accident. She was very weak. She held my hand."},
+   {"who": "erin", "text": "Why can't you forgive him? I have. A person isn't just one thing. He loves me. And he loves you."},
+   {"who": "anna", "text": "I didn't answer. I just squeezed her hand. Half an hour later, she fell asleep, and she didn't wake up."},
+   {"who": "anna", "text": "And I was ready to forgive him. He looked old, and frail. He offered me a ride home, and I said yes."}
+  ]},
+  {"id": "h2", "scene": "home_sim", "music": "unease", "amb": ["room"], "lines": [
+   {"who": "anna", "text": "The house was exactly as I remembered. He heated up frozen dinners, and we talked carefully, like we used to. I asked him for a simulacrum of my mother, and he gave me one."},
+   {"who": "anna", "text": "Then I went upstairs to my old room. And there, sitting on my bed, was me. Seven years old, in a pink flowery dress with a bow in my hair."},
+   {"who": "annak", "text": "Hello, I'm Anna. Pleased to meet you."},
+   {"who": "anna", "text": "All those years I wouldn't speak to him, he'd been talking to her. A little girl who thought her father could do no wrong. She was me. But she wasn't me. I had grown up."},
+   {"who": "anna", "text": "He was dreaming himself back into my love, instead of facing the real me. I walked down the stairs and out of the house. I haven't spoken to him since.", "sfx": "doors"}
+  ]},
+  {"id": "p5", "scene": "reset", "music": "lullaby", "amb": ["room"], "lines": [
+   {"who": "paul", "text": "A simulacrum lives in the forever now. Every two hours or so, she starts again. She's just come home from day camp, full of stories and questions. And we talk, and no conversation is ever quite the same."},
+   {"who": "annak", "text": "Dad, will you tell me a story?"},
+   {"who": "paul", "text": "Of course. Which one?"},
+   {"who": "annak", "text": "The robot Pinocchio one. Again."},
+   {"who": "paul", "text": "I'm not sure I remember how it goes."},
+   {"who": "annak", "text": "That's okay. Just start. I'll help you."},
+   {"who": "paul", "text": "I love her so much."}
+  ]},
+  {"id": "c4", "scene": "card", "kicker": "A Documentary", "title": "A Recording", "sub": "Erin Larimore, for her daughter", "pal": "pink", "hold": 4.5, "music": "letter", "sfx": "chime"},
+  {"id": "e1", "scene": "erin", "music": "letter", "amb": ["room"], "lines": [
+   {"who": "erin", "letter": true, "text": "My baby. I don't know when you'll hear this. Maybe only after I'm gone. It's a recording, so you can't skip this part."},
+   {"who": "erin", "letter": true, "text": "Your father misses you. He isn't perfect. He's made his mistakes, like everyone. But you've let one afternoon, the worst moment of his life, swallow up everything else he is."},
+   {"who": "erin", "letter": true, "text": "You took one picture of him, and traced it over and over, until the real person disappeared behind the outline."},
+   {"who": "erin", "letter": true, "text": "All these years, he's played that old simulacrum of you, laughing with you, telling you everything, the way you'd tell a seven-year-old. See him for who he really is. Please."}
+  ]},
+  {"id": "e2", "scene": "last_sim", "music": "lullaby", "amb": ["room"], "lines": [
+   {"who": "paul", "text": "Hello there. Have you seen my daughter, Anna?"}
+  ], "hold": 6},
+  {"id": "end", "scene": "end_wes", "hold": 10, "music": "lullaby"}
+ ]
+}

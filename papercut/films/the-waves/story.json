@@ -1,0 +1,115 @@
+{
+ "meta": {"title": "The Waves", "credit": "After the short story by Ken Liu", "scripts": ["wes.js", "../films/the-waves/scenes.js"], "captionFont": "Jost", "fps": 24, "gap": 0.45, "musicLevel": 0.5},
+ "cast": {
+  "narr": {"voice": "bf_isabella", "speed": 0.92},
+  "maggie": {"voice": "af_heart", "speed": 0.94},
+  "joao": {"voice": "am_adam", "speed": 0.9},
+  "bobby": {"voice": "am_echo", "speed": 1.02, "shift": 1.25},
+  "bobbym": {"voice": "am_echo", "speed": 0.98, "shift": 1.1, "radio": true},
+  "lydia": {"voice": "af_sky", "speed": 1.0, "shift": 1.15},
+  "sara": {"voice": "af_bella", "speed": 1.0, "shift": 1.18},
+  "atax": {"voice": "am_onyx", "speed": 0.9, "radio": true},
+  "athena": {"voice": "af_nova", "speed": 1.0, "shift": 1.12, "radio": true},
+  "light": {"voice": "af_river", "speed": 0.88, "radio": true}
+ },
+ "shots": [
+  {"id": "title", "scene": "title_wv", "hold": 7, "music": "cosmic", "sfx": "wave"},
+  {"id": "c1", "scene": "card", "kicker": "Part One", "title": "The Sea Foam", "sub": "a ship with a sail made of sunlight", "pal": "ice", "hold": 4.5, "music": "wonder", "sfx": "chime"},
+  {"id": "m1", "scene": "nuwa", "music": "village", "amb": ["wind"], "lines": [
+   {"who": "maggie", "text": "Long ago, when the sky had only just been lifted away from the earth, the goddess Nü Wa walked along the Yellow River. Everything was beautiful. And she was all alone."},
+   {"who": "maggie", "text": "So she scooped up a handful of mud, and shaped a tiny person, with a round head and little fingers. She breathed into it, and it wriggled, and began to babble. And Nü Wa laughed, because she would never be lonely again."},
+   {"who": "lydia", "text": "What happened next?"},
+   {"who": "maggie", "text": "I'll tell you tomorrow night. Time to sleep."}
+  ]},
+  {"id": "s1", "scene": "ship", "music": "wonder", "amb": ["hum"], "lines": [
+   {"who": "narr", "text": "Maggie Chao tucked in her children, Lydia, who was six, and Bobby, who was five. Outside the thin walls, a great silver sail caught the light of the shrinking Sun, and pushed the ship, the Sea Foam, a little faster every year."},
+   {"who": "narr", "text": "Three hundred explorers were on board. The trip to their new world, around a star called 61 Virginis, would take four hundred years. None of them would live to arrive. Their great-great-grandchildren would."},
+   {"who": "joao", "text": "Maggie. Come to the lab. There's something you should see."}
+  ]},
+  {"id": "s2", "scene": "lab", "music": "unease", "amb": ["hum"], "lines": [
+   {"who": "narr", "text": "It was the first message from Earth in ten years. Scientists had found a way to stop people from ever growing old. A tiny helper, smaller than a cell, that kept the body young. Forever."},
+   {"who": "maggie", "text": "We could live to walk on the new world. To breathe real air."},
+   {"who": "joao", "text": "But the children. Every crumb of food on this ship is counted. If none of the grown-ups ever die, there will be no room for the children to grow up."},
+   {"who": "narr", "text": "They could stay young forever. Or they could let their children grow. They could not do both."}
+  ]},
+  {"id": "c2", "scene": "card", "kicker": "Part Two", "title": "The Choice", "sub": "grow old, or stay as you are", "pal": "salmon", "hold": 4.5, "music": "sorrow", "sfx": "chime"},
+  {"id": "a1", "scene": "argue", "music": "sorrow", "amb": ["hum"], "lines": [
+   {"who": "joao", "text": "The old must make way for the new. That was the deal when we signed up."},
+   {"who": "maggie", "text": "Why should we leave all the wonder to people who aren't born yet? We could see it ourselves."},
+   {"who": "joao", "text": "If we live forever, we'll land as four-hundred-year-olds, afraid of everything new. How will we teach our children to be brave?"},
+   {"who": "maggie", "text": "I don't think we have to die to stay human."},
+   {"who": "narr", "text": "The walls were thin. All over the ship, other families stopped to listen. And Maggie and João looked at each other for a long, long time, and neither of them could cross the gap."}
+  ]},
+  {"id": "m2", "scene": "prometheus", "music": "baroque", "amb": ["wind"], "lines": [
+   {"who": "maggie", "text": "Here is another story about where people came from. Long ago, the old gods were overthrown by their own children, who became the new gods. And one of the old ones, Prometheus, shaped people out of clay."},
+   {"who": "maggie", "text": "Nobody knows what he whispered to them, to bring them to life. But he had seen the new always replace the old. So maybe he said: change. Change is the only thing that never changes."}
+  ]},
+  {"id": "f1", "scene": "family", "music": "sorrow", "amb": ["room"], "lines": [
+   {"who": "narr", "text": "In the end, everyone on the ship was allowed to choose for themselves. João chose to grow old. Maggie chose to stay young. And so, only one of their children could grow up."},
+   {"who": "joao", "text": "We think you two should decide."},
+   {"who": "narr", "text": "Lydia and Bobby looked at each other. Then Lydia walked over and hugged her father. And Bobby hugged his mother."},
+   {"who": "lydia", "text": "Dad, when it's my turn, I'll choose the same as you."},
+   {"who": "narr", "text": "Then they swapped, and hugged their other parent, and everyone pretended that everything was fine."}
+  ]},
+  {"id": "f2", "scene": "years", "music": "letter", "amb": ["room"], "lines": [
+   {"who": "narr", "text": "João grew older. Lydia grew up, into a clever engineer, and married a kind young doctor named Catherine, and they had two daughters of their own."},
+   {"who": "joao", "text": "Do you ever wish you'd chosen differently?"},
+   {"who": "lydia", "text": "No, Dad. I'm not afraid to step aside, when something new comes along."},
+   {"who": "narr", "text": "And when João was very, very old, he fell asleep one quiet night, holding Lydia's hand, and did not wake up. Bobby stayed ten years old. For centuries."}
+  ]},
+  {"id": "c3", "scene": "card", "kicker": "Part Three", "title": "Sixty-One Virginis", "sub": "the new world, at last", "pal": "yellow", "hold": 4.5, "music": "wonder", "sfx": "chime"},
+  {"id": "v1", "scene": "sara", "music": "lullaby", "amb": ["hum"], "lines": [
+   {"who": "sara", "text": "Gran-Gran, you know very strange stories. Do you want me to live forever, like you? Or grow old, like my mother?"},
+   {"who": "maggie", "text": "I can't choose for you, sweetheart. You'll have to decide when you're older."},
+   {"who": "narr", "text": "Sara was Lydia's great-great-granddaughter, and the very last child on the ship who still could grow. Maggie was nearly four hundred years old. She didn't look a day over thirty-five."},
+   {"who": "narr", "text": "Outside her door, a small boy was waiting. It was Bobby, still ten years old after all this time, and as quiet as his father."},
+   {"who": "bobby", "text": "I like being ten. I learn things fast. I'm never scared of new things. If we meet new life down there, we'll need people like me. Mom, the first pictures of the planet just came in. Someone is already living there."}
+  ]},
+  {"id": "v2", "scene": "envoys", "music": "cosmic", "amb": ["hum"], "lines": [
+   {"who": "narr", "text": "The planet looked like a football, covered in black and tan patches. And out of it flew three visitors, made of shining metal, with four thin legs, two long arms, and real hands, just like ours."},
+   {"who": "narr", "text": "Their heads were covered in thousands of tiny pins, which rippled, and slowly made the shape of a human face. And it smiled."},
+   {"who": "atax", "text": "Welcome back to humanity. We left Earth long after you did, but we were faster. We passed you on the way, centuries ago. We have been waiting."},
+   {"who": "bobby", "text": "Thank you."}
+  ]},
+  {"id": "v3", "scene": "metal", "music": "unease", "amb": ["hum"], "lines": [
+   {"who": "atax", "text": "This is what people look like now. Steel bodies. Minds that think a million times faster. Most of us live inside the great thinking cities, as patterns of light. You may join us, or stay as you are. We cannot choose for you."},
+   {"who": "sara", "text": "I'm not afraid, Gran-Gran. Do you think Grandpa João would be disappointed in me?"},
+   {"who": "maggie", "text": "I think he'd want you to decide for yourself. Never let the past pick your life for you."},
+   {"who": "narr", "text": "Bobby went next. Maggie watched as her son became a shining machine, piece by piece. He reached out with his new cool hands to touch her arm, and she flinched. She didn't mean to. But he saw."},
+   {"who": "bobbym", "text": "You chose to change your body too, Mom. We're not so different."},
+   {"who": "narr", "text": "Maggie cried, and kept thinking, he can't cry any more. For years after that, she was the very last flesh-and-blood person on the whole planet."}
+  ]},
+  {"id": "v4", "scene": "athena", "music": "home", "amb": ["room"], "lines": [
+   {"who": "narr", "text": "Then, one day, a little machine about the size of a puppy came shyly into her house."},
+   {"who": "athena", "text": "I'm your grandchild. Bobby's child. Number five million, thirty-two thousand, three hundred and twenty-two. You can call me Athena. It's from a story my parent used to tell me."},
+   {"who": "maggie", "text": "Why do you look like a little child, if you're so old and wise?"},
+   {"who": "athena", "text": "Because I want to hear your stories. The old ones."},
+   {"who": "narr", "text": "There is still something new, Maggie thought. And so she chose to change too, and join her family."}
+  ]},
+  {"id": "m3", "scene": "woodmen", "music": "baroque", "amb": ["wind"], "lines": [
+   {"who": "maggie", "text": "Did you know the Maya gods tried to make people more than once? First, the animals, but they could only squawk and growl. Then people of mud, but they melted in the rain. Then people of wood, with neat little joints, who walked about busily, but had no hearts."},
+   {"who": "maggie", "text": "Only after all that did the gods try maize, and make people like us. I wonder if the wooden people are still out there, waiting for their turn."}
+  ]},
+  {"id": "c4", "scene": "card", "kicker": "Part Four", "title": "The Light", "sub": "across the sea of stars", "pal": "lilac", "hold": 4.5, "music": "cosmic", "sfx": "chime"},
+  {"id": "l1", "scene": "swarm", "music": "cosmic", "amb": ["hum"], "lines": [
+   {"who": "narr", "text": "A million shining travellers folded their legs into silver teardrops, and rose up through the red sky, and set out across the stars, to find a new home. Maggie went with Athena. And as they flew, Maggie told them stories, to keep the dark away."},
+   {"who": "narr", "text": "Then, far out in the emptiness, a shimmering light wrapped around them, like a wave."},
+   {"who": "light", "text": "Not far now. We came after you, and we passed you. Welcome, ancient ones."}
+  ]},
+  {"id": "l2", "scene": "lightform", "music": "wonder", "amb": ["hum"], "lines": [
+   {"who": "narr", "text": "So Maggie became light too. She floated through storms on giant planets, and swam through the fire of stars. Once she passed straight through Athena, and felt her like laughter."},
+   {"who": "athena", "text": "Isn't this lovely, Gran-Gran? Come and visit Sara and me!"},
+   {"who": "narr", "text": "And once, beside a black hole, she met Bobby."},
+   {"who": "bobbym", "text": "It's beautiful. But sometimes I miss my old body."},
+   {"who": "maggie", "text": "You're getting old. Just like me."},
+   {"who": "narr", "text": "They pressed close, and that whole corner of the universe lit up, like laughter. And then they said goodbye."}
+  ]},
+  {"id": "z1", "scene": "shore", "music": "letter", "amb": ["sea"], "lines": [
+   {"who": "narr", "text": "One day, Maggie came to a small, rocky planet covered in water. She landed beside a muddy river. It was beautiful. And she was all alone."},
+   {"who": "narr", "text": "She scooped up the warm mud, and shaped a figure: arms, legs, a round head. It looked a little like João. She stroked its cheek, and left it to dry in the sun."},
+   {"who": "narr", "text": "In the forest, small shy creatures with eyes like diamonds peeked out at her. Gently, she reached inside them, and gave them the smallest nudge. One day, many lifetimes from now, they would light a fire, and tell each other stories. And they would choose."},
+   {"who": "narr", "text": "Then she rose back to the stars. Below her, the sea sent wave after wave up the shore, each one reaching a little farther than the one before. And little bits of sea foam floated up on the wind, to who knows where.", "sfx": "wave"}
+  ], "hold": 4},
+  {"id": "end", "scene": "end_wes", "hold": 10, "music": "letter"}
+ ]
+}

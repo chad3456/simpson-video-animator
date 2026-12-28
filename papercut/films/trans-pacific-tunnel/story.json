@@ -1,0 +1,364 @@
+{
+ "meta": {
+  "title": "The Trans-Pacific Tunnel",
+  "credit": "After the short story by Ken Liu",
+  "scripts": [
+   "wes.js",
+   "../films/trans-pacific-tunnel/scenes.js"
+  ],
+  "captionFont": "Jost",
+  "fps": 24,
+  "gap": 0.45,
+  "musicLevel": 0.5
+ },
+ "cast": {
+  "charlie": {
+   "voice": "am_michael:0.6+zm_yunyang:0.4",
+   "speed": 0.88
+  },
+  "betty": {
+   "voice": "af_aoede",
+   "speed": 0.96
+  },
+  "guide": {
+   "voice": "bf_lily",
+   "speed": 0.98,
+   "radio": true
+  },
+  "recruiter": {
+   "voice": "am_onyx",
+   "speed": 0.95
+  },
+  "father": {
+   "voice": "zm_yunjian:0.5+am_adam:0.5",
+   "speed": 0.9
+  },
+  "corporal": {
+   "voice": "am_fenrir",
+   "speed": 1.0
+  },
+  "prisoner": {
+   "voice": "zm_yunxi:0.5+am_echo:0.5",
+   "speed": 0.95
+  }
+ },
+ "shots": [
+  {
+   "id": "title",
+   "scene": "title_tt",
+   "hold": 8,
+   "music": "baroque",
+   "sfx": "train"
+  },
+  {
+   "id": "c1",
+   "scene": "card",
+   "kicker": "Part One",
+   "title": "Midpoint City, 1961",
+   "sub": "four kilometres under the Pacific Ocean",
+   "pal": "yellow",
+   "hold": 4.5,
+   "music": "waltz",
+   "sfx": "chime"
+  },
+  {
+   "id": "n1",
+   "scene": "noodle",
+   "music": "waltz",
+   "amb": [
+    "city"
+   ],
+   "lines": [
+    {
+     "who": "charlie",
+     "text": "At the noodle shop, I wave the other waitress away, and wait for the American woman, with her freckles and her bold green eyes and her flowery headscarf."
+    },
+    {
+     "who": "betty",
+     "text": "Always the same thing. A big bowl of ramen. You don't even like the noodles, do you?"
+    },
+    {
+     "who": "charlie",
+     "text": "I laugh, and don't deny it. The ramen here is terrible. I come for her. I'm not Japanese. I'm from Formosa. Please, call me Charlie."
+    },
+    {
+     "who": "betty",
+     "text": "Okay, Charlie. I'm Betty."
+    },
+    {
+     "who": "charlie",
+     "text": "Can I see you, when you are free?"
+    },
+    {
+     "who": "betty",
+     "text": "Come back in two hours."
+    }
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": "pamphlet",
+   "music": "baroque",
+   "amb": [
+    "hum"
+   ],
+   "lines": [
+    {
+     "who": "guide",
+     "text": "Welcome, traveller! The Trans-Pacific Tunnel runs just below the floor of the ocean, from Shanghai, to Tokyo, to Seattle. It is a giant version of the pneumatic tubes that carry letters around modern offices."
+    },
+    {
+     "who": "guide",
+     "text": "Capsules of passengers are pulled by a vacuum in front, and pushed by air behind, at one hundred and twenty miles an hour. It is powered by the heat of the Earth itself. Storms and icebergs cannot touch it. Enjoy your journey!"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "scene": "card",
+   "kicker": "Part Two",
+   "title": "The Digger",
+   "sub": "Shinchiku, Formosa, 1930",
+   "pal": "mint",
+   "hold": 4.5,
+   "music": "village",
+   "sfx": "chime"
+  },
+  {
+   "id": "d1",
+   "scene": "village_tt",
+   "music": "village",
+   "amb": [
+    "wind"
+   ],
+   "lines": [
+    {
+     "who": "charlie",
+     "text": "I was born in a small farming village on the island of Formosa, which was ruled by Japan. My family were simple people. My father said politics was for those with too much to eat."
+    },
+    {
+     "who": "charlie",
+     "text": "I was not a good student. I was happy to go back to the fields, like my father, and his father. But the year I turned seventeen, a man in a Western suit came to our village."
+    },
+    {
+     "who": "recruiter",
+     "text": "Strong young men who work hard and don't complain! Good wages, sent home every month, to help build the greatest tunnel in the world!"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": "dig",
+   "music": "march",
+   "amb": [
+    "hum"
+   ],
+   "lines": [
+    {
+     "who": "charlie",
+     "text": "The work was hard, and dangerous, and hot. At the front of the tunnel, the heat of the Earth was so fierce that we dug in nothing but our shorts, dripping with sweat."
+    },
+    {
+     "who": "charlie",
+     "text": "There were crews from everywhere. Koreans, Okinawans, Filipinos, Chinese, Formosans. But after a while we all looked the same, covered in dust and mud, with little white circles of skin around our eyes."
+    },
+    {
+     "who": "charlie",
+     "text": "The dynamite, the drills, the roaring air pumps never stopped. We all grew a little deaf, and we stopped talking. There was nothing to say. Just more digging. But the pay was good, and I sent it home.",
+     "sfx": "crash"
+    }
+   ]
+  },
+  {
+   "id": "w1",
+   "scene": "square",
+   "music": "waltz",
+   "amb": [
+    "city"
+   ],
+   "lines": [
+    {
+     "who": "charlie",
+     "text": "Betty and I walk through Friendship Square, under the great arc lamps that the city turns up bright by day, and down low by night."
+    },
+    {
+     "who": "betty",
+     "text": "It always feels like a night baseball game down here. My husband and I used to take the kids to baseball games. Before he died. He was a lawyer, far away, and some people didn't like who he stood up for."
+    },
+    {
+     "who": "charlie",
+     "text": "I show her my name on the bronze plaque, among the honoured workers. Takumi Hayashi, my Japanese name. The characters mean, open up the sea. When we blasted through the last wall of rock to meet the Americans, in 1938, I was there."
+    },
+    {
+     "who": "betty",
+     "text": "That must have been something. You should tell me more about it, someday."
+    },
+    {
+     "who": "charlie",
+     "text": "There are not many of us old Diggers left now. The dust got into our lungs. I am the last one who remembers."
+    }
+   ]
+  },
+  {
+   "id": "g2",
+   "scene": "pamphlet2",
+   "music": "baroque",
+   "amb": [
+    "hum"
+   ],
+   "lines": [
+    {
+     "who": "guide",
+     "text": "The Tunnel is the greatest engineering project in the history of mankind. Begun in 1929, during the Great Depression, by Japan and the United States together. Seven million workers. Ten years. Five thousand, eight hundred and eighty miles."
+    },
+    {
+     "who": "guide",
+     "text": "It ended the Depression. It kept the peace. And all the earth that was dug out was used to make new land along the shores of three countries. A triumph of friendship!"
+    }
+   ]
+  },
+  {
+   "id": "h1",
+   "scene": "turtle",
+   "music": "sorrow",
+   "amb": [
+    "wind"
+   ],
+   "lines": [
+    {
+     "who": "charlie",
+     "text": "When the Tunnel was finished, I went home, for the first and only time. My family had built a fine new house with the money I sent. But I didn't know how to talk to them any more. I had grown a shell, like a turtle, so I couldn't feel anything."
+    },
+    {
+     "who": "father",
+     "text": "It's time you found a wife, and settled down here, in the sunshine."
+    },
+    {
+     "who": "charlie",
+     "text": "But the sky was so big, it made me dizzy. Everything was too quiet, and too bright. I couldn't breathe. So I said goodbye, and went back down under the sea, where it was warm and loud, and safe."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": "card",
+   "kicker": "Part Three",
+   "title": "The Secret",
+   "sub": "what is not in the guidebook",
+   "pal": "ice",
+   "hold": 4.5,
+   "music": "sorrow",
+   "sfx": "chime"
+  },
+  {
+   "id": "s1",
+   "scene": "window",
+   "music": "letter",
+   "amb": [
+    "room"
+   ],
+   "lines": [
+    {
+     "who": "betty",
+     "text": "My son is riding buses through the South, with his friends, Black and white together, to show that the rules keeping people apart are wrong. People get very angry. It's dangerous."
+    },
+    {
+     "who": "charlie",
+     "text": "That seems foolish. Why speak up, when it's easier to keep quiet?"
+    },
+    {
+     "who": "betty",
+     "text": "Maybe it won't change anyone's mind. But he is not silent. He makes the secret a little bit harder to keep. That counts for something."
+    },
+    {
+     "who": "charlie",
+     "text": "I could not stop thinking of it. A boy standing in darkness and silence. He speaks. His words float up like a bubble, and pop, and the world is a little brighter."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "flood",
+   "music": "storm",
+   "amb": [
+    "hum"
+   ],
+   "lines": [
+    {
+     "who": "betty",
+     "text": "Another bad dream? Charlie, what is it?"
+    },
+    {
+     "who": "charlie",
+     "text": "Not every Digger chose to be there. Later on, when fewer men wanted the work, the army sent prisoners to dig instead. Chained together. Thin as scarecrows. Soldiers kept the reporters away, so no one would know."
+    },
+    {
+     "who": "charlie",
+     "text": "One night, my crew broke into a pocket of water, and a side tunnel began to flood. If the water reached the main Tunnel, everything would be lost. We had to seal it, quickly. Even with the prisoners we had sent in still on the other side.",
+     "sfx": "splash"
+    },
+    {
+     "who": "prisoner",
+     "text": "Please! Please let me through!"
+    },
+    {
+     "who": "charlie",
+     "text": "He spoke in Hokkien, my own mother tongue. He was not a dangerous enemy. He was a poor man from my own island. And I did what I was told, and helped close the wall. And afterwards, I signed my name to a report full of lies. That is the face I see in my dreams."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "scene": "card",
+   "kicker": "Part Four",
+   "title": "The Plaque",
+   "sub": "Friendship Square, just before dawn",
+   "pal": "salmon",
+   "hold": 4.5,
+   "music": "letter",
+   "sfx": "chime"
+  },
+  {
+   "id": "p1",
+   "scene": "carve",
+   "music": "letter",
+   "amb": [
+    "city"
+   ],
+   "lines": [
+    {
+     "who": "charlie",
+     "text": "The Square is empty before dawn. Betty keeps watch, while I swing my hammer against the chisel. I have not forgotten how.",
+     "sfx": "clink"
+    },
+    {
+     "who": "charlie",
+     "text": "My name comes off the bronze. In its place, I carve something simple: three rings, linked together. A chain."
+    },
+    {
+     "who": "charlie",
+     "text": "The chain that joined two continents and three great cities. And the chains that held men whose voices were silenced, and whose names were forgotten. There is wonder here. And there is sorrow too."
+    },
+    {
+     "who": "charlie",
+     "text": "With every strike, I feel the shell around me crack a little more. Make the secret a little harder to keep. That counts for something."
+    },
+    {
+     "who": "betty",
+     "text": "Hurry, Charlie."
+    },
+    {
+     "who": "charlie",
+     "text": "My eyes are blurry. And suddenly, all the great lamps around the Square come on. It is morning, under the Pacific Ocean."
+    }
+   ],
+   "hold": 4
+  },
+  {
+   "id": "end",
+   "scene": "end_wes",
+   "hold": 10,
+   "music": "letter"
+  }
+ ]
+}

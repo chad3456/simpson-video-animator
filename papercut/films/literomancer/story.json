@@ -1,0 +1,119 @@
+{
+ "meta": {"title": "The Literomancer", "credit": "After the short story by Ken Liu", "scripts": ["wes.js", "../films/literomancer/scenes.js"], "captionFont": "Jost", "fps": 24, "gap": 0.45, "musicLevel": 0.5},
+ "cast": {
+  "narr": {"voice": "bm_george", "speed": 0.92},
+  "lilly": {"voice": "af_sky", "speed": 1.0, "shift": 1.12},
+  "kan": {"voice": "bm_fable", "speed": 0.86},
+  "teddy": {"voice": "am_puck", "speed": 0.98, "shift": 1.1},
+  "mom": {"voice": "af_nicole", "speed": 0.98},
+  "dad": {"voice": "am_adam", "speed": 0.95},
+  "suzie": {"voice": "af_bella", "speed": 1.05, "shift": 1.12}
+ },
+ "shots": [
+  {"id": "title", "scene": "title_lm", "hold": 7, "music": "village", "sfx": "chime"},
+  {"id": "c1", "scene": "card", "kicker": "Part One", "title": "Three O'Clock", "sub": "Taiwan, September 1961", "pal": "yellow", "hold": 4.5, "music": "village", "sfx": "chime"},
+  {"id": "s1", "scene": "mail", "music": "sorrow", "amb": ["room"], "lines": [
+   {"who": "narr", "text": "Every day at three o'clock, Lilly Dyer came home from school and looked at the kitchen table for letters. Every day, the table was empty."},
+   {"who": "lilly", "text": "Anything for me?"},
+   {"who": "mom", "text": "No, sweetheart."},
+   {"who": "narr", "text": "Her family had moved from Texas to Taiwan a month ago. Her father had a new job in the city, so secret that he couldn't tell anyone what it was. And none of her friends back home had written, not once."}
+  ]},
+  {"id": "s2", "scene": "lunch", "music": "unease", "amb": ["school"], "lines": [
+   {"who": "narr", "text": "At the school on the American base, Lilly ate lunch by herself. She had brought pork balls and rice, wrapped up by Lin Amah, who cooked for the family."},
+   {"who": "suzie", "text": "Ew. Lilly's eating smelly food again."},
+   {"who": "narr", "text": "Suzie Randling was the prettiest girl in the class, and the meanest. Her friends giggled, and then they began to chant a horrible word, over and over, and Lilly tried very hard not to cry."},
+   {"who": "narr", "text": "When she got home, Lilly said school was fine. She knew if her parents tried to help, it would only make things worse."}
+  ]},
+  {"id": "s3", "scene": "buffalo", "music": "play", "amb": ["wind"], "lines": [
+   {"who": "narr", "text": "Back in Texas, when she was five, Lilly had ridden a bucking sheep at the rodeo for twenty-eight seconds, a county record. For those twenty-eight seconds, she had felt completely free."},
+   {"who": "narr", "text": "So when she saw an old water buffalo dozing in the rice field, she ran, and she jumped onto his back.", "sfx": "splash"},
+   {"who": "narr", "text": "The buffalo did not buck. He opened one eye, looked at her as if to say, really?, and calmly walked off, carrying her like a father carries a child on his shoulders."},
+   {"who": "narr", "text": "He carried her down to the river, where some village boys were washing their buffalo. They stopped laughing and stared at her. Then they started throwing mud.", "sfx": "splash"},
+   {"who": "narr", "text": "Mud in her hair, mud in her eyes. A stone hit her shoulder. Lilly slid off and hid behind the buffalo, and threw mud back as hard as she could."},
+   {"who": "kan", "text": "Off you go! Home, all of you!"},
+   {"who": "narr", "text": "The boys ran. Standing by the bank was a kind old man with neat white hair, and a boy with crooked teeth, who threw a pebble after them, just for good measure."}
+  ]},
+  {"id": "c2", "scene": "card", "kicker": "Part Two", "title": "The Literomancer", "sub": "one who reads fortunes in writing", "pal": "mint", "hold": 4.5, "music": "wonder", "sfx": "chime"},
+  {"id": "k1", "scene": "riverbank", "music": "wonder", "amb": ["wind"], "lines": [
+   {"who": "kan", "text": "I am Mr. Kan, and this is my grandson. He likes to be called Teddy. I'm sorry about those boys. I teach them calligraphy, so I suppose their manners are my fault."},
+   {"who": "kan", "text": "I'm also a literomancer. I tell fortunes from Chinese characters. Think of a word. Any word."},
+   {"who": "lilly", "text": "Autumn."},
+   {"who": "narr", "text": "Mr. Kan wrote a character in the mud with a stick. Autumn, he said, was made of two smaller pictures. On the left, a stalk of grain, bending under its ripe head. On the right, fire, with sparks flying up.", "sfx": "scratch"},
+   {"who": "kan", "text": "Where I grew up, after the harvest we burned the old stalks in the fields. Golden grain and red flame. Put them together, and you have autumn."},
+   {"who": "kan", "text": "Now, if I write the character for heart underneath autumn, it becomes a new word. It means worry. Sorrow. There's a lot of sorrow in your heart, Lilly.", "sfx": "scratch"},
+   {"who": "narr", "text": "And Lilly, who had tried so hard not to cry all day, put her face on Mr. Kan's shoulder, and cried, and told him everything."},
+   {"who": "teddy", "text": "I'll teach you to fight. Punch them hard enough and they'll stop."},
+   {"who": "narr", "text": "Lilly shook her head. Boys could fight with fists. The magic between girls was much more complicated."}
+  ]},
+  {"id": "k2", "scene": "mirror_gift", "music": "lullaby", "amb": ["wind"], "lines": [
+   {"who": "kan", "text": "Teddy, may I borrow the little mirror you use to tease the cats?"},
+   {"who": "narr", "text": "It was a piece of broken mirror, its sharp edges wrapped in tape, with some characters written on the tape in ink."},
+   {"who": "kan", "text": "For thousands of years, the Chinese have used mirrors to keep harm away. When those girls tease you again, shine this in their faces."},
+   {"who": "kan", "text": "When two friends are many years apart in age, we call it a friendship that forgets the years. I hope you'll always think of Teddy and me as your friends."}
+  ]},
+  {"id": "c3", "scene": "card", "kicker": "Part Three", "title": "The Mirror", "sub": "and a game of baseball", "pal": "pink", "hold": 4.5, "music": "play", "sfx": "chime"},
+  {"id": "m1", "scene": "mirror_lunch", "music": "unease", "amb": ["school"], "lines": [
+   {"who": "narr", "text": "The next day, Lilly brought rice balls with sesame chicken. Suzie sniffed the air, and grinned, and the chanting began again."},
+   {"who": "narr", "text": "Lilly's hand trembled. She turned around, and held up the little mirror, right in front of Suzie's face.", "sfx": "chime"},
+   {"who": "narr", "text": "Suzie did not see her pretty face. She saw a grinning mouth, cruel eyes, and long sharp claws. She saw a monster. She screamed, and ran, and so did all her friends.", "sfx": "laugh"},
+   {"who": "narr", "text": "The teacher looked at the mirror carefully. It was a perfectly ordinary mirror, she said. Lilly kept it in her pocket all afternoon, and smiled."}
+  ]},
+  {"id": "m2", "scene": "baseball", "music": "play", "amb": ["wind"], "lines": [
+   {"who": "narr", "text": "That afternoon, the village boys played baseball with Lilly. When it was her turn to bat, every boy in the outfield suddenly couldn't find the ball. That was how they said sorry."},
+   {"who": "teddy", "text": "Grandpa says sometimes you can't become friends until you've fought."},
+   {"who": "narr", "text": "Teddy was the best hitter in the village, by far."},
+   {"who": "teddy", "text": "One day I'm going to America, and I'll play for the Red Sox, like Ted Williams. That's why I'm called Teddy. And I'll buy the biggest house in Boston for Grandpa and me."},
+   {"who": "lilly", "text": "That's a really grand dream. I hope it comes true."},
+   {"who": "narr", "text": "On the walls of the village, slogans were painted, warning everyone to watch out for spies. Teddy said his parents had died when he was a baby, after they laid flowers on a day that nobody was allowed to remember. Lilly didn't understand. But she didn't ask."}
+  ]},
+  {"id": "c4", "scene": "card", "kicker": "Part Four", "title": "Characters Made of Sheep", "sub": "and one made of wildflowers", "pal": "salmon", "hold": 4.5, "music": "letter", "sfx": "chime"},
+  {"id": "h1", "scene": "cottage", "music": "play", "amb": ["room"], "lines": [
+   {"who": "narr", "text": "Mr. Kan's cottage had only two rooms, and it smelled wonderful: a stew of mutton and fish, bubbling on the stove."},
+   {"who": "teddy", "text": "Grandpa, do one in English!"},
+   {"who": "narr", "text": "Lilly wrote down a long word she had seen on some papers from her father's work. Thalassocracy. She didn't know what it meant."},
+   {"who": "kan", "text": "Let's see. In the middle there's a lass. That's you. The lass has an o trailing behind her, a loop of rope. A lasso! Do you want to be a cowgirl?"},
+   {"who": "kan", "text": "And the letters that are left spell Cathay, an old name for China, and a c, for sea. And this r looks like a bird in flight. So you are the lass with the lasso, who flew across the sea to China. It was fate that we should be friends!"},
+   {"who": "narr", "text": "Lilly clapped her hands and laughed."}
+  ]},
+  {"id": "h2", "scene": "sheep", "music": "sorrow", "amb": ["room"], "lines": [
+   {"who": "kan", "text": "This is the character for beautiful. A sheep on top, and below it, a person standing big and proud. To people long ago, a big fat sheep meant you were safe and happy. That was beauty."},
+   {"who": "kan", "text": "And fish beside sheep means delicious. A friend and I discovered that when we were poor students in Boston, cooking scraps together. That's where this stew comes from."},
+   {"who": "narr", "text": "Then Mr. Kan wrote more characters made of sheep, and his voice grew quiet. He told them about the wars he had lived through, and the family he had lost, and how he had come to Taiwan in a little boat, lost at sea."},
+   {"who": "kan", "text": "Here is a sheep held up by a person. It means righteousness. Long ago, people offered sheep to the gods. Now, people offer each other. They shout big words, and believe they are saving the world."},
+   {"who": "kan", "text": "And here is a sheep beside a lord. It means a crowd. A flock of sheep that turns into a pack of wolves, because it believes it is noble. Words have great magic, Lilly. Some of it is very dark."}
+  ]},
+  {"id": "h3", "scene": "wildflower", "music": "letter", "amb": ["room"], "lines": [
+   {"who": "lilly", "text": "Can you look into the future? Will there be happy stories then?"},
+   {"who": "kan", "text": "This is hua. It's the oldest word for the Chinese people, and it belongs to no emperor and no army. Its first shape was a drawing of wildflowers, springing up out of the ground."},
+   {"who": "kan", "text": "A fire can burn a field bare. Frost can cover it in winter. But after the rain, the wildflowers come back, as if by magic. One day, everyone on this island will blossom together."},
+   {"who": "teddy", "text": "And I'll be a wildflower in America."},
+   {"who": "kan", "text": "Wildflowers can bloom anywhere."}
+  ]},
+  {"id": "c5", "scene": "card", "kicker": "Part Five", "title": "Thalassocracy", "sub": "rule by the sea", "pal": "ice", "hold": 4.5, "music": "unease", "sfx": "chime"},
+  {"id": "d1", "scene": "dinner", "music": "unease", "amb": ["room"], "lines": [
+   {"who": "dad", "text": "Thalassocracy? It means rule by the sea. Like the old navies that ruled the waves."},
+   {"who": "narr", "text": "Lilly thought Mr. Kan's meaning was much better, and said so. And then, without thinking, she said something else."},
+   {"who": "lilly", "text": "Dad, Mr. Kan says there's a day nobody here is allowed to talk about."},
+   {"who": "narr", "text": "Her father put down his fork. His face went very still.", "sfx": "clink"},
+   {"who": "dad", "text": "Lilly. From the beginning. Tell me everything Mr. Kan said."}
+  ]},
+  {"id": "d2", "scene": "empty", "music": "sorrow", "amb": ["wind"], "lines": [
+   {"who": "narr", "text": "The next day, Teddy didn't come to the river. Ah Huang, the old buffalo, was pacing outside the cottage, alone."},
+   {"who": "narr", "text": "Inside, everything had been turned upside down. Books torn. Chairs broken. Teddy's baseball bat lay on the floor. And the little mirror was smashed into a thousand pieces.", "sfx": "crinkle"},
+   {"who": "narr", "text": "Lilly knocked on the neighbours' doors. They shook their heads, afraid, and closed them again.", "sfx": "doors"}
+  ]},
+  {"id": "d3", "scene": "window", "music": "sorrow", "amb": ["night"], "lines": [
+   {"who": "narr", "text": "That night, Lilly climbed out of her bedroom window and crouched below the kitchen, where her parents were talking in low voices."},
+   {"who": "narr", "text": "She didn't understand every word. But she understood enough. Men had come and taken Mr. Kan and Teddy away, because they thought Mr. Kan was a spy. Because of words Lilly had repeated at dinner."},
+   {"who": "narr", "text": "Her father had been wrong. And Mr. Kan and Teddy would not be coming back."}
+  ]},
+  {"id": "e1", "scene": "homerun", "music": "theme", "amb": ["wind"], "lines": [
+   {"who": "dad", "text": "I know you haven't been happy here, Lilly. But it's a beautiful island. One day it'll be free, and all of this will have been worth it."},
+   {"who": "dad", "text": "Who knows? Maybe one day a boy from here will play baseball at Yankee Stadium. Wouldn't that be something?"},
+   {"who": "narr", "text": "Lilly pictured it. Teddy steps up to the plate in a Red Sox helmet. He swings. Crack! The ball flies high into the bright October lights, and the whole stadium stands up and cheers, and Teddy runs the bases, grinning, looking for Mr. Kan and Lilly in the crowd.", "sfx": "laugh"},
+   {"who": "dad", "text": "Maybe we'll go and see the Yankees play in the World Series, on the way home."},
+   {"who": "lilly", "text": "I don't like the Yankees any more."}
+  ], "hold": 4},
+  {"id": "end", "scene": "end_wes", "hold": 10, "music": "lullaby"}
+ ]
+}

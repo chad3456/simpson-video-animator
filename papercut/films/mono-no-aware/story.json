@@ -1,0 +1,115 @@
+{
+ "meta": {"title": "Mono no Aware", "credit": "After the short story by Ken Liu", "scripts": ["wes.js", "../films/mono-no-aware/scenes.js"], "captionFont": "Jost", "fps": 24, "gap": 0.45, "musicLevel": 0.5},
+ "cast": {
+  "hiroto": {"voice": "am_liam", "speed": 0.9},
+  "hirokid": {"voice": "am_echo", "speed": 1.0, "shift": 1.25},
+  "dad": {"voice": "am_onyx:0.6+jm_kumo:0.4", "speed": 0.86},
+  "mom": {"voice": "af_kore:0.6+jf_alpha:0.4", "speed": 0.92},
+  "maeda": {"voice": "af_sarah", "speed": 0.82, "shift": 0.95},
+  "bobby": {"voice": "af_sky", "speed": 1.05, "shift": 1.18},
+  "eric": {"voice": "am_puck", "speed": 1.05, "shift": 1.22},
+  "mindy": {"voice": "af_bella", "speed": 0.98},
+  "hamilton": {"voice": "bm_george", "speed": 0.9},
+  "speaker": {"voice": "am_fenrir", "speed": 0.95, "radio": true},
+  "pm": {"voice": "am_onyx:0.5+jm_kumo:0.5", "speed": 0.8, "radio": true, "shift": 0.96}
+ },
+ "shots": [
+  {"id": "title", "scene": "title_mn", "hold": 7.5, "music": "lullaby", "sfx": "chime"},
+  {"id": "c1", "scene": "card", "kicker": "Chapter One", "title": "The Hopeful", "sub": "a world shaped like an umbrella", "pal": "ice", "hold": 4.5, "music": "wonder", "sfx": "chime"},
+  {"id": "h1", "scene": "umbrella", "music": "wonder", "amb": ["hum"], "lines": [
+   {"who": "hiroto", "text": "My world is shaped like the character for umbrella. I write it badly. I left school in Japan when I was only eight, and my father would be embarrassed by my handwriting. But it will do."},
+   {"who": "hiroto", "text": "The top is the sail, thinner than rice paper and a thousand kilometres wide, catching the light of the Sun like a kite. Below it hangs a long cable. And at the end of the cable is the Hopeful, the ship where all one thousand and twenty-one of us live."},
+   {"who": "hiroto", "text": "We are travelling to a star called 61 Virginis. We will get there in about three hundred years. My great-great-great-grandchildren might see it. I work as a sail watcher. And on my days off, I teach the children about Japan."}
+  ]},
+  {"id": "s1", "scene": "school", "music": "play", "amb": ["school"], "lines": [
+   {"who": "bobby", "text": "Mr. Shimizu, I don't like this game. All the stones look the same. And they don't even move."},
+   {"who": "eric", "text": "Asteroid Defender is better. You get to save the world!"},
+   {"who": "bobby", "text": "Chess is okay. I like the queen. She's powerful and different from everyone else. There are no heroes in Go."},
+   {"who": "hiroto", "text": "I didn't know how to answer him. At the end of the row of flags at the front of the classroom hung a little drawing of the flag of Japan, a red sun on white paper. I drew it the day I came aboard. It has faded now, to the colour of a sunset."}
+  ]},
+  {"id": "c2", "scene": "card", "kicker": "Chapter Two", "title": "The Hammer", "sub": "Kurume, Japan, the last summer", "pal": "salmon", "hold": 4.5, "music": "unease", "sfx": "chime"},
+  {"id": "k1", "scene": "kurume", "music": "unease", "amb": ["night"], "lines": [
+   {"who": "hiroto", "text": "When I was a boy, there was a new star in the sky. It was not a star. It was an asteroid, the size of a mountain, and it was coming towards the Earth. Everyone called it the Hammer. Every year, it grew brighter."},
+   {"who": "dad", "text": "Hiroto. Pack your things. It's time."},
+   {"who": "speaker", "text": "Citizens of Kurume, please walk calmly to the bus stop. There will be trains to Kagoshima, and ships for everyone."},
+   {"who": "hiroto", "text": "Everyone came out of their houses with their suitcases, and bowed to each other under the summer stars. Dad carried old Mrs. Maeda's bag for her."},
+   {"who": "hirokid", "text": "Not far now, Granny. You'll see Michi in Kagoshima. They say there are seats for everyone."},
+   {"who": "dad", "text": "Remember this, Hiroto. Look at how we hold together. We are not each alone. We are all tied to one another, like threads of silk. One person is small. But together, we are strong."}
+  ]},
+  {"id": "k2", "scene": "camp", "music": "unease", "amb": ["wind"], "lines": [
+   {"who": "hiroto", "text": "In Kagoshima there was nowhere to stay, so we built little shelters out of suitcases and sheets, by the road to the spaceport. On the horizon, the silver escape ships gleamed in the sun."},
+   {"who": "hirokid", "text": "I'd like a window seat."},
+   {"who": "dad", "text": "Let the little ones have the windows. We must all give a little, to live together."},
+   {"who": "hiroto", "text": "We waited. One day. Two. Four. And people began to whisper that something was wrong with the ships."},
+   {"who": "dad", "text": "No. We do not repeat rumours. If everyone panics, people will get hurt. Look at how many of us there are. We keep our places, and remember the bigger picture."}
+  ]},
+  {"id": "m1", "scene": "skylight", "music": "letter", "amb": ["hum"], "lines": [
+   {"who": "hiroto", "text": "On the ship, the screen on my ceiling shows the stars streaming past, recorded by Mindy, who works in navigation. We pretend it is a skylight. Mindy is a singer. And, like me, she has no family left."},
+   {"who": "mindy", "text": "How do you say star, in Japanese?"},
+   {"who": "hiroto", "text": "Hoshi. We have come to be guests among the stars."},
+   {"who": "mindy", "text": "My big sister used to read me Japanese comic books, full of giant robots. I thought Japan must be so powerful. Robots everywhere, saving people."},
+   {"who": "hiroto", "text": "Let us not speak of sad things."}
+  ]},
+  {"id": "k3", "scene": "apology", "music": "sorrow", "amb": ["wind"], "lines": [
+   {"who": "pm", "text": "I am sorry. I have let you down."},
+   {"who": "hiroto", "text": "The rumours were true. The builders had taken the money, and the ships were not strong enough to fly. And the rest of the world had argued too long about who should pay, until it was too late."},
+   {"who": "hiroto", "text": "After the Prime Minister spoke, the crowd was silent. Then, slowly and quietly, everyone folded up their sheets, and went home."},
+   {"who": "mindy", "text": "They just went home? Maybe they'd given up."},
+   {"who": "hiroto", "text": "No. That is not how it was."}
+  ]},
+  {"id": "k4", "scene": "walk", "music": "lullaby", "amb": ["wind"], "lines": [
+   {"who": "dad", "text": "It's a fine evening. Let's go for a walk."},
+   {"who": "hiroto", "text": "The cicadas were singing, chirr, chirr, chirr, as loudly as ever, as if summer would never end. Dad told me an old poem by Bashō, about how nothing in the cicada's song tells you it will soon be over."},
+   {"who": "hiroto", "text": "Then he looked at the setting sun, and said another poem, very old, about how the last light of the day is the most beautiful light of all."},
+   {"who": "hirokid", "text": "It feels like a little kitten is licking the inside of my heart."},
+   {"who": "dad", "text": "Yes. That feeling has a name. Mono no aware. It means, everything passes. The sun, the dandelion, the cicada, the Hammer, and all of us. And knowing that is what makes each moment so beautiful."},
+   {"who": "hiroto", "text": "We walked on, our shadows touching. The Hammer hung right above us. And I was not afraid."}
+  ]},
+  {"id": "c3", "scene": "card", "kicker": "Chapter Three", "title": "The Tear", "sub": "one light, blinking out of time", "pal": "yellow", "hold": 4.5, "music": "unease", "sfx": "chime"},
+  {"id": "w1", "scene": "monitor", "music": "unease", "amb": ["hum"], "lines": [
+   {"who": "hiroto", "text": "My job is to watch a great grid of lights, like a giant Go board. Each one shows the pull on a part of the sail. They ripple in the same pattern, over and over, as familiar to me as Mindy's breathing when she sleeps."},
+   {"who": "hiroto", "text": "But today, one light in the bottom-left corner is blinking a tiny bit too fast."},
+   {"who": "mindy", "text": "I hadn't noticed. But you're right. We're drifting off course."}
+  ]},
+  {"id": "k5", "scene": "fukuoka", "music": "sorrow", "amb": ["city"], "lines": [
+   {"who": "hiroto", "text": "That winter, Mom took me to the city of Fukuoka, to go Christmas shopping, she said. Instead we went to a building with a big American flag. And there was a man named Dr. Hamilton, an old friend from her college days."},
+   {"who": "mom", "text": "The Americans have one ship, already in space. Dr. Hamilton designed it, and he may bring one person with him. Hiroto, it's your only chance."},
+   {"who": "hirokid", "text": "No! I'm not leaving!"},
+   {"who": "hiroto", "text": "Then the door opened, and Dad was standing there. Mom cried, and said sorry, again and again. And Dad hugged her, which I had never seen him do."},
+   {"who": "dad", "text": "You're not afraid, are you? Then it is all right for you to go. Thank you, for taking care of my son."},
+   {"who": "hiroto", "text": "He said a little poem, about a dandelion in the autumn wind, sending its seeds far away. Then he hugged me, quick and fierce, and told me to remember who I was. And they were gone."}
+  ]},
+  {"id": "w2", "scene": "meeting", "music": "unease", "amb": ["hum"], "lines": [
+   {"who": "hamilton", "text": "Something has torn a hole in the sail, hundreds of kilometres out. If we don't patch it, the tear will grow, and the sail will fold up, and we will drift forever. But no one can get out there in time."},
+   {"who": "hiroto", "text": "I can. I have watched those struts my whole life. I know the fastest path. Seventy-two hours."},
+   {"who": "mindy", "text": "Then we'll make it work. We never just give up."}
+  ]},
+  {"id": "c4", "scene": "card", "kicker": "Chapter Four", "title": "The Stone in the Gap", "sub": "seventy-two hours", "pal": "lilac", "hold": 4.5, "music": "storm", "sfx": "chime"},
+  {"id": "w3", "scene": "climb", "music": "storm", "amb": ["hum"], "lines": [
+   {"who": "hiroto", "text": "The second character in my name means, to soar. That's me, on the left side, clipped to the cable, with booster rockets on my back, climbing up and up towards the great silver sail."},
+   {"who": "hiroto", "text": "Mindy talks to me the whole way, to keep me awake. And when we run out of things to say, she sings."},
+   {"who": "mindy", "text": "We have come to be guests among the stars."},
+   {"who": "hiroto", "text": "After two days without sleep, I dreamed my father was walking beside me. When I woke, I had bumped my fuel tank against a beam. I grabbed it just in time."}
+  ]},
+  {"id": "w4", "scene": "hole", "music": "sorrow", "amb": ["hum"], "lines": [
+   {"who": "hiroto", "text": "At last I reached the hole. Through it, I could see the stars, which no one on the ship had seen for years. I laid the patch over the gap, and lit my torch. It began to melt into the sail."},
+   {"who": "mindy", "text": "It's working! You're a hero!"},
+   {"who": "hiroto", "text": "Then the torch sputtered, and went out. The tank I had bumped was leaking. The patch was only half done. The only fuel left was the fuel I needed to get home."},
+   {"who": "dad", "text": "One stone cannot be in two places, Hiroto. You have to choose."},
+   {"who": "hiroto", "text": "And in my mind, I saw everyone. Mom, and Mrs. Maeda, and all our neighbours, and everyone waiting in Kagoshima, and everyone on the Hopeful. All of them, looking at me."},
+   {"who": "hamilton", "text": "Hiroto. Thank you."},
+   {"who": "hiroto", "text": "I connected the torch to my own tank. The flame was bright and sharp, like a blade of light. And the sail was whole again."},
+   {"who": "mindy", "text": "Now come back. Please. We'll come and get you."},
+   {"who": "hiroto", "text": "You can't get here in time, my love. Let us not speak of sad things. I love you."},
+   {"who": "hiroto", "text": "Then I let go, and floated gently down, below the great sail. It turned away, and showed me the stars, all of them, in their full glory. And a kitten licked the inside of my heart."}
+  ]},
+  {"id": "w5", "scene": "goboard", "music": "letter", "amb": ["wind"], "lines": [
+   {"who": "hiroto", "text": "I place my stone in the gap. I lose the little group in the corner. But the main group is safe. Maybe one day, it will grow."},
+   {"who": "bobby", "text": "Maybe there are heroes in Go."},
+   {"who": "hiroto", "text": "Mindy, who kept me awake, is a hero. Dr. Hamilton, who built the ship. Mom, who let me go. And Dad, who showed me the way. One stone is not a hero. But all the stones together are."},
+   {"who": "dad", "text": "It's a beautiful day for a walk, isn't it?"},
+   {"who": "hiroto", "text": "And we walk together down the street, to remember every blade of grass, every drop of dew, every last ray of the setting sun."}
+  ], "hold": 4},
+  {"id": "end", "scene": "end_wes", "hold": 10, "music": "lullaby"}
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "meta": {"title": "The Man Who Ended History", "credit": "After the short story by Ken Liu", "scripts": ["wes.js", "../films/ended-history/scenes.js"], "captionFont": "Jost", "fps": 24, "gap": 0.5, "musicLevel": 0.48},
+ "cast": {
+  "akemi": {"voice": "af_kore:0.6+jf_alpha:0.4", "speed": 0.92},
+  "evan": {"voice": "am_liam:0.6+zm_yunxi:0.4", "speed": 0.95},
+  "sam": {"voice": "bf_emma", "speed": 0.98, "radio": true},
+  "lillian": {"voice": "af_nicole:0.6+zf_xiaoyi:0.4", "speed": 0.9, "shift": 0.96},
+  "prof": {"voice": "bm_george", "speed": 0.95},
+  "amb": {"voice": "jm_kumo", "speed": 0.95},
+  "host": {"voice": "af_bella", "speed": 1.08, "radio": true},
+  "grandpa": {"voice": "jm_kumo", "speed": 0.85, "shift": 0.94},
+  "voice1": {"voice": "am_eric", "speed": 1.0, "radio": true},
+  "voice2": {"voice": "af_jessica", "speed": 1.0, "radio": true}
+ },
+ "shots": [
+  {"id": "title", "scene": "title_eh", "hold": 8, "music": "cosmic", "sfx": "chime"},
+  {"id": "o1", "scene": "stars", "music": "cosmic", "amb": ["night"], "lines": [
+   {"who": "akemi", "text": "Every night, when you look up at the stars, you are bathing in time as well as light. The light from that star left it twenty years ago. If someone there had a powerful telescope, they could see Evan and me, as students, walking across Harvard Yard."},
+   {"who": "akemi", "text": "Everything that ever happened on Earth is still travelling outward, as a great sphere of light. Fly far enough away, and look back, and you could watch history happening, backwards."},
+   {"who": "akemi", "text": "But there is a catch. Once light is seen, it stops. It is gone. If you look, but you miss a moment, you can never go back and catch it again. That moment is erased from the universe, forever.", "sfx": "doors"}
+  ]},
+  {"id": "c1", "scene": "card", "kicker": "Part One", "title": "The Paulownia Tree", "sub": "Akemi Kirino, physicist", "pal": "pink", "hold": 4.5, "music": "lullaby", "sfx": "chime"},
+  {"id": "m1", "scene": "meet", "music": "lullaby", "amb": ["room"], "lines": [
+   {"who": "akemi", "text": "My name was the first thing Evan loved about me. A paulownia tree, alone in a field, bright and beautiful. My grandfather planted one on the day I was born. He told me it is the only tree on which a phoenix will land and rest."},
+   {"who": "evan", "text": "So. Have you found your phoenix yet?"},
+   {"who": "akemi", "text": "And then he asked me out. Evan was a historian of old Japan. I am a physicist. He told history to me not as a list of emperors and dates, but as a story about people. He made me proud to be Japanese. And so he made me love myself."}
+  ]},
+  {"id": "m2", "scene": "lab_eh", "music": "wonder", "amb": ["hum"], "lines": [
+   {"who": "akemi", "text": "At every moment, tiny particles are born in pairs. One flies off into space, riding the light. The other stays behind. And they are linked, no matter how far apart they go."},
+   {"who": "akemi", "text": "Measure the one that stayed, and you learn what its twin saw, far away, long ago. It was like placing a telescope anywhere in the past we chose. Your wedding day. Your first steps. The day you were born."},
+   {"who": "akemi", "text": "But each moment can only be measured once. After that, the particles are used up. The moment is gone, and no one can ever visit it again."},
+   {"who": "evan", "text": "Akemi. Do you know what this means? We could let people see what really happened. Not stories. Not guesses. The truth."}
+  ]},
+  {"id": "c2", "scene": "card", "kicker": "Part Two", "title": "Pingfang", "sub": "near the city of Harbin, northern China", "pal": "ice", "hold": 4.5, "music": "sorrow", "sfx": "chime"},
+  {"id": "p1", "scene": "field", "music": "sorrow", "amb": ["wind"], "lines": [
+   {"who": "sam", "text": "This is Samantha Paine, reporting from an empty field outside Harbin. During the Second World War, the Japanese army built a secret laboratory here, called Unit 731. Thousands of prisoners were brought here, and treated with terrible cruelty. None of them came home."},
+   {"who": "sam", "text": "At the end of the war, the buildings were burned, and the records were hidden. Today, there is little left to see. But Doctor Evan Wei wants to change that."},
+   {"who": "evan", "text": "The families of the people who were lost here are growing old. They deserve to know what happened. We cannot wait any longer."}
+  ]},
+  {"id": "p2", "scene": "machine", "music": "unease", "amb": ["hum"], "lines": [
+   {"who": "akemi", "text": "There was so much information, no computer could hold it. So we used the human brain. A person lies in the machine, and their own mind turns the flood of signals into sight, and sound, and memory. It is as though they are standing there, in that place, at that moment."},
+   {"who": "akemi", "text": "I wrote in a science journal that it was an illusion. How I regret that word now. People held on to it, and used it as a weapon."},
+   {"who": "akemi", "text": "Evan offered the trip to anyone whose family had been lost at Pingfang. Many came. Each of them could go back only once. And after they had seen it, that moment was gone, forever."}
+  ]},
+  {"id": "w1", "scene": "witness", "music": "letter", "amb": ["room"], "lines": [
+   {"who": "lillian", "text": "My name is Lillian. My aunt was taken to Pingfang when she was a young woman, and my father never saw her again. He never spoke of her. So I asked to go back."},
+   {"who": "lillian", "text": "I saw her. She was so thin, and so frightened. But when a girl in the next cell was crying, my aunt reached through the bars and held her hand, and sang to her, an old song from our village."},
+   {"who": "lillian", "text": "What I really want is for what I saw never to have happened. But no one can give me that. So I want her remembered. I want the world to know her name.", "hold": 1}
+  ]},
+  {"id": "c3", "scene": "card", "kicker": "Part Three", "title": "Who Owns the Past?", "sub": "an argument, everywhere at once", "pal": "yellow", "hold": 4.5, "music": "march", "sfx": "chime"},
+  {"id": "a1", "scene": "argue_eh", "music": "march", "amb": ["city"], "lines": [
+   {"who": "prof", "text": "Suddenly, the past was something you could visit, and so everyone wanted to own it. China said the past of Harbin belonged to China. Japan said that back then, Harbin was ruled by Japan, so it belonged to them. Lawyers argued about who owned yesterday."},
+   {"who": "voice1", "text": "It was a long time ago. Bad things happen in wars. Why stir it all up again?"},
+   {"who": "voice2", "text": "It's a trick. They're just dreams in a machine. You can't prove anything."},
+   {"who": "host", "text": "Tonight on Cross-Talk: the ambassador from Japan, and Doctor Evan Wei. Let's see some fireworks!"},
+   {"who": "amb", "text": "Japan has apologized for the war, many times. But stories are not evidence. I will not take your trip."},
+   {"who": "evan", "text": "The people who deny this are silencing the victims all over again. They are trying to kill them a second time, by erasing them from history."}
+  ]},
+  {"id": "a2", "scene": "tired", "music": "sorrow", "amb": ["room"], "lines": [
+   {"who": "akemi", "text": "The more stories Evan brought back, the louder the doubters became. They picked at tiny details, and called the families liars. Evan stopped sleeping. He stopped smiling."},
+   {"who": "akemi", "text": "At last, the governments of the world agreed to stop all the machines. No more trips. And by then, so many of the moments at Pingfang had been visited, and used up. Gone."},
+   {"who": "evan", "text": "I thought I was saving their story, Akemi. But I used it up. I erased it. And now, no one will ever be able to see it again."},
+   {"who": "akemi", "text": "Evan's heart was broken, and it never healed. Not long after, he died. I scattered his ashes from a small plane, over the sorghum fields of Manchuria."}
+  ]},
+  {"id": "c4", "scene": "card", "kicker": "Part Four", "title": "My Grandfather's Letter", "sub": "a secret Akemi kept", "pal": "lilac", "hold": 4.5, "music": "letter", "sfx": "chime"},
+  {"id": "g1", "scene": "grandpa", "music": "letter", "amb": ["room"], "lines": [
+   {"who": "akemi", "text": "There is something I never told Evan. My grandfather was a doctor. When I was little, he taught me to fold paper animals. His fingers were so clever. He was a surgeon."},
+   {"who": "akemi", "text": "I made only one trip myself. To Pingfang, in 1941. I found the office of a young doctor, tall and handsome, writing a letter home, in beautiful handwriting."},
+   {"who": "grandpa", "text": "My dear, all I can think of is you, and our baby girl, Naoko. I am sad to miss her first birthday. Everything I do here, I do for her future."},
+   {"who": "akemi", "text": "It was my grandfather. And Naoko was my mother. I had read that very letter as a little girl. Then he folded it, and went down the hall to his laboratory, to his work. And I saw that he was one of them."},
+   {"who": "akemi", "text": "He was not a monster. That would be too easy. A monster comes from another world, and has nothing to do with us. He was an ordinary man, who did terrible wrong. And he is part of me. I have to carry that, too."},
+   {"who": "akemi", "text": "I was afraid that if I told Evan, he would see something spoiled in me. So I kept silent. I locked away a part of myself from the man I loved. I regret it, now, every day."}
+  ]},
+  {"id": "e1", "scene": "stars_end", "music": "cosmic", "amb": ["night"], "lines": [
+   {"who": "akemi", "text": "Evan died believing that he had erased the truth for nothing. But he was wrong. The light from those days is still out there, travelling into the dark, as a great sphere of light. No one can catch all of it."},
+   {"who": "akemi", "text": "Look up at the stars. Somewhere out there, those moments of suffering, and of quiet courage, like a woman singing to a frightened girl, are still shining. They are our permanent record. The story we tell the future."},
+   {"who": "akemi", "text": "The truth is not delicate. It does not die when people deny it. The truth only dies when true stories go untold. So we must tell them."}
+  ], "hold": 4},
+  {"id": "end", "scene": "end_wes", "hold": 10, "music": "cosmic"}
+ ]
+}

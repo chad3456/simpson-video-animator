@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "title": "State Change", "credit": "After the short story by Ken Liu",
+    "scripts": ["wes.js", "../films/state-change/scenes.js"],
+    "captionFont": "Jost", "fps": 24, "gap": 0.45, "musicLevel": 0.5
+  },
+  "cast": {
+    "narr": {"voice": "bm_george", "speed": 0.93},
+    "rina": {"voice": "af_nicole", "speed": 0.92},
+    "jimmy": {"voice": "am_michael", "speed": 0.95},
+    "amy": {"voice": "af_bella", "speed": 1.0},
+    "doctor": {"voice": "bm_daniel", "speed": 0.9},
+    "cowork": {"voice": "af_sarah", "speed": 1.05},
+    "boy": {"voice": "am_puck", "speed": 1.0}
+  },
+  "shots": [
+    {"id": "title", "scene": "title_sc", "hold": 7, "music": "waltz", "sfx": "chime"},
+
+    {"id": "c1", "scene": "card", "kicker": "Part One", "title": "The Refrigerators", "sub": "seven of them, all humming", "pal": "ice", "hold": 4.5, "music": "waltz", "sfx": "chime"},
+    {"id": "r1", "scene": "fridges", "music": "waltz", "amb": ["hum"], "lines": [
+      {"who": "narr", "text": "Every night, before bed, Rina checked the refrigerators."},
+      {"who": "narr", "text": "Two in the kitchen. One in the living room, holding up the television. One in the bedroom, serving as a nightstand. A small one in the hallway. And in the bathroom, under the sink, a cooler, filled with fresh ice."},
+      {"who": "narr", "text": "Most of them were empty. Rina did not care about food. She cared about the freezers. She held each door open, felt the cold on her face, and shut it again when the motor began to hum.", "sfx": "fridge"},
+      {"who": "narr", "text": "When she was done, the whole apartment hummed, a low, steady chorus. To Rina, it was the sound of being safe."}]},
+    {"id": "r2", "scene": "bedroom_ice", "music": "lullaby", "amb": ["hum"], "lines": [
+      {"who": "narr", "text": "On her bedroom walls hung pictures of glaciers and icebergs, like photographs of old friends."},
+      {"who": "narr", "text": "Inside the refrigerator by her bed, in a little glass dish, sat an ice cube. Every time Rina looked at it, it seemed a little smaller."},
+      {"who": "narr", "text": "The ice cube was her soul."}], "hold": 1.5},
+
+    {"id": "c2", "scene": "card", "kicker": "Part Two", "title": "A Small Emergency", "sub": "the night Rina was born", "pal": "mint", "hold": 4.5, "music": "march", "sfx": "chime"},
+    {"id": "b1", "scene": "birth", "music": "march", "amb": ["hospital"], "lines": [
+      {"who": "narr", "text": "Everyone is born with a soul, and everyone's soul is a thing. A pebble. A spoon. A feather. The nurse almost missed Rina's."},
+      {"who": "narr", "text": "There, in a steel pan, sat an ice cube, the kind that clinks in glasses at parties. It was already beginning to melt.", "sfx": "clink"},
+      {"who": "narr", "text": "An emergency freezer was wheeled in at top speed, and the ice cube was packed safely away.", "sfx": "fridge"},
+      {"who": "doctor", "text": "I'm very sorry."},
+      {"who": "narr", "text": "Nobody quite knew what else to say. A soul has to stay close to its owner. And how long can anyone keep an ice cube from melting?"}], "hold": 1.0},
+
+    {"id": "c3", "scene": "card", "kicker": "Part Three", "title": "Other People's Souls", "sub": "from Rina's library", "pal": "pink", "hold": 4.5, "music": "baroque", "sfx": "chime"},
+    {"id": "l1", "scene": "book_millay", "music": "baroque", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "At night, Rina read biographies, to live for a while inside other lives."},
+      {"who": "narr", "text": "The poet Edna St. Vincent Millay was born with a candle. She lit it at both ends, and blazed. Everyone who met her was drawn to her, like moths."},
+      {"who": "narr", "text": "Her candle burned out much too soon. But every single day, she got to choose: shall I be brilliant today?"}]},
+    {"id": "l2", "scene": "book_eliot", "music": "baroque", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "The poet T. S. Eliot was born with a tin of coffee. He measured it out by the spoonful, very carefully, for years and years."},
+      {"who": "narr", "text": "When he did brew a cup, the whole room woke up, and listened to every word he said."}]},
+    {"id": "l3", "scene": "book_joan", "music": "baroque", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "Joan of Arc carried a branch of beech wood that smelled like the spring near her village. It made everyone around her brave, and good."},
+      {"who": "narr", "text": "And Cicero was born with a pebble. He practised speaking with it in his mouth, until he became the greatest speaker in Rome."},
+      {"who": "narr", "text": "Rina closed the book. To burn so brightly, she thought. Then she thought of her ice cube, alone in the dark, and turned out the light."}], "hold": 1.5},
+
+    {"id": "c4", "scene": "card", "kicker": "Part Four", "title": "The Office", "sub": "cubicle 14, next to the printers", "pal": "yellow", "hold": 4.5, "music": "tiny", "sfx": "chime"},
+    {"id": "o1", "scene": "office", "music": "tiny", "amb": ["office"], "lines": [
+      {"who": "narr", "text": "Rina worked downtown, in a tall building by the harbour. The big offices had windows on the water. In the middle were the cubicles, and in one of them, next to the humming printers, sat Rina."},
+      {"who": "narr", "text": "Every morning she hurried in, took her ice cube from a thermos full of ice, and tucked it into the little freezer under her desk. Then she sat, and waited for her heart to slow down.", "sfx": "fridge", "sfxAt": 6},
+      {"who": "narr", "text": "There was always a chill around her desk. People passed by every day. Hardly anyone knew her name. After a while, it felt too awkward to ask."}]},
+    {"id": "o2", "scene": "jimmy_arrives", "music": "waltz", "amb": ["office"], "lines": [
+      {"who": "narr", "text": "Then a new man arrived. His name was Jimmy. His shirt was a little out of date, and his office had one window, facing a wall."},
+      {"who": "narr", "text": "But Jimmy was the most comfortable person Rina had ever seen. He said only a few words, and people laughed, and felt a little cleverer themselves. Wherever he went, office doors stayed open."},
+      {"who": "jimmy", "text": "Hey. What's your name?"},
+      {"who": "rina", "text": "Joan. I mean, Rina."},
+      {"who": "jimmy", "text": "I asked around all morning, and nobody could tell me. So now I know something nobody else here knows."},
+      {"who": "narr", "text": "Rina wondered if someone had turned the air conditioning down. It didn't feel as cold as usual."},
+      {"who": "cowork", "text": "Jimmy! Come and see my holiday pictures!"}]},
+    {"id": "o3", "scene": "jimmy_eyes", "music": "lullaby", "amb": ["office"], "lines": [
+      {"who": "jimmy", "text": "I've never seen eyes your shade of blue. Like the sea, under a layer of ice."},
+      {"who": "narr", "text": "He said it plainly, the way you'd mention the weather. That was how Rina knew he meant it."},
+      {"who": "jimmy", "text": "Oh, Catullus. Which poem is your favourite?"},
+      {"who": "narr", "text": "Rina knew exactly. But the answer stuck in her throat, like an ice-cold pebble. Nothing came out at all."},
+      {"who": "jimmy", "text": "Sorry, Steve's waving at me. Catch you later."}], "hold": 1.0},
+
+    {"id": "c5", "scene": "card", "kicker": "Part Five", "title": "Amy", "sub": "who had half a box of matches left", "pal": "salmon", "hold": 4.5, "music": "baroque", "sfx": "chime"},
+    {"id": "a1", "scene": "amy_dorm", "music": "baroque", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "In college, Rina had shared a room with a girl called Amy. Amy's soul was a box of matches. By the time Rina met her, half of them were gone."},
+      {"who": "rina", "text": "Where did all the others go?"},
+      {"who": "amy", "text": "I lit them, silly. Come out dancing with me. Just once."}]},
+    {"id": "a2", "scene": "amy_party", "music": "waltz", "amb": ["city"], "lines": [
+      {"who": "narr", "text": "So Rina went, clutching her thermos the whole way. Amy put the ice cube in the freezer behind the counter, and Rina could not take her eyes off it."},
+      {"who": "amy", "text": "See this match? If you can make my friend laugh before it burns out, I'll dance with you all night.", "sfx": "match", "sfxAt": 1.5},
+      {"who": "amy", "text": "This is what I live for. All life is an experiment."},
+      {"who": "narr", "text": "Rina looked at the boy's crooked nose, and the little flame, and Amy's wild bright eyes. And she laughed."},
+      {"who": "amy", "text": "You have a lovely laugh, you know."},
+      {"who": "narr", "text": "Still, it was the last time Rina went out with Amy. After college, they lost touch."}], "hold": 1.0},
+
+    {"id": "c6", "scene": "card", "kicker": "Part Six", "title": "Wednesday", "sub": "a plan, carried out carefully", "pal": "ice", "hold": 4.5, "music": "march", "sfx": "chime"},
+    {"id": "w1", "scene": "plan", "music": "march", "amb": ["office"], "lines": [
+      {"who": "narr", "text": "From the papers coming out of the printers, Rina could tell that Jimmy would soon be moving upstairs. There was not much time."},
+      {"who": "narr", "text": "She bought a new dress over the weekend. Ice blue. She painted her nails to match her eyes. And she chose Wednesday, because nobody has much to talk about on a Wednesday."}]},
+    {"id": "w2", "scene": "walk", "music": "march", "amb": ["office"], "lines": [
+      {"who": "narr", "text": "After lunch, she took her ice cube out of the freezer, dropped it into a little chilled glass, took off her sweater, and began to walk.", "sfx": "clink"},
+      {"who": "narr", "text": "Everywhere she went, a chill came with her. Jokes fell flat. Conversations stopped. Everyone suddenly remembered some work they had to do. One by one, the office doors closed.", "sfx": "doors"},
+      {"who": "narr", "text": "At last, only one door stood open. Jimmy's. Rina set the glass down outside it, and went in."}], "hold": 1.0},
+    {"id": "w3", "scene": "jimmy_office", "music": "lullaby", "amb": ["room"], "lines": [
+      {"who": "rina", "text": "If you bring a good dinner with you, and plenty of it, and a pretty girl too. That one. That's my favourite."},
+      {"who": "jimmy", "text": "And wine, and salt, and every kind of laughter."},
+      {"who": "narr", "text": "On Jimmy's desk stood a salt shaker. Salt makes the plainest things taste wonderful, the way laughter does to talk. Rina understood that the salt was Jimmy's soul."},
+      {"who": "narr", "text": "And salt makes it harder for things to freeze."},
+      {"who": "narr", "text": "There was no pebble in her throat now. They talked, and laughed, all afternoon, and Rina did not count a single minute.", "sfx": "laugh"}]},
+    {"id": "w4", "scene": "melted", "music": "sorrow", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "When the sunlight turned red, she opened the door, and picked up the glass."},
+      {"who": "narr", "text": "She looked for a sliver of ice. Any sliver at all. There was only water. Clear, clean water."},
+      {"who": "narr", "text": "She waited for her heart to stop. She went back in, so that she could be looking at Jimmy when it did."}], "hold": 2.5},
+    {"id": "w5", "scene": "waves", "music": "home", "amb": ["sea"], "lines": [
+      {"who": "narr", "text": "But it didn't stop."},
+      {"who": "narr", "text": "Instead, she felt warm, and open. Something rushed into the coldest, quietest corners of her heart, and filled her ears with the sound of waves.", "sfx": "wave"},
+      {"who": "narr", "text": "She had so much to say to him, she thought she might never have time to read again."}], "hold": 2.0},
+
+    {"id": "c7", "scene": "card", "kicker": "Epilogue", "title": "A Letter from Amy", "sub": "postmarked by the sea", "pal": "salmon", "hold": 4.5, "music": "letter", "sfx": "chime"},
+    {"id": "e1", "scene": "amy_letter", "music": "letter", "amb": ["sea"], "lines": [
+      {"who": "amy", "letter": true, "text": "Dear Rina. You're wondering how many matches I have left. The good news is, none. The bad news is, none. And yet, here I am."},
+      {"who": "amy", "letter": true, "text": "I was so frightened of the last one that I couldn't strike it. Then one night, at a beach party, somebody borrowed it to light a birthday cake, while I was asleep. When I woke up, there was only the empty box, and a little crab had moved into it."},
+      {"who": "amy", "letter": true, "text": "All my life, I thought my soul was the matches. I never thought about the box. An empty box can hold anything. Buttons. Needles and thread. A spider you'd like to carry outside."},
+      {"who": "amy", "letter": true, "text": "That's how I feel now. Open. Ready for anything. Souls are tricky things, Rina. Sometimes they change state. I think you're ready for yours. Love, Amy."}], "hold": 3.0},
+    {"id": "end", "scene": "end_wes", "hold": 10, "music": "home"}
+  ]
+}

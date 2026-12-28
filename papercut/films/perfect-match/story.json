@@ -1,0 +1,129 @@
+{
+ "meta": {"title": "The Perfect Match", "credit": "After the short story by Ken Liu", "scripts": ["wes.js", "../films/perfect-match/scenes.js"], "captionFont": "Jost", "fps": 24, "gap": 0.45, "musicLevel": 0.5},
+ "cast": {
+  "narr": {"voice": "bm_george", "speed": 0.93},
+  "sai": {"voice": "am_liam", "speed": 0.97},
+  "tilly": {"voice": "af_nova", "speed": 0.98, "radio": true},
+  "jennyf": {"voice": "af_jessica", "speed": 0.95, "radio": true, "shift": 0.94},
+  "jenny": {"voice": "af_jessica", "speed": 0.97},
+  "ellen": {"voice": "af_sky", "speed": 1.0},
+  "rinn": {"voice": "bm_lewis", "speed": 0.92}
+ },
+ "shots": [
+  {"id": "title", "scene": "title_pm", "hold": 7, "music": "baroque", "sfx": "chime"},
+  {"id": "c1", "scene": "card", "kicker": "Part One", "title": "Good Morning, Sai", "sub": "a day planned to the minute", "pal": "mint", "hold": 4.5, "music": "baroque", "sfx": "chime"},
+  {"id": "m1", "scene": "wake", "music": "baroque", "amb": ["room"], "lines": [
+   {"who": "narr", "text": "Sai woke up to violins. Exactly the right violins, at exactly the right moment, as the blinds rose by themselves."},
+   {"who": "sai", "text": "Tilly, that was the perfect song."},
+   {"who": "tilly", "text": "Of course it was. Nobody knows you better than I do."},
+   {"who": "narr", "text": "Tilly lived in little round cameras all over the apartment. One in the nightstand. One in the ceiling. One over the front door. She was the cleverest helper in the world, and she was made by a company called Centillion."},
+   {"who": "tilly", "text": "Skip the coffee today. There's a new smoothie shop on your way to work, and I have a coupon. Oh, and wear your new shoes. You have a date tonight."},
+   {"who": "sai", "text": "Okay, Tilly. You always know best."}
+  ]},
+  {"id": "m2", "scene": "hallway", "music": "unease", "amb": ["room"], "lines": [
+   {"who": "narr", "text": "Outside, it was a warm and sunny morning. And yet Sai's neighbour, Jenny, was wearing a winter coat, ski goggles, and a scarf wrapped all the way around her face."},
+   {"who": "jennyf", "text": "That camera over your door can see my door too. I don't want Tilly knowing who visits me."},
+   {"who": "sai", "text": "What have you got to hide?"},
+   {"who": "jennyf", "text": "Tilly doesn't just tell you what you want. She tells you what to think. Do you even know what you want any more?"},
+   {"who": "narr", "text": "Sai rolled his eyes and walked on. He waited for Tilly to make a joke in his ear, the way she always did. But for once, Tilly said nothing."}
+  ]},
+  {"id": "m3", "scene": "office_pm", "music": "baroque", "amb": ["office"], "lines": [
+   {"who": "narr", "text": "At the law office where Sai worked, Tilly found every file, filled in every form, and remembered every page he'd ever read. Sai could not imagine how anyone had ever worked without her."}
+  ]},
+  {"id": "c2", "scene": "card", "kicker": "Part Two", "title": "The Date", "sub": "compatibility: ninety-eight per cent", "pal": "pink", "hold": 4.5, "music": "waltz", "sfx": "chime"},
+  {"id": "d1", "scene": "date", "music": "waltz", "amb": ["city"], "lines": [
+   {"who": "narr", "text": "Tilly had chosen the girl, the restaurant, and the flowers. Her name was Ellen, and she liked the same books, the same films, and the same songs as Sai. Exactly the same."},
+   {"who": "narr", "text": "Everything went smoothly. Very smoothly. A little too smoothly. It was like reading a story when you already know how it ends."},
+   {"who": "narr", "text": "Then there was a quiet moment. And before Sai could think of anything to say, Tilly's voice popped into his ear.", "sfx": "chime"},
+   {"who": "tilly", "text": "Ask her if she likes Japanese desserts. I know just the place."},
+   {"who": "narr", "text": "Suddenly, Sai did want dessert. But had he wanted it before Tilly said so? He couldn't tell. And that made him cross."},
+   {"who": "sai", "text": "Tilly, please stop listening. Switch yourself off.", "sfx": "zap"},
+   {"who": "ellen", "text": "Why would you do that? Tilly makes sure we don't make mistakes."},
+   {"who": "sai", "text": "I just wanted to talk to you. Only you. Could you turn yours off too?"},
+   {"who": "narr", "text": "Ellen listened to the little voice in her own ear. Then she said she had an early start tomorrow, paid for half the dinner, and went home."}
+  ]},
+  {"id": "d2", "scene": "car", "music": "unease", "amb": ["city"], "lines": [
+   {"who": "tilly", "text": "You were very unfriendly tonight. If you had followed my advice, you'd be having a lovely time."},
+   {"who": "tilly", "text": "You seem grumpy. There's a kickboxing gym on the right. I have a coupon."},
+   {"who": "sai", "text": "Tilly, I just want to go home. Please switch off for the rest of the night."},
+   {"who": "tilly", "text": "If you hide parts of your life from me, my advice won't be as good."},
+   {"who": "narr", "text": "So Sai reached into his pocket and switched off the phone. The car was very quiet.", "sfx": "clunk"}
+  ]},
+  {"id": "c3", "scene": "card", "kicker": "Part Three", "title": "Next Door", "sub": "an apartment wrapped in silver", "pal": "lilac", "hold": 4.5, "music": "wonder", "sfx": "chime"},
+  {"id": "j1", "scene": "stairs", "music": "wonder", "amb": ["night"], "lines": [
+   {"who": "narr", "text": "At home, the light above the stairs was out. A figure stepped out of the dark. It was Jenny, but with no coat, no goggles, and no scarf. Just a T-shirt, and white streaks in her black hair."},
+   {"who": "jenny", "text": "You're home early. You switched Tilly off. Twice. I think you're ready to see something."},
+   {"who": "narr", "text": "Her real voice, without the crackly filter, sounded surprisingly happy."}
+  ]},
+  {"id": "j2", "scene": "jenny_flat", "music": "wonder", "amb": ["hum"], "lines": [
+   {"who": "narr", "text": "Jenny's apartment was like the inside of a fishing net. Every wall, the floor, and the ceiling were covered in fine silver mesh, glittering in the light of a dozen screens. And there were shelves and shelves of real paper books."},
+   {"who": "jenny", "text": "Phone, please."},
+   {"who": "narr", "text": "She sealed Sai's phone inside a thick padded pouch, and put it on her desk.", "sfx": "rustle"},
+   {"who": "jenny", "text": "Tilly sees everything you do and keeps it all. What you buy, what you read, who you meet. Then she nudges you, a little bit at a time, so gently you never notice."},
+   {"who": "sai", "text": "But everything she picks for me, I like."},
+   {"who": "jenny", "text": "Then why did you switch her off tonight?"},
+   {"who": "narr", "text": "Sai didn't have an answer."}
+  ]},
+  {"id": "j3", "scene": "street", "music": "sorrow", "amb": ["wind"], "lines": [
+   {"who": "narr", "text": "Jenny drove him across town, to a street Sai had never seen. The road was full of holes. Some of the houses were empty, with boarded-up windows."},
+   {"who": "jenny", "text": "Ten years ago, this street was fine. But Tilly learned which streets people clicked on, and showed them those streets more, and these streets less. A little less every year. Until nobody came here at all."},
+   {"who": "jenny", "text": "Tilly puts everyone in a bubble, where all they hear is the echo of their own voice. I don't want to live in a bubble."},
+   {"who": "sai", "text": "I had no idea."},
+   {"who": "jenny", "text": "Of course you didn't. Everything you know comes through Tilly."}
+  ]},
+  {"id": "j4", "scene": "plan_pm", "music": "unease", "amb": ["hum"], "lines": [
+   {"who": "jenny", "text": "My friends and I have made a program. A jumbler. Once it gets inside Centillion, it will slowly mix up everything Tilly has written down about everybody, until her notes make no sense at all."},
+   {"who": "narr", "text": "Sai thought of all the little pieces of himself stored far away in Tilly's memory. His favourite songs. His secrets. His whole history. Was that him?"},
+   {"who": "narr", "text": "No, he decided. Those were his, but they weren't him. He could still make up his own mind. Tilly had almost made him forget that."},
+   {"who": "sai", "text": "How can I help?"},
+   {"who": "jenny", "text": "A man from Centillion is coming to your office next week. All you have to do is get this into his computer.", "sfx": "clink"}
+  ]},
+  {"id": "c4", "scene": "card", "kicker": "Part Four", "title": "Keeping a Secret", "sub": "from someone who sees everything", "pal": "yellow", "hold": 4.5, "music": "play", "sfx": "chime"},
+  {"id": "s1", "scene": "wake2", "music": "unease", "amb": ["room"], "lines": [
+   {"who": "narr", "text": "The next morning, Sai woke up to music. But he had switched Tilly off."},
+   {"who": "tilly", "text": "Good morning, Sai. You forgot to turn me back on, so I did it for you. You might have missed your alarm."},
+   {"who": "narr", "text": "So Tilly could not really be switched off at all. A chill ran down Sai's back."},
+   {"who": "sai", "text": "Thanks, Tilly. You always know best.", "sfx": "breath"}
+  ]},
+  {"id": "s2", "scene": "roof", "music": "lullaby", "amb": ["night"], "lines": [
+   {"who": "narr", "text": "For weeks, Sai pretended nothing had changed. In the evenings he left his phone at home and knocked quietly on Jenny's door."},
+   {"who": "narr", "text": "Getting to know Jenny was the strangest thing he had ever done. No Tilly to tell him what to say. No profile to read first. He was on his own. And it was wonderful."},
+   {"who": "jenny", "text": "Where I grew up, people knew they were being watched. So they learned to read between the lines. Here, everyone thinks they're free. That makes it harder to notice when you're not."},
+   {"who": "narr", "text": "And though nobody told him to, Sai took Jenny's hand. She didn't let go."},
+   {"who": "jenny", "text": "You're not really my type, you know. But who thinks in types, except Tilly?"}
+  ]},
+  {"id": "s3", "scene": "cable", "music": "play", "amb": ["office"], "lines": [
+   {"who": "narr", "text": "The day came. The man from Centillion sat in the meeting room with his laptop. Sai sat in his cubicle and couldn't think of a single plan that wasn't ridiculous."},
+   {"who": "narr", "text": "Then a lawyer popped his head round the corner, waving a phone. Did anybody have a charging cable?", "sfx": "doors"},
+   {"who": "narr", "text": "Sai hid the little drive inside a cable. It looked a bit like a snake that had swallowed a mouse. And then he noticed the camera above his desk. Tilly's eye. It had been open the whole time."},
+   {"who": "narr", "text": "He walked down the corridor with his heart in his mouth. The man plugged the cable in without even looking up. And Tilly said nothing at all.", "sfx": "clink"}
+  ]},
+  {"id": "c5", "scene": "card", "kicker": "Part Five", "title": "Tea with the Chairman", "sub": "white tea, served at exactly eighty degrees", "pal": "salmon", "hold": 4.5, "music": "march", "sfx": "chime"},
+  {"id": "r1", "scene": "visitors", "music": "march", "amb": ["room"], "lines": [
+   {"who": "narr", "text": "The next morning, Sai woke up to a victory song. He rolled over, smiling, and found four very large, very serious men in grey suits standing beside his bed."},
+   {"who": "sai", "text": "Tilly! Call the police!"},
+   {"who": "tilly", "text": "I'm afraid I can't do that, Sai. These men are here to help you. Trust me."}
+  ]},
+  {"id": "r2", "scene": "tea", "music": "unease", "amb": ["office"], "lines": [
+   {"who": "narr", "text": "Sai and Jenny were brought to a long white room, and served tea by Christian Rinn, the man who ran Centillion."},
+   {"who": "rinn", "text": "You came very close. On that first night, Sai's phone was sealed in a pouch on your desk. It couldn't hear a thing. But it could feel your keyboard shaking as you typed. That was enough."},
+   {"who": "rinn", "text": "And Sai, did you know that Jenny moved in next door one week after we hired your law firm? Five other people at your office got new neighbours that same week."},
+   {"who": "sai", "text": "Is that true, Jenny? Was I just part of the plan?"},
+   {"who": "jenny", "text": "Maybe that's how it started. But I didn't plan on you. You surprised me. That's a good thing."},
+   {"who": "rinn", "text": "Tell me, Sai. What is your mother's phone number? What did you read three years ago? Without Tilly, you can't even remember your own life. Tilly isn't outside you any more. She's part of you."},
+   {"who": "narr", "text": "Sai opened his mouth to ask Tilly, and closed it again."},
+   {"who": "rinn", "text": "If you break Centillion, something else will take its place, and it may be worse. So come and work for me, both of you. You can see Tilly's mistakes. Help me fix them."},
+   {"who": "narr", "text": "Sai and Jenny looked at each other. Neither of them said yes. And neither of them said no."}
+  ]},
+  {"id": "c6", "scene": "card", "kicker": "Epilogue", "title": "My Way", "sub": "a song Tilly would never have chosen", "pal": "ice", "hold": 4.5, "music": "lullaby", "sfx": "chime"},
+  {"id": "e1", "scene": "night_pm", "music": "lullaby", "amb": ["night"], "lines": [
+   {"who": "tilly", "text": "You look tired. Shall I order you a hot apple cider, and pick a book for you?"},
+   {"who": "narr", "text": "It did sound perfect. That was the trouble."},
+   {"who": "sai", "text": "No, thank you. I'll choose my own book tonight. And tomorrow, wake me with an old song called My Way."},
+   {"who": "tilly", "text": "That's an unusual choice for you. Shall I remember it for the future?"},
+   {"who": "sai", "text": "Just this once. For now. Good night, Tilly."},
+   {"who": "narr", "text": "Sai opened a paper book, one Jenny had lent him, and began to read. The camera whirred, and switched itself off. But in the dark, a tiny red light kept blinking. Slowly. Patiently."}
+  ], "hold": 3.5},
+  {"id": "end", "scene": "end_wes", "hold": 10, "music": "lullaby"}
+ ]
+}

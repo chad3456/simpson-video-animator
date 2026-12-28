@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "title": "The Bookmaking Habits of Select Species",
+    "credit": "After the short story by Ken Liu",
+    "scripts": ["wes.js", "../films/bookmaking-habits/scenes.js"],
+    "captionFont": "Jost", "fps": 24, "gap": 0.45, "musicLevel": 0.5
+  },
+  "cast": {
+    "narr": {"voice": "bm_george", "speed": 0.93},
+    "allatian": {"voice": "bf_isabella", "speed": 0.85, "shift": 1.15},
+    "scholar1": {"voice": "bm_lewis", "speed": 1.05},
+    "scholar2": {"voice": "bm_daniel", "speed": 1.05, "shift": 1.1},
+    "delegate": {"voice": "am_michael", "speed": 0.95}
+  },
+  "shots": [
+    {"id": "title", "scene": "title_wes", "hold": 8, "music": "baroque", "sfx": "chime"},
+    {"id": "hall", "scene": "hall", "music": "baroque", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "Nobody has ever finished counting the thinking species of the universe. The count will not hold still. Civilizations rise and fall, the way stars are born and burn out."},
+      {"who": "narr", "text": "Time eats everything."},
+      {"who": "narr", "text": "And yet, sooner or later, every one of them finds a way to put a thought somewhere it can outlive the thinker."},
+      {"who": "narr", "text": "Everyone makes books."}], "hold": 1.5},
+
+    {"id": "c1", "scene": "card", "kicker": "Exhibit One", "title": "The Allatians", "sub": "who write with their noses", "pal": "pink", "hold": 4.5, "music": "baroque", "sfx": "chime"},
+    {"id": "a1", "scene": "allatian_write", "music": "waltz", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "The Allatians are a musical people. They write by drawing a long, stiff nose across a tablet of soft wax. And they speak while they write, so the nose trembles, and cuts a wavy groove."},
+      {"who": "allatian", "text": "Dear Grandmother. The plums are ripe. I miss you terribly.", "sfx": "scratch"},
+      {"who": "narr", "text": "Wealthy Allatians fit a little golden nib to the tip of the nose. It is considered very elegant."}]},
+    {"id": "a2", "scene": "allatian_read", "music": "waltz", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "To read, an Allatian sets its nose back into the groove and pulls it gently along. The groove shakes the nose. A hollow in the skull makes the shaking louder. And out comes the writer's own voice."},
+      {"who": "allatian", "text": "Dear Grandmother. The plums are ripe. I miss you terribly.", "say": "Dear Grandmother. The plums are ripe. I miss you terribly."},
+      {"who": "narr", "text": "Not only the words. The pauses. The sighs. The hurry of a story told too fast. An Allatian book is a score and a recording, all at once."}]},
+    {"id": "a3", "scene": "allatian_vault", "music": "waltz", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "There is, of course, a problem. Every reading wears the groove down a little. Read a book enough times, and the voice is gone."},
+      {"who": "narr", "text": "So the finest Allatian books are locked away in vaults, behind very heavy doors, and almost nobody is allowed to read them.", "sfx": "clunk", "sfxAt": 4.5}]},
+    {"id": "a4", "scene": "allatian_scholars", "music": "baroque", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "Instead, once in a long while, a great book is played aloud at a ceremony. Scribes listen, and write down copies. Then other scribes copy the copies."},
+      {"who": "scholar1", "text": "My copy is the authentic one."},
+      {"who": "scholar2", "text": "Your copy has a cold in it."},
+      {"who": "narr", "text": "Allatian scholars spend their whole lives arguing over which copy sounds most like an original that no one alive has ever heard."}], "hold": 1.0},
+
+    {"id": "c2", "scene": "card", "kicker": "Exhibit Two", "title": "The Quatzoli", "sub": "who are their own books", "pal": "mint", "hold": 4.5, "music": "march", "sfx": "chime"},
+    {"id": "q1", "scene": "quatzoli_world", "music": "march", "amb": ["wind"], "lines": [
+      {"who": "narr", "text": "The Quatzoli are made of copper, and shaped like hourglasses. They live on a very hot world that circles three suns at once."},
+      {"who": "narr", "text": "A few times a day, a Quatzoli drinks some water, and sits down in a lake of lava until the water boils. The steam rises through its narrow waist, and turns its gears.", "sfx": "steam", "sfxAt": 5.5}]},
+    {"id": "q2", "scene": "quatzoli_section", "music": "march", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "When the steam cools, it trickles down again, through a stone deep inside. The stone is full of tiny channels. The way the water winds through them is the way a Quatzoli thinks.", "sfx": "drip"},
+      {"who": "narr", "text": "Over the years, old channels wear away, and things are forgotten. New channels open, and suddenly something makes sense. The newest thoughts are tiny stone icicles, still growing at the bottom."}]},
+    {"id": "q3", "scene": "quatzoli_child", "music": "waltz", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "When a Quatzoli builds a child in the forge, the very last thing it does is give the child a sliver of its own stone.", "sfx": "clink", "sfxAt": 4.5},
+      {"who": "narr", "text": "So every Quatzoli carries its ancestors' thoughts inside it, worn smooth by millions of years. The Quatzoli do not write books. They are books."}]},
+    {"id": "q4", "scene": "quatzoli_museum", "music": "sorrow", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "Long ago, some conquering peoples collected these stones, and put them in their museums, labelled simply: ancient books."},
+      {"who": "narr", "text": "They are still there, in glass cases. Dry. Waiting for a little water, so that they can be read again."}], "hold": 2.0},
+
+    {"id": "c3", "scene": "card", "kicker": "Exhibit Three", "title": "The Hesperoe", "sub": "who no longer write at all", "pal": "lilac", "hold": 4.5, "music": "march", "sfx": "chime"},
+    {"id": "h1", "scene": "hesperoe_forum", "music": "march", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "The Hesperoe never trusted writing. A book, said their philosophers, pretends to be a mind. But you cannot argue with it. It cannot answer back."},
+      {"who": "narr", "text": "So they preferred speeches, and debates. They were also extremely fond of war, which their philosophers explained was simply the most thorough way of testing an idea.", "sfx": "drum"}]},
+    {"id": "h2", "scene": "hesperoe_crystal", "music": "cosmic", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "Then, one day, they learned how to copy a mind. Now, as a great Hesperoe general or thinker lies dying, the whole mind is caught in a crystal, at the very last moment.", "sfx": "chime", "sfxAt": 6.5}]},
+    {"id": "h3", "scene": "hesperoe_maps", "music": "baroque", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "Then the mapmakers begin. Row upon row of them, charting every little current in that frozen mind, and calculating, very carefully, where each thought would have gone next.", "sfx": "pencil"},
+      {"who": "narr", "text": "It takes lifetimes. When the mapmakers die, their minds are caught in crystal, and charted too."},
+      {"who": "narr", "text": "So the Hesperoe have no need for books. Their great dead go on thinking, one careful calculation at a time."},
+      {"who": "narr", "text": "They have also become much less warlike, which their neighbours appreciate. Perhaps some books really are civilizing."}], "hold": 1.0},
+
+    {"id": "c4", "scene": "card", "kicker": "Exhibit Four", "title": "The Tull-Toks", "sub": "who read the stars", "pal": "blue", "hold": 4.5, "music": "cosmic", "sfx": "chime"},
+    {"id": "t1", "scene": "tulltok_stars", "music": "cosmic", "amb": [], "lines": [
+      {"who": "narr", "text": "The Tull-Toks are made of energy: long, glowing ribbons, strung out between the stars. A passing starship barely feels them."},
+      {"who": "narr", "text": "They say that everything can be read. A star is an epic, with sunspots for punctuation. A rocky planet is a short, hard poem. A gas giant rhymes."},
+      {"who": "narr", "text": "And a planet with life on it is the most complicated book of all, full of jokes that refer to themselves."}]},
+    {"id": "t2", "scene": "tulltok_blackhole", "music": "cosmic", "amb": [], "lines": [
+      {"who": "narr", "text": "But the greatest book, they say, is written around the edge of a black hole. When a Tull-Tok has read everything else, she drifts toward one."},
+      {"who": "narr", "text": "The nearer she falls, the more the book reveals. And to her friends, watching from far away, she seems to slow down, and slow down, and stop. She has forever to read it."},
+      {"who": "narr", "text": "No Tull-Tok has ever come back to confirm this. Many people suspect the Tull-Toks cannot read at all."}], "hold": 2.0},
+
+    {"id": "c5", "scene": "card", "kicker": "Exhibit Five", "title": "The Caru'ee", "sub": "who are very, very small", "pal": "yellow", "hold": 4.5, "music": "tiny", "sfx": "chime"},
+    {"id": "k1", "scene": "caruee_scope", "music": "tiny", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "Each Caru'ee is about the size of a full stop. They collect only one kind of book: the kind that nobody can read any more."},
+      {"who": "narr", "text": "From the people of Earth they received clay tablets in a forgotten script, bundles of knotted counting strings called quipus, and a box of old computer disks that nobody knew how to open."}]},
+    {"id": "k2", "scene": "caruee_city", "music": "tiny", "amb": ["city"], "lines": [
+      {"who": "narr", "text": "The Caru'ee do not try to read them. They build cities on them."},
+      {"who": "narr", "text": "The grooves of the tablets became avenues, lined with tiny rooms. Every knot in the strings became a market, and every market a thousand smaller knots, each one a little shop."}]},
+    {"id": "k3", "scene": "caruee_disco", "music": "waltz", "amb": [], "lines": [
+      {"who": "narr", "text": "The old disks became dance floors. At night they light up along the paths of long-forgotten data, and young Caru'ee dance across them, looking for love."}]},
+    {"id": "k4", "scene": "caruee_visit", "music": "baroque", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "When visitors from Earth peered at the market in the quipu, they found it busy with merchants: counting, trading, and keeping accounts."},
+      {"who": "delegate", "text": "My great-great-grandparents tied these strings. They were account books."},
+      {"who": "narr", "text": "And when the Quatzoli came to take back one of their ancestors' stones, they found it had become a little university, humming with new ideas. They left it exactly where it was."},
+      {"who": "narr", "text": "The Caru'ee, it seems, are reading all along. They simply don't know it."}], "hold": 1.5},
+
+    {"id": "ep", "scene": "hall_end", "music": "theme", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "Out in the deep, dark sea of the universe, thinking things glow like bubbles, rising toward a surface no one has seen, each leaving its own bright trail behind."},
+      {"who": "narr", "text": "Everyone makes books."}], "hold": 4.0},
+    {"id": "end", "scene": "end_wes", "hold": 10, "music": "theme"}
+  ]
+}

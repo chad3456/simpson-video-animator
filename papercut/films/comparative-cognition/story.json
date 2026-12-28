@@ -1,0 +1,398 @@
+{
+ "meta": {
+  "title": "Comparative Cognition",
+  "credit": "After the short story by Ken Liu",
+  "scripts": [
+   "wes.js",
+   "../films/comparative-cognition/scenes.js"
+  ],
+  "captionFont": "Jost",
+  "fps": 24,
+  "gap": 0.45,
+  "musicLevel": 0.5
+ },
+ "cast": {
+  "dad": {
+   "voice": "am_michael",
+   "speed": 0.9
+  },
+  "mom": {
+   "voice": "af_nicole",
+   "speed": 0.95
+  },
+  "girl": {
+   "voice": "af_sky",
+   "speed": 1.0,
+   "shift": 1.15
+  },
+  "grandma": {
+   "voice": "af_sarah",
+   "speed": 0.92
+  }
+ },
+ "shots": [
+  {
+   "id": "title",
+   "scene": "title_cc",
+   "hold": 8,
+   "music": "cosmic",
+   "sfx": "chime"
+  },
+  {
+   "id": "b1",
+   "scene": "bedside",
+   "music": "lullaby",
+   "amb": [
+    "night"
+   ],
+   "lines": [
+    {
+     "who": "dad",
+     "text": "My darling. You love long words, and twisty ideas, and pictures with too many things in them. So tonight, while the moon is half asleep and the stars are shining from very far away, I am going to read you a special book."
+    },
+    {
+     "who": "dad",
+     "text": "Your mother made it. It is a picture book about all the different ways a mind can work, out there among the stars. Snuggle down. Let's read."
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "scene": "card",
+   "kicker": "Plate One",
+   "title": "The Telosians",
+   "sub": "who never forget",
+   "pal": "yellow",
+   "hold": 4.5,
+   "music": "wonder",
+   "sfx": "chime"
+  },
+  {
+   "id": "t1",
+   "scene": "telos",
+   "music": "wonder",
+   "amb": [
+    "hum"
+   ],
+   "lines": [
+    {
+     "who": "dad",
+     "text": "On a lumpy planet shaped like a potato live the Telosians. They have long, hairy, segmented bodies, and stalky little feet that can taste the ground."
+    },
+    {
+     "who": "dad",
+     "text": "A Telosian remembers everything. Every sound, every smell, every word anyone ever said. They can stop a memory, zoom in, and look at it again and again, forever."
+    },
+    {
+     "who": "dad",
+     "text": "But that much remembering is too heavy for anyone. So every year, a new segment grows at the front, to hold the year that is coming. And an old segment falls off the back, and the oldest year is gone."
+    },
+    {
+     "who": "dad",
+     "text": "So the Telosians never forget. But they never really remember, either."
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "scene": "chocolate",
+   "music": "home",
+   "amb": [
+    "room"
+   ],
+   "lines": [
+    {
+     "who": "dad",
+     "text": "We are not like that. Do you remember the very first time you tasted chocolate? Of course not. You were tiny, in your high chair, and your mother put a little piece on your tongue."
+    },
+    {
+     "who": "mom",
+     "text": "Theobromine. That's the name of the stuff in chocolate. It means, the food of the gods."
+    },
+    {
+     "who": "dad",
+     "text": "Your eyes went wide. Your nose scrunched up at the bitterness. And then the sweetness came, and you melted, and we laughed and laughed."
+    },
+    {
+     "who": "dad",
+     "text": "I can't remember what she was wearing that day, or what we did after. I only remember the sunlight from the window, shining on her arm. A shining arm. Laughter. The food of the gods. That is how human memory works. We keep the little sparkling parts, and let the rest go."
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "scene": "card",
+   "kicker": "Plate Two",
+   "title": "The Esoptrons",
+   "sub": "who share everything",
+   "pal": "mint",
+   "hold": 4.5,
+   "music": "wonder",
+   "sfx": "chime"
+  },
+  {
+   "id": "e1",
+   "scene": "esoptron",
+   "music": "wonder",
+   "amb": [
+    "sea"
+   ],
+   "lines": [
+    {
+     "who": "dad",
+     "text": "In a warm, glowing sea drift the Esoptrons, round and see-through, like giant jellyfish, some as big as whales."
+    },
+    {
+     "who": "dad",
+     "text": "When two Esoptrons meet, they can join together, and a little tunnel opens between them. Through it, they swap all their memories. The happy ones are copied, so there is twice as much joy. The sad ones are spread between them, so each carries only half."
+    },
+    {
+     "who": "dad",
+     "text": "It is the deepest kind of understanding in the universe. But when they finally drift apart, they have become exactly the same. The very thing that drew them to each other, how different they were, is gone."
+    }
+   ]
+  },
+  {
+   "id": "f1",
+   "scene": "campfire",
+   "music": "letter",
+   "amb": [
+    "night"
+   ],
+   "lines": [
+    {
+     "who": "dad",
+     "text": "Your mother and I were very different. We met one summer night, at a campground high in the mountains. I was driving to a new job. She was camping, because she wanted to look at the stars."
+    },
+    {
+     "who": "dad",
+     "text": "We ate burned hot dogs, and walked under a sky so full of stars it looked like the inside of a geode."
+    },
+    {
+     "who": "mom",
+     "text": "I'm going there one day. Not to the Moon, not to Mars. Out there. I want to know how they think, whoever they are. The truth will be stranger than any fairy tale."
+    },
+    {
+     "who": "dad",
+     "text": "Aren't you afraid?"
+    }
+   ]
+  },
+  {
+   "id": "f2",
+   "scene": "boat",
+   "music": "storm",
+   "amb": [
+    "sea"
+   ],
+   "lines": [
+    {
+     "who": "mom",
+     "text": "When I was three, my family lived on a sailboat. Halfway across the Pacific, it sprang a leak. We had to jump into the water, in our life jackets, and wait."
+    },
+    {
+     "who": "mom",
+     "text": "That's my very first memory. My mom holding me, and saying, say goodbye to the boat. A plane found us the next day."
+    },
+    {
+     "who": "mom",
+     "text": "My parents gave me the best gift there is. They weren't afraid. And they bought another boat, and took me back out to sea. Earth is a boat too, you know. A boat in space."
+    },
+    {
+     "who": "dad",
+     "text": "For a moment, I could almost see the stars the way she saw them. And I fell in love."
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "scene": "card",
+   "kicker": "Plate Three",
+   "title": "The Tick-Tocks",
+   "sub": "whose thoughts are tiny stars",
+   "pal": "salmon",
+   "hold": 4.5,
+   "music": "cosmic",
+   "sfx": "chime"
+  },
+  {
+   "id": "k1",
+   "scene": "ticktock",
+   "music": "cosmic",
+   "amb": [
+    "hum"
+   ],
+   "lines": [
+    {
+     "who": "dad",
+     "text": "On a planet of bare rock, there are enormous, colourful patterns on the ground, each as big as a stadium. Swirls, and spirals, and curls, like giant handwriting. And every so often, a great plume of steam bursts up into the sky.",
+     "sfx": "steam"
+    },
+    {
+     "who": "dad",
+     "text": "Dig underneath, and you find the Tick-Tocks. They live in pockets of water deep in the rock, and their thoughts are tiny atoms sparking and splitting in the dark, like little stars sending ships to one another."
+    },
+    {
+     "who": "dad",
+     "text": "When their thinking gets very exciting, the water boils, and shoots up to the surface, and leaves those beautiful patterns behind. Then the water is gone, the sparks go quiet, and that generation ends."
+    },
+    {
+     "who": "dad",
+     "text": "Slowly, water trickles back in. A spark starts again. And a brand new generation wakes up, knowing nothing of the ones before, except for the pictures they left on the ground, for someone else to read."
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "scene": "lens",
+   "music": "wonder",
+   "amb": [
+    "room"
+   ],
+   "lines": [
+    {
+     "who": "dad",
+     "text": "One day, your mother came home glowing."
+    },
+    {
+     "who": "mom",
+     "text": "Do you know how a magnifying glass can gather sunlight into one bright little spot? The Sun can do that too, with its gravity. It bends the faint radio whispers from faraway worlds, and gathers them into one spot, very far out in space."
+    },
+    {
+     "who": "mom",
+     "text": "If someone waits at that spot, with a listening dish, they could hear voices from the other side of the galaxy. And answer. It's called the Focal Point. And they want me on the crew."
+    },
+    {
+     "who": "dad",
+     "text": "The trip would take more than a hundred years. The crew would sleep most of the way. They would never come back."
+    },
+    {
+     "who": "mom",
+     "text": "I'm going. And I want you both to come with me."
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "scene": "card",
+   "kicker": "Plate Four",
+   "title": "The Thereals",
+   "sub": "who never grow up",
+   "pal": "ice",
+   "hold": 4.5,
+   "music": "sorrow",
+   "sfx": "chime"
+  },
+  {
+   "id": "h1",
+   "scene": "thereal",
+   "music": "sorrow",
+   "amb": [
+    "hum"
+   ],
+   "lines": [
+    {
+     "who": "dad",
+     "text": "When the Thereals' star was about to explode, they built great ships, and filled them with children, and sent them away into the dark."
+    },
+    {
+     "who": "dad",
+     "text": "The ships could only speed up, never slow down. Faster, and faster, until, for the children inside, time almost stopped, while the universe outside rushed on and on."
+    },
+    {
+     "who": "dad",
+     "text": "They would never be hurt. Never have to say goodbye. Never have to make a hard choice. Their parents chose this, to keep them safe. All parents make choices for their children. Almost always, they think it is for the best."
+    }
+   ]
+  },
+  {
+   "id": "g1",
+   "scene": "deck",
+   "music": "sorrow",
+   "amb": [
+    "night"
+   ],
+   "lines": [
+    {
+     "who": "dad",
+     "text": "I thought she would change her mind. For me. For you. But the things that made me love her were the very things that would never change."
+    },
+    {
+     "who": "mom",
+     "text": "Love has many shapes. This is mine."
+    },
+    {
+     "who": "dad",
+     "text": "We argued for a long time about where you should live. In the end, you stayed with me. And then came the night you say you still remember. Your birthday. Chocolate cake, which you called teo-broom. And the three of us, out on the deck, looking up."
+    },
+    {
+     "who": "girl",
+     "text": "Mommy, did you really grow up on a boat? Was it scary?"
+    },
+    {
+     "who": "mom",
+     "text": "Not at all. We're all on a boat, sweetheart. Earth is a little raft in a sea of stars. But I was very sad when I had to say goodbye to my boat. It was home."
+    },
+    {
+     "who": "girl",
+     "text": "I don't want to say goodbye to my boat either."
+    },
+    {
+     "who": "dad",
+     "text": "She cried. And I cried. And so did you. She kissed you, before she left."
+    },
+    {
+     "who": "mom",
+     "text": "There are many ways to say I love you."
+    }
+   ]
+  },
+  {
+   "id": "z1",
+   "scene": "focal",
+   "music": "cosmic",
+   "amb": [
+    "hum"
+   ],
+   "lines": [
+    {
+     "who": "dad",
+     "text": "Your mother is asleep now, on the Focal Point, far past Pluto. She won't wake until you are a very old woman. Then she and her crew will listen. And they will send a message out into the dark."
+    },
+    {
+     "who": "dad",
+     "text": "Most of it will be numbers and logic. But at the very end, there will be a little bundle of memories. Whales leaping. A campfire. The smell of burned hot dogs. And the laugh of a little girl, tasting the food of the gods for the first time."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "scene": "bedside",
+   "music": "lullaby",
+   "amb": [
+    "night"
+   ],
+   "lines": [
+    {
+     "who": "dad",
+     "text": "That is why we read this book, my darling, the one she made for you before she left. It is a fairy tale that will grow as you grow. A letter home. A map of the places inside us no one has charted."
+    },
+    {
+     "who": "dad",
+     "text": "There are many ways to say I love you in this big, cold, quiet universe. As many as there are stars."
+    },
+    {
+     "who": "girl",
+     "text": "Goodnight, Mommy."
+    }
+   ],
+   "hold": 4
+  },
+  {
+   "id": "end",
+   "scene": "end_wes",
+   "hold": 10,
+   "music": "lullaby"
+  }
+ ]
+}

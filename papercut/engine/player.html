@@ -3,20 +3,22 @@
 @font-face { font-family: EBGaramond; src: url(../../anime/engine/fonts/EBGaramond.ttf); }
 @font-face { font-family: EBGaramondI; src: url(../../anime/engine/fonts/EBGaramond-Italic.ttf); }
 @font-face { font-family: Caveat; src: url(../../anime/engine/fonts/Caveat.ttf); }
+@font-face { font-family: Jost; src: url(fonts/Jost.ttf); }
 @font-face { font-family: MaShan; src: url(fonts/MaShanZheng-subset.ttf); }
 html,body { margin:0; background:#111; } canvas { display:block; margin:0 auto; max-width:100vw; }
 #bar { color:#ccc; font:14px sans-serif; text-align:center; padding:8px; }
 </style></head><body>
 <canvas id="c" width="1280" height="720"></canvas>
 <div id="bar"><button id="play">play</button> <input id="seek" type="range" min="0" max="1000" value="0" style="width:60%"> <span id="tm"></span></div>
-<script src="core.js"></script><script src="sets.js"></script><script src="scenes.js"></script><script src="film.js"></script>
+<script src="core.js"></script><script src="sets.js"></script><script src="film.js"></script>
 <script>
 (async () => {
   const q = new URLSearchParams(location.search), dir = q.get('film') || '../films/the-paper-menagerie';
-  await Promise.all(['24px EBGaramond', '24px EBGaramondI', '24px Caveat', '24px MaShan'].map(f => document.fonts.load(f, '爱儿子清明你好Aa')));
+  await Promise.all(['24px EBGaramond', '24px EBGaramondI', '24px Caveat', '24px MaShan', '24px Jost', '600 24px Jost'].map(f => document.fonts.load(f, '爱儿子清明你好Aa')));
   CTX = document.getElementById('c').getContext('2d');
   buildTextures();
   const dur = await loadFilm(dir); PCF.duration = dur;
+  for (const src of (FILM.story.meta.scripts || ['scenes.js'])) await new Promise((ok, bad) => { const el = document.createElement('script'); el.src = src; el.onload = ok; el.onerror = bad; document.head.appendChild(el); });
   window.__ready = true;
   if (q.get('render')) return;
   const audio = new Audio(dir + '/film.mp3'); let playing = false;

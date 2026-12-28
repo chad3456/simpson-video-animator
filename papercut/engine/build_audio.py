@@ -249,6 +249,112 @@ SFX = {"fold": sfx_fold, "crinkle": sfx_crinkle, "rustle": sfx_rustle, "breath":
        "flutter": sfx_flutter, "firecrackers": sfx_firecrackers, "train": A.sfx_train, "pencil": A.sfx_pencil}
 
 
+# ---- storybook-cinema cues: harpsichord, glockenspiel, pizzicato, snare ----
+def harpsi(m, vel=0.5, dur=0.9):
+    a = pluck(m, vel * 0.8, dur, 1.0).copy(); b = pluck(m + 12, vel * 0.35, dur * 0.7, 1.0); a[:len(b)] += b; return a
+def glock(m, vel=0.5, dur=1.6):
+    t = np.arange(int(dur * SR)) / SR; f = note_hz(m)
+    s = sum(np.sin(2 * np.pi * f * h * t) * a * np.exp(-t / d) for h, a, d in ((1, 1, 0.9), (2.76, 0.35, 0.25), (5.4, 0.15, 0.08)))
+    return s * np.minimum(1, t / 0.001) * vel * 0.2
+def snare(vel=0.4):
+    n = int(0.25 * SR); return _band(_noise(n, 77), 1500, 8000) * _env(n, 0.001, 0.06) * vel * 0.5
+G_MAJ = [(43, 55, 59, 62), (40, 52, 55, 59), (36, 52, 55, 60), (38, 54, 57, 62), (43, 55, 59, 62), (47, 54, 59, 62), (36, 52, 55, 60), (38, 54, 57, 62)]
+G_MEL = [(0, 74, 0.5), (0.5, 76, 0.5), (1, 78, 1), (2, 79, 0.5), (2.5, 78, 0.5), (3, 76, 1),
+         (4, 72, 0.5), (4.5, 74, 0.5), (5, 76, 1), (6, 74, 2),
+         (8, 71, 0.5), (8.5, 72, 0.5), (9, 74, 1), (10, 79, 1), (11, 78, 1),
+         (12, 76, 0.5), (12.5, 74, 0.5), (13, 72, 1), (14, 74, 2),
+         (16, 74, 0.5), (16.5, 76, 0.5), (17, 78, 1), (18, 79, 0.5), (18.5, 81, 0.5), (19, 83, 1),
+         (20, 84, 1), (21, 83, 0.5), (21.5, 81, 0.5), (22, 79, 2),
+         (24, 76, 1), (25, 78, 1), (26, 74, 1), (27, 72, 1), (28, 71, 1), (29, 69, 1), (30, 67, 2)]
+def _mel(out, t, i, beat, mel, inst, tr=0, bars=8):
+    for (b, m, ln) in mel:
+        if i % bars * 4 <= b < i % bars * 4 + 4: place(out, t + (b - i % bars * 4) * beat, inst(m + tr, ln * beat))
+def cue_baroque(total, seed=11):
+    def f(out, t, i, beat):
+        bass, *ch = G_MAJ[i % 8]
+        for j in range(8): place(out, t + j * beat / 2, harpsi((ch + [ch[0] + 12])[[0, 1, 2, 3, 2, 1, 2, 1][j]], 0.3, 0.7))
+        place(out, t, harpsi(bass, 0.45, 1.6)); place(out, t + 2 * beat, harpsi(bass + 7, 0.35, 1.2))
+        _mel(out, t, i, beat, G_MEL, lambda m, d: harpsi(m, 0.5, d + 0.4))
+        if i >= 8: _mel(out, t, i, beat, G_MEL, lambda m, d: glock(m + 12, 0.3, d + 1))
+    return reverb(_loop(total, 112, f), 0.22)
+def cue_waltz(total, seed=12):
+    beat = 60 / 132; bar = 3 * beat
+    out = np.zeros(int((total + 6) * SR)); t = 0.0; i = 0
+    while t < total:
+        bass, *ch = G_MAJ[i % 8]
+        place(out, t, pizz(bass, 0.6)); place(out, t + beat, pizz(ch[1], 0.35)); place(out, t + 2 * beat, pizz(ch[2], 0.35))
+        m = [79, 78, 76, 74, 76, 78, 81, 79][i % 8]; place(out, t, glock(m, 0.4, 1.4)); place(out, t + 2 * beat, glock(m - 3, 0.25, 1))
+        t += bar; i += 1
+    return reverb(out, 0.3)
+def cue_march(total, seed=13):
+    def f(out, t, i, beat):
+        bass, *ch = G_MAJ[i % 8]
+        for j in range(4): place(out, t + j * beat, pizz(bass if j % 2 == 0 else bass + 7, 0.5))
+        for j in range(8): place(out, t + j * beat / 2, snare(0.35 if j % 2 else 0.6))
+        _mel(out, t, i, beat, G_MEL, lambda m, d: glock(m, 0.45, d + 0.8), -12)
+    return reverb(_loop(total, 104, f), 0.2)
+def cue_cosmic(total, seed=14):
+    def f(out, t, i, beat):
+        bass, *ch = G_MAJ[(i * 5) % 8]
+        place(out, t, strings([bass, ch[0] + 12, ch[1] + 12, ch[2] + 12, ch[2] + 24], beat * 4.1, 0.6, att=2.5, bright=0.35))
+        for j in range(6): place(out, t + j * beat * 0.66, glock((ch + [ch[0] + 12, ch[1] + 12, ch[2] + 12])[(j * 2 + i) % 6] + 12, 0.18, 2))
+    return reverb(_loop(total, 54, f), 0.55)
+def cue_tiny(total, seed=15):
+    def f(out, t, i, beat):
+        bass, *ch = G_MAJ[i % 8]
+        for j in range(16): place(out, t + j * beat / 4, pizz((ch + [ch[0] + 12])[j % 4] + 12, 0.22))
+        place(out, t, pizz(bass, 0.5)); place(out, t + 2 * beat, pizz(bass + 7, 0.4))
+        _mel(out, t, i, beat, G_MEL, lambda m, d: glock(m + 12, 0.35, d + 0.6))
+    return reverb(_loop(total, 120, f), 0.2)
+CUES.update({"baroque": cue_baroque, "waltz": cue_waltz, "march": cue_march, "cosmic": cue_cosmic, "tiny": cue_tiny})
+def sfx_chime():
+    out = np.zeros(int(2.2 * SR)); place(out, 0, glock(84, 0.7, 2)); place(out, 0.16, glock(91, 0.6, 2)); return reverb(out, 0.3)
+def sfx_scratch():
+    n = int(2.5 * SR); t = np.arange(n) / SR
+    return _band(_noise(n, 81), 2000, 7000) * (0.5 + 0.5 * np.sin(2 * np.pi * 9 * t)) * 0.06
+def sfx_clunk():
+    out = np.zeros(int(1.5 * SR)); place(out, 0, A.sfx_thump(), 0.9); place(out, 0.08, _band(_noise(int(0.4 * SR), 82), 300, 2000) * _env(int(0.4 * SR), 0.002, 0.1) * 0.4); return reverb(out, 0.4)
+def sfx_steam():
+    n = int(2.0 * SR); return _band(_noise(n, 83), 2500, 9000) * _env(n, 0.05, 0.8) * 0.25
+def sfx_drip():
+    out = np.zeros(int(3 * SR))
+    for k in range(6):
+        n = int(0.12 * SR); tt = np.arange(n) / SR; place(out, k * 0.45, np.sin(2 * np.pi * (900 + 600 * tt / 0.12) * tt) * _env(n, 0.001, 0.03) * 0.25)
+    return reverb(out, 0.3)
+def sfx_clink(): return reverb(glock(96, 0.5, 1.0), 0.2)
+def sfx_drum():
+    out = np.zeros(int(2.5 * SR))
+    for k, at in enumerate((0, 0.5, 1.0, 1.25, 1.5)): place(out, at, drum(0.7, 60))
+    return reverb(out, 0.3)
+def sfx_fridge():
+    n = int(2.5 * SR); t = np.arange(n) / SR
+    return (np.sin(2 * np.pi * 60 * t) * 0.5 + np.sin(2 * np.pi * 120 * t) * 0.3) * np.minimum(1, t / 0.3) * np.clip((2.5 - t) / 0.6, 0, 1) * 0.06
+def sfx_match():
+    n = int(1.2 * SR); t = np.arange(n) / SR
+    return _band(_noise(n, 91), 1500, 8000) * _env(n, 0.005, 0.08) * 0.5 + _low(_noise(n, 92), 800) * np.minimum(1, t / 0.1) * np.exp(-t / 0.8) * 0.12
+def sfx_doors():
+    out = np.zeros(int(4 * SR))
+    for k in range(5): place(out, k * 0.7, A.sfx_thump(), 0.35)
+    return reverb(out, 0.3)
+def sfx_laugh():
+    out = np.zeros(int(3 * SR))
+    for k in range(9): n = int(0.12 * SR); tt = np.arange(n) / SR; place(out, 0.2 + k * 0.22 + (k > 4) * 0.5, _band(_noise(n, 93 + k), 300, 2500) * np.sin(np.pi * tt / 0.12) * 0.12)
+    return out
+def sfx_wave():
+    n = int(4 * SR); t = np.arange(n) / SR
+    return _low(_noise(n, 95), 1200) * np.sin(np.pi * t / 4) ** 2 * 0.3
+def amb_hum(n, seed=1):
+    t = np.arange(n) / SR
+    return (np.sin(2 * np.pi * 60 * t) * 0.5 + np.sin(2 * np.pi * 120 * t) * 0.25 + np.sin(2 * np.pi * 61.3 * t) * 0.3) * 0.02 + A.amb_room(n, seed)
+def amb_office(n, seed=2): return A.amb_room(n, seed) + amb_hum(n, seed) * 0.5 + _band(_noise(n, seed + 5), 400, 3000) * 0.006
+def amb_sea(n, seed=3):
+    t = np.arange(n) / SR
+    return _low(_noise(n, seed), 900) * (0.5 + 0.5 * np.sin(2 * np.pi * t / 7)) ** 2 * 0.08
+AMB.update({"hum": amb_hum, "office": amb_office, "sea": amb_sea})
+SFX.update({"fridge": sfx_fridge, "match": sfx_match, "doors": sfx_doors, "laugh": sfx_laugh, "wave": sfx_wave})
+SFX.update({"chime": sfx_chime, "scratch": sfx_scratch, "clunk": sfx_clunk, "steam": sfx_steam, "drip": sfx_drip, "clink": sfx_clink, "drum": sfx_drum})
+
+
 # ================= voices =================
 def speak(kokoro, text, who, cache_dir):
     voice, speed, lang = who["voice"], who.get("speed", 1.0), who.get("lang", "en-us")

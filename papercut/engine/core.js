@@ -223,6 +223,8 @@ function drawHead(ctx, B, L, o, f, t) {
   paint(ctx, P(key + 'earL', () => ell(-r * 0.98, cy + 3, r * 0.17, r * 0.24, 10)), L.skin, 1);
   paint(ctx, P(key + 'earR', () => ell(r * 0.98, cy + 3, r * 0.17, r * 0.24, 10)), L.skin, 1);
   hairFront(ctx, B, L, key, f);
+  if (L.hat === 'pillbox') { paint(ctx, P(key + 'hat', () => rrect(-r * 0.62, cy - r * 1.42, r * 1.24, r * 0.5, 4)), L.hatColor || '#8a2a3a', 2); paint(ctx, P(key + 'hatb', () => rect(-r * 0.66, cy - r * 1.0, r * 1.32, r * 0.1)), '#e8c45a', 1); }
+  if (L.hat === 'laurel') for (let i = 0; i < 7; i++) { const a = Math.PI + 0.25 + i / 6 * (Math.PI - 0.5); ctx.save(); ctx.translate(Math.cos(a) * r * 1.02, cy - r * 0.2 + Math.sin(a) * r * 1.0); ctx.rotate(a + Math.PI / 2); ctx.fillStyle = '#c9a43a'; ctx.beginPath(); ctx.ellipse(0, 0, r * 0.1, r * 0.22, 0.4, 0, TAU); ctx.fill(); ctx.restore(); }
   const lx = f * r * 0.16 + (o.lookX || 0) * r * 0.12, ly = cy + r * 0.05 + (o.lookY || 0) * r * 0.08;
   // blush
   ctx.fillStyle = 'rgba(232,120,110,0.28)';
@@ -249,6 +251,7 @@ function drawHead(ctx, B, L, o, f, t) {
     }
   }
   if (L.glasses) inked(ctx, c => { for (const sd of [-1, 1]) { c.moveTo(lx + sd * ex + r * 0.17, ly); c.arc(lx + sd * ex, ly, r * 0.17, 0, TAU); } c.moveTo(lx - ex + r * 0.17, ly); c.lineTo(lx + ex - r * 0.17, ly); }, '#4a3a30', 1.6);
+  if (L.mustache) { ctx.fillStyle = L.hair; ctx.beginPath(); ctx.ellipse(-r * 0.13 + f * r * 0.16, cy + r * 0.42, r * 0.16, r * 0.06, 0.2, 0, TAU); ctx.ellipse(r * 0.13 + f * r * 0.16, cy + r * 0.42, r * 0.16, r * 0.06, -0.2, 0, TAU); ctx.fill(); }
   // nose
   inked(ctx, c => { c.moveTo(lx + f * r * 0.02, ly + r * 0.1); c.quadraticCurveTo(lx + f * r * 0.12, ly + r * 0.26, lx, ly + r * 0.3); }, 'rgba(120,70,50,0.55)', 1.5);
   // mouth

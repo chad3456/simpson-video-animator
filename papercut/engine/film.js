@@ -27,7 +27,7 @@ function caption(ctx, T) {
   const a = clamp((T - ln.start + 0.1) / 0.25) * clamp((ln.end + 0.35 - T) / 0.25);
   const letter = j.letter;
   ctx.save(); ctx.globalAlpha = a;
-  ctx.font = letter ? '31px Caveat' : '25px EBGaramond'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  const cf = FILM.story.meta.captionFont || 'EBGaramond'; ctx.font = letter ? '31px Caveat' : (cf === 'Jost' ? '23px Jost' : '25px ' + cf); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   const lines = wrapText(ctx, txt, 960), lh = letter ? 33 : 31, h = lines.length * lh + 18, y0 = H - 30 - h;
   const w = Math.max(...lines.map(l => ctx.measureText(l).width)) + 44;
   ctx.fillStyle = letter ? 'rgba(244,236,216,0.9)' : 'rgba(250,244,232,0.86)';
@@ -48,10 +48,10 @@ function renderAt(T) {
   ctx.setTransform(1, 0, 0, 1, 0, 0);
   ctx.save(); ctx.globalCompositeOperation = 'soft-light'; ctx.globalAlpha = 0.55; ctx.drawImage(TEX.grain, 0, 0); ctx.restore();
   ctx.drawImage(TEX.vig, 0, 0);
-  if (json.scene !== 'title' && json.scene !== 'chapter' && json.scene !== 'end') caption(ctx, T);
+  if (!/^(title|chapter|end|card)/.test(json.scene)) caption(ctx, T);
   // transitions: chapter cards and the title wipe in with a torn paper edge; other cuts dip softly through cream paper
   const tin = T - sh.start, tout = sh.end - T;
-  const chap = json.scene === 'chapter' || json.scene === 'title' || json.scene === 'end';
+  const chap = /^(title|chapter|end|card)/.test(json.scene) && !FILM.story.meta.cutsOnly;
   if (chap && tin < 0.9 && k > 0) { const x = lerp(0, W + 80, easeIn(tin / 0.9)); ctx.save(); ctx.shadowColor = 'rgba(30,20,10,0.4)'; ctx.shadowBlur = 10; ctx.fillStyle = '#efe4cc'; const pts = [[x, -10]]; for (let y = 0; y <= H + 10; y += 18) pts.push([x + ((y / 18) % 2 ? 10 : -6), y]); pts.push([W + 200, H + 10], [W + 200, -10]); const p = new Path2D(); pts.forEach(([a, b], i) => i ? p.lineTo(a, b) : p.moveTo(a, b)); ctx.fill(p); ctx.restore(); }
   else if (tin < 0.45 && k > 0) { ctx.fillStyle = `rgba(239,228,204,${1 - tin / 0.45})`; ctx.fillRect(0, 0, W, H); }
   if (tout < 0.35 && k < shots.length - 1 && !chap) { ctx.fillStyle = `rgba(239,228,204,${1 - tout / 0.35})`; ctx.fillRect(0, 0, W, H); }

@@ -1,0 +1,98 @@
+{
+ "meta": {"title": "All the Flavors", "credit": "After the novella by Ken Liu", "scripts": ["wes.js", "../films/all-the-flavors/scenes.js"], "captionFont": "Jost", "fps": 24, "gap": 0.45, "musicLevel": 0.5},
+ "cast": {
+  "narr": {"voice": "bm_lewis", "speed": 0.92},
+  "lily": {"voice": "af_sky", "speed": 1.02, "shift": 1.14},
+  "logan": {"voice": "am_onyx:0.65+zm_yunjian:0.35", "speed": 0.86, "shift": 0.94},
+  "jack": {"voice": "am_adam", "speed": 0.95},
+  "elsie": {"voice": "bf_alice", "speed": 0.98},
+  "ahyan": {"voice": "am_puck:0.6+zm_yunxi:0.4", "speed": 1.0},
+  "obee": {"voice": "am_fenrir", "speed": 1.0, "shift": 1.06},
+  "sheriff": {"voice": "am_michael", "speed": 0.95},
+  "judge": {"voice": "am_santa", "speed": 0.92}
+ },
+ "shots": [
+  {"id": "title", "scene": "title_af", "hold": 8, "music": "march", "sfx": "drum"},
+  {"id": "c1", "scene": "card", "kicker": "Chapter One", "title": "Idaho City, 1865", "sub": "after the Great Fire", "pal": "yellow", "hold": 4.5, "music": "march", "sfx": "chime"},
+  {"id": "a1", "scene": "town", "music": "march", "amb": ["wind"], "lines": [
+   {"who": "narr", "text": "In the spring of 1865, a great fire burned down half of Idaho City, a gold-mining town high in the Rocky Mountains. Twenty-four saloons, eight hotels, seven bakeries, and thirty-six shops, all gone in one night."},
+   {"who": "narr", "text": "So when twenty-seven tired Chinese miners walked into town a few weeks later, with bamboo poles across their shoulders, the townsfolk were glad of anyone who could pay rent."},
+   {"who": "narr", "text": "Lily Seaver's father rented them two little houses on Placer Street. And from her window, Lily watched them."}
+  ]},
+  {"id": "a2", "scene": "porch", "music": "village", "amb": ["night"], "lines": [
+   {"who": "narr", "text": "The Chinese miners made a glorious racket. Gongs and cymbals and clappers, and a two-stringed fiddle that wailed so high and sweet that Lily felt she could float."},
+   {"who": "narr", "text": "And at dusk, the biggest of them, a man more than six feet tall, with a red face and a great black beard down to his chest, would play a pear-shaped lute, and sing, while the others sat around him and listened."},
+   {"who": "elsie", "text": "Close that door, Liliane. Heaven knows what those heathens are singing about."},
+   {"who": "jack", "text": "Fourteen dollars a week in rent, Elsie. They're entitled to their music. And whatever they're cooking over there, I want some."},
+   {"who": "narr", "text": "His name sounded like Lao Guan. But Lily's father couldn't say it, and so in the Seaver house, he became Logan."}
+  ]},
+  {"id": "a3", "scene": "garden", "music": "play", "amb": ["wind"], "lines": [
+   {"who": "narr", "text": "Behind the houses, the miners planted a vegetable garden: cucumbers, green onions, squash, string beans, bitter melons. One morning, Lily climbed the fence."},
+   {"who": "logan", "text": "Good morning, little one. You must be the girl who watches us from the window."},
+   {"who": "lily", "text": "I'm Lily. What were you singing about, last night?"},
+   {"who": "logan", "text": "About a man named Guan Yu, a long time ago. Sit. Have some watermelon seeds. It's a long story, and I like to eat while I talk."}
+  ]},
+  {"id": "c2", "scene": "card", "kicker": "Chapter Two", "title": "The Story of Guan Yu", "sub": "told with watermelon seeds", "pal": "salmon", "hold": 4.5, "music": "village", "sfx": "chime"},
+  {"id": "g1", "scene": "weiqi", "music": "village", "amb": ["wind"], "lines": [
+   {"who": "logan", "text": "Guan Yu was a farmer's boy, from the dry northwest of China, tall and red-faced. His father taught him a game called wei qi, with black and white stones on a board of lines."},
+   {"who": "lily", "text": "We can play with seeds! Lotus seeds for white, and watermelon seeds for black."},
+   {"who": "logan", "text": "I like your way better. You can eat the pieces. In a week, the boy could beat his father. In a month, he could beat him even with five stones' head start."},
+   {"who": "logan", "text": "And at dinner his father would give him a little sip of plum wine, sweet on the tongue and hot in the throat, and say: sweet, sour, bitter, hot and salty. All the flavors in balance. That is a good life."}
+  ]},
+  {"id": "g2", "scene": "peach", "music": "baroque", "amb": ["wind"], "lines": [
+   {"who": "logan", "text": "When he grew up, the land was full of trouble. Bad lords, empty harvests, unfair taxes. So Guan Yu met two other men in a peach orchard in bloom. Liu Bei, who was wise, and Zhang Fei, who was loud and brave."},
+   {"who": "logan", "text": "Under the pink blossoms, they swore to be brothers forever, and to help the people. That is the Oath of the Peach Orchard. And Guan Yu kept it all his life."},
+   {"who": "lily", "text": "Did he win every battle?"},
+   {"who": "logan", "text": "No. Nobody does. One day his army was surrounded, and he told his brother to escape and live. And he stayed behind, so the others could go home."},
+   {"who": "lily", "text": "Oh. That's not the ending I wanted."},
+   {"who": "logan", "text": "Aren't you going to ask me what happened next? The enemy looked for him afterwards, everywhere. And he was gone. Vanished. Some say he walked out of the story, and he is still wandering the world, looking for a place where people are brave and true."}
+  ]},
+  {"id": "c3", "scene": "card", "kicker": "Chapter Three", "title": "The Missouri Boys", "sub": "two bad men and a bag of gold", "pal": "ice", "hold": 4.5, "music": "unease", "sfx": "chime"},
+  {"id": "b1", "scene": "creek", "music": "storm", "amb": ["wind"], "lines": [
+   {"who": "narr", "text": "Everyone in town knew about the Missouri Boys, Obee and Crick. People whispered that they had started the Great Fire. But nobody had seen it, so nobody could prove it."},
+   {"who": "narr", "text": "One afternoon, Lily was at the miners' camp by the creek, watching them wash gold from the gravel, when the Missouri Boys rode in with their pistols out."},
+   {"who": "obee", "text": "Hand over that gold dust, Chinamen, and nobody gets hurt."},
+   {"who": "narr", "text": "Logan stepped in front of Lily. Obee fired. The bullet struck Logan in the shoulder. And Logan did not even stumble.", "sfx": "crash"},
+   {"who": "narr", "text": "He roared like thunder, and charged, and threw Crick so hard into the creek that the outlaw lay still in the water. Obee dropped his gun, and ran. And Logan looked at Lily, and somehow, she was not afraid at all.", "sfx": "splash"}
+  ]},
+  {"id": "b2", "scene": "kitchen_af", "music": "letter", "amb": ["night"], "lines": [
+   {"who": "lily", "text": "Dad, Obee shot first. I saw it. Logan was only protecting us."},
+   {"who": "jack", "text": "I believe you, Nugget. You're an imaginative girl, but you're not a liar. The trouble is, out here, people may not want to believe a Chinese man over a white one."},
+   {"who": "narr", "text": "Less than a day later, with a shoulder that should have kept him in bed for a month, Logan was back working in his garden, humming."}
+  ]},
+  {"id": "c4", "scene": "card", "kicker": "Chapter Four", "title": "All the Flavors", "sub": "a feast on Placer Street", "pal": "pink", "hold": 4.5, "music": "waltz", "sfx": "chime"},
+  {"id": "f1", "scene": "feast", "music": "waltz", "amb": ["room"], "lines": [
+   {"who": "narr", "text": "To thank the town, the miners held a feast. Ah Yan, who ran the laundry, rolled out jars of sweet bamboo shoots. Logan cooked, his wok hissing, his cleaver going chop, chop, chop like a drum."},
+   {"who": "ahyan", "text": "Try this one. Sour. And this one, bitter melon. And this, careful, very hot!"},
+   {"who": "jack", "text": "Elsie, you have to taste this. I have never eaten anything like it in my life."},
+   {"who": "elsie", "text": "Well. I suppose it isn't so very bad."},
+   {"who": "narr", "text": "Even Lily's mother smiled. And for one evening, the whole of Placer Street ate and laughed and danced together, miners and shopkeepers, Chinese and American."},
+   {"who": "narr", "text": "Then the music stopped. The sheriff stood in the doorway, with his hat in his hands, looking ashamed. And behind him, skulking in the dark, was Obee."},
+   {"who": "sheriff", "text": "Sorry, folks. This isn't my idea. Logan, Obee says you attacked him and his friend. I have to arrest you."}
+  ]},
+  {"id": "c5", "scene": "card", "kicker": "Chapter Five", "title": "The Trial", "sub": "the Honorable Emmett Hayworth, presiding", "pal": "mint", "hold": 4.5, "music": "march", "sfx": "chime"},
+  {"id": "t1", "scene": "court", "music": "march", "amb": ["room"], "lines": [
+   {"who": "narr", "text": "The judge was Emmett Hayworth, a large man who had once won the county pie-eating contest three years in a row. In California, a Chinese person was not allowed to speak in court against a white man. But this was not California."},
+   {"who": "judge", "text": "The accused has the right to a fair hearing. He'll swear on the Bible, our way. And Mr. Obee will swear the Chinese way. That's only fair."},
+   {"who": "narr", "text": "Lily told the jury what she saw. She was terrified. But she told herself it was just like telling a story, the way Logan did, except that every word was true. When she finished, half the courtroom clapped."},
+   {"who": "ahyan", "text": "For the Chinese oath, you clasp his hand, and look him in the eye, and swear you're telling the truth."},
+   {"who": "narr", "text": "Logan stretched out his great hand. Obee reached for it, slowly, shaking. And Logan gave a low growl, deep in his throat."},
+   {"who": "obee", "text": "He's going to crush me! I won't! I won't do it!"},
+   {"who": "narr", "text": "Obee squealed and ran out of the courtroom, and everyone, even the judge, laughed until they cried.", "sfx": "laugh"},
+   {"who": "judge", "text": "Order! Order. Well. I believe that settles it."}
+  ]},
+  {"id": "e1", "scene": "home_af", "music": "home", "amb": ["night"], "lines": [
+   {"who": "lily", "text": "Now you're free, will you go back to China?"},
+   {"who": "logan", "text": "I'm going home."},
+   {"who": "narr", "text": "Lily's heart sank."},
+   {"who": "logan", "text": "But I'd like a house of my own, instead of always renting. Maybe your father can help me build one. This is home, Lily. Here I've found all the flavors of the world. Sweet and bitter, wild and peaceful. The taste of America."},
+   {"who": "lily", "text": "Will you tell me another story?"},
+   {"who": "logan", "text": "From now on, no more stories about China. I'll tell you how I became an American. It begins like this. When a band of tired Chinese miners walked into Idaho City, with bamboo poles across their shoulders..."}
+  ]},
+  {"id": "x1", "scene": "epilogue", "music": "letter", "amb": ["wind"], "lines": [
+   {"who": "narr", "text": "In 1870, more than one in four people in Idaho Territory were Chinese. Many wanted to stay, and become Americans. But soon, unfair new laws kept their families from joining them, and kept new people from coming."},
+   {"who": "narr", "text": "Still, to this day, some of the old mining towns of Idaho celebrate Chinese New Year, to remember the people who lived there, and cooked, and sang, and told their stories."}
+  ], "hold": 3},
+  {"id": "end", "scene": "end_wes", "hold": 10, "music": "home"}
+ ]
+}
