@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "title": "The Paper Menagerie",
+    "subtitle": "a paper-cut story for children",
+    "credit": "Retold from the short story by Ken Liu (2011)",
+    "fps": 24, "gap": 0.5, "musicLevel": 0.5
+  },
+  "cast": {
+    "narr":   {"voice": "bf_emma", "speed": 0.9},
+    "mom":    {"voice": "af_heart:0.55+zf_xiaoxiao:0.45", "speed": 0.86},
+    "momzh":  {"voice": "zf_xiaoxiao", "speed": 0.82, "lang": "cmn"},
+    "jackkid":{"voice": "af_sky", "speed": 1.0},
+    "jack":   {"voice": "am_michael", "speed": 0.92},
+    "jackzh": {"voice": "am_michael", "speed": 0.8, "lang": "cmn"},
+    "dad":    {"voice": "am_fenrir", "speed": 0.9},
+    "mark":   {"voice": "am_puck", "speed": 0.92, "shift": 1.22},
+    "toy":    {"voice": "am_echo", "speed": 1.05, "radio": true},
+    "nb1":    {"voice": "bf_alice", "speed": 0.95},
+    "nb2":    {"voice": "af_sarah", "speed": 0.95},
+    "woman":  {"voice": "bf_isabella", "speed": 0.88}
+  },
+  "shots": [
+    {"id": "title", "scene": "title", "hold": 7.5, "music": "theme", "sfx": "rustle"},
+
+    {"id": "c1", "scene": "chapter", "text": "One", "title": "A Tiger Made of Wrapping Paper", "hold": 4, "music": "theme"},
+    {"id": "s1", "scene": "night_house", "music": "lullaby", "amb": ["night"], "lines": [
+      {"who": "narr", "text": "Once, in a small yellow house in Connecticut, there lived a little boy named Jack. And one night, Jack could not stop crying."}]},
+    {"id": "s2", "scene": "kitchen_night", "music": "lullaby", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "His father tried, and tried, and finally gave up and went to bed. But his mother carried him into the kitchen, and sat him at the table."},
+      {"who": "narr", "text": "On top of the fridge she kept a tall stack of wrapping paper. Every Christmas she opened presents slowly, slowly, so the paper would never tear. And she saved every sheet."}]},
+    {"id": "s3", "scene": "fold", "music": "lullaby", "amb": ["room"], "lines": [
+      {"who": "momzh", "text": "看，看。", "cap": "Kàn, kàn. Look, look.", "sfx": "fold"},
+      {"who": "narr", "text": "She folded. She pleated, and tucked, and rolled, and twisted, until the paper disappeared between her hands.", "sfx": "fold"},
+      {"who": "narr", "text": "Then she lifted it to her lips, and blew into it, gently, like a balloon.", "sfx": "breath", "sfxAt": 4.2}], "hold": 1.0},
+    {"id": "s4", "scene": "tiger_born", "music": "wonder", "amb": ["room"], "lines": [
+      {"who": "momzh", "text": "老虎。", "cap": "Lǎohǔ. Tiger."},
+      {"who": "narr", "text": "And there on the table stood a tiger, no bigger than two fists. His stripes were little red candy canes, and tiny green Christmas trees."},
+      {"who": "narr", "text": "His tail twitched. He crouched. And he pounced at Jack's finger.", "sfx": "growl", "sfxAt": 3.6},
+      {"who": "narr", "text": "Jack laughed so hard, he forgot why he had been crying.", "sfx": "purr"},
+      {"who": "momzh", "text": "这叫折纸。", "cap": "Zhè jiào zhézhǐ. This is called zhezhi: folded paper."},
+      {"who": "narr", "text": "But Mama's paper was not like other paper. She breathed her own breath into it, and so it lived, a little, with her life. That was her magic."}]},
+
+    {"id": "c2", "scene": "chapter", "text": "Two", "title": "The Menagerie", "hold": 4, "music": "play"},
+    {"id": "s5", "scene": "menagerie", "music": "play", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "Soon there was a whole paper menagerie. A goat. A deer. A water buffalo with a very serious face."},
+      {"who": "narr", "text": "They raced around the living room, and Laohu chased them, growling his rustly little growl. When he caught one, he squashed it flat, and Jack would blow it full of air again, so the game could go on.", "sfx": "growl", "sfxAt": 2.5}]},
+    {"id": "s6", "scene": "soy", "music": "play", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "Not every adventure ended well. One night at dinner, the water buffalo jumped right into a dish of soy sauce, because water buffalo love to wallow.", "sfx": "splash", "sfxAt": 3.2},
+      {"who": "narr", "text": "His legs went soft and dark, and wobbly. So Mama dried him in the sun, and wrapped his legs in clear plastic, so he could wallow whenever he liked. Just not in soy sauce."}]},
+    {"id": "s7", "scene": "shark", "music": "play", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "Then Jack saw a show about sharks, and of course, he wanted one. A paper shark swims beautifully, for a little while.", "sfx": "splash"},
+      {"who": "narr", "text": "Then he grows soggy. He sinks. And slowly, slowly, he comes undone."},
+      {"who": "narr", "text": "Laohu rested his chin on the edge of the sink, and gave a low, sad growl, as if to say: you should have known better."}]},
+    {"id": "s8", "scene": "fishbowl", "music": "wonder", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "So Mama folded a new shark, out of shiny tinfoil. And he lived happily in a goldfish bowl, chasing the goldfish round and round."},
+      {"who": "narr", "text": "Laohu liked to press his face against the glass, so that from the other side, his eyes looked as big as teacups."}]},
+    {"id": "s9", "scene": "family", "music": "lullaby", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "Mama had come from very far away, from a village on the other side of the ocean. She knew only a few words of English."},
+      {"who": "narr", "text": "Jack's father was a kind, quiet man. And when the two of them could not find the words for each other, little Jack would help."},
+      {"who": "jackkid", "text": "Daddy says, the soup is the best soup in the world!"},
+      {"who": "narr", "text": "And Mama would laugh, and cover her mouth with her hand."}]},
+
+    {"id": "c3", "scene": "chapter", "text": "Three", "title": "Cheap Paper", "hold": 4, "music": "unease"},
+    {"id": "s10", "scene": "neighbors", "music": "unease", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "When Jack was ten, the family moved to a new house across town. Two neighbors came to say hello. They smiled with their mouths, and whispered behind their hands."},
+      {"who": "nb1", "text": "He doesn't look like either of them, does he?"},
+      {"who": "nb2", "text": "And she doesn't say a single word."},
+      {"who": "narr", "text": "Mama smiled at them anyway. She did not understand what they said. But Jack did."}]},
+    {"id": "s11", "scene": "mark", "music": "unease", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "One day, a boy named Mark came over with a brand new toy: a plastic space knight, with a sword that lit up."},
+      {"who": "toy", "text": "Feel the power!", "sfx": "zap"},
+      {"who": "mark", "text": "Look at all the details. Now show me your toys."},
+      {"who": "narr", "text": "Jack only had his paper animals. He brought out Laohu, patched all over with tape and glue, from years and years of being loved."},
+      {"who": "jackkid", "text": "This is, um. This is Tiger."},
+      {"who": "mark", "text": "That's not a tiger. That's wrapping paper. Your mom makes you toys out of trash?"}]},
+    {"id": "s12", "scene": "pounce", "music": "unease", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "Laohu did not like that one bit. He pounced, and the plastic knight tumbled off the table, and broke.", "sfx": "growl,crash"},
+      {"who": "mark", "text": "That was expensive! You can't even buy those anymore!"},
+      {"who": "narr", "text": "Mark shoved Jack to the floor. Laohu leapt at him, with all his little paper might.", "sfx": "thump"},
+      {"who": "narr", "text": "And Mark grabbed him, and tore him in two.", "sfx": "rip", "sfxAt": 2.0},
+      {"who": "mark", "text": "There. There's your cheap paper junk."}], "hold": 1.0},
+    {"id": "s13", "scene": "torn", "music": "sorrow", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "For a long, long time, Jack sat on the floor, trying to tape the pieces back together. Trying to find the old creases. It didn't work."},
+      {"who": "narr", "text": "One by one, the other animals crept out from the hallway. And they sat with him, quietly, around the torn paper that used to be Laohu."}], "hold": 2.0},
+
+    {"id": "c4", "scene": "chapter", "text": "Four", "title": "Speak English", "hold": 4, "music": "sorrow"},
+    {"id": "s14", "scene": "school", "music": "unease", "amb": ["school"], "lines": [
+      {"who": "narr", "text": "Mark told everyone at school. For two long weeks, the other children whispered, and pointed, and laughed at Jack for looking different."}]},
+    {"id": "s15", "scene": "mirror", "music": "sorrow", "amb": ["room"], "lines": [
+      {"who": "momzh", "text": "学校好吗？", "cap": "Xuéxiào hǎo ma? Was school good?"},
+      {"who": "narr", "text": "Jack didn't answer. He went to the bathroom, and stared into the mirror for a long time. He didn't want to look like his mother. He wanted to look like everybody else."}]},
+    {"id": "s16", "scene": "dinner", "music": "sorrow", "amb": ["room"], "lines": [
+      {"who": "jackkid", "text": "I don't want this food. We should eat American food."},
+      {"who": "momzh", "text": "不好吃吗？", "cap": "Bù hǎochī ma? Doesn't it taste good?"},
+      {"who": "jackkid", "text": "English, Mama! Speak English!"},
+      {"who": "momzh", "text": "你发烧了？", "cap": "Nǐ fāshāo le? Do you have a fever?", "act": "touch"},
+      {"who": "jackkid", "text": "I'm fine! Just speak English!", "act": "push"},
+      {"who": "dad", "text": "Speak English to him. He has to fit in."},
+      {"who": "narr", "text": "Mama looked at Jack, and at his father, and back at Jack. She touched her lips."},
+      {"who": "mom", "text": "English words, they stay here.", "act": "lips"},
+      {"who": "narr", "text": "Then she laid her hand over her heart."},
+      {"who": "mom", "text": "My words, they live here.", "act": "heart"},
+      {"who": "dad", "text": "We're in America now."},
+      {"who": "narr", "text": "And Mama sank down in her chair, small and quiet, like the water buffalo when Laohu squeezed all the air out of him."}], "hold": 1.5},
+    {"id": "s17", "scene": "attic", "music": "sorrow", "amb": ["attic"], "lines": [
+      {"who": "narr", "text": "Jack got his plastic toys. He packed the paper animals into a shoebox, and taped the lid shut."},
+      {"who": "narr", "text": "They rustled and scratched so much in the dark, that he carried the box up to the farthest corner of the attic, and left it there.", "sfx": "rustle"}], "hold": 1.5},
+    {"id": "s18", "scene": "nightstand", "music": "sorrow", "amb": ["night"], "lines": [
+      {"who": "narr", "text": "If Mama spoke to him in her language, Jack did not answer. If she tried English, he corrected her. And after a while, when Jack was near, Mama stopped speaking at all."},
+      {"who": "narr", "text": "Sometimes a new paper animal would appear on his nightstand, and try to curl up beside him. Jack squeezed the air out of each one, and put it in the box."},
+      {"who": "narr", "text": "And one year, the new animals stopped coming."}], "hold": 1.5},
+    {"id": "s19", "scene": "moon_kitchen", "music": "sorrow", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "Jack grew tall. Mama stayed small, humming old songs to herself in the kitchen. To Jack, she might as well have come from the moon."}], "hold": 2.0},
+
+    {"id": "c5", "scene": "chapter", "text": "Five", "title": "Qingming", "hold": 4, "music": "sorrow"},
+    {"id": "s20", "scene": "hospital", "music": "sorrow", "amb": ["hospital"], "lines": [
+      {"who": "narr", "text": "Jack was away at college when Mama got sick. For years she had told everyone that her pain was nothing. By the time she went to the hospital, the doctors could not make her well."},
+      {"who": "mom", "text": "Don't worry about me. Go back to school. Do well."},
+      {"who": "mom", "text": "Jack. Keep the box, from the attic. Every year, on Qingming, open it, and think of me. I will be with you."}]},
+    {"id": "s21", "scene": "crane_memory", "music": "letter", "amb": ["wind"], "lines": [
+      {"who": "narr", "text": "Qingming is a day in spring, when families remember the ones they have lost. When Jack was little, Mama would write a letter to her own mother and father, far away."},
+      {"who": "narr", "text": "She folded the letter into a paper crane, and together they let it go, and watched it fly west, over the ocean, toward home.", "sfx": "flutter", "sfxAt": 2.5}]},
+    {"id": "s22", "scene": "hospital2", "music": "sorrow", "amb": ["hospital"], "lines": [
+      {"who": "jack", "text": "I don't know anything about the Chinese calendar, Mama. Just rest."},
+      {"who": "momzh", "text": "孩子，妈妈爱你。", "cap": "Háizi, māma ài nǐ. My child, Mama loves you."},
+      {"who": "narr", "text": "Jack patted her hand, because he thought that was what he was supposed to do. And then he hurried off to the airport, so he would not miss his flight."}], "hold": 1.0},
+    {"id": "s23", "scene": "plane", "music": "sorrow", "amb": ["wind"], "lines": [
+      {"who": "narr", "text": "Mama passed away while his plane was high above the clouds."}], "hold": 4.0},
+    {"id": "s24", "scene": "box_found", "music": "sorrow", "amb": ["attic"], "lines": [
+      {"who": "narr", "text": "Afterwards, the house felt far too big. Jack helped his father pack it up, and in the corner of the attic, he found the old shoebox."},
+      {"who": "narr", "text": "The paper animals had grown faded and brittle. They did not move. Perhaps the magic had ended with Mama. Or perhaps it had never been real at all."}], "hold": 2.0},
+
+    {"id": "c6", "scene": "chapter", "text": "Six", "title": "The Letter", "hold": 4, "music": "letter"},
+    {"id": "s25", "scene": "apartment", "music": "letter", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "Two springs later, Jack was home alone, flipping through the channels, when he stopped at a show about sharks."},
+      {"who": "narr", "text": "And suddenly he saw, in his mind, Mama's hands, folding shiny tinfoil, while he and Laohu watched."},
+      {"who": "narr", "text": "Something rustled by the bookshelf. A crumpled ball of wrapping paper and old tape, unfolded itself, and shook out its ears.", "sfx": "rustle"}]},
+    {"id": "s26", "scene": "laohu_returns", "music": "wonder", "amb": ["room"], "lines": [
+      {"who": "narr", "text": "It was Laohu. Mama must have mended him, long ago, after Jack had given up.", "sfx": "growl"},
+      {"who": "narr", "text": "He was smaller than Jack remembered. Or maybe Jack's hands had just grown bigger."},
+      {"who": "jack", "text": "Hey, old buddy. How have you been?", "sfx": "purr"},
+      {"who": "narr", "text": "Laohu jumped into his lap. And then, slowly, carefully, he unfolded himself, until he was only a square of paper, covered in handwriting. Mama's handwriting.", "sfx": "fold", "sfxAt": 3.0},
+      {"who": "narr", "text": "Jack looked at the calendar. It was Qingming."}], "hold": 1.5},
+    {"id": "s27", "scene": "downtown", "music": "letter", "amb": ["city"], "lines": [
+      {"who": "narr", "text": "Jack had never learned to read Chinese. So he went downtown, where the tour buses stopped, and asked stranger after stranger."},
+      {"who": "jackzh", "text": "您会读中文吗？", "cap": "Nín huì dú zhōngwén ma? Can you read Chinese?"},
+      {"who": "narr", "text": "At last, a young woman sat down beside him on a bench, and began to read aloud."},
+      {"who": "woman", "text": "Son."}]},
+    {"id": "s28", "scene": "letter_bench", "music": "letter", "amb": ["city"], "lines": [
+      {"who": "mom", "letter": true, "text": "We have not talked in a long time. When I reach for you, you pull away, and I am afraid. And the pain inside me is getting worse. So I am writing to you, inside the paper animals you used to love."},
+      {"who": "mom", "letter": true, "text": "When I stop breathing, they will stop moving. But if I write with my whole heart, a little of me will stay in these words. And on Qingming, when you think of me, the paper will wake up again, and you will find this letter."},
+      {"who": "mom", "letter": true, "text": "I never told you my story."}]},
+    {"id": "s29", "scene": "village", "music": "village", "amb": ["wind"], "lines": [
+      {"who": "mom", "letter": true, "text": "I was born in a little village, far away, famous for its folded paper. My mother taught me how to breathe life into it."},
+      {"who": "mom", "letter": true, "text": "We made paper birds to chase the grasshoppers from the fields, and paper cats to chase away the mice."}]},
+    {"id": "s30", "scene": "dragons", "music": "village", "amb": ["night"], "lines": [
+      {"who": "mom", "letter": true, "text": "And at New Year, we made red paper dragons, and they flew over the rooftops, carrying strings of firecrackers, to scare away all the sadness of the old year. You would have loved it.", "sfx": "firecrackers", "sfxAt": 4.0}]},
+    {"id": "s31", "scene": "storm", "music": "storm", "amb": ["wind"], "lines": [
+      {"who": "mom", "letter": true, "text": "Then came a terrible time, when neighbors turned against neighbors. My mother and my father were taken from me. I was ten years old, and all alone in the world."},
+      {"who": "mom", "letter": true, "text": "I rode a train south, all by myself. For many years, I worked for a family who were cruel to me, and locked me in a cupboard at night.", "sfx": "train"},
+      {"who": "mom", "letter": true, "text": "At last, I found a way across the ocean, and I met your father. He was kind to me. But in this new country, no one understood me, and I understood nothing. I was so lonely."}]},
+    {"id": "s32", "scene": "baby", "music": "letter", "amb": ["room"], "lines": [
+      {"who": "mom", "letter": true, "text": "Then you were born. I looked into your face, and I saw my mother, and my father, and me. They were real. I had not made them up."},
+      {"who": "mom", "letter": true, "text": "When you said your first words, in my language, I cried for hours. And when you laughed at my paper tiger, I had no worries left in the whole world."}]},
+    {"id": "s33", "scene": "letter_close", "music": "letter", "amb": ["city"], "lines": [
+      {"who": "mom", "letter": true, "text": "Son, I know you do not like your eyes, which are my eyes. Or your hair, which is my hair. But do you know how much joy you brought me, just by being you?"},
+      {"who": "mom", "letter": true, "text": "When you stopped talking to me, it felt like losing everyone, all over again."},
+      {"who": "mom", "letter": true, "text": "Why won't you talk to me, son? It hurts too much to write any more."}], "hold": 3.0},
+    {"id": "s34", "scene": "ai", "music": "home", "amb": ["city"], "lines": [
+      {"who": "narr", "text": "Jack could not look up. He asked the young woman to show him how to write just one word. Ai. Love."},
+      {"who": "narr", "text": "And he wrote it, again and again, underneath his mother's letter, his pen strokes winding through her words.", "sfx": "pencil"},
+      {"who": "narr", "text": "The young woman laid a gentle hand on his shoulder. Then she quietly left him alone, with his mother."}], "hold": 2.0},
+    {"id": "s35", "scene": "walk_home", "music": "home", "amb": ["city"], "lines": [
+      {"who": "narr", "text": "Following the old creases, Jack folded the letter back into a tiger. He held Laohu in the crook of his arm. Laohu purred.", "sfx": "purr"},
+      {"who": "narr", "text": "And together, they walked home."}], "hold": 3.0},
+    {"id": "s36", "scene": "crane_west", "music": "home", "amb": ["wind"], "lines": [
+      {"who": "narr", "text": "And every spring after that, on Qingming, Jack opens the old shoebox. He tells Mama about his year, in her language, one word at a time."},
+      {"who": "narr", "text": "Then he folds a paper crane, and lets it fly west.", "sfx": "flutter"}], "hold": 6.0},
+    {"id": "end", "scene": "end", "hold": 12, "music": "home"}
+  ]
+}

@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Paper-cut film</title>
+<style>
+@font-face { font-family: EBGaramond; src: url(../../anime/engine/fonts/EBGaramond.ttf); }
+@font-face { font-family: EBGaramondI; src: url(../../anime/engine/fonts/EBGaramond-Italic.ttf); }
+@font-face { font-family: Caveat; src: url(../../anime/engine/fonts/Caveat.ttf); }
+@font-face { font-family: MaShan; src: url(fonts/MaShanZheng-subset.ttf); }
+html,body { margin:0; background:#111; } canvas { display:block; margin:0 auto; max-width:100vw; }
+#bar { color:#ccc; font:14px sans-serif; text-align:center; padding:8px; }
+</style></head><body>
+<canvas id="c" width="1280" height="720"></canvas>
+<div id="bar"><button id="play">play</button> <input id="seek" type="range" min="0" max="1000" value="0" style="width:60%"> <span id="tm"></span></div>
+<script src="core.js"></script><script src="sets.js"></script><script src="scenes.js"></script><script src="film.js"></script>
+<script>
+(async () => {
+  const q = new URLSearchParams(location.search), dir = q.get('film') || '../films/the-paper-menagerie';
+  await Promise.all(['24px EBGaramond', '24px EBGaramondI', '24px Caveat', '24px MaShan'].map(f => document.fonts.load(f, '爱儿子清明你好Aa')));
+  CTX = document.getElementById('c').getContext('2d');
+  buildTextures();
+  const dur = await loadFilm(dir); PCF.duration = dur;
+  window.__ready = true;
+  if (q.get('render')) return;
+  const audio = new Audio(dir + '/film.mp3'); let playing = false;
+  const seek = document.getElementById('seek'), tm = document.getElementById('tm');
+  document.getElementById('play').onclick = () => { playing = !playing; playing ? audio.play() : audio.pause(); };
+  seek.oninput = () => { audio.currentTime = seek.value / 1000 * dur; renderAt(audio.currentTime); };
+  const loop = () => { if (playing) { renderAt(audio.currentTime); seek.value = audio.currentTime / dur * 1000; tm.textContent = audio.currentTime.toFixed(1) + 's'; } requestAnimationFrame(loop); };
+  renderAt(0); loop();
+})();
+</script></body></html>
