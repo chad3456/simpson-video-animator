@@ -1,0 +1,409 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "KAL EPISODE 23",
+ "day": 22,
+ "ep": 22,
+ "slug": "shiva-e022-bel-ka-ped-hinglish",
+ "purana": "shiva",
+ "title": "Episode 22 (Hinglish): Bel ka ped",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "journey": {
+  "label": "Vidyeshvara Samhita",
+  "chapter": 22,
+  "of": 25
+ },
+ "bpm": 100,
+ "raga": "bhairav",
+ "seed": 2201,
+ "verse": {
+  "purana": "shiva",
+  "book": "1",
+  "chapter": 22,
+  "verse": 23,
+  "sanskrit": "पुण्यतीर्थानि यावन्ति लोकेषु प्रथितान्यपि ।\nतानि सर्वाणि तीर्थानि बिल्वमूले वसन्ति हि ॥",
+  "iast": "puṇyatīrthāni yāvanti lokeṣu prathitāny api |\ntāni sarvāṇi tīrthāni bilvamūle vasanti hi ||",
+  "translation": "All the holy tirthas that are famed across the worlds: every one of those tirthas dwells at the root of the bilva tree.",
+  "hindi": "लोकों में जितने भी पवित्र तीर्थ प्रसिद्ध हैं, वे सभी तीर्थ बिल्व वृक्ष की जड़ में निवास करते हैं।",
+  "claim": "SHIVA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "SHIVA PURANA · VIDYESHVARA SAMHITA 22.23",
+  "ref": "Shiva Purana, Vidyeshvara Samhita 22.23"
+ },
+ "art": {
+  "linga": {
+   "lib": "linga_banyan",
+   "path": "art/linga.jpg"
+  },
+  "night": {
+   "lib": "shiva_puja_night",
+   "path": "art/night.jpg"
+  },
+  "worship": {
+   "lib": "shiva_devi_worship",
+   "path": "art/worship.jpg"
+  },
+  "women": {
+   "lib": "women_linga_ragamala",
+   "path": "art/women.jpg"
+  },
+  "trees": {
+   "lib": "shiva_under_trees",
+   "path": "art/trees.jpg"
+  },
+  "ekamukha": {
+   "lib": "ekamukhalinga",
+   "path": "art/ekamukha.jpg"
+  },
+  "throne": {
+   "lib": "shiva_throne",
+   "path": "art/throne.jpg"
+  },
+  "kashmir": {
+   "lib": "shiva_mahadeva_kashmir",
+   "path": "art/kashmir.jpg"
+  },
+  "nandi": {
+   "lib": "shiva_nandi_madhubani",
+   "path": "art/nandi.jpg"
+  },
+  "ascetics": {
+   "lib": "prince_ascetics",
+   "path": "art/ascetics.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "linga",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "linga",
+    "text": "Shivling puja ka haq: sabka."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: शिवलिंग सबका है. आज: प्रसाद, और एक जादुई पेड़.",
+     "cap": "Pichhli baar: Shivling sabka hai. Aaj: prasaad, aur ek jaadui ped."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "night",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.4
+    ],
+    [
+     0.5,
+     0.45,
+     1.15
+    ]
+   ],
+   "trans": "zoom",
+   "top": "BIG CONFUSION",
+   "title": "PRASAAD: KHAAYEIN YA NAHI?",
+   "hl": "NAHI",
+   "fx": [
+    "glitch"
+   ],
+   "sfx": [
+    "scratch"
+   ],
+   "lines": [
+    {
+     "hi": "शिव का प्रसाद, खाएँ या नहीं? पुराण एकदम क्लियर है.",
+     "cap": "Shiva ka prasaad, khaayein ya nahi? Purana ekdam clear hai."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "worship",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "trans": "whip",
+   "badge": {
+    "text": "Green flag: prasaad khao",
+    "emoji": "✅",
+    "color": "green",
+    "ref": "22.3-7"
+   },
+   "pops": [
+    {
+     "at": "sir",
+     "sticker": "🙏",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "ग्रीन फ्लैग: प्रसाद सिर से लगाओ, शिव को याद करके खाओ. पाप दूर भागते हैं.",
+     "cap": "Green flag: prasaad sir se lagaao, Shiva ko yaad karke khaao. Paap door bhaagte hain."
+    }
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "ekamukha",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "shake"
+   ],
+   "badge": {
+    "text": "Red flag: ling ke upar wala",
+    "emoji": "🚫",
+    "color": "red",
+    "ref": "22.19-20"
+   },
+   "lines": [
+    {
+     "hi": "रेड फ्लैग: जो सीधा लिंग के ऊपर चढ़ा था, वो नहीं लेना. बाहर रखा भोग? पवित्र.",
+     "cap": "Red flag: jo seedha ling ke upar chadha tha, woh nahi lena. Bahar rakha bhog? Pavitra."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "trees",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.5
+    ],
+    [
+     0.5,
+     0.5,
+     1.25
+    ]
+   ],
+   "trans": "zoom",
+   "fx": [
+    "rays"
+   ],
+   "sfx": [
+    "riser"
+   ],
+   "quiz": {
+    "q": "Duniya ke saare tirth kahaan rehte hain?",
+    "options": [
+     "Bilva ki jad mein",
+     "Sirf Kashi mein"
+    ],
+    "answer": 0,
+    "reveal": 0.62
+   },
+   "lines": [
+    {
+     "hi": "क्विज़: दुनिया के सारे तीर्थ कहाँ रहते हैं? जवाब: बेल के पेड़ की जड़ में!",
+     "cap": "Quiz: duniya ke saare tirth kahaan rehte hain? Jawaab: bel ke ped ki jad mein!"
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "women",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "lines": [
+    {
+     "hi": "दुनिया में जितने भी पवित्र तीर्थ मशहूर हैं,",
+     "cap": "Duniya mein jitne bhi pavitra tirth mashhoor hain,"
+    },
+    {
+     "hi": "वो सारे तीर्थ बिल्व के पेड़ की जड़ में रहते हैं.",
+     "cap": "Woh saare tirth bilva ke ped ki jad mein rehte hain."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "nandi",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "type",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "पुण्यतीर्थानि",
+     "en": "pavitra tirth"
+    },
+    {
+     "sa": "प्रथितानि",
+     "en": "mashhoor"
+    },
+    {
+     "sa": "सर्वाणि",
+     "en": "saare ke saare"
+    },
+    {
+     "sa": "बिल्वमूले",
+     "en": "bel ki jad mein"
+    },
+    {
+     "sa": "वसन्ति",
+     "en": "rehte hain"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "वहाँ सिर पे जल डालो, मानो सारे तीर्थों में नहा लिए.",
+     "cap": "Wahaan sir pe jal daalo, maano saare tirthon mein naha liye."
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "kashmir",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "fx": [
+    "embers"
+   ],
+   "sfx": [
+    "sparkle"
+   ],
+   "badge": {
+    "text": "Bel ki jad = Shivling",
+    "emoji": "🌳",
+    "color": "gold",
+    "ref": "22.24"
+   },
+   "lines": [
+    {
+     "hi": "बोनस: बेल की जड़ ख़ुद महादेव का लिंग रूप है.",
+     "cap": "Bonus: bel ki jad khud Mahadev ka ling roop hai."
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "throne",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Bhasma, Rudraksh aur Shiva ka naam",
+    "art": "ascetics"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "अगला एपिसोड: भस्म, रुद्राक्ष, और शिव का नाम. फ़ॉलो करो.",
+     "cap": "Agla episode: bhasm, Rudraaksh, aur Shiva ka naam. Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "A calm Raga Bhairav morning flute from Instagram's library",
+  "Any trending 'green flag / red flag' audio"
+ ],
+ "caption": "Saare tirth ek ped ki jad mein? Haan. 🌳🔱\n\nShiva Purana, Episode 22: Bel ka ped. Chapter 22 of the Vidyeshvara Samhita settles a common doubt about Shiva's naivedya. A devotee who is clean and firm in his vows should accept it on the head, remember Shiva and eat it; even seeing it drives sins away (22.3-7). One exception: leaves, flowers, fruit and water that were placed on top of the linga are not to be taken, while what was offered outside it is pure (22.19-20); the text also says Chanda has a claim on the offerings of some lingas but not others (22.16-17). Then the bilva: it is Mahadeva's own form (22.22), all the tirthas of the worlds live at its root (22.23), its root is Shiva's linga (22.24), and pouring water on your head there equals bathing in every tirtha (22.25).\n\n“पुण्यतीर्थानि यावन्ति लोकेषु प्रथितान्यपि । तानि सर्वाणि तीर्थानि बिल्वमूले वसन्ति हि ॥”\nShiva Purana, Vidyeshvara Samhita 22.23\n\n“All the holy tirthas that are famed across the worlds: every one of those tirthas dwells at the root of the bilva tree.”\n\nKal Episode 23: Bhasma, Rudraksh aur Shiva ka naam.",
+ "hashtags": [
+  "#ShivaPurana",
+  "#Mahadev",
+  "#Bilva",
+  "#BelPatra",
+  "#Prasad",
+  "#Hinglish",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode22",
+  "#Reels"
+ ]
+}

@@ -1,0 +1,407 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "KAL EPISODE 23",
+ "day": 22,
+ "ep": 22,
+ "slug": "garuda-e022-mahadev-ka-sawaal-hinglish",
+ "purana": "garuda",
+ "title": "Episode 22 (Hinglish): Mahadev ka sawaal",
+ "tag": "GARUDA PURANA",
+ "icon": "🦅",
+ "journey": {
+  "label": "Achara Kanda",
+  "chapter": 31,
+  "of": 240
+ },
+ "bpm": 88,
+ "raga": "desh",
+ "seed": 2202,
+ "verse": {
+  "purana": "garuda",
+  "book": "1",
+  "chapter": 31,
+  "verse": 1,
+  "sanskrit": "भूय एवं जगन्नाथ पूजां कथय मे प्रभो ।\nयया तरेयं संसारसागरं ह्यतिदुस्तरम् ॥",
+  "iast": "bhūya evaṃ jagannātha pūjāṃ kathaya me prabho |\nyayā tareyaṃ saṃsārasāgaraṃ hy atidustaram ||",
+  "translation": "Rudra said: O Lord of the world, O master, tell me once more a worship like this, by which I may cross the ocean of samsara, so very hard to cross.",
+  "hindi": "रुद्र ने कहा: हे जगन्नाथ! हे प्रभो! मुझे फिर से ऐसी पूजा बताइए, जिससे मैं इस अत्यन्त दुस्तर संसार-सागर को पार कर सकूँ।",
+  "claim": "GARUDA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "GARUDA PURANA · ACHARA KANDA 31.1",
+  "ref": "Garuda Purana, Achara Kanda 31.1"
+ },
+ "art": {
+  "mathura": {
+   "lib": "vishnu_mathura",
+   "path": "art/mathura.jpg"
+  },
+  "mahadeva": {
+   "lib": "shiva_mahadeva_kashmir",
+   "path": "art/mahadeva.jpg"
+  },
+  "ocean": {
+   "lib": "markandeya_ocean",
+   "path": "art/ocean.jpg"
+  },
+  "garuda": {
+   "lib": "vishnu_garuda_bundi",
+   "path": "art/garuda.jpg"
+  },
+  "chola": {
+   "lib": "vishnu_chola",
+   "path": "art/chola.jpg"
+  },
+  "ananta": {
+   "lib": "vishnu_ananta",
+   "path": "art/ananta.jpg"
+  },
+  "kashmir": {
+   "lib": "vishnu_kashmir_attendants",
+   "path": "art/kashmir.jpg"
+  },
+  "avatars": {
+   "lib": "das_avataras",
+   "path": "art/avatars.jpg"
+  },
+  "shrine": {
+   "lib": "vishnu_shrine_visit",
+   "path": "art/shrine.jpg"
+  },
+  "vyuha": {
+   "lib": "navavyuha_colours",
+   "path": "art/vyuha.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "mathura",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "mathura",
+    "text": "Shri hi Shri: Shreedhar ki stuti."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: श्री ही श्री. आज: जब महादेव ने ख़ुद एक सवाल पूछा.",
+     "cap": "Pichhli baar: Shri hi Shri. Aaj: jab Mahadev ne khud ek sawaal poochha."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "mahadeva",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.4
+    ],
+    [
+     0.5,
+     0.45,
+     1.15
+    ]
+   ],
+   "trans": "zoom",
+   "top": "POV",
+   "title": "MAHADEV BHI POOCHHTE HAIN",
+   "hl": "MAHADEV",
+   "fx": [
+    "flash"
+   ],
+   "sfx": [
+    "riser"
+   ],
+   "lines": [
+    {
+     "hi": "पीओवी: आप शिव हो. और आप विष्णु के पास आए हो, एक सवाल लेकर.",
+     "cap": "POV: aap Shiva ho. Aur aap Vishnu ke paas aaye ho, ek sawaal lekar."
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "ocean",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "fx": [
+    "moon"
+   ],
+   "lines": [
+    {
+     "hi": "रुद्र बोले: हे जगन्नाथ, प्रभु, मुझे फिर से वो पूजा बताओ,",
+     "cap": "Rudra bole: he Jagannath, Prabhu, mujhe phir se woh puja batao,"
+    },
+    {
+     "hi": "जिससे मैं ये बहुत मुश्किल संसार सागर पार कर सकूँ.",
+     "cap": "jisse main yeh bahut mushkil sansaar saagar paar kar sakoon."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "garuda",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "box",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "भूयः",
+     "en": "phir se"
+    },
+    {
+     "sa": "जगन्नाथ",
+     "en": "duniya ke maalik"
+    },
+    {
+     "sa": "कथय",
+     "en": "batao"
+    },
+    {
+     "sa": "तरेयम्",
+     "en": "main paar karoon"
+    },
+    {
+     "sa": "संसारसागरम्",
+     "en": "sansaar ka saagar"
+    },
+    {
+     "sa": "अतिदुस्तरम्",
+     "en": "bahut mushkil"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "अति दुस्तर: यानी बहुत मुश्किल. और ये कह कौन रहा है? ख़ुद महादेव.",
+     "cap": "Ati dustar: yaani bahut mushkil. Aur yeh keh kaun raha hai? Khud Mahadev."
+    }
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "chola",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "rays"
+   ],
+   "badge": {
+    "text": "Om Shreem Hreem Shreedharaaya Vishnave Namah",
+    "emoji": "🕉️",
+    "color": "purple",
+    "ref": "31.5"
+   },
+   "lines": [
+    {
+     "hi": "विष्णु का जवाब: एक मूल मंत्र. ओम श्रीं ह्रीं श्रीधराय विष्णवे नमः.",
+     "cap": "Vishnu ka jawaab: ek mool mantra. Om Shreem Hreem Shreedharaaya Vishnave Namah."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "ananta",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "trans": "whip",
+   "caps": "type",
+   "pops": [
+    {
+     "at": "shankh",
+     "sticker": "🐚",
+     "sfx": "pop"
+    },
+    {
+     "at": "chaand",
+     "sticker": "🌙",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "फिर दिल में ध्यान: शंख, चक्र, और चाँद जैसा सफ़ेद रंग.",
+     "cap": "Phir dil mein dhyaan: shankh, chakra, aur chaand jaisa safed rang."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "avatars",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.5
+    ],
+    [
+     0.5,
+     0.5,
+     1.25
+    ]
+   ],
+   "trans": "zoom",
+   "top": "STUTI, RAPID FIRE",
+   "title": "SABKE RAKSHAK. SABKE KARTA.",
+   "hl": "KARTA",
+   "fx": [
+    "embers"
+   ],
+   "sfx": [
+    "scratch"
+   ],
+   "lines": [
+    {
+     "hi": "स्तुति, रैपिड फायर: सबके रक्षक. सबके कर्ता. शरण देने वाले.",
+     "cap": "Stuti, rapid fire: sabke rakshak. Sabke karta. Sharan dene waale."
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "kashmir",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "sfx": [
+    "sparkle"
+   ],
+   "badge": {
+    "text": "Padho, suno, sunao",
+    "emoji": "📖",
+    "color": "gold",
+    "ref": "31.32"
+   },
+   "lines": [
+    {
+     "hi": "फल? जो ये अध्याय पढ़े, सुने, सुनाए, वो विष्णु लोक जाता है.",
+     "cap": "Phal? Jo yeh adhyaay padhe, sune, sunaaye, woh Vishnu lok jaata hai."
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "shrine",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Ek Vishnu, paanch roop",
+    "art": "vyuha"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "अगला एपिसोड: एक विष्णु, पाँच रूप. फ़ॉलो करो.",
+     "cap": "Agla episode: ek Vishnu, paanch roop. Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "A gentle Raga Desh santoor track from Instagram's library",
+  "Any trending POV audio with a soft drop"
+ ],
+ "caption": "Jab Mahadev khud poochhein: sansaar-saagar kaise paar karein? 🦅🔱\n\nGaruda Purana, Episode 22: Mahadev ka sawaal. In chapter 31 of the Achara Kanda, Rudra asks Vishnu for one more worship that can carry a person across the ocean of samsara (31.1). Vishnu gives it: after bath and sandhya, place the root mantra 'om shrim hrim shridharaya vishnave namah' on the hands (31.4-5), which the text praises as removing every illness, planetary trouble and sin (31.6; devotional tradition, not medical advice); meditate on Hari in the heart, white as kunda flowers and the moon, with conch and discus (31.9); worship the seat deities and the weapons; then praise him as protector of all, maker of all, destroyer of every evil, the refuge (31.24-29). Whoever reads, hears or recites the chapter goes to Vishnu's world (31.32).\n\n“भूय एवं जगन्नाथ पूजां कथय मे प्रभो । यया तरेयं संसारसागरं ह्यतिदुस्तरम् ॥”\nGaruda Purana, Achara Kanda 31.1\n\n“Rudra said: O Lord of the world, O master, tell me once more a worship like this, by which I may cross the ocean of samsara, so very hard to cross.”\n\nKal Episode 23: Ek Vishnu, paanch roop.",
+ "hashtags": [
+  "#GarudaPurana",
+  "#Vishnu",
+  "#Mahadev",
+  "#HariHara",
+  "#Mantra",
+  "#Hinglish",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode22",
+  "#Reels"
+ ]
+}
