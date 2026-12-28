@@ -1,0 +1,2351 @@
+{
+ "items": [
+  {
+   "kind": "door",
+   "name": "D2",
+   "room": "Bedroom L -> Bath L",
+   "footprint": [],
+   "height": 2.37,
+   "operable": [
+    {
+     "kind": "door",
+     "hinge": [
+      3.925,
+      9.127
+     ],
+     "width": 0.7800000000000007,
+     "base": -90.0,
+     "sign": 1,
+     "max_deg": 90
+    }
+   ],
+   "meta": {}
+  },
+  {
+   "kind": "door",
+   "name": "D3",
+   "room": "Living -> Bedroom L",
+   "footprint": [],
+   "height": 2.37,
+   "operable": [
+    {
+     "kind": "door",
+     "hinge": [
+      3.875,
+      5.589
+     ],
+     "width": 0.8689999999999993,
+     "base": 90.0,
+     "sign": 1,
+     "max_deg": 92
+    }
+   ],
+   "meta": {}
+  },
+  {
+   "kind": "door",
+   "name": "D4",
+   "room": "Bedroom R -> Bath R",
+   "footprint": [],
+   "height": 2.37,
+   "operable": [
+    {
+     "kind": "door",
+     "hinge": [
+      8.552,
+      9.127
+     ],
+     "width": 0.7800000000000007,
+     "base": -90.0,
+     "sign": -1,
+     "max_deg": 90
+    }
+   ],
+   "meta": {}
+  },
+  {
+   "kind": "door",
+   "name": "D5",
+   "room": "Living -> Bedroom R",
+   "footprint": [],
+   "height": 2.37,
+   "operable": [
+    {
+     "kind": "door",
+     "hinge": [
+      8.602,
+      5.589
+     ],
+     "width": 0.8689999999999993,
+     "base": 90.0,
+     "sign": -1,
+     "max_deg": 92
+    }
+   ],
+   "meta": {}
+  },
+  {
+   "kind": "door",
+   "name": "D6",
+   "room": "Dining -> Laundry",
+   "footprint": [],
+   "height": 2.37,
+   "operable": [
+    {
+     "kind": "door",
+     "hinge": [
+      10.517,
+      2.5755
+     ],
+     "width": 0.8150000000000008,
+     "base": 0.0,
+     "sign": -1,
+     "max_deg": 88
+    }
+   ],
+   "meta": {}
+  },
+  {
+   "kind": "door",
+   "name": "D7",
+   "room": "Porch -> Laundry",
+   "footprint": [],
+   "height": 2.37,
+   "operable": [
+    {
+     "kind": "door",
+     "hinge": [
+      10.4155,
+      0.638
+     ],
+     "width": 0.87,
+     "base": 90.0,
+     "sign": -1,
+     "max_deg": 80
+    }
+   ],
+   "meta": {}
+  },
+  {
+   "kind": "sofa",
+   "name": "living_sofa_0",
+   "room": "living",
+   "footprint": [
+    [
+     5.1450000000000005,
+     4.640000000000001
+    ],
+    [
+     7.415,
+     4.640000000000001
+    ],
+    [
+     7.415,
+     5.59
+    ],
+    [
+     5.1450000000000005,
+     5.59
+    ]
+   ],
+   "height": 0.72,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "table",
+   "name": "living_coffee_table_1",
+   "room": "living",
+   "footprint": [
+    [
+     5.88,
+     3.4
+    ],
+    [
+     6.680000000000001,
+     3.4
+    ],
+    [
+     6.680000000000001,
+     4.2
+    ],
+    [
+     5.88,
+     4.2
+    ]
+   ],
+   "height": 0.36,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "chair",
+   "name": "living_armchair_2",
+   "room": "living",
+   "footprint": [
+    [
+     7.27,
+     4.495
+    ],
+    [
+     7.27,
+     3.665
+    ],
+    [
+     8.07,
+     3.665
+    ],
+    [
+     8.07,
+     4.495
+    ]
+   ],
+   "height": 0.75,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "media",
+   "name": "living_media_wall_3",
+   "room": "living",
+   "footprint": [
+    [
+     7.220000000000001,
+     2.96
+    ],
+    [
+     5.24,
+     2.96
+    ],
+    [
+     5.24,
+     2.66
+    ],
+    [
+     7.220000000000001,
+     2.66
+    ]
+   ],
+   "height": 0.45,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "sideboard",
+   "name": "living_sideboard_4",
+   "room": "living",
+   "footprint": [
+    [
+     4.505,
+     6.79
+    ],
+    [
+     6.095,
+     6.79
+    ],
+    [
+     6.095,
+     7.21
+    ],
+    [
+     4.505,
+     7.21
+    ]
+   ],
+   "height": 0.75,
+   "operable": [
+    {
+     "kind": "door",
+     "hinge": [
+      4.505,
+      6.79
+     ],
+     "width": 0.3975,
+     "base": 0.0,
+     "sign": -1,
+     "max_deg": 95
+    },
+    {
+     "kind": "door",
+     "hinge": [
+      5.3,
+      6.79
+     ],
+     "width": 0.3975,
+     "base": 180.0,
+     "sign": 1,
+     "max_deg": 95
+    },
+    {
+     "kind": "door",
+     "hinge": [
+      5.3,
+      6.79
+     ],
+     "width": 0.3975,
+     "base": 0.0,
+     "sign": -1,
+     "max_deg": 95
+    },
+    {
+     "kind": "door",
+     "hinge": [
+      6.095,
+      6.79
+     ],
+     "width": 0.3975,
+     "base": 180.0,
+     "sign": 1,
+     "max_deg": 95
+    }
+   ],
+   "meta": {}
+  },
+  {
+   "kind": "table",
+   "name": "living_side_table_5",
+   "room": "living",
+   "footprint": [
+    [
+     7.625,
+     6.695
+    ],
+    [
+     8.075,
+     6.695
+    ],
+    [
+     8.075,
+     7.145
+    ],
+    [
+     7.625,
+     7.145
+    ]
+   ],
+   "height": 0.55,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "chair",
+   "name": "living_lounge_chair_6",
+   "room": "living",
+   "footprint": [
+    [
+     6.825,
+     6.45
+    ],
+    [
+     7.575,
+     6.45
+    ],
+    [
+     7.575,
+     7.21
+    ],
+    [
+     6.825,
+     7.21
+    ]
+   ],
+   "height": 0.85,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "planter",
+   "name": "living_planter_7",
+   "room": "living",
+   "footprint": [
+    [
+     4.114999999999999,
+     2.755
+    ],
+    [
+     4.665,
+     2.755
+    ],
+    [
+     4.665,
+     3.3049999999999997
+    ],
+    [
+     4.114999999999999,
+     3.3049999999999997
+    ]
+   ],
+   "height": 1.4,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "curtain",
+   "name": "curtain_S2_0",
+   "room": "living",
+   "footprint": [
+    [
+     3.9490000000000003,
+     2.708
+    ],
+    [
+     4.289,
+     2.708
+    ],
+    [
+     4.289,
+     2.808
+    ],
+    [
+     3.9490000000000003,
+     2.808
+    ]
+   ],
+   "height": 2.85,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "curtain",
+   "name": "curtain_S2_1",
+   "room": "living",
+   "footprint": [
+    [
+     4.851000000000001,
+     2.708
+    ],
+    [
+     5.191000000000001,
+     2.708
+    ],
+    [
+     5.191000000000001,
+     2.808
+    ],
+    [
+     4.851000000000001,
+     2.808
+    ]
+   ],
+   "height": 2.85,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "curtain",
+   "name": "curtain_S3_0",
+   "room": "living",
+   "footprint": [
+    [
+     7.306,
+     2.708
+    ],
+    [
+     7.646,
+     2.708
+    ],
+    [
+     7.646,
+     2.808
+    ],
+    [
+     7.306,
+     2.808
+    ]
+   ],
+   "height": 2.85,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "curtain",
+   "name": "curtain_S3_1",
+   "room": "living",
+   "footprint": [
+    [
+     8.208,
+     2.708
+    ],
+    [
+     8.548,
+     2.708
+    ],
+    [
+     8.548,
+     2.808
+    ],
+    [
+     8.208,
+     2.808
+    ]
+   ],
+   "height": 2.85,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "curtain",
+   "name": "curtain_D1_0",
+   "room": "living",
+   "footprint": [
+    [
+     8.218,
+     2.708
+    ],
+    [
+     8.558,
+     2.708
+    ],
+    [
+     8.558,
+     2.808
+    ],
+    [
+     8.218,
+     2.808
+    ]
+   ],
+   "height": 2.85,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "banquette",
+   "name": "dining_banquette_0",
+   "room": "dining",
+   "footprint": [
+    [
+     9.4,
+     4.874499999999999
+    ],
+    [
+     11.6,
+     4.874499999999999
+    ],
+    [
+     11.6,
+     5.4245
+    ],
+    [
+     9.4,
+     5.4245
+    ]
+   ],
+   "height": 0.95,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "table",
+   "name": "dining_dining_table_1",
+   "room": "dining",
+   "footprint": [
+    [
+     9.51,
+     3.9299999999999997
+    ],
+    [
+     11.49,
+     3.9299999999999997
+    ],
+    [
+     11.49,
+     4.83
+    ],
+    [
+     9.51,
+     4.83
+    ]
+   ],
+   "height": 0.75,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "chair",
+   "name": "dining_dining_chair_2",
+   "room": "dining",
+   "footprint": [
+    [
+     10.1,
+     4.005
+    ],
+    [
+     9.6,
+     4.005
+    ],
+    [
+     9.6,
+     3.455
+    ],
+    [
+     10.1,
+     3.455
+    ]
+   ],
+   "height": 0.82,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "chair",
+   "name": "dining_dining_chair_3",
+   "room": "dining",
+   "footprint": [
+    [
+     10.75,
+     4.005
+    ],
+    [
+     10.25,
+     4.005
+    ],
+    [
+     10.25,
+     3.455
+    ],
+    [
+     10.75,
+     3.455
+    ]
+   ],
+   "height": 0.82,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "chair",
+   "name": "dining_dining_chair_4",
+   "room": "dining",
+   "footprint": [
+    [
+     11.4,
+     4.005
+    ],
+    [
+     10.9,
+     4.005
+    ],
+    [
+     10.9,
+     3.455
+    ],
+    [
+     11.4,
+     3.455
+    ]
+   ],
+   "height": 0.82,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "chair",
+   "name": "dining_dining_chair_5",
+   "room": "dining",
+   "footprint": [
+    [
+     9.525,
+     4.13
+    ],
+    [
+     9.525,
+     4.63
+    ],
+    [
+     8.975,
+     4.63
+    ],
+    [
+     8.975,
+     4.13
+    ]
+   ],
+   "height": 0.82,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "chair",
+   "name": "dining_dining_chair_6",
+   "room": "dining",
+   "footprint": [
+    [
+     11.475,
+     4.63
+    ],
+    [
+     11.475,
+     4.13
+    ],
+    [
+     12.025,
+     4.13
+    ],
+    [
+     12.025,
+     4.63
+    ]
+   ],
+   "height": 0.82,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "planter",
+   "name": "dining_planter_7",
+   "room": "dining",
+   "footprint": [
+    [
+     11.705,
+     4.925000000000001
+    ],
+    [
+     12.155,
+     4.925000000000001
+    ],
+    [
+     12.155,
+     5.375
+    ],
+    [
+     11.705,
+     5.375
+    ]
+   ],
+   "height": 1.2,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "curtain",
+   "name": "curtain_E2_0",
+   "room": "dining",
+   "footprint": [
+    [
+     12.125,
+     3.1220000000000003
+    ],
+    [
+     12.225000000000001,
+     3.1220000000000003
+    ],
+    [
+     12.225000000000001,
+     3.462
+    ],
+    [
+     12.125,
+     3.462
+    ]
+   ],
+   "height": 2.85,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "counter",
+   "name": "kitchen_counter_run_0",
+   "room": "kitchen",
+   "footprint": [
+    [
+     3.842,
+     3.258
+    ],
+    [
+     0.2269999999999999,
+     3.258
+    ],
+    [
+     0.22699999999999984,
+     2.6580000000000004
+    ],
+    [
+     3.842,
+     2.6580000000000004
+    ]
+   ],
+   "height": 0.92,
+   "operable": [
+    {
+     "kind": "drawer",
+     "poly": [
+      [
+       3.842,
+       3.258
+      ],
+      [
+       3.242,
+       3.258
+      ],
+      [
+       3.242,
+       3.758
+      ],
+      [
+       3.842,
+       3.758
+      ]
+     ]
+    },
+    {
+     "kind": "drawer",
+     "poly": [
+      [
+       3.242,
+       3.258
+      ],
+      [
+       2.6420000000000003,
+       3.258
+      ],
+      [
+       2.6420000000000003,
+       3.758
+      ],
+      [
+       3.242,
+       3.758
+      ]
+     ]
+    },
+    {
+     "kind": "drawer",
+     "poly": [
+      [
+       2.6420000000000003,
+       3.258
+      ],
+      [
+       2.042,
+       3.258
+      ],
+      [
+       2.042,
+       3.758
+      ],
+      [
+       2.6420000000000003,
+       3.758
+      ]
+     ]
+    },
+    {
+     "kind": "drawer",
+     "poly": [
+      [
+       2.042,
+       3.258
+      ],
+      [
+       1.4420000000000002,
+       3.258
+      ],
+      [
+       1.4420000000000002,
+       3.758
+      ],
+      [
+       2.042,
+       3.758
+      ]
+     ]
+    },
+    {
+     "kind": "door",
+     "hinge": [
+      1.4420000000000002,
+      3.258
+     ],
+     "width": 0.6000000000000001,
+     "base": 180.0,
+     "sign": -1,
+     "max_deg": 100
+    }
+   ],
+   "meta": {}
+  },
+  {
+   "kind": "counter",
+   "name": "kitchen_counter_run_1",
+   "room": "kitchen",
+   "footprint": [
+    [
+     0.827,
+     3.258
+    ],
+    [
+     0.8270000000000002,
+     5.424
+    ],
+    [
+     0.22700000000000015,
+     5.424
+    ],
+    [
+     0.22699999999999992,
+     3.258
+    ]
+   ],
+   "height": 0.92,
+   "operable": [
+    {
+     "kind": "drawer",
+     "poly": [
+      [
+       0.827,
+       4.658
+      ],
+      [
+       0.8270000000000002,
+       5.424
+      ],
+      [
+       1.3270000000000002,
+       5.424
+      ],
+      [
+       1.327,
+       4.658
+      ]
+     ]
+    },
+    {
+     "kind": "door",
+     "hinge": [
+      0.827,
+      3.858
+     ],
+     "width": 0.4,
+     "base": 90.0,
+     "sign": -1,
+     "max_deg": 100
+    },
+    {
+     "kind": "door",
+     "hinge": [
+      0.827,
+      4.658
+     ],
+     "width": 0.3999999999999999,
+     "base": 270.0,
+     "sign": 1,
+     "max_deg": 100
+    }
+   ],
+   "meta": {}
+  },
+  {
+   "kind": "fridge",
+   "name": "kitchen_tall_fridge_2",
+   "room": "kitchen",
+   "footprint": [
+    [
+     3.2225,
+     5.359999999999999
+    ],
+    [
+     3.2225,
+     4.66
+    ],
+    [
+     3.8425000000000002,
+     4.66
+    ],
+    [
+     3.8425000000000002,
+     5.359999999999999
+    ]
+   ],
+   "height": 2.4,
+   "operable": [
+    {
+     "kind": "door",
+     "hinge": [
+      3.2225,
+      5.359999999999999
+     ],
+     "width": 0.694,
+     "base": 270.0,
+     "sign": -1,
+     "max_deg": 92
+    }
+   ],
+   "meta": {}
+  },
+  {
+   "kind": "bed",
+   "name": "bedroom_l_bed_0",
+   "room": "bedroom_l",
+   "footprint": [
+    [
+     0.7824999999999999,
+     7.048000000000001
+    ],
+    [
+     2.6025,
+     7.048000000000001
+    ],
+    [
+     2.6025,
+     9.028
+    ],
+    [
+     0.7824999999999999,
+     9.028
+    ]
+   ],
+   "height": 1.15,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "headboard",
+   "name": "bedroom_l_bed_0_headboard",
+   "room": "bedroom_l",
+   "footprint": [
+    [
+     0.7524999999999998,
+     9.028
+    ],
+    [
+     2.6325,
+     9.028
+    ],
+    [
+     2.6325,
+     9.148000000000001
+    ],
+    [
+     0.7524999999999998,
+     9.148000000000001
+    ]
+   ],
+   "height": 1.15,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "nightstand",
+   "name": "bedroom_l_nightstand_1",
+   "room": "bedroom_l",
+   "footprint": [
+    [
+     0.3525,
+     8.675
+    ],
+    [
+     0.7525,
+     8.675
+    ],
+    [
+     0.7525,
+     9.125
+    ],
+    [
+     0.3525,
+     9.125
+    ]
+   ],
+   "height": 0.55,
+   "operable": [
+    {
+     "kind": "drawer",
+     "poly": [
+      [
+       0.3525,
+       8.675
+      ],
+      [
+       0.7525,
+       8.675
+      ],
+      [
+       0.7525,
+       8.305
+      ],
+      [
+       0.3525,
+       8.305
+      ]
+     ]
+    }
+   ],
+   "meta": {}
+  },
+  {
+   "kind": "nightstand",
+   "name": "bedroom_l_nightstand_2",
+   "room": "bedroom_l",
+   "footprint": [
+    [
+     2.6325,
+     8.675
+    ],
+    [
+     3.0325,
+     8.675
+    ],
+    [
+     3.0325,
+     9.125
+    ],
+    [
+     2.6325,
+     9.125
+    ]
+   ],
+   "height": 0.55,
+   "operable": [
+    {
+     "kind": "drawer",
+     "poly": [
+      [
+       2.6325,
+       8.675
+      ],
+      [
+       3.0325,
+       8.675
+      ],
+      [
+       3.0325,
+       8.305
+      ],
+      [
+       2.6325,
+       8.305
+      ]
+     ]
+    }
+   ],
+   "meta": {}
+  },
+  {
+   "kind": "wardrobe",
+   "name": "bedroom_l_wardrobe_3",
+   "room": "bedroom_l",
+   "footprint": [
+    [
+     2.83,
+     6.0
+    ],
+    [
+     0.25000000000000006,
+     6.0
+    ],
+    [
+     0.24999999999999997,
+     5.539999999999999
+    ],
+    [
+     2.83,
+     5.539999999999999
+    ]
+   ],
+   "height": 2.4,
+   "operable": [
+    {
+     "kind": "door",
+     "hinge": [
+      2.83,
+      6.0
+     ],
+     "width": 0.639,
+     "base": 180.0,
+     "sign": -1,
+     "max_deg": 90
+    },
+    {
+     "kind": "door",
+     "hinge": [
+      1.54,
+      6.0
+     ],
+     "width": 0.639,
+     "base": 360.0,
+     "sign": 1,
+     "max_deg": 90
+    },
+    {
+     "kind": "door",
+     "hinge": [
+      1.54,
+      6.0
+     ],
+     "width": 0.639,
+     "base": 180.0,
+     "sign": -1,
+     "max_deg": 90
+    },
+    {
+     "kind": "door",
+     "hinge": [
+      0.2499999999999998,
+      6.0
+     ],
+     "width": 0.639,
+     "base": 360.0,
+     "sign": 1,
+     "max_deg": 90
+    }
+   ],
+   "meta": {}
+  },
+  {
+   "kind": "curtain",
+   "name": "curtain_N1_0",
+   "room": "bedroom_l",
+   "footprint": [
+    [
+     1.1159999999999999,
+     8.998
+    ],
+    [
+     1.456,
+     8.998
+    ],
+    [
+     1.456,
+     9.098
+    ],
+    [
+     1.1159999999999999,
+     9.098
+    ]
+   ],
+   "height": 2.85,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "curtain",
+   "name": "curtain_N1_1",
+   "room": "bedroom_l",
+   "footprint": [
+    [
+     2.6189999999999998,
+     8.998
+    ],
+    [
+     2.9589999999999996,
+     8.998
+    ],
+    [
+     2.9589999999999996,
+     9.098
+    ],
+    [
+     2.6189999999999998,
+     9.098
+    ]
+   ],
+   "height": 2.85,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "curtain",
+   "name": "curtain_W1_0",
+   "room": "bedroom_l",
+   "footprint": [
+    [
+     0.277,
+     7.928000000000001
+    ],
+    [
+     0.377,
+     7.928000000000001
+    ],
+    [
+     0.377,
+     8.268
+    ],
+    [
+     0.277,
+     8.268
+    ]
+   ],
+   "height": 2.85,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "bed",
+   "name": "bedroom_r_bed_0",
+   "room": "bedroom_r",
+   "footprint": [
+    [
+     9.885,
+     7.048000000000001
+    ],
+    [
+     11.705,
+     7.048000000000001
+    ],
+    [
+     11.705,
+     9.028
+    ],
+    [
+     9.885,
+     9.028
+    ]
+   ],
+   "height": 1.15,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "headboard",
+   "name": "bedroom_r_bed_0_headboard",
+   "room": "bedroom_r",
+   "footprint": [
+    [
+     9.855,
+     9.028
+    ],
+    [
+     11.735,
+     9.028
+    ],
+    [
+     11.735,
+     9.148000000000001
+    ],
+    [
+     9.855,
+     9.148000000000001
+    ]
+   ],
+   "height": 1.15,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "nightstand",
+   "name": "bedroom_r_nightstand_1",
+   "room": "bedroom_r",
+   "footprint": [
+    [
+     9.455,
+     8.675
+    ],
+    [
+     9.854999999999999,
+     8.675
+    ],
+    [
+     9.854999999999999,
+     9.125
+    ],
+    [
+     9.455,
+     9.125
+    ]
+   ],
+   "height": 0.55,
+   "operable": [
+    {
+     "kind": "drawer",
+     "poly": [
+      [
+       9.455,
+       8.675
+      ],
+      [
+       9.854999999999999,
+       8.675
+      ],
+      [
+       9.854999999999999,
+       8.305
+      ],
+      [
+       9.455,
+       8.305
+      ]
+     ]
+    }
+   ],
+   "meta": {}
+  },
+  {
+   "kind": "nightstand",
+   "name": "bedroom_r_nightstand_2",
+   "room": "bedroom_r",
+   "footprint": [
+    [
+     11.735000000000001,
+     8.675
+    ],
+    [
+     12.135,
+     8.675
+    ],
+    [
+     12.135,
+     9.125
+    ],
+    [
+     11.735000000000001,
+     9.125
+    ]
+   ],
+   "height": 0.55,
+   "operable": [
+    {
+     "kind": "drawer",
+     "poly": [
+      [
+       11.735000000000001,
+       8.675
+      ],
+      [
+       12.135,
+       8.675
+      ],
+      [
+       12.135,
+       8.305
+      ],
+      [
+       11.735000000000001,
+       8.305
+      ]
+     ]
+    }
+   ],
+   "meta": {}
+  },
+  {
+   "kind": "wardrobe",
+   "name": "bedroom_r_wardrobe_3",
+   "room": "bedroom_r",
+   "footprint": [
+    [
+     12.149999999999999,
+     6.0
+    ],
+    [
+     9.66,
+     6.0
+    ],
+    [
+     9.66,
+     5.539999999999999
+    ],
+    [
+     12.149999999999999,
+     5.539999999999999
+    ]
+   ],
+   "height": 2.4,
+   "operable": [
+    {
+     "kind": "door",
+     "hinge": [
+      12.149999999999999,
+      6.0
+     ],
+     "width": 0.6165,
+     "base": 180.0,
+     "sign": -1,
+     "max_deg": 90
+    },
+    {
+     "kind": "door",
+     "hinge": [
+      10.905,
+      6.0
+     ],
+     "width": 0.6165,
+     "base": 360.0,
+     "sign": 1,
+     "max_deg": 90
+    },
+    {
+     "kind": "door",
+     "hinge": [
+      10.905,
+      6.0
+     ],
+     "width": 0.6165,
+     "base": 180.0,
+     "sign": -1,
+     "max_deg": 90
+    },
+    {
+     "kind": "door",
+     "hinge": [
+      9.66,
+      6.0
+     ],
+     "width": 0.6165,
+     "base": 360.0,
+     "sign": 1,
+     "max_deg": 90
+    }
+   ],
+   "meta": {}
+  },
+  {
+   "kind": "curtain",
+   "name": "curtain_N4_0",
+   "room": "bedroom_r",
+   "footprint": [
+    [
+     9.538,
+     8.998
+    ],
+    [
+     9.878,
+     8.998
+    ],
+    [
+     9.878,
+     9.098
+    ],
+    [
+     9.538,
+     9.098
+    ]
+   ],
+   "height": 2.85,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "curtain",
+   "name": "curtain_N4_1",
+   "room": "bedroom_r",
+   "footprint": [
+    [
+     11.021,
+     8.998
+    ],
+    [
+     11.361,
+     8.998
+    ],
+    [
+     11.361,
+     9.098
+    ],
+    [
+     11.021,
+     9.098
+    ]
+   ],
+   "height": 2.85,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "curtain",
+   "name": "curtain_E1_0",
+   "room": "bedroom_r",
+   "footprint": [
+    [
+     12.125,
+     7.928000000000001
+    ],
+    [
+     12.225000000000001,
+     7.928000000000001
+    ],
+    [
+     12.225000000000001,
+     8.268
+    ],
+    [
+     12.125,
+     8.268
+    ]
+   ],
+   "height": 2.85,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "wc",
+   "name": "bath_l_wc_wallhung_0",
+   "room": "bath_l",
+   "footprint": [
+    [
+     5.6005,
+     7.98
+    ],
+    [
+     5.6005,
+     7.52
+    ],
+    [
+     6.250500000000001,
+     7.52
+    ],
+    [
+     6.250500000000001,
+     7.98
+    ]
+   ],
+   "height": 0.4,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "shower",
+   "name": "bath_l_shower_1",
+   "room": "bath_l",
+   "footprint": [
+    [
+     6.2005,
+     9.148
+    ],
+    [
+     5.2005,
+     9.148
+    ],
+    [
+     5.2005,
+     8.248000000000001
+    ],
+    [
+     6.2005,
+     8.248000000000001
+    ]
+   ],
+   "height": 2.0,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "vanity",
+   "name": "bath_l_vanity_2",
+   "room": "bath_l",
+   "footprint": [
+    [
+     4.800000000000001,
+     7.788500000000001
+    ],
+    [
+     4.0,
+     7.788500000000001
+    ],
+    [
+     4.0,
+     7.3285
+    ],
+    [
+     4.800000000000001,
+     7.3285
+    ]
+   ],
+   "height": 0.85,
+   "operable": [
+    {
+     "kind": "drawer",
+     "poly": [
+      [
+       4.800000000000001,
+       7.788500000000001
+      ],
+      [
+       4.0,
+       7.788500000000001
+      ],
+      [
+       4.0,
+       8.1685
+      ],
+      [
+       4.800000000000001,
+       8.1685
+      ]
+     ]
+    }
+   ],
+   "meta": {}
+  },
+  {
+   "kind": "wc",
+   "name": "bath_r_wc_wallhung_0",
+   "room": "bath_r",
+   "footprint": [
+    [
+     6.9155,
+     7.52
+    ],
+    [
+     6.9155,
+     7.98
+    ],
+    [
+     6.265499999999999,
+     7.98
+    ],
+    [
+     6.265499999999999,
+     7.52
+    ]
+   ],
+   "height": 0.4,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "shower",
+   "name": "bath_r_shower_1",
+   "room": "bath_r",
+   "footprint": [
+    [
+     7.3155,
+     9.148
+    ],
+    [
+     6.3155,
+     9.148
+    ],
+    [
+     6.3155,
+     8.248000000000001
+    ],
+    [
+     7.3155,
+     8.248000000000001
+    ]
+   ],
+   "height": 2.0,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "vanity",
+   "name": "bath_r_vanity_2",
+   "room": "bath_r",
+   "footprint": [
+    [
+     8.509500000000001,
+     7.788500000000001
+    ],
+    [
+     7.729500000000001,
+     7.788500000000001
+    ],
+    [
+     7.729500000000001,
+     7.3285
+    ],
+    [
+     8.509500000000001,
+     7.3285
+    ]
+   ],
+   "height": 0.85,
+   "operable": [
+    {
+     "kind": "drawer",
+     "poly": [
+      [
+       8.509500000000001,
+       7.788500000000001
+      ],
+      [
+       7.729500000000001,
+       7.788500000000001
+      ],
+      [
+       7.729500000000001,
+       8.1685
+      ],
+      [
+       8.509500000000001,
+       8.1685
+      ]
+     ]
+    }
+   ],
+   "meta": {}
+  },
+  {
+   "kind": "laundry",
+   "name": "laundry_laundry_bench_0",
+   "room": "laundry",
+   "footprint": [
+    [
+     11.655,
+     2.5010000000000003
+    ],
+    [
+     11.655,
+     0.26099999999999995
+    ],
+    [
+     12.275,
+     0.26099999999999984
+    ],
+    [
+     12.275,
+     2.5010000000000003
+    ]
+   ],
+   "height": 0.92,
+   "operable": [
+    {
+     "kind": "door",
+     "hinge": [
+      11.655,
+      2.271
+     ],
+     "width": 0.34,
+     "base": 270.0,
+     "sign": -1,
+     "max_deg": 120
+    },
+    {
+     "kind": "door",
+     "hinge": [
+      11.655,
+      1.6310000000000002
+     ],
+     "width": 0.34,
+     "base": 270.0,
+     "sign": -1,
+     "max_deg": 120
+    },
+    {
+     "kind": "door",
+     "hinge": [
+      11.655,
+      1.141
+     ],
+     "width": 0.42500000000000004,
+     "base": 270.0,
+     "sign": -1,
+     "max_deg": 95
+    },
+    {
+     "kind": "door",
+     "hinge": [
+      11.655,
+      0.291
+     ],
+     "width": 0.42500000000000004,
+     "base": 450.0,
+     "sign": 1,
+     "max_deg": 95
+    }
+   ],
+   "meta": {}
+  },
+  {
+   "kind": "lounger",
+   "name": "porch_lounger_0",
+   "room": "porch",
+   "footprint": [
+    [
+     9.200000000000001,
+     0.40000000000000013
+    ],
+    [
+     9.9,
+     0.40000000000000013
+    ],
+    [
+     9.9,
+     2.3
+    ],
+    [
+     9.200000000000001,
+     2.3
+    ]
+   ],
+   "height": 0.5,
+   "operable": [],
+   "meta": {}
+  },
+  {
+   "kind": "planter",
+   "name": "porch_planter_1",
+   "room": "porch",
+   "footprint": [
+    [
+     8.174999999999999,
+     1.775
+    ],
+    [
+     8.725,
+     1.775
+    ],
+    [
+     8.725,
+     2.3249999999999997
+    ],
+    [
+     8.174999999999999,
+     2.3249999999999997
+    ]
+   ],
+   "height": 1.0,
+   "operable": [],
+   "meta": {}
+  }
+ ],
+ "lights": [
+  {
+   "name": "living_media_wall_3_fire_light",
+   "room": "living",
+   "kelvin": 1900,
+   "watts": 15,
+   "kind": "POINT"
+  },
+  {
+   "name": "dl_living_0",
+   "room": "living",
+   "kelvin": 3000,
+   "watts": 14,
+   "kind": "SPOT"
+  },
+  {
+   "name": "dl_living_1",
+   "room": "living",
+   "kelvin": 3000,
+   "watts": 14,
+   "kind": "SPOT"
+  },
+  {
+   "name": "dl_living_2",
+   "room": "living",
+   "kelvin": 3000,
+   "watts": 14,
+   "kind": "SPOT"
+  },
+  {
+   "name": "dl_living_3",
+   "room": "living",
+   "kelvin": 3000,
+   "watts": 14,
+   "kind": "SPOT"
+  },
+  {
+   "name": "dl_living_4",
+   "room": "living",
+   "kelvin": 3000,
+   "watts": 14,
+   "kind": "SPOT"
+  },
+  {
+   "name": "dl_living_5",
+   "room": "living",
+   "kelvin": 3000,
+   "watts": 14,
+   "kind": "SPOT"
+  },
+  {
+   "name": "dl_living_6",
+   "room": "living",
+   "kelvin": 3000,
+   "watts": 14,
+   "kind": "SPOT"
+  },
+  {
+   "name": "dl_living_7",
+   "room": "living",
+   "kelvin": 3000,
+   "watts": 14,
+   "kind": "SPOT"
+  },
+  {
+   "name": "chand_living_l0",
+   "room": "living",
+   "kelvin": 2700,
+   "watts": 4,
+   "kind": "POINT"
+  },
+  {
+   "name": "chand_living_l1",
+   "room": "living",
+   "kelvin": 2700,
+   "watts": 4,
+   "kind": "POINT"
+  },
+  {
+   "name": "chand_living_l2",
+   "room": "living",
+   "kelvin": 2700,
+   "watts": 4,
+   "kind": "POINT"
+  },
+  {
+   "name": "chand_living_l3",
+   "room": "living",
+   "kelvin": 2700,
+   "watts": 4,
+   "kind": "POINT"
+  },
+  {
+   "name": "chand_living_l4",
+   "room": "living",
+   "kelvin": 2700,
+   "watts": 4,
+   "kind": "POINT"
+  },
+  {
+   "name": "chand_living_l5",
+   "room": "living",
+   "kelvin": 2700,
+   "watts": 4,
+   "kind": "POINT"
+  },
+  {
+   "name": "chand_living_l6",
+   "room": "living",
+   "kelvin": 2700,
+   "watts": 4,
+   "kind": "POINT"
+  },
+  {
+   "name": "chand_living_l7",
+   "room": "living",
+   "kelvin": 2700,
+   "watts": 4,
+   "kind": "POINT"
+  },
+  {
+   "name": "chand_living_l8",
+   "room": "living",
+   "kelvin": 2700,
+   "watts": 4,
+   "kind": "POINT"
+  },
+  {
+   "name": "chand_living_l9",
+   "room": "living",
+   "kelvin": 2700,
+   "watts": 4,
+   "kind": "POINT"
+  },
+  {
+   "name": "flamp_living_0_l",
+   "room": "living",
+   "kelvin": 2700,
+   "watts": 10,
+   "kind": "POINT"
+  },
+  {
+   "name": "dining_banquette_0_toe_led",
+   "room": "dining",
+   "kelvin": 3000,
+   "watts": 3,
+   "kind": "AREA"
+  },
+  {
+   "name": "dl_dining_0",
+   "room": "dining",
+   "kelvin": 3000,
+   "watts": 12,
+   "kind": "SPOT"
+  },
+  {
+   "name": "dl_dining_1",
+   "room": "dining",
+   "kelvin": 3000,
+   "watts": 12,
+   "kind": "SPOT"
+  },
+  {
+   "name": "dl_dining_2",
+   "room": "dining",
+   "kelvin": 3000,
+   "watts": 12,
+   "kind": "SPOT"
+  },
+  {
+   "name": "pend_dining_light",
+   "room": "dining",
+   "kelvin": 2700,
+   "watts": 40,
+   "kind": "AREA"
+  },
+  {
+   "name": "pend_dining_up",
+   "room": "dining",
+   "kelvin": 2700,
+   "watts": 8,
+   "kind": "POINT"
+  },
+  {
+   "name": "kitchen_counter_run_0_hood_light",
+   "room": "kitchen",
+   "kelvin": 3000,
+   "watts": 8,
+   "kind": "SPOT"
+  },
+  {
+   "name": "kitchen_counter_run_0_toe",
+   "room": "kitchen",
+   "kelvin": 3000,
+   "watts": 3,
+   "kind": "AREA"
+  },
+  {
+   "name": "kitchen_counter_run_1_shelf_led0",
+   "room": "kitchen",
+   "kelvin": 3000,
+   "watts": 3,
+   "kind": "AREA"
+  },
+  {
+   "name": "kitchen_counter_run_1_shelf_led1",
+   "room": "kitchen",
+   "kelvin": 3000,
+   "watts": 3,
+   "kind": "AREA"
+  },
+  {
+   "name": "kitchen_counter_run_1_toe",
+   "room": "kitchen",
+   "kelvin": 3000,
+   "watts": 3,
+   "kind": "AREA"
+  },
+  {
+   "name": "dl_kitchen_0",
+   "room": "kitchen",
+   "kelvin": 3000,
+   "watts": 14,
+   "kind": "SPOT"
+  },
+  {
+   "name": "dl_kitchen_1",
+   "room": "kitchen",
+   "kelvin": 3000,
+   "watts": 14,
+   "kind": "SPOT"
+  },
+  {
+   "name": "dl_kitchen_2",
+   "room": "kitchen",
+   "kelvin": 3000,
+   "watts": 14,
+   "kind": "SPOT"
+  },
+  {
+   "name": "dl_kitchen_3",
+   "room": "kitchen",
+   "kelvin": 3000,
+   "watts": 14,
+   "kind": "SPOT"
+  },
+  {
+   "name": "dl_kitchen_4",
+   "room": "kitchen",
+   "kelvin": 3000,
+   "watts": 14,
+   "kind": "SPOT"
+  },
+  {
+   "name": "bedroom_l_wardrobe_3_cove",
+   "room": "bedroom_l",
+   "kelvin": 3000,
+   "watts": 10,
+   "kind": "AREA"
+  },
+  {
+   "name": "dl_bedroom_l_0",
+   "room": "bedroom_l",
+   "kelvin": 3000,
+   "watts": 10,
+   "kind": "SPOT"
+  },
+  {
+   "name": "dl_bedroom_l_1",
+   "room": "bedroom_l",
+   "kelvin": 3000,
+   "watts": 10,
+   "kind": "SPOT"
+  },
+  {
+   "name": "dl_bedroom_l_2",
+   "room": "bedroom_l",
+   "kelvin": 3000,
+   "watts": 10,
+   "kind": "SPOT"
+  },
+  {
+   "name": "bpend_bedroom_l_0_l",
+   "room": "bedroom_l",
+   "kelvin": 2700,
+   "watts": 6,
+   "kind": "POINT"
+  },
+  {
+   "name": "bpend_bedroom_l_1_l",
+   "room": "bedroom_l",
+   "kelvin": 2700,
+   "watts": 6,
+   "kind": "POINT"
+  },
+  {
+   "name": "bedroom_l_headboard_cove",
+   "room": "bedroom_l",
+   "kelvin": 3000,
+   "watts": 12,
+   "kind": "AREA"
+  },
+  {
+   "name": "bedroom_r_wardrobe_3_cove",
+   "room": "bedroom_r",
+   "kelvin": 3000,
+   "watts": 10,
+   "kind": "AREA"
+  },
+  {
+   "name": "dl_bedroom_r_0",
+   "room": "bedroom_r",
+   "kelvin": 3000,
+   "watts": 10,
+   "kind": "SPOT"
+  },
+  {
+   "name": "dl_bedroom_r_1",
+   "room": "bedroom_r",
+   "kelvin": 3000,
+   "watts": 10,
+   "kind": "SPOT"
+  },
+  {
+   "name": "dl_bedroom_r_2",
+   "room": "bedroom_r",
+   "kelvin": 3000,
+   "watts": 10,
+   "kind": "SPOT"
+  },
+  {
+   "name": "bpend_bedroom_r_0_l",
+   "room": "bedroom_r",
+   "kelvin": 2700,
+   "watts": 6,
+   "kind": "POINT"
+  },
+  {
+   "name": "bpend_bedroom_r_1_l",
+   "room": "bedroom_r",
+   "kelvin": 2700,
+   "watts": 6,
+   "kind": "POINT"
+  },
+  {
+   "name": "bedroom_r_headboard_cove",
+   "room": "bedroom_r",
+   "kelvin": 3000,
+   "watts": 12,
+   "kind": "AREA"
+  },
+  {
+   "name": "bath_l_shower_1_niche_led",
+   "room": "bath_l",
+   "kelvin": 3000,
+   "watts": 4,
+   "kind": "AREA"
+  },
+  {
+   "name": "bath_l_shower_1_down",
+   "room": "bath_l",
+   "kelvin": 3000,
+   "watts": 10,
+   "kind": "SPOT"
+  },
+  {
+   "name": "dl_bath_l_0",
+   "room": "bath_l",
+   "kelvin": 3000,
+   "watts": 8,
+   "kind": "SPOT"
+  },
+  {
+   "name": "dl_bath_l_1",
+   "room": "bath_l",
+   "kelvin": 3000,
+   "watts": 8,
+   "kind": "SPOT"
+  },
+  {
+   "name": "dl_bath_l_2",
+   "room": "bath_l",
+   "kelvin": 3000,
+   "watts": 8,
+   "kind": "SPOT"
+  },
+  {
+   "name": "bath_r_shower_1_niche_led",
+   "room": "bath_r",
+   "kelvin": 3000,
+   "watts": 4,
+   "kind": "AREA"
+  },
+  {
+   "name": "bath_r_shower_1_down",
+   "room": "bath_r",
+   "kelvin": 3000,
+   "watts": 10,
+   "kind": "SPOT"
+  },
+  {
+   "name": "dl_bath_r_0",
+   "room": "bath_r",
+   "kelvin": 3000,
+   "watts": 8,
+   "kind": "SPOT"
+  },
+  {
+   "name": "dl_bath_r_1",
+   "room": "bath_r",
+   "kelvin": 3000,
+   "watts": 8,
+   "kind": "SPOT"
+  },
+  {
+   "name": "dl_bath_r_2",
+   "room": "bath_r",
+   "kelvin": 3000,
+   "watts": 8,
+   "kind": "SPOT"
+  },
+  {
+   "name": "laundry_laundry_bench_0_under0",
+   "room": "laundry",
+   "kelvin": 3000,
+   "watts": 4,
+   "kind": "AREA"
+  },
+  {
+   "name": "laundry_laundry_bench_0_under1",
+   "room": "laundry",
+   "kelvin": 3000,
+   "watts": 4,
+   "kind": "AREA"
+  },
+  {
+   "name": "dl_laundry_0",
+   "room": "laundry",
+   "kelvin": 3000,
+   "watts": 12,
+   "kind": "SPOT"
+  },
+  {
+   "name": "dl_laundry_1",
+   "room": "laundry",
+   "kelvin": 3000,
+   "watts": 12,
+   "kind": "SPOT"
+  },
+  {
+   "name": "sconce_porch_0_l",
+   "room": "porch",
+   "kelvin": 2700,
+   "watts": 6,
+   "kind": "POINT"
+  }
+ ]
+}
