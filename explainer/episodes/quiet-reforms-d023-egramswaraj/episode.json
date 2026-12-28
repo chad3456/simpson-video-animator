@@ -1,0 +1,981 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "Quiet Reforms D23",
+  "title": "The Open Ledger: e-Gram Swaraj",
+  "format": "explainer",
+  "look": "collage",
+  "category": "The Quiet Reforms: India 2014-2026",
+  "rating": "general",
+  "music": "collage",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "logline": "Day 23 of The Quiet Reforms. Since 2020, village councils plan, pay and audit online: 98.65% uploaded plans and 95% paid vendors digitally in 2025-26, over Rs 3 lakh crore in all. But a CAG audit in Haryana found portal and bank records mismatched almost everywhere and most works unstarted.",
+  "source": "Rajya Sabha via PIB (Jul 2026); PIB (2020, 2026); CAG Haryana (2026); Parliament standing committee via PRS (Aug 2026).",
+  "disclaimer": "Original animation, voice and music. Figures as of the dates cited. Not affiliated with any government body or channel.",
+  "width": 1280,
+  "height": 720
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "role": "Calm, curious guide",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-ledger",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "sheet",
+     "kind": "clip",
+     "x": 360,
+     "y": 340,
+     "w": 420,
+     "h": 460,
+     "rot": -2,
+     "head": "The village ledger",
+     "text": "Plans, works, payments.\nOnce: a register in\nthe sarpanch's [[cupboard]].\nNow: [[online]].",
+     "size": 24,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 930,
+     "y": 280,
+     "text": "THE OPEN LEDGER",
+     "size": 46,
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 930,
+     "y": 460,
+     "text": "Every payment straight\nto the [[vendor's bank]]",
+     "size": 30,
+     "card": true,
+     "in": 1,
+     "d": 1.8,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, Ministry of Panchayati Raj, 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "India has more than two and a half lakh village councils, or gram panchayats. Each one spends public money on roads, drains, water and lights."
+    },
+    {
+     "text": "For decades, the record of that spending lived in a paper register, often in the sarpanch's cupboard. Since twenty twenty, it lives on a portal called e-Gram Swaraj, and payments go straight to the bank account of whoever did the work."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-q",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 640,
+     "y": 230,
+     "value": 0,
+     "suffix": " lakh crore",
+     "prefix": "₹",
+     "size": 100,
+     "color": "#ffd23f",
+     "label": "paid online by panchayats, cumulative",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 3,
+       "d": 0.3,
+       "t": 1.8
+      }
+     }
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 520,
+     "text": "DOES ONLINE MEAN HONEST?",
+     "size": 46,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB via IBEF, 1 Apr 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "More than three lakh crore rupees have now been paid through it."
+    },
+    {
+     "text": "Putting the ledger online is a big step. Whether that makes the money any cleaner is a different question."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "ctitle",
+   "kicker": "The Quiet Reforms · Day 23",
+   "title": "THE OPEN LEDGER",
+   "sub": "e-Gram Swaraj and panchayat money online",
+   "by": "An explainer on village council finance, 2020-2026",
+   "dur": 5.5,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "cchapter",
+   "num": 1,
+   "kicker": "Part one",
+   "title": "Money with\nno trail",
+   "sub": "Why it mattered",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p1-why",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": "",
+     "size": 90,
+     "color": "#5ec8e5",
+     "label": "gram panchayats and equivalents",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 258730,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": "",
+     "size": 90,
+     "color": "#ffd23f",
+     "label": "panchayats per secretary, often",
+     "in": 0,
+     "d": 1.8,
+     "keys": {
+      "0": {
+       "value": 5,
+       "d": 1.8,
+       "t": 1.2
+      }
+     },
+     "prefix": "4-"
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "Finance Commission grants flow to village councils",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Rajya Sabha reply via PIB, 22 Jul 2026; Parliament standing committee via PRS, Aug 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Since the Fourteenth Finance Commission, large central grants have flowed to village councils, routed through the states but meant for the villages to spend. That's a lot of money in places with very little administrative staff."
+    },
+    {
+     "text": "A parliamentary committee found that one panchayat secretary often serves four or five panchayats. With paper accounts, nobody outside the village could easily see what was planned, what was paid, or to whom."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "cchapter",
+   "num": 2,
+   "kicker": "Part two",
+   "title": "Plan, pay,\naudit, online",
+   "sub": "How it works",
+   "color": "#2f6f8f",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p2-how",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "ONE PORTAL",
+     "head": "Four steps",
+     "text": "1. Upload the village [[plan]].\n2. Log each work.\n3. Pay the vendor through\n[[PFMS]], the treasury system.\n4. Audit it [[online]].",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 230,
+     "text": "Launched [[24 April 2020]],\nPanchayati Raj Day",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 410,
+     "text": "[[1.6 crore+]] vendors\nregistered",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 1.8,
+     "anim": "rise"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 920,
+     "y": 580,
+     "text": "AI meeting minutes in\n[[23 languages]]",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, 24 Apr 2020 and 1 Apr 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "e-Gram Swaraj was launched on National Panchayati Raj Day, the twenty fourth of April, twenty twenty. It puts the whole cycle in one place."
+    },
+    {
+     "text": "The village uploads its annual development plan. Each work is logged. Payments go through the national treasury system straight to the vendor's bank, and more than one point six crore vendors are registered. Then the accounts are audited on a linked portal."
+    },
+    {
+     "text": "Lately, the ministry added a tool that turns gram sabha meeting recordings into written minutes, now in twenty three languages."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "cchapter",
+   "num": 3,
+   "kicker": "Part three",
+   "title": "What it\ndelivered",
+   "sub": "The numbers",
+   "color": "#3f7a4a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p3-numbers",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 230,
+     "value": 0,
+     "dp": 2,
+     "suffix": "%",
+     "size": 72,
+     "color": "#7bdc8c",
+     "label": "of panchayats uploaded a plan, 2025-26",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 98.65,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 230,
+     "value": 0,
+     "suffix": "%",
+     "size": 72,
+     "color": "#ffd23f",
+     "label": "paid vendors online",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 95,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "stat",
+     "x": 330,
+     "y": 470,
+     "value": 0,
+     "suffix": " crore",
+     "prefix": "₹",
+     "size": 64,
+     "color": "#5ec8e5",
+     "label": "paid online in 2025-26",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 57337,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "d",
+     "type": "stat",
+     "x": 950,
+     "y": 470,
+     "value": 0,
+     "suffix": "",
+     "size": 64,
+     "color": "#ff8fab",
+     "label": "panchayat audits done online, 2024-25",
+     "in": 1,
+     "d": 1.6,
+     "keys": {
+      "1": {
+       "value": 233743,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Rajya Sabha reply via PIB, 22 Jul 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The adoption numbers are striking. In twenty twenty-five to twenty-six, nearly ninety nine percent of panchayats uploaded their development plans, and ninety five percent made payments online, worth more than fifty seven thousand crore rupees."
+    },
+    {
+     "text": "And for the twenty twenty-four to twenty-five accounts, audit reports were generated online for more than two lakh thirty three thousand panchayats."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-side",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": "",
+     "size": 80,
+     "color": "#7bdc8c",
+     "label": "panchayat bodies onboarded",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 259798,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": "",
+     "size": 80,
+     "color": "#ffd23f",
+     "label": "gram sabhas using AI minutes",
+     "in": 0,
+     "d": 1.8,
+     "keys": {
+      "0": {
+       "value": 111486,
+       "d": 1.8,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "Anyone can look up a village's plan and payments",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB via IBEF, 1 Apr 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Almost every panchayat body in the country is on the system, and more than a lakh gram panchayats have used the meeting-minutes tool."
+    },
+    {
+     "text": "For the first time, a citizen, a journalist or an auditor can look up what a particular village planned and paid, from anywhere."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch4",
+   "style": "cchapter",
+   "num": 4,
+   "kicker": "Part four",
+   "title": "The catch",
+   "sub": "Online isn't audited",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p4-cag",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": " of 77",
+     "size": 80,
+     "color": "#ff8fab",
+     "label": "bodies where the portal didn't match the bank",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 75,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "dp": 2,
+     "suffix": " cr",
+     "prefix": "₹",
+     "size": 80,
+     "color": "#5ec8e5",
+     "label": "paid outside the portal by 10 bodies",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 7.76,
+       "d": 1.6,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 640,
+     "y": 510,
+     "text": "Haryana: of approved works,\n[[55.5%]] never started",
+     "size": 28,
+     "card": "#fbf7ee",
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "CAG, Haryana, Fifteenth Finance Commission grants to PRIs, 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Now the catch. When the national auditor checked how Haryana's panchayats used Finance Commission grants from twenty twenty-one to twenty twenty-four, the online ledger and the bank passbook didn't match in seventy five of the seventy seven bodies it examined."
+    },
+    {
+     "text": "Ten of them paid nearly eight crore rupees by cheque or bank transfer, outside the portal. And more than half the approved works had never been started."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p4-audit",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "READ THE FINE PRINT",
+     "head": "Same audit",
+     "text": "Only [[58.7%]] of grants spent.\n[[₹23.77 lakh]] withdrawn in\ncash by ex-sarpanches.\nNo display boards at\n[[any]] project site.",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 260,
+     "text": "A plan uploaded isn't\na plan [[delivered]]",
+     "size": 28,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 470,
+     "text": "Gram sabhas: increasingly\n[[ceremonial]], MPs say",
+     "size": 28,
+     "card": true,
+     "in": 1,
+     "d": 2.5,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "CAG, Haryana, 2026; Parliament standing committee via PRS, Aug 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The same audit found Haryana's panchayats had spent less than sixty percent of the grants they received. Former sarpanches withdrew nearly twenty four lakh rupees in cash. And not one project site had the display board meant to tell villagers what was being built."
+    },
+    {
+     "text": "Uploading a plan is not the same as delivering it. And a parliamentary committee found village assemblies, the gram sabhas meant to scrutinise these plans, were becoming increasingly ceremonial."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 200,
+     "text": "SUNLIGHT NEEDS SOMEONE LOOKING",
+     "size": 42,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q1",
+     "type": "label",
+     "x": 640,
+     "y": 380,
+     "text": "Who reconciles the portal with the bank?",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q2",
+     "type": "label",
+     "x": 640,
+     "y": 470,
+     "text": "How many planned works get built?",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q3",
+     "type": "label",
+     "x": 640,
+     "y": 560,
+     "text": "Will villagers ever read the ledger?",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 3.2,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "e-Gram Swaraj quietly moved the accounts of a quarter of a million village councils online, and almost all of them now pay through it."
+    },
+    {
+     "text": "The open questions are about who's watching. Who reconciles the portal with the bank? How many planned works actually get built? And will villagers themselves ever open the ledger?"
+    },
+    {
+     "text": "",
+     "dur": 2.0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "cend",
+   "title": "THE QUIET REFORMS",
+   "dur": 12,
+   "credits": [
+    "# Day 23: e-Gram Swaraj",
+    "",
+    "# Sources",
+    "Rajya Sabha reply via PIB, 22 July 2026; PIB via IBEF, 1 April 2026; PIB, 24 April 2020",
+    "CAG, Compliance audit on Fifteenth Finance Commission grants by PRIs, Haryana, 2026",
+    "Parliament Standing Committee on Rural Development and Panchayati Raj, via PRS, August 2026",
+    "",
+    "# Made with",
+    "Original paper-collage animation, voice and music",
+    "Figures as of the dates cited. Not affiliated with any government body or channel."
+   ]
+  }
+ ]
+}
