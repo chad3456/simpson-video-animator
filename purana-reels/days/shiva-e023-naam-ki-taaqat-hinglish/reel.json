@@ -1,0 +1,422 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "KAL EPISODE 24",
+ "day": 23,
+ "ep": 23,
+ "slug": "shiva-e023-naam-ki-taaqat-hinglish",
+ "purana": "shiva",
+ "title": "Episode 23 (Hinglish): Naam ki taaqat",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "journey": {
+  "label": "Vidyeshvara Samhita",
+  "chapter": 23,
+  "of": 25
+ },
+ "bpm": 108,
+ "raga": "malkauns",
+ "seed": 2301,
+ "verse": {
+  "purana": "shiva",
+  "book": "1",
+  "chapter": 23,
+  "verse": 42,
+  "sanskrit": "पापानां हरणे शम्भोर्नाम्नः शक्तिर्हि पावनी ।\nशक्नोति पातकं तावत्कर्तुं नापि नरः क्वचित् ॥",
+  "iast": "pāpānāṃ haraṇe śambhor nāmnaḥ śaktir hi pāvanī |\nśaknoti pātakaṃ tāvat kartuṃ nāpi naraḥ kvacit ||",
+  "translation": "Such is the purifying power of Shambhu's name to take away sins, that no man can ever commit that much sin.",
+  "hindi": "पापों को हरने में शम्भु के नाम की ऐसी पावन शक्ति है, कि मनुष्य कहीं भी उतने पाप कर ही नहीं सकता।",
+  "claim": "SHIVA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "SHIVA PURANA · VIDYESHVARA SAMHITA 23.42",
+  "ref": "Shiva Purana, Vidyeshvara Samhita 23.42"
+ },
+ "art": {
+  "trees": {
+   "lib": "shiva_under_trees",
+   "path": "art/trees.jpg"
+  },
+  "ganga": {
+   "lib": "ganga_descent",
+   "path": "art/ganga.jpg"
+  },
+  "throne": {
+   "lib": "shiva_throne",
+   "path": "art/throne.jpg"
+  },
+  "ascetics": {
+   "lib": "prince_ascetics",
+   "path": "art/ascetics.jpg"
+  },
+  "ekamukha": {
+   "lib": "ekamukhalinga",
+   "path": "art/ekamukha.jpg"
+  },
+  "king": {
+   "lib": "king_bana_court",
+   "path": "art/king.jpg"
+  },
+  "night": {
+   "lib": "shiva_puja_night",
+   "path": "art/night.jpg"
+  },
+  "bhairava": {
+   "lib": "trikala_bhairava",
+   "path": "art/bhairava.jpg"
+  },
+  "chola": {
+   "lib": "shiva_parvati_chola",
+   "path": "art/chola.jpg"
+  },
+  "fire": {
+   "lib": "sacrificial_fire",
+   "path": "art/fire.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "trees",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "trees",
+    "text": "Saare tirth bel ki jad mein."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: बेल की जड़ में सारे तीर्थ. आज: आपके शरीर पर त्रिवेणी.",
+     "cap": "Pichhli baar: bel ki jad mein saare tirth. Aaj: aapke shareer par Triveni."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "ganga",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.4
+    ],
+    [
+     0.5,
+     0.45,
+     1.15
+    ]
+   ],
+   "trans": "zoom",
+   "top": "SHIVA MATHS",
+   "title": "1 + 1 + 1 = TRIVENI",
+   "hl": "TRIVENI",
+   "fx": [
+    "flash"
+   ],
+   "sfx": [
+    "riser"
+   ],
+   "lines": [
+    {
+     "hi": "शिव पुराण का गणित: तीन चीज़ें मिलाओ, तो प्रयाग का संगम.",
+     "cap": "Shiva Purana ka ganit: teen cheezein milaao, toh Prayag ka sangam."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "throne",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "trans": "whip",
+   "caps": "box",
+   "badge": {
+    "text": "1. Shiva naam = Ganga",
+    "emoji": "🌊",
+    "color": "blue",
+    "ref": "23.14"
+   },
+   "lines": [
+    {
+     "hi": "नंबर एक: शिव का नाम, यानी गंगा.",
+     "cap": "Number ek: Shiva ka naam, yaani Ganga."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "ascetics",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "trans": "whip",
+   "caps": "box",
+   "badge": {
+    "text": "2. Bhasm = Yamuna",
+    "emoji": "🔥",
+    "color": "purple",
+    "ref": "23.14"
+   },
+   "lines": [
+    {
+     "hi": "नंबर दो: माथे पर भस्म, यानी यमुना.",
+     "cap": "Number do: maathe par bhasm, yaani Yamuna."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "ekamukha",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "trans": "whip",
+   "caps": "box",
+   "badge": {
+    "text": "3. Rudraksh = Saraswati",
+    "emoji": "📿",
+    "color": "saffron",
+    "ref": "23.14"
+   },
+   "lines": [
+    {
+     "hi": "नंबर तीन: रुद्राक्ष, यानी सरस्वती. तीनों जिसके पास, उसका दर्शन ही संगम स्नान.",
+     "cap": "Number teen: Rudraaksh, yaani Saraswati. Teenon jiske paas, uska darshan hi sangam snaan."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "night",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.5
+    ],
+    [
+     0.5,
+     0.5,
+     1.25
+    ]
+   ],
+   "top": "SABSE POWERFUL?",
+   "title": "SIRF NAAM",
+   "hl": "NAAM",
+   "fx": [
+    "glitch"
+   ],
+   "sfx": [
+    "scratch"
+   ],
+   "lines": [
+    {
+     "hi": "पर सबसे पावरफ़ुल? सिर्फ़ नाम. एक श्लोक में सुनो.",
+     "cap": "Par sabse powerful? Sirf naam. Ek shlok mein suno."
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "chola",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "lines": [
+    {
+     "hi": "पाप मिटाने में शम्भु के नाम की ताक़त इतनी है,",
+     "cap": "Paap mitaane mein Shambhu ke naam ki taaqat itni hai,"
+    },
+    {
+     "hi": "कि इंसान उतने पाप कभी कर ही नहीं सकता.",
+     "cap": "ki insaan utne paap kabhi kar hi nahi sakta."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "bhairava",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "type",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "पापानां हरणे",
+     "en": "paap harne mein"
+    },
+    {
+     "sa": "शम्भोः नाम्नः",
+     "en": "Shambhu ke naam ki"
+    },
+    {
+     "sa": "शक्तिः",
+     "en": "taaqat"
+    },
+    {
+     "sa": "शक्नोति न",
+     "en": "nahi kar sakta"
+    },
+    {
+     "sa": "क्वचित्",
+     "en": "kabhi bhi"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "मतलब: नाम की ताक़त, आपके पापों से हमेशा बड़ी.",
+     "cap": "Matlab: naam ki taaqat, aapke paapon se hamesha badi."
+    }
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "king",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "fx": [
+    "rays"
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "badge": {
+    "text": "Indradyumna: saved",
+    "emoji": "👑",
+    "color": "gold",
+    "ref": "23.43"
+   },
+   "lines": [
+    {
+     "hi": "सबूत? महापापी राजा इंद्रद्युम्न को भी नाम से सद्गति मिली.",
+     "cap": "Saboot? Mahaapaapi Raja Indradyumna ko bhi naam se sadgati mili."
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "throne",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Bhasm ke do prakaar",
+    "art": "fire"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "अगला एपिसोड: भस्म, और उसके दो प्रकार. फ़ॉलो करो.",
+     "cap": "Agla episode: bhasm, aur uske do prakaar. Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "A deep Raga Malkauns drone from Instagram's library",
+  "Any trending 'maths equation' meme audio"
+ ],
+ "caption": "Shiva ka naam vs aapke paap: kaun jeetega? 🔱📿\n\nShiva Purana, Episode 23: Naam ki taaqat. Chapter 23 of the Vidyeshvara Samhita begins with three things: Shiva's name, the ash (vibhuti) and the rudraksha. Together they are called a Triveni (23.10): the name is the Ganga, the ash the Yamuna, the rudraksha the Saraswati (23.14), so seeing a person who wears all three equals a bath at the confluence (23.9, 23.15). Then Suta praises the name above all: 'Shiva' is a forest fire that burns mountains of sin (23.23), a boat across samsara (23.29), and Suta sums it up 'in one shloka' (23.41-42). The chapter cites King Indradyumna and a sinful brahmin woman who both reached a good end through the name (23.43-44). The text has 'nāmaḥ'; we print the grammatical 'nāmnaḥ'.\n\n“पापानां हरणे शम्भोर्नाम्नः शक्तिर्हि पावनी । शक्नोति पातकं तावत्कर्तुं नापि नरः क्वचित् ॥”\nShiva Purana, Vidyeshvara Samhita 23.42\n\n“Such is the purifying power of Shambhu's name to take away sins, that no man can ever commit that much sin.”\n\nKal Episode 24: Bhasm ke do prakaar.",
+ "hashtags": [
+  "#ShivaPurana",
+  "#Mahadev",
+  "#OmNamahShivaya",
+  "#Rudraksha",
+  "#Bhasma",
+  "#Hinglish",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode23",
+  "#Reels"
+ ]
+}
