@@ -1,0 +1,282 @@
+{
+ "day": 47,
+ "slug": "d047-gussa-control-hinglish",
+ "format": "Hinglish storytime",
+ "lesson_id": "conquered-anger",
+ "title": "Gussa tumhara, control bhi tumhara",
+ "tag": "RAM SE SEEKH",
+ "cta_sub": "KAL AGLA EPISODE",
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.08,
+ "bpm": 140,
+ "raga": "desh",
+ "seed": 313,
+ "verse": {
+  "kanda": "bala",
+  "sarga": 1,
+  "shloka": 4,
+  "sanskrit": "आत्मवान्को जितक्रोधो द्युतिमान्कोऽनसूयकः ।\nकस्य बिभ्यति देवाश्च जातरोषस्य संयुगे ॥",
+  "iast": "ātmavān ko jitakrodho dyutimān ko 'nasūyakaḥ |\nkasya bibhyati devāś ca jātaroṣasya saṃyuge ||",
+  "translation": "Who is self-possessed, who has conquered anger, who is radiant and free of envy? Whom do even the gods fear when his anger is roused in battle?"
+ },
+ "art": {
+  "chaos": {
+   "lib": "battle_mewar",
+   "path": "art/chaos.jpg"
+  },
+  "sages": {
+   "lib": "vishvamitra",
+   "path": "art/sages.jpg"
+  },
+  "court": {
+   "lib": "coronation_kangra",
+   "path": "art/court.jpg"
+  },
+  "rama": {
+   "lib": "rama_panchayan",
+   "path": "art/rama.jpg"
+  },
+  "bridge": {
+   "lib": "bridge",
+   "path": "art/bridge.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "chaos",
+   "cam": [
+    [
+     0.27,
+     0.42,
+     2.2
+    ],
+    [
+     0.29,
+     0.4,
+     1.9
+    ]
+   ],
+   "top": "Gussa tumhara,",
+   "title": "CONTROL bhi",
+   "hl": "CONTROL",
+   "lines": [
+    {
+     "hi": "भाई ने चार्जर ले लिया, और हम ऐसे फटे जैसे विश्व युद्ध शुरू हो गया.",
+     "cap": "Bhai ne charger le liya, aur hum aise phate jaise vishwa yuddh shuru ho gaya."
+    }
+   ],
+   "pops": [],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "shake"
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "sages",
+   "cam": [
+    [
+     0.28,
+     0.62,
+     2.0
+    ],
+    [
+     0.3,
+     0.6,
+     1.7
+    ]
+   ],
+   "title": "PLOT TWIST",
+   "lines": [
+    {
+     "hi": "वाल्मीकि ने नारद से पूछा: असली हीरो कौन है? और लिस्ट में एक गुण था: जिसने गुस्से को जीत लिया.",
+     "cap": "Valmiki ne Narada se poochha: asli hero kaun hai? Aur list mein ek gun tha: jisne gusse ko jeet liya."
+    }
+   ],
+   "pops": [],
+   "sfx": [
+    "scratch"
+   ],
+   "fx": [
+    "glitch"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "court",
+   "cam": [
+    [
+     0.5,
+     0.6,
+     1.4
+    ],
+    [
+     0.5,
+     0.55,
+     1.2
+    ]
+   ],
+   "lines": [
+    {
+     "hi": "पर मज़े की बात: वही हीरो, जब सही लड़ाई आती है, तो उसका गुस्सा देखकर देवता भी डरते हैं.",
+     "cap": "Par maze ki baat: wahi hero, jab sahi ladaai aati hai, toh uska gussa dekhkar devta bhi darte hain."
+    }
+   ],
+   "pops": [],
+   "fx": [
+    "rays"
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.15
+    ],
+    [
+     0.5,
+     0.4,
+     1.3
+    ]
+   ],
+   "lines": [
+    {
+     "hi": "कौन संयमी है, जिसने क्रोध जीत लिया, जो तेजस्वी है और किसी से जलता नहीं? और युद्ध में किसके क्रोध से देवता भी डरते हैं?",
+     "cap": "Kaun sanyami hai, jisne krodh jeet liya, jo tejasvi hai aur kisi se jalta nahi? Aur yuddh mein kiske krodh se devta bhi darte hain?"
+    }
+   ],
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.3,
+     1.25
+    ],
+    [
+     0.43,
+     0.27,
+     1.6
+    ]
+   ],
+   "badge": {
+    "text": "Anger on a leash",
+    "emoji": "🧘",
+    "color": "saffron",
+    "ref": "Bala Kanda 1.4"
+   },
+   "lines": [
+    {
+     "hi": "गुस्सा बुरा नहीं है. बिना कंट्रोल का गुस्सा बुरा है.",
+     "cap": "Gussa bura nahi hai. Bina control ka gussa bura hai."
+    }
+   ],
+   "pops": [],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "flex",
+   "art": "bridge",
+   "cam": [
+    [
+     0.45,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.1
+    ]
+   ],
+   "lines": [
+    {
+     "hi": "चार्जर के लिए नहीं. अन्याय के लिए बचा कर रखो.",
+     "cap": "Charger ke liye nahi. Anyaay ke liye bacha kar rakho."
+    }
+   ],
+   "pops": [
+    {
+     "at": "Charger",
+     "sticker": "🔌"
+    }
+   ],
+   "fx": [
+    "ink"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "title": "Ram se seekh #47",
+   "lines": [
+    {
+     "hi": "राम से सीख, दिन सैंतालीस. अपने शॉर्ट टेम्पर वाले दोस्त को भेजो.",
+     "cap": "Ram se seekh, Day 47. Apne short temper waale dost ko bhejo."
+    }
+   ],
+   "pops": [
+    {
+     "at": "bhejo",
+     "sticker": "📩"
+    }
+   ],
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "A calm-then-powerful tabla track from Instagram's library",
+  "Any trending 'calm down' audio"
+ ],
+ "caption": "Gussa tumhara, control bhi tumhara 🧘🌋\n\nIn the very first sarga of the Ramayana, Valmiki asks Narada who the true hero is. One of the qualities on his list: someone who has conquered anger and is free of envy. Yet when a righteous battle comes, even the gods fear his anger.\n\n“आत्मवान्को जितक्रोधो द्युतिमान्कोऽनसूयकः । कस्य बिभ्यति देवाश्च जातरोषस्य संयुगे ॥”\nValmiki Ramayana, Bala Kanda 1.4\n\nAnger on a leash. Day 47 of learning from Rama.",
+ "hashtags": [
+  "#Ramayana",
+  "#Valmiki",
+  "#ShriRam",
+  "#JaiShriRam",
+  "#RamSeSeekh",
+  "#AngerManagement",
+  "#SelfControl",
+  "#Reels",
+  "#SanskritShloka"
+ ]
+}
