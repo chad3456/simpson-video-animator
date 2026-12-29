@@ -1,0 +1,981 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "Quiet Reforms D24",
+  "title": "The Postman Bank: India Post Payments Bank",
+  "format": "explainer",
+  "look": "collage",
+  "category": "The Quiet Reforms: India 2014-2026",
+  "rating": "general",
+  "music": "collage",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "logline": "Day 24 of The Quiet Reforms. Since 2018 India Post's postmen carry a bank in a handheld: 13.25 crore customers, 77% rural and 49% women, 96% of accounts opened at the door. But a CAG audit found 362 hours of UPI outages, high failure rates and widespread dormant accounts, and a bank that can't lend runs on thin margins.",
+  "source": "PIB (Sep 2026); IPPB Annual Report 2024-25; CAG via PSU Watch (Apr 2026); Angel One (Aug 2025).",
+  "disclaimer": "Original animation, voice and music. Figures as of the dates cited. Not affiliated with any government body, bank or channel.",
+  "width": 1280,
+  "height": 720
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "role": "Calm, curious guide",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-postman",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "sheet",
+     "kind": "clip",
+     "x": 360,
+     "y": 340,
+     "w": 420,
+     "h": 460,
+     "rot": -2,
+     "head": "The postman's bag",
+     "text": "Letters. Parcels.\nAnd now a [[phone]],\na [[fingerprint reader]]\nand your bank account.",
+     "size": 24,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 930,
+     "y": 280,
+     "text": "THE POSTMAN BANK",
+     "size": 46,
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 930,
+     "y": 460,
+     "text": "[[96%]] of accounts opened\nat the customer's door",
+     "size": 30,
+     "card": true,
+     "in": 1,
+     "d": 1.8,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "IPPB Annual Report 2024-25",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "In a lot of Indian villages, the nearest bank branch is a bus ride away. But the postman comes to the door anyway."
+    },
+    {
+     "text": "Since twenty eighteen, that postman has also carried a small device that reads your fingerprint and opens a bank account. Ninety six percent of this bank's accounts were opened that way, at the customer's own door."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-q",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 640,
+     "y": 230,
+     "value": 0,
+     "dp": 2,
+     "suffix": " crore",
+     "size": 100,
+     "color": "#ffd23f",
+     "label": "customers, March 2026",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 13.25,
+       "d": 0.3,
+       "t": 1.8
+      }
+     }
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 520,
+     "text": "BUT IS IT A GOOD BANK?",
+     "size": 46,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, Ministry of Communications, 1 Sep 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "It's called India Post Payments Bank, and it now has more than thirteen crore customers."
+    },
+    {
+     "text": "Getting people an account is one thing. Whether this is a bank that works well for them is a different question."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "ctitle",
+   "kicker": "The Quiet Reforms · Day 24",
+   "title": "THE POSTMAN BANK",
+   "sub": "India Post Payments Bank and doorstep banking",
+   "by": "An explainer on banking by post, 2018-2026",
+   "dur": 5.5,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "cchapter",
+   "num": 1,
+   "kicker": "Part one",
+   "title": "A branch\ntoo far",
+   "sub": "Why it mattered",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p1-why",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": "",
+     "size": 90,
+     "color": "#5ec8e5",
+     "label": "post offices, about",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 165000,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": "",
+     "size": 90,
+     "color": "#ffd23f",
+     "label": "of them in rural areas",
+     "in": 0,
+     "d": 1.8,
+     "keys": {
+      "0": {
+       "value": 140000,
+       "d": 1.8,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "The post office already reached the villages banks didn't",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, Ministry of Communications, 1 Sep 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "After the Jan Dhan push, crores of Indians had bank accounts, and the government was sending subsidies and pensions straight into them. But withdrawing that money often meant a long trip and a lost day of wages."
+    },
+    {
+     "text": "India Post already had about one lakh sixty five thousand post offices, roughly one lakh forty thousand of them in rural areas. The idea was simple: turn that network into a bank."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "cchapter",
+   "num": 2,
+   "kicker": "Part two",
+   "title": "A bank in\na handheld",
+   "sub": "How it works",
+   "color": "#2f6f8f",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p2-how",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "A PAYMENTS BANK",
+     "head": "What it can do",
+     "text": "Take deposits up to\n[[₹2 lakh]] per account.\nSend, pay, withdraw.\nIt [[cannot]] give loans.",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 230,
+     "text": "Launched [[1 Sept 2018]],\nowned by India Post",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 410,
+     "text": "[[1.86 lakh]] postmen and\nrural dak sevaks",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 1.8,
+     "anim": "rise"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 920,
+     "y": 580,
+     "text": "Withdraw from [[any]] bank\nwith your fingerprint",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "IPPB Annual Report 2024-25; PIB, 1 Sep 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "IPPB is a payments bank, a special kind of licence. It can hold deposits of up to two lakh rupees per account, and handle payments and withdrawals. But it cannot lend."
+    },
+    {
+     "text": "The Prime Minister launched it nationally on the first of September, twenty eighteen. Its staff are mostly India Post's own people: more than one point eight six lakh postmen and rural dak sevaks, each with a handheld micro-ATM."
+    },
+    {
+     "text": "And with a fingerprint, they can also hand out cash from an account at almost any bank, using the Aadhaar enabled payment system."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "cchapter",
+   "num": 3,
+   "kicker": "Part three",
+   "title": "What it\ndelivered",
+   "sub": "The numbers",
+   "color": "#3f7a4a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p3-numbers",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 230,
+     "value": 0,
+     "suffix": "%",
+     "size": 72,
+     "color": "#7bdc8c",
+     "label": "of customers are rural",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 77,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 230,
+     "value": 0,
+     "suffix": "%",
+     "size": 72,
+     "color": "#ffd23f",
+     "label": "are women",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 49,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "stat",
+     "x": 330,
+     "y": 470,
+     "value": 0,
+     "dp": 2,
+     "suffix": " lakh cr",
+     "prefix": "₹",
+     "size": 64,
+     "color": "#5ec8e5",
+     "label": "in benefits to 6.5 crore people",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 1.55,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "d",
+     "type": "stat",
+     "x": 950,
+     "y": 470,
+     "value": 0,
+     "suffix": " cr",
+     "prefix": "₹",
+     "size": 64,
+     "color": "#ff8fab",
+     "label": "cash handed out by fingerprint",
+     "in": 1,
+     "d": 1.6,
+     "keys": {
+      "1": {
+       "value": 36140,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, Ministry of Communications, 1 Sep 2026 (figures to 31 Mar 2026)",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Look at who uses it. Seventy seven percent of its customers are rural, and forty nine percent are women."
+    },
+    {
+     "text": "About six and a half crore people have received government benefits through it, around one point five five lakh crore rupees. And postmen have handed out more than thirty six thousand crore rupees in cash through fingerprint withdrawals."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-side",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": " cr",
+     "prefix": "₹",
+     "size": 80,
+     "color": "#7bdc8c",
+     "label": "in deposits",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 29104,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "dp": 2,
+     "suffix": " crore",
+     "size": 80,
+     "color": "#ffd23f",
+     "label": "Aadhaar mobile updates at the door",
+     "in": 0,
+     "d": 1.8,
+     "keys": {
+      "0": {
+       "value": 9.47,
+       "d": 1.8,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "Pensioners can file life certificates without travelling",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, Ministry of Communications, 1 Sep 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "It holds more than twenty nine thousand crore rupees in deposits. And the postman has become a general service counter, updating the mobile number on about nine and a half crore Aadhaar records."
+    },
+    {
+     "text": "Elderly pensioners can also file their annual proof-of-life certificate at home, nearly thirty lakh of them so far."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch4",
+   "style": "cchapter",
+   "num": 4,
+   "kicker": "Part four",
+   "title": "The catch",
+   "sub": "Reach isn't service",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p4-cag",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": " hrs",
+     "size": 80,
+     "color": "#ff8fab",
+     "label": "UPI outages, 2023-24",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 362,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": " hrs",
+     "size": 80,
+     "color": "#5ec8e5",
+     "label": "Airtel Payments Bank, same year",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 52,
+       "d": 1.6,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 640,
+     "y": 510,
+     "text": "UPI failures: [[7.82%]] in 2022-23,\nRBI's target: under 1%",
+     "size": 28,
+     "card": "#fbf7ee",
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "CAG audit of IPPB, tabled Apr 2026, as reported by PSU Watch",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Now the catch. In April twenty twenty-six, the national auditor reported on IPPB. In twenty twenty-three to twenty-four, its UPI service was down for three hundred and sixty two hours. Airtel Payments Bank was down for fifty two, and Fino for nineteen."
+    },
+    {
+     "text": "In twenty twenty-two to twenty-three, nearly eight percent of its UPI transactions failed for technical reasons. The Reserve Bank's limit is under one percent."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p4-audit",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "READ THE FINE PRINT",
+     "head": "Same audit",
+     "text": "[[Widespread]] dormant\naccounts.\nAccounts opened without\na [[verified]] mobile.\nDoorstep requests delayed\nor [[unattended]].",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 260,
+     "text": "Profit: [[₹134 cr]] in 2024-25,\nafter a ₹320 cr loss in 2020-21",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 470,
+     "text": "No lending, so thin\n[[margins]] by design",
+     "size": 28,
+     "card": true,
+     "in": 1,
+     "d": 2.5,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "CAG via PSU Watch, Apr 2026; IPPB Annual Report 2024-25; Angel One, Aug 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The auditor also found widespread dormant accounts, accounts opened without a verified mobile number, and doorstep requests that were delayed, cancelled or never attended. A big customer count doesn't mean active customers."
+    },
+    {
+     "text": "And money has been tight. The bank lost about three hundred and twenty crore rupees in twenty twenty to twenty-one, and earned a profit of about one hundred and thirty four crore in twenty twenty-four to twenty-five. Because payments banks can't lend, they can't earn much from interest, so margins stay thin."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 200,
+     "text": "THE LAST MILE, THEN THE NEXT",
+     "size": 42,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q1",
+     "type": "label",
+     "x": 640,
+     "y": 380,
+     "text": "How many accounts are really active?",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q2",
+     "type": "label",
+     "x": 640,
+     "y": 470,
+     "text": "Can the tech keep up with the reach?",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q3",
+     "type": "label",
+     "x": 640,
+     "y": 560,
+     "text": "Can it pay its way without lending?",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 3.2,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "India Post Payments Bank quietly put a bank in the postman's bag, and reached rural customers and women that branches had missed for decades."
+    },
+    {
+     "text": "The open questions are about what comes after the account. How many are really in use? Can the technology keep up with the reach? And can a bank that can't lend pay its own way?"
+    },
+    {
+     "text": "",
+     "dur": 2.0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "cend",
+   "title": "THE QUIET REFORMS",
+   "dur": 12,
+   "credits": [
+    "# Day 24: India Post Payments Bank",
+    "",
+    "# Sources",
+    "PIB, Ministry of Communications, 1 September 2026; IPPB Annual Report 2024-25",
+    "CAG audit of IPPB, tabled April 2026, as reported by PSU Watch and Devdiscourse",
+    "Angel One, 28 August 2025",
+    "",
+    "# Made with",
+    "Original paper-collage animation, voice and music",
+    "Figures as of the dates cited. Not affiliated with any government body, bank or channel."
+   ]
+  }
+ ]
+}
