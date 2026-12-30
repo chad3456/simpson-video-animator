@@ -1,0 +1,397 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "KAL EPISODE 25",
+ "day": 24,
+ "ep": 24,
+ "slug": "garuda-e024-sudarshan-chakra-hinglish",
+ "purana": "garuda",
+ "title": "Episode 24 (Hinglish): Sudarshan Chakra",
+ "tag": "GARUDA PURANA",
+ "icon": "🦅",
+ "journey": {
+  "label": "Achara Kanda",
+  "chapter": 33,
+  "of": 240
+ },
+ "bpm": 112,
+ "raga": "durga",
+ "seed": 2402,
+ "verse": {
+  "purana": "garuda",
+  "book": "1",
+  "chapter": 33,
+  "verse": 12,
+  "sanskrit": "नमश्चक्षुःस्वरूपाय संसारभयभेदिने ।\nमायापञ्जरभेत्रे च शिवाय च नमो नमः ॥",
+  "iast": "namaś cakṣuḥsvarūpāya saṃsārabhayabhedine |\nmāyāpañjarabhetre ca śivāya ca namo namaḥ ||",
+  "translation": "Salutations to the one whose form is the eye, who shatters the fear of samsara, who breaks the cage of maya, the auspicious one: salutations, again and again.",
+  "hindi": "नेत्र-स्वरूप, संसार के भय को काटने वाले को नमस्कार। माया के पिंजरे को तोड़ने वाले, कल्याणस्वरूप (शिव) को बार-बार नमस्कार।",
+  "claim": "GARUDA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "GARUDA PURANA · ACHARA KANDA 33.12",
+  "ref": "Garuda Purana, Achara Kanda 33.12"
+ },
+ "art": {
+  "ananta": {
+   "lib": "vishnu_ananta",
+   "path": "art/ananta.jpg"
+  },
+  "chakra": {
+   "lib": "chakra_purusha",
+   "path": "art/chakra.jpg"
+  },
+  "bundi": {
+   "lib": "vishnu_garuda_bundi",
+   "path": "art/bundi.jpg"
+  },
+  "naraka": {
+   "lib": "garuda_naraka",
+   "path": "art/naraka.jpg"
+  },
+  "chola": {
+   "lib": "vishnu_chola",
+   "path": "art/chola.jpg"
+  },
+  "mathura": {
+   "lib": "vishnu_mathura",
+   "path": "art/mathura.jpg"
+  },
+  "mahadeva": {
+   "lib": "shiva_mahadeva_kashmir",
+   "path": "art/mahadeva.jpg"
+  },
+  "kashmir": {
+   "lib": "vishnu_kashmir_attendants",
+   "path": "art/kashmir.jpg"
+  },
+  "narasimha": {
+   "lib": "yoga_narasimha",
+   "path": "art/narasimha.jpg"
+  },
+  "markandeya": {
+   "lib": "markandeya_ocean",
+   "path": "art/markandeya.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "ananta",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "ananta",
+    "text": "Ek Vishnu, paanch roop."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: एक विष्णु, पाँच रूप. आज: विष्णु का सबसे फ़ेमस हथियार.",
+     "cap": "Pichhli baar: ek Vishnu, paanch roop. Aaj: Vishnu ka sabse famous hathiyaar."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "chakra",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.35
+    ],
+    [
+     0.5,
+     0.45,
+     1.1
+    ]
+   ],
+   "trans": "zoom",
+   "top": "WEAPON SPEC SHEET",
+   "title": "SUDARSHAN CHAKRA",
+   "hl": "SUDARSHAN",
+   "fx": [
+    "flash",
+    "shake"
+   ],
+   "sfx": [
+    "riser"
+   ],
+   "lines": [
+    {
+     "hi": "मिलो सुदर्शन चक्र से. और ये सिर्फ़ हथियार नहीं, ख़ुद एक देवता हैं.",
+     "cap": "Milo Sudarshan Chakra se. Aur yeh sirf hathiyaar nahi, khud ek devta hain."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "naraka",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "trans": "whip",
+   "caps": "box",
+   "badge": {
+    "text": "1000 aare",
+    "emoji": "⚙️",
+    "color": "blue",
+    "ref": "33.3"
+   },
+   "lines": [
+    {
+     "hi": "स्पेक नंबर एक: हज़ार आरे. मंत्र: सहस्रारं हुं फट्.",
+     "cap": "Spec number ek: hazaar aare. Mantra: sahasraaram hum phat."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "bundi",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "trans": "whip",
+   "caps": "box",
+   "fx": [
+    "embers"
+   ],
+   "badge": {
+    "text": "1000 suraj ki chamak",
+    "emoji": "☀️",
+    "color": "saffron",
+    "ref": "33.8"
+   },
+   "lines": [
+    {
+     "hi": "स्पेक नंबर दो: हज़ार सूरज जितनी चमक, आग की लपटों की माला.",
+     "cap": "Spec number do: hazaar sooraj jitni chamak, aag ki lapton ki maala."
+    }
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "mahadeva",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "trans": "zoom",
+   "fx": [
+    "glitch"
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "top": "PLOT TWIST",
+   "title": "CHAKRA = SHIVA?",
+   "hl": "SHIVA",
+   "lines": [
+    {
+     "hi": "प्लॉट ट्विस्ट: शिव को स्तुति सुनाई जा रही है, और उसमें चक्र को ही शिव कहा गया.",
+     "cap": "Plot twist: Shiva ko stuti sunaayi ja rahi hai, aur usmein Chakra ko hi Shiva kaha gaya."
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "chola",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "lines": [
+    {
+     "hi": "आँख जिसका रूप है, जो संसार का डर तोड़े, उसे नमस्कार.",
+     "cap": "Aankh jiska roop hai, jo sansaar ka darr tode, use namaskaar."
+    },
+    {
+     "hi": "जो माया का पिंजरा तोड़े, उस शिव को, बार बार नमस्कार.",
+     "cap": "Jo maaya ka pinjra tode, us Shiva ko, baar baar namaskaar."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "kashmir",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "type",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "चक्षुःस्वरूपाय",
+     "en": "aankh roop wale ko"
+    },
+    {
+     "sa": "संसारभय",
+     "en": "sansaar ka darr"
+    },
+    {
+     "sa": "भेदिने",
+     "en": "todne wale ko"
+    },
+    {
+     "sa": "मायापञ्जर",
+     "en": "maaya ka pinjra"
+    },
+    {
+     "sa": "शिवाय",
+     "en": "shubh, Shiva ko"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "माया पंजर: यानी माया का पिंजरा. चक्र उसे काट देता है.",
+     "cap": "Maaya panjar: yaani maaya ka pinjra. Chakra use kaat deta hai."
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "narasimha",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "fx": [
+    "rays"
+   ],
+   "sfx": [
+    "sparkle"
+   ],
+   "badge": {
+    "text": "108 baar jaap",
+    "emoji": "📿",
+    "color": "gold",
+    "ref": "33.6"
+   },
+   "lines": [
+    {
+     "hi": "विधि: हृदय कमल में ध्यान, एक सौ आठ बार मंत्र, फिर ये स्तुति.",
+     "cap": "Vidhi: hriday kamal mein dhyaan, ek sau aath baar mantra, phir yeh stuti."
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "mathura",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Hayagriv: ghode ke mukh wale Vishnu",
+    "art": "markandeya"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "अगला एपिसोड: हयग्रीव, घोड़े के मुख वाले विष्णु. फ़ॉलो करो.",
+     "cap": "Agla episode: Hayagreev, ghode ke mukh waale Vishnu. Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "A driving Raga Durga percussion track from Instagram's library",
+  "Any trending 'weapon reveal' or spec-sheet audio"
+ ],
+ "hashtags": [
+  "#GarudaPurana",
+  "#Vishnu",
+  "#SudarshanChakra",
+  "#Sudarshana",
+  "#HariHara",
+  "#Hinglish",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode24",
+  "#Reels"
+ ],
+ "caption": "Sudarshan Chakra: hathiyaar bhi, devta bhi. 🦅⚙️\n\nGaruda Purana, Episode 24: Sudarshan Chakra. In chapter 33 of the Achara Kanda, Rudra asks Vishnu for the worship of the Sudarshana discus (33.1). Its root mantra is 'om sahasraram hum phat namah', the thousand-spoked one (33.3); you meditate on Sudarshana in the lotus of the heart, holding conch, discus, mace and lotus, gentle and crowned (33.4-5), worship him in the mandala and repeat the mantra 108 times (33.6). The hymn praises him as bright as a thousand suns and garlanded with flames (33.8-9), and in our verse calls him the eye, the breaker of samsara's fear and of maya's cage, and 'Shiva', the auspicious one (33.12). The text says the worship removes illness and planetary trouble (33.1, 33.7); that is devotional tradition, not medical advice. GRETIL prints 'cakṣuḥkvarūpāya'; we print 'cakṣuḥsvarūpāya'.\n\n“नमश्चक्षुःस्वरूपाय संसारभयभेदिने । मायापञ्जरभेत्रे च शिवाय च नमो नमः ॥”\nGaruda Purana, Achara Kanda 33.12\n\n“Salutations to the one whose form is the eye, who shatters the fear of samsara, who breaks the cage of maya, the auspicious one: salutations, again and again.”\n\nKal Episode 25: Hayagriv, ghode ke mukh wale Vishnu."
+}

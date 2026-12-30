@@ -1,0 +1,405 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "KAL EPISODE 25",
+ "day": 24,
+ "ep": 24,
+ "slug": "shiva-e024-bhasm-ka-snaan-hinglish",
+ "purana": "shiva",
+ "title": "Episode 24 (Hinglish): Bhasm ka snaan",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "journey": {
+  "label": "Vidyeshvara Samhita",
+  "chapter": 24,
+  "of": 25
+ },
+ "bpm": 98,
+ "raga": "darbari",
+ "seed": 2401,
+ "verse": {
+  "purana": "shiva",
+  "book": "1",
+  "chapter": 24,
+  "verse": 78,
+  "sanskrit": "भस्मस्नानं परं तीर्थं गङ्गास्नानं दिने दिने ।\nभस्मरूपी शिवः साक्षाद्भस्म त्रैलोक्यपावनम् ॥",
+  "iast": "bhasmasnānaṃ paraṃ tīrthaṃ gaṅgāsnānaṃ dine dine |\nbhasmarūpī śivaḥ sākṣād bhasma trailokyapāvanam ||",
+  "translation": "A bath in sacred ash is the highest tirtha, a bath in the Ganga day after day. Shiva himself has the form of ash; ash purifies the three worlds.",
+  "hindi": "भस्म-स्नान परम तीर्थ है, मानो प्रतिदिन गंगा-स्नान। शिव साक्षात् भस्मरूपी हैं; भस्म तीनों लोकों को पवित्र करती है।",
+  "claim": "SHIVA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "SHIVA PURANA · VIDYESHVARA SAMHITA 24.78",
+  "ref": "Shiva Purana, Vidyeshvara Samhita 24.78"
+ },
+ "art": {
+  "chola": {
+   "lib": "shiva_parvati_chola",
+   "path": "art/chola.jpg"
+  },
+  "ascetics": {
+   "lib": "prince_ascetics",
+   "path": "art/ascetics.jpg"
+  },
+  "fire": {
+   "lib": "sacrificial_fire",
+   "path": "art/fire.jpg"
+  },
+  "kashmir": {
+   "lib": "shiva_mahadeva_kashmir",
+   "path": "art/kashmir.jpg"
+  },
+  "ganga": {
+   "lib": "ganga_descent",
+   "path": "art/ganga.jpg"
+  },
+  "trees": {
+   "lib": "shiva_under_trees",
+   "path": "art/trees.jpg"
+  },
+  "throne": {
+   "lib": "shiva_throne",
+   "path": "art/throne.jpg"
+  },
+  "night": {
+   "lib": "shiva_puja_night",
+   "path": "art/night.jpg"
+  },
+  "ekamukha": {
+   "lib": "ekamukhalinga",
+   "path": "art/ekamukha.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "chola",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "chola",
+    "text": "Naam ki taaqat, paapon se badi."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: शिव नाम की ताक़त. आज: त्रिवेणी का दूसरा हिस्सा, भस्म.",
+     "cap": "Pichhli baar: Shiva naam ki taaqat. Aaj: Triveni ka doosra hissa, bhasm."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "ascetics",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.4
+    ],
+    [
+     0.5,
+     0.45,
+     1.15
+    ]
+   ],
+   "trans": "zoom",
+   "top": "TUTORIAL",
+   "title": "TRIPUNDRA KAISE LAGAAYEIN",
+   "hl": "TRIPUNDRA",
+   "fx": [
+    "flash"
+   ],
+   "sfx": [
+    "riser"
+   ],
+   "lines": [
+    {
+     "hi": "माथे पर तीन लाइनें. त्रिपुंड्र. पर सही तरीका क्या है?",
+     "cap": "Maathe par teen lines. Tripundra. Par sahi tareeka kya hai?"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "night",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "trans": "whip",
+   "caps": "type",
+   "pops": [
+    {
+     "at": "bhaunhon",
+     "sticker": "👁️",
+     "sfx": "pop"
+    },
+    {
+     "at": "ungliyon",
+     "sticker": "✋",
+     "sfx": "pop"
+    }
+   ],
+   "badge": {
+    "text": "Step 1: bhaunh se bhaunh",
+    "emoji": "📏",
+    "color": "blue",
+    "ref": "24.85"
+   },
+   "lines": [
+    {
+     "hi": "स्टेप वन: भौंहों के बीच से सिरे तक. तीन उंगलियों से भस्म लो.",
+     "cap": "Step one: bhaunhon ke beech se sire tak. Teen ungliyon se bhasm lo."
+    }
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "ekamukha",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "quiz": {
+    "q": "Tripundra ki teen lines kis akshar ki?",
+    "options": [
+     "A, U, M",
+     "Ka, Kha, Ga"
+    ],
+    "answer": 0,
+    "reveal": 0.6
+   },
+   "lines": [
+    {
+     "hi": "क्विज़: तीन लाइनें किसकी? अ, उ, म. देवता: महादेव, महेश्वर, शिव.",
+     "cap": "Quiz: teen lines kiski? A, U, M. Devta: Mahadev, Maheshwar, Shiva."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "ganga",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.5
+    ],
+    [
+     0.5,
+     0.5,
+     1.25
+    ]
+   ],
+   "trans": "zoom",
+   "top": "PAR KYUN?",
+   "title": "ROZ KA GANGA SNAAN",
+   "hl": "GANGA",
+   "fx": [
+    "rays"
+   ],
+   "sfx": [
+    "scratch"
+   ],
+   "lines": [
+    {
+     "hi": "पर क्यों? पुराण कहता है: ये रोज़ का गंगा स्नान है.",
+     "cap": "Par kyun? Purana kehta hai: yeh roz ka Ganga snaan hai."
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "kashmir",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "lines": [
+    {
+     "hi": "भस्म स्नान सबसे बड़ा तीर्थ है, मानो रोज़ गंगा स्नान.",
+     "cap": "Bhasm snaan sabse bada tirth hai, maano roz Ganga snaan."
+    },
+    {
+     "hi": "शिव ख़ुद भस्म रूप हैं. भस्म तीनों लोकों को पवित्र करती है.",
+     "cap": "Shiva khud bhasm roop hain. Bhasm teenon lokon ko pavitra karti hai."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "fire",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "box",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "भस्मस्नानम्",
+     "en": "bhasm se snaan"
+    },
+    {
+     "sa": "परं तीर्थम्",
+     "en": "sabse bada tirth"
+    },
+    {
+     "sa": "दिने दिने",
+     "en": "roz roz"
+    },
+    {
+     "sa": "भस्मरूपी",
+     "en": "bhasm roop wale"
+    },
+    {
+     "sa": "त्रैलोक्यपावनम्",
+     "en": "teen lok ko pavitra kare"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "भस्म रूपी शिवः: यानी भस्म, शिव का ही रूप है.",
+     "cap": "Bhasm roopi Shivah: yaani bhasm, Shiva ka hi roop hai."
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "trees",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "fx": [
+    "embers"
+   ],
+   "sfx": [
+    "sparkle"
+   ],
+   "badge": {
+    "text": "4 snaan",
+    "emoji": "🚿",
+    "color": "gold",
+    "ref": "24.76"
+   },
+   "lines": [
+    {
+     "hi": "बोनस: चार स्नान. जल, भस्म, मंत्र, और ज्ञान, जो परम पद दे.",
+     "cap": "Bonus: chaar snaan. Jal, bhasm, mantra, aur gyaan, jo param pad de."
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "throne",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Rudraksh: Shiva ke aansu",
+    "art": "ekamukha"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "अगला एपिसोड: रुद्राक्ष, शिव के आँसू. फ़ॉलो करो.",
+     "cap": "Agla episode: Rudraaksh, Shiva ke aansu. Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "A slow Raga Darbari sarangi from Instagram's library",
+  "Any trending 'get ready with me' tutorial audio"
+ ],
+ "hashtags": [
+  "#ShivaPurana",
+  "#Mahadev",
+  "#Bhasma",
+  "#Tripundra",
+  "#Vibhuti",
+  "#Hinglish",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode24",
+  "#Reels"
+ ],
+ "caption": "Maathe ki teen lines = roz ka Ganga snaan? 🔱✨\n\nShiva Purana, Episode 24: Bhasm ka snaan. Chapter 24 of the Vidyeshvara Samhita is about bhasma, the sacred ash, and the tripundra, its three horizontal lines. The text names two kinds of ash, the great ash and the lesser (24.1-3), and gives the method: each line as long as from the middle of the eyebrows to their ends, drawn with the middle and ring fingers, the thumb in the other direction (24.85-86). The three lines stand for A, U and M, with Mahadeva, Maheshvara and Shiva as their deities (24.89-94). Four baths: water removes dirt, ash purifies, mantra takes away sin, knowledge gives the highest state (24.76). And the verse: a bath in ash is a daily Ganga bath, Shiva himself has the form of ash (24.78). The chapter also gives different mantras for different varnas and stages of life (24.33-36); we cover only its general teaching.\n\n“भस्मस्नानं परं तीर्थं गङ्गास्नानं दिने दिने । भस्मरूपी शिवः साक्षाद्भस्म त्रैलोक्यपावनम् ॥”\nShiva Purana, Vidyeshvara Samhita 24.78\n\n“A bath in sacred ash is the highest tirtha, a bath in the Ganga day after day. Shiva himself has the form of ash; ash purifies the three worlds.”\n\nKal Episode 25: Rudraksh, Shiva ke aansu."
+}
