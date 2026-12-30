@@ -1,0 +1,259 @@
+{
+ "day": 48,
+ "slug": "d048-3-reasons-everyone-loved-rama",
+ "format": "numbered listicle",
+ "lesson_id": "loved-because-he-loves",
+ "title": "3 reasons everyone loved Rama",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "bpm": 140,
+ "raga": "yaman",
+ "seed": 331,
+ "verse": {
+  "kanda": "ayodhya",
+  "sarga": 1,
+  "shloka": 14,
+  "sanskrit": "न चानृतकथो विद्वान्वृद्धानां प्रतिपूजकः ।\nअनुरक्तः प्रजाभिश्च प्रजाश्चाप्यनुरज्यते ॥",
+  "iast": "na cānṛtakatho vidvān vṛddhānāṃ pratipūjakaḥ |\nanuraktaḥ prajābhiś ca prajāś cāpy anurajyate ||",
+  "translation": "Learned, he never told lies, he honoured his elders; he loved the people, and the people loved him back."
+ },
+ "art": {
+  "crowd": {
+   "lib": "exile_orchha",
+   "path": "art/crowd.jpg"
+  },
+  "court": {
+   "lib": "coronation_kangra",
+   "path": "art/court.jpg"
+  },
+  "sages": {
+   "lib": "vishvamitra",
+   "path": "art/sages.jpg"
+  },
+  "milap": {
+   "lib": "bharat_milap",
+   "path": "art/milap.jpg"
+  },
+  "rama": {
+   "lib": "rama_panchayan",
+   "path": "art/rama.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "crowd",
+   "cam": [
+    [
+     0.5,
+     0.6,
+     1.5
+    ],
+    [
+     0.5,
+     0.55,
+     1.3
+    ]
+   ],
+   "top": "Why a whole city",
+   "title": "LOVED Rama",
+   "hl": "LOVED",
+   "vo": "When Rama left for exile, the whole city of Ayodhya tried to follow him into the forest. Valmiki gives us three reasons why.",
+   "pops": [],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "court",
+   "cam": [
+    [
+     0.5,
+     0.6,
+     1.4
+    ],
+    [
+     0.5,
+     0.55,
+     1.2
+    ]
+   ],
+   "badge": {
+    "text": "#1 🤥 No lies",
+    "emoji": "",
+    "color": "gold",
+    "ref": "Ayodhya Kanda 1.14"
+   },
+   "vo": "Number one: he never lied. Not even the small, convenient ones.",
+   "fx": [
+    "ink"
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "sages",
+   "cam": [
+    [
+     0.28,
+     0.62,
+     2.0
+    ],
+    [
+     0.3,
+     0.6,
+     1.7
+    ]
+   ],
+   "badge": {
+    "text": "#2 🙏 Respect",
+    "emoji": "",
+    "color": "gold",
+    "ref": "Ayodhya Kanda 1.14"
+   },
+   "vo": "Number two: he honoured his elders. Even when he was the smartest person in the room.",
+   "pops": [
+    {
+     "at": "smartest",
+     "sticker": "🧠"
+    }
+   ],
+   "fx": [
+    "ink"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "milap",
+   "cam": [
+    [
+     0.45,
+     0.35,
+     1.5
+    ],
+    [
+     0.45,
+     0.3,
+     1.8
+    ]
+   ],
+   "badge": {
+    "text": "#3 ❤️ Love first",
+    "emoji": "",
+    "color": "gold",
+    "ref": "Ayodhya Kanda 1.14"
+   },
+   "vo": "Number three: he loved the people first. So the people loved him back.",
+   "pops": [
+    {
+     "at": "back.",
+     "sticker": "🫶",
+     "sfx": "boom"
+    }
+   ],
+   "fx": [
+    "rays"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.15
+    ],
+    [
+     0.5,
+     0.4,
+     1.3
+    ]
+   ],
+   "vo": "Learned, he never told lies. He honoured his elders. He loved the people, and the people loved him back.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.3,
+     1.25
+    ],
+    [
+     0.43,
+     0.27,
+     1.6
+    ]
+   ],
+   "top": "Want respect?",
+   "title": "Give it FIRST",
+   "hl": "FIRST",
+   "vo": "You can't buy loyalty, and you can't go viral into it. You earn it by being honest, respectful, and kind first.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "title": "Which one's hardest?",
+   "vo": "No lies, respect, or loving first: which one is hardest for you? Comment below. Day forty eight of learning from Rama.",
+   "pops": [
+    {
+     "at": "Comment",
+     "sticker": "💬"
+    }
+   ],
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "A warm, uplifting flute track from Instagram's library",
+  "Any trending 'three reasons' list audio"
+ ],
+ "caption": "3 reasons everyone loved Rama 🫶\n\nIn the opening of the Ayodhya Kanda, Valmiki explains why a whole city adored their prince: he never told lies, he honoured his elders, and he loved the people, so the people loved him back.\n\n“न चानृतकथो विद्वान्वृद्धानां प्रतिपूजकः । अनुरक्तः प्रजाभिश्च प्रजाश्चाप्यनुरज्यते ॥”\nValmiki Ramayana, Ayodhya Kanda 1.14\n\nWant respect? Give it first. Day 48 of learning from Rama.",
+ "hashtags": [
+  "#Ramayana",
+  "#Valmiki",
+  "#ShriRam",
+  "#JaiShriRam",
+  "#Respect",
+  "#Leadership",
+  "#LifeLessons",
+  "#Reels",
+  "#SanskritShloka"
+ ]
+}
