@@ -1,0 +1,975 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "Quiet Reforms D25",
+  "title": "The Tinker Room: Atal Tinkering Labs",
+  "format": "explainer",
+  "look": "collage",
+  "category": "The Quiet Reforms: India 2014-2026",
+  "rating": "general",
+  "music": "collage",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "logline": "Day 25 of The Quiet Reforms. Since 2016, 10,000+ schools got about Rs 20 lakh each for maker labs; 1.1 crore students and 16 lakh projects later, the budget jumps to Rs 3,200 crore for 50,000 more. But in sampled schools participation fell from 64% to 43%, most schools lack running funds, and 30% hadn't trained teachers.",
+  "source": "PIB (Dec 2025); AIM FAQ; Athena Infonomics assessment (2023); Business Standard (Feb 2026); Union Budget 2026-27.",
+  "disclaimer": "Original animation, voice and music. Figures as of the dates cited. Not affiliated with any government body or channel.",
+  "width": 1280,
+  "height": 720
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "role": "Calm, curious guide",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-lab",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "sheet",
+     "kind": "clip",
+     "x": 360,
+     "y": 340,
+     "w": 420,
+     "h": 460,
+     "rot": -2,
+     "head": "Room 14, after lunch",
+     "text": "A 3D printer.\nSensors. Soldering irons.\nA drone [[in pieces]].\nIn a [[school]].",
+     "size": 24,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 930,
+     "y": 280,
+     "text": "THE TINKER ROOM",
+     "size": 46,
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 930,
+     "y": 460,
+     "text": "[[16 lakh+]] student\nprojects built",
+     "size": 30,
+     "card": true,
+     "in": 1,
+     "d": 1.8,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB Backgrounder, 5 Dec 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Picture a classroom with a three D printer, a box of sensors, soldering irons and a half-built drone, in an ordinary Indian school."
+    },
+    {
+     "text": "That's an Atal Tinkering Lab. Since twenty sixteen, students in these labs have built more than sixteen lakh projects."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-q",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 640,
+     "y": 230,
+     "value": 0,
+     "suffix": "",
+     "size": 100,
+     "color": "#ffd23f",
+     "label": "labs now, 50,000 more planned",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 10000,
+       "d": 0.3,
+       "t": 1.8
+      }
+     }
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 520,
+     "text": "DO THE LABS STAY ALIVE?",
+     "size": 46,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB Backgrounder, 5 Dec 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "There are now more than ten thousand of them, and the government plans fifty thousand more in government schools."
+    },
+    {
+     "text": "Setting up a lab is the easy part. Keeping it busy after the grant runs out is a different question."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "ctitle",
+   "kicker": "The Quiet Reforms · Day 25",
+   "title": "THE TINKER ROOM",
+   "sub": "Atal Tinkering Labs",
+   "by": "An explainer on maker labs in schools, 2016-2026",
+   "dur": 5.5,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "cchapter",
+   "num": 1,
+   "kicker": "Part one",
+   "title": "Learning by\nrote",
+   "sub": "Why it mattered",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p1-why",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": " lakh",
+     "prefix": "₹",
+     "size": 90,
+     "color": "#5ec8e5",
+     "label": "to set up a lab, plus ₹2 lakh a year",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 10,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": " lakh",
+     "prefix": "₹",
+     "size": 90,
+     "color": "#ffd23f",
+     "label": "per lab over five years",
+     "in": 1,
+     "d": 1.2,
+     "keys": {
+      "1": {
+       "value": 20,
+       "d": 1.2,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "Students build things, not just memorise them",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 4.5,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB Backgrounder, 5 Dec 2025; Atal Innovation Mission FAQ",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Indian schooling has long been criticised for rewarding memorisation over making things. In twenty sixteen, NITI Aayog launched the Atal Innovation Mission to push the other way, starting in schools."
+    },
+    {
+     "text": "The deal was simple. A selected school gets up to ten lakh rupees to set up a lab, plus two lakh a year for five years to run it. That's about twenty lakh rupees per lab."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "cchapter",
+   "num": 2,
+   "kicker": "Part two",
+   "title": "How a lab\nworks",
+   "sub": "The design",
+   "color": "#2f6f8f",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p2-how",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "THE GRANT",
+     "head": "Where ₹10 lakh goes",
+     "text": "Up to [[₹7 lakh]] on tools.\n₹1 lakh laptops, projector.\n₹1.5 lakh for the room.\n₹50,000 for [[prototypes]].",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 230,
+     "text": "School gives the [[space]],\ngrant gives the kit",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 410,
+     "text": "[[6,200+]] volunteer\nMentors of Change",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 1.8,
+     "anim": "rise"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 920,
+     "y": 580,
+     "text": "Open to [[nearby schools]]\ntoo, in 40% of labs",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 3.2,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "AIM FAQ; PIB, 5 Dec 2025; Athena Infonomics assessment for AIM, 2023",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Most of the setup money goes on tools: up to seven lakh rupees for things like three D printers, electronics kits and robotics sets. The rest covers laptops, fixing up the room, and materials for prototypes. The school has to provide the space."
+    },
+    {
+     "text": "More than six thousand two hundred volunteers, called Mentors of Change, help students. And an assessment for the mission found that forty percent of labs were open to students from nearby schools too."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "cchapter",
+   "num": 3,
+   "kicker": "Part three",
+   "title": "What it\ndelivered",
+   "sub": "The numbers",
+   "color": "#3f7a4a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p3-numbers",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 230,
+     "value": 0,
+     "dp": 1,
+     "suffix": " crore",
+     "size": 72,
+     "color": "#7bdc8c",
+     "label": "students engaged",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 1.1,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 230,
+     "value": 0,
+     "suffix": "",
+     "size": 72,
+     "color": "#ffd23f",
+     "label": "districts, across 35 states and UTs",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 722,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "stat",
+     "x": 330,
+     "y": 470,
+     "value": 0,
+     "suffix": "",
+     "size": 64,
+     "color": "#5ec8e5",
+     "label": "labs in government schools",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 5945,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "d",
+     "type": "stat",
+     "x": 950,
+     "y": 470,
+     "value": 0,
+     "suffix": "",
+     "size": 64,
+     "color": "#ff8fab",
+     "label": "in private schools",
+     "in": 1,
+     "d": 1.6,
+     "keys": {
+      "1": {
+       "value": 4055,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB Backgrounder, 5 Dec 2025; Business Standard, 23 Feb 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "By late twenty twenty-five, the labs had engaged more than one point one crore students, in seven hundred and twenty two districts."
+    },
+    {
+     "text": "And this isn't only for elite schools. Of the roughly ten thousand labs, five thousand nine hundred and forty five are in government schools."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-side",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": "%",
+     "size": 80,
+     "color": "#7bdc8c",
+     "label": "set up their lab within 6 months",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 74,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": "%+",
+     "size": 80,
+     "color": "#ffd23f",
+     "label": "used their setup grant",
+     "in": 0,
+     "d": 1.8,
+     "keys": {
+      "0": {
+       "value": 90,
+       "d": 1.8,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "Budget for labs, 2026-27: ₹3,200 crore",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Athena Infonomics assessment for AIM, 2023 (493 schools); Union Budget 2026-27 via Careers360",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "An independent assessment of nearly five hundred schools in twenty twenty-three found most got going quickly: seventy four percent set up their lab within six months, and more than ninety percent used their setup grant."
+    },
+    {
+     "text": "Now the government is betting big. The budget for these labs jumps to three thousand two hundred crore rupees in twenty twenty-six to twenty-seven, from five hundred crore the year before."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch4",
+   "style": "cchapter",
+   "num": 4,
+   "kicker": "Part four",
+   "title": "The catch",
+   "sub": "Kit isn't culture",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p4-cag",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": "%",
+     "size": 80,
+     "color": "#ff8fab",
+     "label": "students in labs, 2016-17",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 64,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": "%",
+     "size": 80,
+     "color": "#5ec8e5",
+     "label": "by 2022-23",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 43,
+       "d": 1.6,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 640,
+     "y": 510,
+     "text": "Projects per lab: [[flat]] at\nabout 9 to 12 a year",
+     "size": 28,
+     "card": "#fbf7ee",
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Business Standard analysis of AIM assessment data, 23 Feb 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Now the catch. In the schools sampled, the share of students actually taking part in the labs fell from about sixty four percent to about forty three percent between twenty sixteen and twenty twenty-three, even as enrolment rose."
+    },
+    {
+     "text": "And the number of projects per lab has stayed flat, around nine to twelve a year."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p4-audit",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "READ THE FINE PRINT",
+     "head": "Running costs",
+     "text": "[[67%]] of schools say\nthey need more money.\nOnly [[26%]] spent beyond\nthe grant.\n[[30%]] hadn't trained\nteachers.",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 260,
+     "text": "Mission spent [[17.5%]] of\nits 2024-25 estimate",
+     "size": 28,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 470,
+     "text": "No assessment of trained\n[[instructors]], MPs told",
+     "size": 28,
+     "card": true,
+     "in": 1,
+     "d": 2.5,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Athena Infonomics assessment for AIM, 2023; Business Standard, 23 Feb 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Money and people are the problem. Sixty seven percent of schools said they needed more funds to run their lab, but only twenty six percent spent anything beyond the grant. And thirty percent hadn't trained their teachers."
+    },
+    {
+     "text": "Meanwhile spending slowed: in twenty twenty-four to twenty-five, the mission spent only about seventeen percent of its budget estimate. And Parliament was told no assessment had been done of trained instructors in the labs. Tools without trained teachers can end up in a locked room."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 200,
+     "text": "A LAB NEEDS A TEACHER",
+     "size": 42,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q1",
+     "type": "label",
+     "x": 640,
+     "y": 380,
+     "text": "Who runs the lab after year five?",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q2",
+     "type": "label",
+     "x": 640,
+     "y": 470,
+     "text": "Will 50,000 new labs get trained staff?",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q3",
+     "type": "label",
+     "x": 640,
+     "y": 560,
+     "text": "Can participation climb back up?",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 3.2,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Atal Tinkering Labs quietly put real tools in front of more than a crore Indian students, more than half of the labs in government schools."
+    },
+    {
+     "text": "The open questions are about what keeps a lab alive. Who runs it after the five-year grant ends? Will fifty thousand new labs get trained staff? And can participation climb back up?"
+    },
+    {
+     "text": "",
+     "dur": 2.0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "cend",
+   "title": "THE QUIET REFORMS",
+   "dur": 12,
+   "credits": [
+    "# Day 25: Atal Tinkering Labs",
+    "",
+    "# Sources",
+    "PIB Backgrounder, 5 December 2025; Atal Innovation Mission FAQ",
+    "Athena Infonomics, Assessment of Atal Tinkering Labs for AIM, NITI Aayog, 2023",
+    "Business Standard, 23 February 2026; Union Budget 2026-27 via Careers360",
+    "",
+    "# Made with",
+    "Original paper-collage animation, voice and music",
+    "Figures as of the dates cited. Not affiliated with any government body or channel."
+   ]
+  }
+ ]
+}
