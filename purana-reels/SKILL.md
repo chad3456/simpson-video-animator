@@ -70,6 +70,9 @@ Post both episodes in the project thread in one message: Shiva first, then Garud
   Before the Shiva journey reaches the end of the Vidyeshvara Samhita, a verified Sanskrit source must be added to
   `purana-reels/data/` and wired into `verse.py`. If it is still missing then, stop the Shiva track and tell the
   person; do not skip ahead and do not quote unverified Sanskrit.
+- **Update, 31 Dec 2026:** the Vidyeshvara Samhita is done, and the person chose to jump to the Vayaviya Samhita
+  (book 7.1, then 7.2) rather than pause. Books 2 to 6 are skipped for now (`journey.json` → `shiva.skipped`). In the first
+  Vayaviya episode, say briefly in the reel and caption that we are skipping ahead and why.
 - Story beats must be in the chapter. Quizzes ask about what the chapter says.
 - The Garuda Purana's Preta Kanda is about death and the afterlife: teach it calmly, never fear-mongering, no graphic
   hell imagery.
