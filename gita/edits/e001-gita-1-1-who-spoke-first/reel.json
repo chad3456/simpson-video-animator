@@ -1,0 +1,305 @@
+{
+ "day": 1,
+ "slug": "e001-gita-1-1-who-spoke-first",
+ "format": "Hinglish storytime",
+ "title": "Gita ka pehla shloka kisne bola?",
+ "tag": "GITA SHLOKA BY SHLOKA",
+ "cta_sub": "KAL: SHLOKA 1.2",
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.06,
+ "bpm": 132,
+ "raga": "bhairavi",
+ "seed": 101,
+ "verses": [
+  {
+   "chapter": 1,
+   "verse": 1,
+   "speaker": "Dhritarashtra",
+   "header": "DHRITARASHTRA UVACHA 👇",
+   "sanskrit": "धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः ।\nमामकाः पाण्डवाश्चैव किमकुर्वत सञ्जय ॥",
+   "iast": "dharmakṣetre kurukṣetre samavetā yuyutsavaḥ |\nmāmakāḥ pāṇḍavāś caiva kim akurvata sañjaya ||",
+   "hindi": "धर्मभूमि कुरुक्षेत्र में युद्ध की इच्छा से इकट्ठे हुए मेरे और पाण्डु के पुत्रों ने क्या किया, संजय?",
+   "translation": "On the field of dharma, the field of the Kurus, gathered together and eager to fight, what did my sons and the sons of Pandu do, Sanjaya?"
+  }
+ ],
+ "art": {
+  "armies": {
+   "lib": "kurukshetra_armies",
+   "path": "art/armies.jpg"
+  },
+  "court": {
+   "lib": "king_listening",
+   "path": "art/court.jpg"
+  },
+  "chariots": {
+   "lib": "chariot_archers",
+   "path": "art/chariots.jpg"
+  },
+  "gita": {
+   "lib": "krishna_arjuna_album",
+   "path": "art/gita.jpg"
+  },
+  "clash": {
+   "lib": "paithan_battle",
+   "path": "art/clash.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "armies",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     2.0
+    ],
+    [
+     0.48,
+     0.45,
+     1.7
+    ]
+   ],
+   "top": "Gita ka pehla shloka",
+   "title": "KRISHNA NE NAHI BOLA",
+   "hl": "NAHI",
+   "lines": [
+    {
+     "hi": "भगवद्गीता का पहला श्लोक कृष्ण ने नहीं बोला. तो फिर किसने?",
+     "cap": "Bhagavad Gita ka pehla shloka Krishna ne nahi bola. Toh phir kisne?"
+    }
+   ],
+   "pops": [
+    {
+     "at": "kisne",
+     "sticker": "🤔"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "shake"
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "court",
+   "cam": [
+    [
+     0.66,
+     0.62,
+     2.6
+    ],
+    [
+     0.66,
+     0.62,
+     2.2
+    ]
+   ],
+   "title": "PLOT TWIST",
+   "lines": [
+    {
+     "hi": "एक अंधे राजा ने. धृतराष्ट्र. जो युद्ध देख नहीं सकते, सिर्फ़ सुन सकते हैं.",
+     "cap": "Ek andhe raja ne. Dhritarashtra. Jo yuddh dekh nahi sakte, sirf sun sakte hain."
+    }
+   ],
+   "pops": [
+    {
+     "at": "sun",
+     "sticker": "👂"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ],
+   "fx": [
+    "glitch"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "clash",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.5
+    ],
+    [
+     0.5,
+     0.5,
+     1.25
+    ]
+   ],
+   "lines": [
+    {
+     "hi": "कुरुक्षेत्र में दोनों सेनाएँ आमने सामने खड़ी हैं. और संजय उन्हें सब कुछ सुनाने वाले हैं, लाइव.",
+     "cap": "Kurukshetra mein dono senayein aamne saamne khadi hain. Aur Sanjaya unhe sab kuch sunaane waale hain, live."
+    }
+   ],
+   "pops": [
+    {
+     "at": "live",
+     "sticker": "🔴"
+    }
+   ],
+   "sfx": [
+    "riser"
+   ],
+   "fx": [
+    "rays"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "armies",
+   "v": 0,
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.15
+    ],
+    [
+     0.5,
+     0.45,
+     1.3
+    ]
+   ],
+   "lines": [
+    {
+     "hi": "धर्मभूमि कुरुक्षेत्र में, युद्ध की इच्छा से इकट्ठे हुए, मेरे और पांडु के बेटों ने क्या किया, संजय?",
+     "cap": "Dharmabhoomi Kurukshetra mein, yuddh ki ichha se ikatthe hue, mere aur Pandu ke beton ne kya kiya, Sanjaya?"
+    }
+   ],
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "court",
+   "cam": [
+    [
+     0.62,
+     0.62,
+     2.0
+    ],
+    [
+     0.66,
+     0.62,
+     2.6
+    ]
+   ],
+   "badge": {
+    "text": "Mere vs unke",
+    "emoji": "🫣",
+    "color": "saffron",
+    "ref": "Bhagavad Gita 1.1"
+   },
+   "lines": [
+    {
+     "hi": "नोटिस करो. मामकाः, यानी मेरे. और पांडवाः, यानी पांडु के. पहले ही श्लोक में, भाई के बच्चों को अलग कर दिया.",
+     "cap": "Notice karo. Maamakah, yaani mere. Aur Pandavah, yaani Pandu ke. Pehle hi shlok mein, bhai ke bachchon ko alag kar diya."
+    }
+   ],
+   "pops": [
+    {
+     "at": "alag",
+     "sticker": "✂️"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "kind": "flex",
+   "art": "chariots",
+   "cam": [
+    [
+     0.3,
+     0.45,
+     1.5
+    ],
+    [
+     0.4,
+     0.45,
+     1.3
+    ]
+   ],
+   "lines": [
+    {
+     "hi": "जब हम मेरे और उनके में बाँट देते हैं, लड़ाई वहीं शुरू हो जाती है. कुरुक्षेत्र तो बाद में आता है.",
+     "cap": "Jab hum 'mere' aur 'unke' mein baant dete hain, ladaai wahin shuru ho jaati hai. Kurukshetra toh baad mein aata hai."
+    }
+   ],
+   "pops": [
+    {
+     "at": "ladaai",
+     "sticker": "⚔️"
+    }
+   ],
+   "fx": [
+    "ink"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "gita",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "title": "Gita #1 / 701",
+   "lines": [
+    {
+     "hi": "गीता, श्लोक दर श्लोक. सात सौ एक में से पहला. फॉलो करो, कल श्लोक दो.",
+     "cap": "Gita, shlok dar shlok. 701 mein se pehla. Follow karo, kal shlok do."
+    }
+   ],
+   "pops": [
+    {
+     "at": "Follow",
+     "sticker": "🙏"
+    }
+   ],
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "A slow Raga Bhairavi bansuri or sarangi from Instagram's library",
+  "Any calm 'Krishna flute' instrumental"
+ ],
+ "caption": "Gita ka pehla shloka Krishna ne nahi bola. 🤯\n\nBhagavad Gita 1.1, the first of 701 shlokas. The Gita opens with a question from the blind king Dhritarashtra to Sanjaya, who is about to describe the battlefield to him. Look at his words: 'maamakah', my people, and 'Pandavah', the sons of Pandu. In the very first verse he already splits one family into 'mine' and 'theirs'.\n\n“धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः । मामकाः पाण्डवाश्चैव किमकुर्वत सञ्जय ॥”\nBhagavad Gita 1.1\n\n“On the field of dharma, the field of the Kurus, gathered together and eager to fight, what did my sons and the sons of Pandu do, Sanjaya?”\n\nGita, shloka by shloka: Edit 1 of the series. Next: 1.2.",
+ "hashtags": [
+  "#BhagavadGita",
+  "#Gita",
+  "#ShriKrishna",
+  "#Kurukshetra",
+  "#Mahabharata",
+  "#GitaShloka",
+  "#SanskritShloka",
+  "#Hinglish",
+  "#Reels"
+ ]
+}

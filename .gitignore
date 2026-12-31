@@ -5,3 +5,10 @@ still-*.png
 .style-study/
 explainer/episodes/_*/
 __pycache__/
+
+# gita edits: rebuilt per run; finished videos live in the project's shared folder (gita-edits/)
+gita/edits/*/.cache/
+gita/edits/*/*.wav
+gita/edits/*/*.mp4
+gita/edits/*/art/
+gita/edits/*/still-*.jpg
