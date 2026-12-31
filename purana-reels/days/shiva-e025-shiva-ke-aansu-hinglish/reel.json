@@ -1,0 +1,374 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "VIDYESHVARA SAMHITA COMPLETE",
+ "day": 25,
+ "ep": 25,
+ "slug": "shiva-e025-shiva-ke-aansu-hinglish",
+ "purana": "shiva",
+ "title": "Episode 25 (Hinglish): Shiva ke aansu",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "journey": {
+  "label": "Vidyeshvara Samhita",
+  "chapter": 25,
+  "of": 25
+ },
+ "bpm": 90,
+ "raga": "bhairavi",
+ "seed": 2501,
+ "verse": {
+  "purana": "shiva",
+  "book": "1",
+  "chapter": 25,
+  "verse": 7,
+  "sanskrit": "पुटाभ्यां चारुचक्षुर्भ्यां पतिता जलबिन्दवः ।\nतत्राश्रुबिन्दवो जाता वृक्षा रुद्राक्षसंज्ञकाः ॥",
+  "iast": "puṭābhyāṃ cārucakṣurbhyāṃ patitā jalabindavaḥ |\ntatrāśrubindavo jātā vṛkṣā rudrākṣasaṃjñakāḥ ||",
+  "translation": "From the lids of my lovely eyes, drops of water fell. There, those teardrops became the trees called rudraksha.",
+  "hindi": "मेरे सुन्दर नेत्रों की पलकों से जल की बूँदें गिरीं; वहाँ वे आँसू की बूँदें रुद्राक्ष नाम के वृक्ष बन गईं।",
+  "claim": "SHIVA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "SHIVA PURANA · VIDYESHVARA SAMHITA 25.7",
+  "ref": "Shiva Purana, Vidyeshvara Samhita 25.7"
+ },
+ "art": {
+  "kashmir": {
+   "lib": "shiva_mahadeva_kashmir",
+   "path": "art/kashmir.jpg"
+  },
+  "throne": {
+   "lib": "shiva_throne",
+   "path": "art/throne.jpg"
+  },
+  "trees": {
+   "lib": "shiva_under_trees",
+   "path": "art/trees.jpg"
+  },
+  "chola": {
+   "lib": "shiva_parvati_chola",
+   "path": "art/chola.jpg"
+  },
+  "ekamukha": {
+   "lib": "ekamukhalinga",
+   "path": "art/ekamukha.jpg"
+  },
+  "nataraja": {
+   "lib": "nataraja_chola",
+   "path": "art/nataraja.jpg"
+  },
+  "mahakala": {
+   "lib": "mahakala",
+   "path": "art/mahakala.jpg"
+  },
+  "worship": {
+   "lib": "shiva_devi_worship",
+   "path": "art/worship.jpg"
+  },
+  "linga": {
+   "lib": "linga_banyan",
+   "path": "art/linga.jpg"
+  },
+  "night": {
+   "lib": "shiva_puja_night",
+   "path": "art/night.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "kashmir",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "kashmir",
+    "text": "Bhasm: roz ka Ganga snaan."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: भस्म, रोज़ का गंगा स्नान. आज: विद्येश्वर संहिता का फ़िनाले.",
+     "cap": "Pichhli baar: bhasm, roz ka Ganga snaan. Aaj: Vidyeshwar Samhita ka finale."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "chola",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.4
+    ],
+    [
+     0.5,
+     0.45,
+     1.15
+    ]
+   ],
+   "trans": "zoom",
+   "top": "STORYTIME",
+   "title": "SHIVA KE AANSU",
+   "hl": "AANSU",
+   "fx": [
+    "moon"
+   ],
+   "sfx": [
+    "riser"
+   ],
+   "lines": [
+    {
+     "hi": "स्टोरीटाइम. शिव ख़ुद पार्वती को बताते हैं, रुद्राक्ष कहाँ से आया.",
+     "cap": "Storytime. Shiva khud Parvati ko bataate hain, Rudraaksh kahaan se aaya."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "throne",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "trans": "whip",
+   "caps": "type",
+   "lines": [
+    {
+     "hi": "हज़ारों दिव्य वर्ष तपस्या. फिर, लीला में, मैंने आँखें खोलीं.",
+     "cap": "Hazaaron divya varsh tapasya. Phir, leela mein, maine aankhein kholin."
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "trees",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "lines": [
+    {
+     "hi": "मेरी सुंदर आँखों की पलकों से पानी की बूँदें गिरीं.",
+     "cap": "Meri sundar aankhon ki palkon se paani ki boondein girin."
+    },
+    {
+     "hi": "और वहाँ वो आँसू, रुद्राक्ष नाम के पेड़ बन गए.",
+     "cap": "Aur wahaan woh aansu, Rudraaksh naam ke ped ban gaye."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "night",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "box",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "चारुचक्षुर्भ्याम्",
+     "en": "sundar aankhon se"
+    },
+    {
+     "sa": "पतिताः",
+     "en": "gire"
+    },
+    {
+     "sa": "जलबिन्दवः",
+     "en": "paani ki boondein"
+    },
+    {
+     "sa": "अश्रुबिन्दवः",
+     "en": "aansu ki boondein"
+    },
+    {
+     "sa": "वृक्षाः",
+     "en": "ped"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "रुद्र अक्ष: यानी रुद्र की आँख. नाम में ही कहानी है.",
+     "cap": "Rudra aksh: yaani Rudra ki aankh. Naam mein hi kahaani hai."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "ekamukha",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.5
+    ],
+    [
+     0.5,
+     0.5,
+     1.25
+    ]
+   ],
+   "trans": "zoom",
+   "top": "RAPID FIRE",
+   "title": "KITNE MUKHI?",
+   "hl": "MUKHI",
+   "fx": [
+    "flash"
+   ],
+   "sfx": [
+    "scratch"
+   ],
+   "pops": [
+    {
+     "at": "Ek",
+     "sticker": "1️⃣",
+     "sfx": "pop"
+    },
+    {
+     "at": "Paanch:",
+     "sticker": "5️⃣",
+     "sfx": "pop"
+    },
+    {
+     "at": "Das:",
+     "sticker": "🔟",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "मुखी रैपिड फायर: एक मुखी, ख़ुद शिव. पाँच: कालाग्नि रुद्र. छह: कार्तिकेय. दस: विष्णु.",
+     "cap": "Mukhi rapid fire: Ek mukhi, khud Shiva. Paanch: Kaalaagni Rudra. Chheh: Kartikeya. Das: Vishnu."
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "worship",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "fx": [
+    "rays"
+   ],
+   "sfx": [
+    "sparkle"
+   ],
+   "badge": {
+    "text": "Sab pehen sakte hain",
+    "emoji": "📿",
+    "color": "green",
+    "ref": "25.47"
+   },
+   "lines": [
+    {
+     "hi": "और शिव की आज्ञा: हर आश्रम, हर वर्ण, स्त्रियाँ भी, सब रुद्राक्ष पहन सकते हैं.",
+     "cap": "Aur Shiva ki aagya: har aashram, har varn, striyaan bhi, sab Rudraaksh pehen sakte hain."
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "nataraja",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Rudra Samhita: jald aa raha hai",
+    "art": "linga"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "विद्येश्वर संहिता, पच्चीस अध्याय, पूरी! अगला: रुद्र संहिता. फ़ॉलो करो.",
+     "cap": "Vidyeshwar Samhita, pachchees adhyaay, poori! Agla: Rudra Samhita. Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "A tender Raga Bhairavi sarangi from Instagram's library",
+  "Any trending soft 'storytime' audio"
+ ],
+ "hashtags": [
+  "#ShivaPurana",
+  "#Mahadev",
+  "#Rudraksha",
+  "#VidyeshvaraSamhita",
+  "#Parvati",
+  "#Hinglish",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode25",
+  "#Reels"
+ ],
+ "caption": "Rudraksh kahaan se aaya? Shiva ke aansu se. 🔱📿\n\nShiva Purana, Episode 25: Shiva ke aansu, the last chapter of the Vidyeshvara Samhita. Shiva tells Parvati the story himself: after thousands of divine years of tapas, he opened his eyes in play, and the teardrops that fell became the rudraksha trees (25.5-7). The chapter grades the beads by size, says to avoid broken or worm-eaten ones (25.14-22), and lists the faces: one-faced is Shiva himself, five-faced Kalagni Rudra, six-faced Kartikeya, ten-faced Janardana, fourteen-faced the supreme Shiva (25.64-80). By Shiva's command, people of every ashrama and varna, and women, may wear it (25.47). The text also matches bead colours to varnas (25.11-12) and makes many promises about its power; we pass over those here. With 25.95 the Vidyeshvara Samhita is complete.\n\n“पुटाभ्यां चारुचक्षुर्भ्यां पतिता जलबिन्दवः । तत्राश्रुबिन्दवो जाता वृक्षा रुद्राक्षसंज्ञकाः ॥”\nShiva Purana, Vidyeshvara Samhita 25.7\n\n“From the lids of my lovely eyes, drops of water fell. There, those teardrops became the trees called rudraksha.”\n\nNext: the Rudra Samhita, once we have a verified Sanskrit text for it."
+}
