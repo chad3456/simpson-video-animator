@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Quiet Reforms archive</title>
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<meta name="claude:search" content="An archive of The Quiet Reforms, a daily explainer video series on lesser-known Indian government policies since 2014. Visitors browse every episode by date, newest first, search by topic, and play each video in a large player at the top. It looks like a paper-collage video library with bright yellow bands and dark paper cards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4efe4,#17171c);--ink:light-dark(#1d1d22,#f1ece2);--card:light-dark(#fffdf8,#24242b);--line:light-dark(#ddd3c0,#383842);--mute:light-dark(#5d5a52,#b9b3a7);--yel:#ffd23f;--red:#d9452f;--night:#1f1f26}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{background:var(--yel);color:#1d1d22}
+header .wrap{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;padding-top:28px;padding-bottom:22px}
+header h1{font-size:clamp(34px,6vw,52px)}
+header p{margin:6px 0 0;font-weight:600;max-width:60ch}
+.counts{display:flex;gap:22px}
+.counts b{display:block;font-family:"Archivo Black",sans-serif;font-weight:400;font-size:30px;line-height:1}
+.counts span{font-size:13px;font-weight:700}
+.stage{background:var(--night);color:#f1ece2}
+.stage .wrap{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px;padding-top:26px;padding-bottom:30px;align-items:center}
+video{width:100%;aspect-ratio:16/9;background:#000;border-radius:6px;display:block;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.now .meta{font-size:14px;font-weight:700;color:var(--yel)}
+.now h2{font-size:clamp(28px,4vw,42px);margin:8px 0 4px}
+.now .topic{font-weight:800;font-size:18px;margin:0 0 12px}
+.now p{margin:0 0 14px;color:#d8d2c6}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{font-size:14px;font-weight:800;text-decoration:none;border:2px solid currentColor;border-radius:999px;padding:8px 16px;min-height:44px;display:inline-flex;align-items:center}
+.links a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding-top:28px}
+.tools h2{font-size:28px}
+input[type=search]{font:inherit;font-size:16px;padding:10px 14px;min-height:44px;border:2px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);width:min(100%,340px)}
+.month{margin:26px 0 8px;font-size:20px}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:18px;padding-bottom:20px}
+.ep{all:unset;cursor:pointer;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;transition:transform .15s}
+.ep:hover{transform:translateY(-3px)}
+.ep:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.ep.on{border-color:var(--red);box-shadow:0 0 0 2px var(--red)}
+.thumb{position:relative;aspect-ratio:16/9;background:#2a2a31}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb .dur{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.75);color:#fff;font-size:13px;font-weight:800;padding:2px 7px;border-radius:4px}
+.thumb .day{position:absolute;left:8px;top:8px;background:var(--yel);color:#1d1d22;font-size:13px;font-weight:800;padding:2px 8px;border-radius:4px}
+.body{padding:12px 14px 16px}
+.body .date{font-size:13px;font-weight:700;color:var(--mute)}
+.body h3{font-size:20px;margin:4px 0 2px}
+.body .topic{font-weight:800;font-size:15px}
+.body p{font-size:14px;color:var(--mute);margin:6px 0 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.empty{padding:30px 0;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:22px 0 34px;font-size:14px;color:var(--mute)}
+@media(max-width:860px){.stage .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.ep{transition:none}.ep:hover{transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div><h1>The Quiet Reforms</h1><p>A daily explainer on lesser-known Indian policies since 2014: what the problem was, how the fix works, what the numbers say, and the catch auditors and critics found.</p></div>
+  <div class="counts"><div><b id="cEp">0</b><span>episodes</span></div><div><b id="cHr">0</b><span>minutes</span></div><div><b id="cDays">0</b><span>days running</span></div></div>
+</div></header>
+<section class="stage"><div class="wrap">
+  <video id="player" controls preload="metadata" playsinline></video>
+  <div class="now" id="now"></div>
+</div></section>
+<main class="wrap">
+  <div class="tools"><h2>Every episode, by date</h2><input type="search" id="q" placeholder="Search by policy or topic" aria-label="Search episodes"></div>
+  <div id="out"></div>
+</main>
+<footer><div class="wrap">Original paper-collage animation, voice and music. Figures are as of the dates cited in each episode. Not affiliated with any government body or channel.</div></footer>
+<script>
+{
+const EPS = /*EPISODES*/[];
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mmss = s => `${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
+const day = d => { const [y,m,dd] = d.split('-').map(Number); return new Date(y, m-1, dd); };
+const fmt = d => d ? day(d).toLocaleDateString('en-IN', {weekday:'short', day:'numeric', month:'long', year:'numeric'}) : '';
+const monthOf = d => d ? day(d).toLocaleDateString('en-IN', {month:'long', year:'numeric'}) : 'Undated';
+let cur = null;
+
+$('cEp').textContent = EPS.length;
+$('cHr').textContent = Math.round(EPS.reduce((a, e) => a + e.dur, 0) / 60);
+const dates = EPS.map(e => e.date).filter(Boolean).sort();
+$('cDays').textContent = dates.length ? Math.round((day(dates.at(-1)) - day(dates[0])) / 864e5) + 1 : 0;
+
+function play(key, autoplay) {
+  const e = EPS.find(x => x.key === key) || EPS[0];
+  if (!e) return;
+  cur = e.key;
+  const v = $('player');
+  v.poster = `p/${e.key}.jpg`;
+  v.src = `v/${e.key}.mp4`;
+  $('now').innerHTML = `<div class="meta">Day ${e.n} · ${esc(fmt(e.date))} · ${mmss(e.dur)}</div>
+    <h2>${esc(e.title)}</h2><div class="topic">${esc(e.topic)}</div><p>${esc(e.log)}</p>
+    <div class="links"><a href="${esc(e.script)}" target="_blank" rel="noopener">Read the script</a><a href="${esc(e.bible)}" target="_blank" rel="noopener">Sources</a></div>`;
+  document.querySelectorAll('.ep').forEach(b => b.classList.toggle('on', b.dataset.k === e.key));
+  if (autoplay) v.play().catch(() => {});
+}
+
+function render() {
+  const norm = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '');
+  const q = norm($('q').value);
+  const list = EPS.filter(e => !q || norm([e.title, e.topic, e.log, 'day ' + e.n].join(' ')).includes(q));
+  if (!list.length) { $('out').innerHTML = '<p class="empty">No episode matches that search.</p>'; return; }
+  const groups = [];
+  for (const e of list) { const m = monthOf(e.date); (groups.at(-1)?.m === m ? groups.at(-1) : (groups.push({m, items: []}), groups.at(-1))).items.push(e); }
+  $('out').innerHTML = groups.map(g => `<h3 class="month">${esc(g.m)}</h3><div class="list">${g.items.map(e => `
+    <button class="ep${e.key === cur ? ' on' : ''}" data-k="${e.key}" aria-label="Play Day ${e.n}: ${esc(e.title)}">
+      <div class="thumb"><img loading="lazy" src="p/${e.key}.jpg" alt=""><span class="day">Day ${e.n}</span><span class="dur">${mmss(e.dur)}</span></div>
+      <div class="body"><div class="date">${esc(fmt(e.date))}</div><h3>${esc(e.title)}</h3><div class="topic">${esc(e.topic)}</div><p>${esc(e.log)}</p></div>
+    </button>`).join('')}</div>`).join('');
+}
+
+$('out').addEventListener('click', ev => {
+  const b = ev.target.closest('.ep'); if (!b) return;
+  play(b.dataset.k, true);
+  if (location.hash !== '#' + b.dataset.k) history.replaceState(null, '', '#' + b.dataset.k);
+  document.querySelector('.stage').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+});
+$('q').addEventListener('input', render);
+addEventListener('hashchange', () => play(location.hash.slice(1), false));
+render();
+play(location.hash.slice(1), false);
+}
+</script>
+</body>
+</html>
