@@ -1,0 +1,1007 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "Quiet Reforms D26",
+  "title": "The Tea Stall Wi-Fi: PM-WANI",
+  "format": "explainer",
+  "look": "collage",
+  "category": "The Quiet Reforms: India 2014-2026",
+  "rating": "general",
+  "music": "collage",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "logline": "Day 26 of The Quiet Reforms. Since Dec 2020 any shop can sell Wi-Fi licence-free: 4.36 lakh hotspots, 2.45 crore users and 58 PB of data. But that's about 4% of the 1 crore target for 2022, over half are in Delhi, and daily use per hotspot fell from about 1 GB to a few MB as leased-line costs and cheap mobile data bit.",
+  "source": "DD News (Dec 2026); PIB (Apr 2026); TRAI via ThePrint (Aug 2024); TRAI order (Jun 2025); Gizbot (Dec 2026).",
+  "disclaimer": "Original animation, voice and music. Figures as of the dates cited. Not affiliated with any government body or channel.",
+  "width": 1280,
+  "height": 720
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "role": "Calm, curious guide",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-stall",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "sheet",
+     "kind": "clip",
+     "x": 360,
+     "y": 340,
+     "w": 420,
+     "h": 460,
+     "rot": -2,
+     "head": "The tea stall",
+     "text": "Chai: ₹10.\nSamosa: ₹15.\nWi-Fi: a [[small pack]],\nbought [[by the hour]].",
+     "size": 24,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 930,
+     "y": 280,
+     "text": "THE TEA STALL WI-FI",
+     "size": 44,
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 930,
+     "y": 460,
+     "text": "[[No licence]] needed to\nsell public Wi-Fi",
+     "size": 30,
+     "card": true,
+     "in": 1,
+     "d": 1.8,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "DD News, 9 Dec 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Picture a tea stall that sells chai, samosas, and a few hours of internet on a small Wi-Fi pack."
+    },
+    {
+     "text": "Since December twenty twenty, any small shop in India can do that without a telecom licence. The scheme is called PM-WANI, the Prime Minister's Wi-Fi Access Network Interface."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-q",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 640,
+     "y": 230,
+     "value": 0,
+     "suffix": "",
+     "size": 100,
+     "color": "#ffd23f",
+     "label": "PM-WANI hotspots, Dec 2026",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 436465,
+       "d": 0.3,
+       "t": 1.8
+      }
+     }
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 520,
+     "text": "WHO ACTUALLY LOGS ON?",
+     "size": 46,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "DD News, 9 Dec 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "There are now more than four lakh thirty six thousand of these hotspots."
+    },
+    {
+     "text": "But a hotspot on a map is one thing. Whether people actually use it, in a country of cheap mobile data, is a different question."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "ctitle",
+   "kicker": "The Quiet Reforms · Day 26",
+   "title": "THE TEA STALL WI-FI",
+   "sub": "PM-WANI and public Wi-Fi",
+   "by": "An explainer on licence-free hotspots, 2020-2026",
+   "dur": 5.5,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "cchapter",
+   "num": 1,
+   "kicker": "Part one",
+   "title": "Wi-Fi needed\na licence",
+   "sub": "Why it mattered",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p1-why",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": " crore",
+     "size": 90,
+     "color": "#5ec8e5",
+     "label": "hotspots targeted for 2022",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 1,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": "",
+     "size": 90,
+     "color": "#ffd23f",
+     "label": "PM-WANI hotspots, Nov 2021",
+     "in": 0,
+     "d": 1.8,
+     "keys": {
+      "0": {
+       "value": 50000,
+       "d": 1.8,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "Often compared to the PCO phone booths of the 1990s",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "National Digital Communications Policy 2018 via ThePrint; DD News, 9 Dec 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "India's twenty eighteen telecom policy set a goal of one crore public Wi-Fi hotspots by twenty twenty-two. But selling internet access meant dealing with telecom licences and paperwork no small shop could manage."
+    },
+    {
+     "text": "PM-WANI is often compared to an old idea. In the nineteen nineties, public phone booths let any shopkeeper sell calls. This tried to do the same for Wi-Fi."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "cchapter",
+   "num": 2,
+   "kicker": "Part two",
+   "title": "Four players,\nno licence",
+   "sub": "How it works",
+   "color": "#2f6f8f",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p2-how",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "THE STACK",
+     "head": "Who does what",
+     "text": "[[Shop]]: runs the hotspot.\n[[Aggregator]]: handles\nlogins and billing.\n[[App]]: finds hotspots,\nsigns you in.\n[[Registry]]: keeps the list.",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 230,
+     "text": "[[207]] aggregators,\n[[113]] app providers",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 410,
+     "text": "Packs of [[15, 30\nor 60]] minutes",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 1.8,
+     "anim": "rise"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 920,
+     "y": 580,
+     "text": "One login, roam\n[[across]] networks",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB, Rajya Sabha reply, 2 Apr 2026; DD News, 9 Dec 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The design splits the job four ways. The shop, called a public data office, just runs the router. An aggregator handles logins, payments and the rules. App providers help you find hotspots and sign in. And the government keeps a central registry."
+    },
+    {
+     "text": "By early twenty twenty-six there were two hundred and seven aggregators and one hundred and thirteen app providers. Users can buy short packs of fifteen, thirty or sixty minutes."
+    },
+    {
+     "text": "And because the pieces talk to each other, one login can work on hotspots run by different aggregators."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "cchapter",
+   "num": 3,
+   "kicker": "Part three",
+   "title": "What it\ndelivered",
+   "sub": "The numbers",
+   "color": "#3f7a4a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p3-numbers",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "g",
+     "type": "gbars",
+     "x": 400,
+     "y": 380,
+     "w": 480,
+     "h": 300,
+     "max": 500,
+     "unit": "",
+     "grow": 0,
+     "anim": "fade",
+     "series": [
+      {
+       "name": "",
+       "color": "#7bdc8c"
+      }
+     ],
+     "groups": [
+      {
+       "label": "2021",
+       "vals": [
+        50
+       ]
+      },
+      {
+       "label": "2024",
+       "vals": [
+        208
+       ]
+      },
+      {
+       "label": "Mar 25",
+       "vals": [
+        278
+       ]
+      },
+      {
+       "label": "Nov 25",
+       "vals": [
+        392
+       ]
+      },
+      {
+       "label": "Dec 26",
+       "vals": [
+        436
+       ]
+      }
+     ],
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "grow": 1.4,
+       "d": 0.4,
+       "t": 2.5
+      }
+     }
+    },
+    {
+     "id": "gl",
+     "type": "text",
+     "x": 400,
+     "y": 140,
+     "text": "Hotspots, thousands",
+     "size": 24,
+     "in": 0,
+     "d": 0.2,
+     "anim": "fade"
+    },
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 960,
+     "y": 250,
+     "value": 0,
+     "dp": 2,
+     "suffix": " crore",
+     "size": 64,
+     "color": "#ffd23f",
+     "label": "people have logged on",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 2.45,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "t",
+     "type": "stat",
+     "x": 960,
+     "y": 480,
+     "value": 0,
+     "dp": 2,
+     "suffix": " PB",
+     "size": 64,
+     "color": "#5ec8e5",
+     "label": "data used since launch",
+     "in": 1,
+     "d": 1.6,
+     "keys": {
+      "1": {
+       "value": 58.64,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "DD News, 9 Dec 2026; TRAI via ThePrint, Aug 2024; PIB, 2 Apr 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The network has grown about eight times since late twenty twenty-one, from about fifty thousand hotspots to more than four lakh thirty six thousand."
+    },
+    {
+     "text": "By February twenty twenty-six, about two point four five crore people had used a hotspot, and the network had carried around fifty eight petabytes of data."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-side",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": "",
+     "size": 80,
+     "color": "#7bdc8c",
+     "label": "hotspots in Delhi",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 227035,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": "",
+     "size": 80,
+     "color": "#ffd23f",
+     "label": "in Uttar Pradesh, next biggest",
+     "in": 0,
+     "d": 1.8,
+     "keys": {
+      "0": {
+       "value": 53857,
+       "d": 1.8,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "Fibre for hotspots capped at 2x home rates, 2025",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "DD News, 9 Dec 2026; TRAI tariff order, 16 Jun 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Some places took off. Delhi alone has more than two lakh twenty seven thousand hotspots. Uttar Pradesh is a distant second, with under fifty four thousand."
+    },
+    {
+     "text": "And in June twenty twenty-five, the telecom regulator fixed a big cost problem: hotspot owners can now get fibre plans at no more than twice the home rate."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch4",
+   "style": "cchapter",
+   "num": 4,
+   "kicker": "Part four",
+   "title": "The catch",
+   "sub": "Hotspots aren't users",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p4-cag",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": "%",
+     "size": 80,
+     "color": "#ff8fab",
+     "label": "of the 2022 target reached by 2026",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 4,
+       "d": 0.3,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": "%",
+     "size": 80,
+     "color": "#5ec8e5",
+     "label": "of all hotspots are in Delhi",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 52,
+       "d": 1.6,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 640,
+     "y": 510,
+     "text": "Use per hotspot: from [[1 GB]] a day\nto [[a few MB]], says TRAI",
+     "size": 28,
+     "card": "#fbf7ee",
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "Gizbot, 11 Dec 2026; DD News, 9 Dec 2026; TRAI consultation via ThePrint, Aug 2024",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Now the catch. Six years in, the network is at about four percent of the one crore hotspots promised for twenty twenty-two. And more than half of all hotspots are in a single city, Delhi."
+    },
+    {
+     "text": "Worse, usage has thinned out. The telecom regulator said average daily use per hotspot fell from about one gigabyte to just a few megabytes."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p4-audit",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "READ THE FINE PRINT",
+     "head": "Why it stalled",
+     "text": "Shops were charged\nleased-line rates,\n[[40 to 80 times]] home\nbroadband.\nMobile data is [[cheap]]\nand often unlimited.",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 260,
+     "text": "Up to [[₹4-8 lakh]] a year\nfor one small shop",
+     "size": 28,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 470,
+     "text": "Fix came in 2025,\n[[four years]] after launch",
+     "size": 28,
+     "card": true,
+     "in": 1,
+     "d": 2.5,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "TRAI via ThePrint, Aug 2024; Gizbot, 11 Dec 2026; TRAI order, Jun 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Why? For years, internet providers pushed hotspot owners onto business leased lines. The regulator found those cost forty to eighty times as much as home broadband, up to four to eight lakh rupees a year for a small shop."
+    },
+    {
+     "text": "And mobile data in India is cheap, often bundled with unlimited five G, so few people bother with an extra app and a Wi-Fi pack. The tariff fix only arrived in twenty twenty-five, four and a half years after launch."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 200,
+     "text": "CHEAP TO OPEN, HARD TO FILL",
+     "size": 42,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q1",
+     "type": "label",
+     "x": 640,
+     "y": 380,
+     "text": "Will cheaper fibre bring back small shops?",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q2",
+     "type": "label",
+     "x": 640,
+     "y": 470,
+     "text": "Can it spread beyond Delhi?",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q3",
+     "type": "label",
+     "x": 640,
+     "y": 560,
+     "text": "Who needs Wi-Fi when 5G is unlimited?",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 3.2,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "PM-WANI quietly made it legal for any tea stall to sell internet, and built an open system with hundreds of companies plugged in."
+    },
+    {
+     "text": "The open questions are about demand. Will cheaper fibre bring small shops back? Can it spread beyond Delhi? And who needs public Wi-Fi when mobile data is this cheap?"
+    },
+    {
+     "text": "",
+     "dur": 2.0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "cend",
+   "title": "THE QUIET REFORMS",
+   "dur": 12,
+   "credits": [
+    "# Day 26: PM-WANI",
+    "",
+    "# Sources",
+    "DD News, PM-WANI at Six, 9 December 2026; PIB, Rajya Sabha reply, 2 April 2026",
+    "TRAI consultation via ThePrint, 27 August 2024; TRAI Tariff Order, 16 June 2025",
+    "Gizbot, 11 December 2026",
+    "",
+    "# Made with",
+    "Original paper-collage animation, voice and music",
+    "Figures as of the dates cited. Not affiliated with any government body or channel."
+   ]
+  }
+ ]
+}
