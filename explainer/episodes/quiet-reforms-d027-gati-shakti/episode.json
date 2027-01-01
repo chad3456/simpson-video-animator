@@ -1,0 +1,979 @@
+{
+ "meta": {
+  "show": "LUMEN",
+  "episode": "Quiet Reforms D27",
+  "title": "The One Map: PM Gati Shakti",
+  "format": "explainer",
+  "look": "collage",
+  "category": "The Quiet Reforms: India 2014-2026",
+  "rating": "general",
+  "music": "collage",
+  "narrator": "narrator",
+  "fps": 30,
+  "gap": 0.42,
+  "captions": false,
+  "logline": "Day 27 of The Quiet Reforms. Since Oct 2021, 58 ministries and all 36 states plan on one GIS map of 1,800+ layers; 396 big projects reviewed, 256 sanctioned, and logistics costs measured at 7.97% of GDP. But that figure is a better measurement, not proof of impact, and central projects still run about Rs 3.3 lakh crore over budget.",
+  "source": "PIB (Oct 2026); AIR News (Oct 2026); NCAER/DPIIT via Business Standard (Nov 2025); MoSPI via Swarajya (Dec 2026); Primus Partners (Dec 2024).",
+  "disclaimer": "Original animation, voice and music. Figures as of the dates cited. Not affiliated with any government body or channel.",
+  "width": 1280,
+  "height": 720
+ },
+ "cast": {
+  "narrator": {
+   "name": "Narrator",
+   "role": "Calm, curious guide",
+   "voice": "am_michael:0.6+bm_george:0.4",
+   "speed": 1.0
+  }
+ },
+ "sequence": [
+  {
+   "type": "scene",
+   "id": "open-dig",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "sheet",
+     "kind": "clip",
+     "x": 360,
+     "y": 340,
+     "w": 420,
+     "h": 460,
+     "rot": -2,
+     "head": "One road, three diggings",
+     "text": "Monday: new tar.\nMarch: dug up for a\n[[water pipe]].\nJune: dug up again\nfor a [[cable]].",
+     "size": 24,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 930,
+     "y": 280,
+     "text": "THE ONE MAP",
+     "size": 46,
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 930,
+     "y": 460,
+     "text": "[[1,800+]] data layers\non a single map",
+     "size": 30,
+     "card": true,
+     "in": 1,
+     "d": 1.8,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "All India Radio News, 13 Oct 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Picture a freshly paved road that gets dug up a few months later for a water pipe, and again for a telecom cable, because each department planned on its own."
+    },
+    {
+     "text": "Since twenty twenty-one, India has tried to fix that with one shared digital map. It now holds more than one thousand eight hundred layers of data: roads, railways, pipelines, power lines, forests, rivers and more."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "open-q",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "s",
+     "type": "stat",
+     "x": 640,
+     "y": 230,
+     "value": 0,
+     "suffix": " lakh crore",
+     "prefix": "₹",
+     "size": 100,
+     "color": "#ffd23f",
+     "label": "of projects checked against the map",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 20,
+       "d": 0.3,
+       "t": 1.8
+      }
+     }
+    },
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 520,
+     "text": "DOES A MAP BUILD FASTER?",
+     "size": 44,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "All India Radio News, 13 Oct 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "More than four hundred big infrastructure projects, worth around twenty lakh crore rupees, have been checked against it."
+    },
+    {
+     "text": "Better planning sounds obviously good. Whether it actually gets things built faster and cheaper is a different question."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "title",
+   "style": "ctitle",
+   "kicker": "The Quiet Reforms · Day 27",
+   "title": "THE ONE MAP",
+   "sub": "PM Gati Shakti National Master Plan",
+   "by": "An explainer on planning infrastructure together, 2021-2026",
+   "dur": 5.5,
+   "sfx": "swell"
+  },
+  {
+   "type": "card",
+   "id": "ch1",
+   "style": "cchapter",
+   "num": 1,
+   "kicker": "Part one",
+   "title": "Every ministry\nits own map",
+   "sub": "Why it mattered",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p1-why",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": "",
+     "size": 90,
+     "color": "#5ec8e5",
+     "label": "central ministries and departments",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 58,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": "",
+     "size": 90,
+     "color": "#ffd23f",
+     "label": "states and union territories",
+     "in": 0,
+     "d": 1.8,
+     "keys": {
+      "0": {
+       "value": 36,
+       "d": 1.8,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "Now planning on one shared platform",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB Backgrounder, Oct 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Roads, railways, ports, gas pipelines, power and telecom are all run by different ministries, and land belongs to the states. For decades, each drew its own plans and often found out about forests, rivers or other projects in the way only after work began."
+    },
+    {
+     "text": "Gati Shakti, launched in October twenty twenty-one, puts fifty eight central ministries and departments and all thirty six states and union territories on one shared platform."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch2",
+   "style": "cchapter",
+   "num": 2,
+   "kicker": "Part two",
+   "title": "Plan on\nthe map first",
+   "sub": "How it works",
+   "color": "#2f6f8f",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p2-how",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "THE RULE",
+     "head": "Before anyone digs",
+     "text": "Big projects go to a\n[[Network Planning Group]]\nof officials from\nevery ministry.\nThey check the route\n[[on the map]] first.",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 230,
+     "text": "Built by [[BISAG-N]],\na satellite and GIS lab",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 410,
+     "text": "[[230]] datasets now\nopen to the public",
+     "size": 26,
+     "card": true,
+     "in": 1,
+     "d": 1.8,
+     "anim": "rise"
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 920,
+     "y": 580,
+     "text": "[[46]] logistics systems\nlinked through one portal",
+     "size": 26,
+     "card": true,
+     "in": 2,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB Backgrounder, Oct 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The rule is simple. Any large project goes to a Network Planning Group, with officials from all the infrastructure ministries. They look at the proposed route on the map before it's approved, checking for forests, rivers, other projects and missing links."
+    },
+    {
+     "text": "The platform was built by a government satellite and mapping institute called BISAG-N. Since twenty twenty-five, two hundred and thirty of its datasets are open to the public and to private companies."
+    },
+    {
+     "text": "A sister system, the Unified Logistics Interface Platform, links forty six government logistics systems, so a shipment can be tracked across road, rail and port."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch3",
+   "style": "cchapter",
+   "num": 3,
+   "kicker": "Part three",
+   "title": "What it\ndelivered",
+   "sub": "The numbers",
+   "color": "#3f7a4a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p3-numbers",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 230,
+     "value": 0,
+     "suffix": "",
+     "size": 72,
+     "color": "#7bdc8c",
+     "label": "projects reviewed by Aug 2026",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 396,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 230,
+     "value": 0,
+     "suffix": "",
+     "size": 72,
+     "color": "#ffd23f",
+     "label": "sanctioned so far",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 256,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "stat",
+     "x": 330,
+     "y": 470,
+     "value": 0,
+     "suffix": " km",
+     "size": 64,
+     "color": "#5ec8e5",
+     "label": "Dhubri-Phulbari trip, down from 205",
+     "in": 1,
+     "d": 0.2,
+     "keys": {
+      "1": {
+       "value": 20,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "d",
+     "type": "stat",
+     "x": 950,
+     "y": 470,
+     "value": 0,
+     "suffix": "%",
+     "size": 64,
+     "color": "#ff8fab",
+     "label": "less forest cut, Pune-Bengaluru route",
+     "in": 1,
+     "d": 1.6,
+     "keys": {
+      "1": {
+       "value": 19,
+       "d": 1.6,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "PIB Backgrounder, Oct 2026",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "By August twenty twenty-six, the planning group had reviewed three hundred and ninety six projects. Two hundred and fifty six have been sanctioned, and one hundred and ninety eight are being built."
+    },
+    {
+     "text": "The government gives examples. A new bridge in Assam between Dhubri and Phulbari will cut a two hundred and five kilometre journey to about twenty. And on the Pune to Bengaluru expressway, rerouting on the map cut the overlap with forest land by nineteen percent."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p3-side",
+   "bg": {
+    "kind": "paperc",
+    "pal": "slate",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "dp": 2,
+     "suffix": "%",
+     "size": 80,
+     "color": "#7bdc8c",
+     "label": "logistics cost, share of GDP, 2023-24",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 7.97,
+       "d": 0.3,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "suffix": "",
+     "size": 80,
+     "color": "#ffd23f",
+     "label": "critical infrastructure gaps found",
+     "in": 0,
+     "d": 1.8,
+     "keys": {
+      "0": {
+       "value": 156,
+       "d": 1.8,
+       "t": 1.2
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "label",
+     "x": 640,
+     "y": 500,
+     "text": "Target: near 7% of GDP by 2030",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "NCAER/DPIIT study via Business Standard, 20 Nov 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "The bigger goal is cheaper freight. A twenty twenty-five study for the commerce ministry put India's logistics costs at just under eight percent of GDP, similar to Germany or the United States."
+    },
+    {
+     "text": "The map has also flagged one hundred and fifty six critical gaps in infrastructure, missing links that planners can now target."
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "ch4",
+   "style": "cchapter",
+   "num": 4,
+   "kicker": "Part four",
+   "title": "The catch",
+   "sub": "A map isn't a road",
+   "color": "#b8302a",
+   "dur": 3.8,
+   "sfx": "chime"
+  },
+  {
+   "type": "scene",
+   "id": "p4-cag",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "a",
+     "type": "stat",
+     "x": 330,
+     "y": 250,
+     "value": 0,
+     "suffix": "%",
+     "size": 80,
+     "color": "#ff8fab",
+     "label": "the old, unmeasured estimate",
+     "in": 0,
+     "d": 0.2,
+     "keys": {
+      "0": {
+       "value": 14,
+       "d": 0.3,
+       "t": 1.5
+      }
+     },
+     "prefix": "13-"
+    },
+    {
+     "id": "b",
+     "type": "stat",
+     "x": 950,
+     "y": 250,
+     "value": 0,
+     "dp": 2,
+     "suffix": "%",
+     "size": 80,
+     "color": "#5ec8e5",
+     "label": "first proper measurement",
+     "in": 0,
+     "d": 1.6,
+     "keys": {
+      "0": {
+       "value": 7.97,
+       "d": 1.6,
+       "t": 1.5
+      }
+     }
+    },
+    {
+     "id": "c",
+     "type": "hl",
+     "x": 640,
+     "y": 510,
+     "text": "Small firms still pay [[about 17%]],\nbig firms [[7.6%]]",
+     "size": 28,
+     "card": "#fbf7ee",
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "NCAER/DPIIT via Business Standard, Nov 2025; The Pioneer, Sep 2025",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Now the catch. You'll often hear that logistics costs fell from fourteen percent of GDP to eight. But the old figure was never properly measured in India. The drop is mostly a better measurement, not proof that Gati Shakti cut costs. It's simply too early to see that in the data."
+    },
+    {
+     "text": "And the same study found big gaps. Small firms spend nearly seventeen percent of turnover on logistics, against under eight for large ones."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "p4-audit",
+   "bg": {
+    "kind": "paperc",
+    "pal": "cream",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "r",
+     "type": "sheet",
+     "kind": "page",
+     "x": 360,
+     "y": 350,
+     "w": 440,
+     "h": 500,
+     "rot": -2,
+     "kicker": "READ THE FINE PRINT",
+     "head": "Still over budget",
+     "text": "[[1,940]] big central\nprojects tracked.\nCombined overrun:\n[[₹3.32 lakh crore]],\nabout [[9%]] over budget.",
+     "size": 22,
+     "in": 0,
+     "d": 0.3,
+     "anim": "drop",
+     "sfx": "paper",
+     "tape": true
+    },
+    {
+     "id": "a",
+     "type": "hl",
+     "x": 920,
+     "y": 260,
+     "text": "Planning is checked;\n[[execution]] is not",
+     "size": 28,
+     "card": true,
+     "in": 1,
+     "d": 0.3,
+     "anim": "rise"
+    },
+    {
+     "id": "b",
+     "type": "hl",
+     "x": 920,
+     "y": 470,
+     "text": "Uniform use by states:\n[[still a challenge]]",
+     "size": 28,
+     "card": true,
+     "in": 1,
+     "d": 2.5,
+     "anim": "rise"
+    },
+    {
+     "id": "src0",
+     "type": "cite",
+     "x": 0,
+     "y": 0,
+     "text": "MoSPI flash report, Nov 2026, via Swarajya; Primus Partners, Dec 2024",
+     "in": 0,
+     "d": 0.6,
+     "anim": "none"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Meanwhile, building is still slow and costly. In November twenty twenty-six, the statistics ministry tracked one thousand nine hundred and forty large central projects. Together they were about three point three lakh crore rupees, or roughly nine percent, over their original budgets."
+    },
+    {
+     "text": "A better map helps choose a route. It doesn't buy land, clear permits or pay contractors on time. And consultants who work with states say getting every state to use the platform the same way is still a challenge."
+    }
+   ]
+  },
+  {
+   "type": "scene",
+   "id": "outro",
+   "bg": {
+    "kind": "paperc",
+    "pal": "night",
+    "grid": false
+   },
+   "cam": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "pan": [
+     [
+      0,
+      0
+     ],
+     [
+      16,
+      -6
+     ]
+    ]
+   },
+   "els": [
+    {
+     "id": "h",
+     "type": "headline",
+     "x": 640,
+     "y": 200,
+     "text": "PLAN ONCE, THEN BUILD",
+     "size": 42,
+     "bg": "#ffd23f",
+     "color": "#1d1b19",
+     "in": 0,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "thump",
+     "vol": 0.3
+    },
+    {
+     "id": "q1",
+     "type": "label",
+     "x": 640,
+     "y": 380,
+     "text": "Will projects planned on the map finish sooner?",
+     "color": "#5ec8e5",
+     "in": 1,
+     "d": 0.3,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q2",
+     "type": "label",
+     "x": 640,
+     "y": 470,
+     "text": "Will freight costs actually fall?",
+     "color": "#ffd23f",
+     "in": 1,
+     "d": 1.6,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "id": "q3",
+     "type": "label",
+     "x": 640,
+     "y": 560,
+     "text": "Will states keep their layers up to date?",
+     "color": "#ff8fab",
+     "in": 1,
+     "d": 3.2,
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "text": "Gati Shakti quietly put dozens of ministries and every state on one map, so a road, a pipe and a cable can be planned together before anyone digs."
+    },
+    {
+     "text": "The open questions are about results. Will projects planned on the map finish sooner? Will freight actually get cheaper? And will states keep their data up to date?"
+    },
+    {
+     "text": "",
+     "dur": 2.0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "type": "card",
+   "id": "end",
+   "style": "cend",
+   "title": "THE QUIET REFORMS",
+   "dur": 12,
+   "credits": [
+    "# Day 27: PM Gati Shakti",
+    "",
+    "# Sources",
+    "PIB Backgrounder, October 2026; All India Radio News, 13 October 2026",
+    "NCAER/DPIIT logistics cost study via Business Standard, 20 November 2025; The Pioneer, 29 September 2025",
+    "MoSPI flash report for November 2026 via Swarajya; Primus Partners, December 2024",
+    "",
+    "# Made with",
+    "Original paper-collage animation, voice and music",
+    "Figures as of the dates cited. Not affiliated with any government body or channel."
+   ]
+  }
+ ]
+}
