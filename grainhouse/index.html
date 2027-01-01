@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Grainhouse · texture &amp; paint studio</title>
+<meta name="claude:search" content="A browser app for putting grit, grain, halftone and paper textures on any image, plus a layered painting studio with pressure-sensitive textured brushes. Import free texture packs and Procreate-style brushsets, blend or distress them into a picture, paint, and export PNG or JPG. Dark, tablet-friendly interface similar to iPad painting apps.">
+<style>
+:root{--bg:#171615;--panel:#221f1d;--panel2:#2b2825;--line:#3a3632;--text:#ece6dc;--dim:#a39b8f;--acc:#e8a33d;--acc2:#c9772b}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--text);font:13px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow:hidden}
+button,select,input{font:inherit;color:inherit}
+button{background:var(--panel2);border:1px solid var(--line);border-radius:7px;padding:6px 10px;cursor:pointer}
+button:hover{border-color:#5a534b}
+button.pri{background:var(--acc);color:#1b1307;border-color:var(--acc);font-weight:600}
+button.on{border-color:var(--acc);color:var(--acc)}
+select,input[type=text],input[type=number]{background:#1b1917;border:1px solid var(--line);border-radius:6px;padding:4px 6px}
+input[type=color]{width:34px;height:26px;border:1px solid var(--line);border-radius:6px;background:none;padding:1px}
+input[type=range]{accent-color:var(--acc);width:100%}
+header{height:46px;display:flex;align-items:center;gap:10px;padding:0 12px;border-bottom:1px solid var(--line);background:#1d1b19}
+.logo{font-weight:800;letter-spacing:.5px;font-size:16px;display:flex;align-items:center;gap:8px}
+.logo i{width:20px;height:20px;border-radius:5px;background:radial-gradient(circle at 30% 30%,#f6c46a,#c9772b 60%,#6b3b14);display:inline-block;box-shadow:inset 0 0 0 2px rgba(0,0,0,.25)}
+.tabs{display:flex;gap:4px;margin-left:12px}
+.tabs button{border-radius:20px;padding:5px 14px}
+.grow{flex:1}
+header a{color:var(--acc);text-decoration:none;font-size:12px}
+main{position:absolute;top:46px;left:0;right:0;bottom:0}
+.mode{position:absolute;inset:0;display:flex}
+.mode[hidden]{display:none}
+aside{background:var(--panel);overflow-y:auto;flex:none}
+aside h3{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--dim);margin:14px 12px 6px;font-weight:600;display:flex;align-items:center;gap:6px}
+aside h3 .grow{flex:1}
+.sec{padding:0 12px 10px}
+.row{display:flex;align-items:center;gap:8px;margin:6px 0}
+.row label{flex:none;width:92px;color:var(--dim)}
+.row .val{width:38px;text-align:right;color:var(--dim);font-variant-numeric:tabular-nums}
+.btns{display:flex;flex-wrap:wrap;gap:5px}
+.btns button{padding:5px 8px;font-size:12px}
+.hint{color:var(--dim);font-size:12px;margin:6px 0}
+.lib{display:grid;grid-template-columns:repeat(auto-fill,minmax(74px,1fr));gap:6px}
+.tex{position:relative;border:2px solid transparent;border-radius:8px;overflow:hidden;cursor:pointer;background:#fff;aspect-ratio:1}
+.tex img{width:100%;height:100%;object-fit:cover;display:block}
+.tex span{position:absolute;left:0;right:0;bottom:0;background:rgba(20,18,16,.78);font-size:10px;padding:2px 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tex.sel{border-color:var(--acc)}
+.tex .x{position:absolute;top:2px;right:2px;display:none;gap:2px}
+.tex:hover .x{display:flex}
+.tex .x b{background:rgba(20,18,16,.85);border-radius:4px;padding:0 4px;font-size:11px;font-weight:600}
+.stage{flex:1;position:relative;overflow:hidden;background:#121110}
+#texStage{display:flex;align-items:center;justify-content:center;padding:24px}
+#texCanvas{max-width:100%;max-height:100%;box-shadow:0 8px 40px rgba(0,0,0,.5);background:repeating-conic-gradient(#ddd 0 25%,#fff 0 50%) 0 0/16px 16px}
+.drop{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:var(--dim);text-align:center}
+.dragover::after{content:"Drop to import";position:absolute;inset:10px;border:2px dashed var(--acc);border-radius:14px;display:flex;align-items:center;justify-content:center;color:var(--acc);font-size:18px;background:rgba(232,163,61,.06);pointer-events:none}
+.layers{display:flex;flex-direction:column;gap:4px}
+.lay{display:flex;align-items:center;gap:7px;padding:4px;border-radius:8px;border:1px solid var(--line);background:var(--panel2);cursor:pointer}
+.lay.sel{border-color:var(--acc)}
+.lay canvas,.lay img{width:46px;height:34px;border-radius:4px;flex:none;background:repeating-conic-gradient(#ccc 0 25%,#fff 0 50%) 0 0/8px 8px;object-fit:cover}
+.lay .nm{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.lay .eye{width:24px;padding:2px;text-align:center;border:none;background:none;opacity:.9}
+.lay .eye.off{opacity:.3}
+.lay small{color:var(--dim)}
+/* studio */
+#tools{width:58px;background:var(--panel);display:flex;flex-direction:column;align-items:center;gap:5px;padding:8px 0;flex:none}
+#tools button{width:42px;height:38px;padding:0;display:flex;align-items:center;justify-content:center}
+#tools svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#tools .vs{writing-mode:vertical-lr;direction:rtl;height:120px;width:22px;margin:4px 0}
+#tools .lbl{font-size:10px;color:var(--dim)}
+#tools hr{width:36px;border:0;border-top:1px solid var(--line);margin:4px 0}
+#view{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+#studioPanel{width:300px}
+#texLib{width:260px}#texCtl{width:290px}
+.sv{position:relative;height:150px;border-radius:8px;overflow:hidden;touch-action:none}
+.sv canvas{width:100%;height:100%;display:block}
+.hue{height:14px;border-radius:7px;margin-top:8px;background:linear-gradient(90deg,red,#ff0,lime,cyan,blue,#f0f,red);position:relative;touch-action:none}
+.knob{position:absolute;width:14px;height:14px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #000;transform:translate(-50%,-50%);pointer-events:none}
+.hue .knob{top:50%}
+.sw{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
+.sw b{width:22px;height:22px;border-radius:5px;cursor:pointer;border:1px solid rgba(255,255,255,.15)}
+.brushes{display:flex;flex-direction:column;gap:3px;max-height:300px;overflow-y:auto}
+.br{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:8px;background:#f4efe6;cursor:pointer;overflow:hidden}
+.br.sel{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+.br canvas{width:100%;height:38px;display:block}
+.br span{background:var(--panel2);font-size:11px;padding:2px 7px;display:flex;justify-content:space-between}
+.br span em{color:var(--dim);font-style:normal}
+details{border-top:1px solid var(--line)}
+summary{cursor:pointer;padding:10px 12px;color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:1px;font-weight:600}
+.cur{display:inline-block;width:18px;height:18px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #000}
+#zoomBadge{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.55);padding:3px 8px;border-radius:12px;font-size:11px;color:#ddd;pointer-events:none}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#000c;color:#fff;padding:8px 14px;border-radius:20px;font-size:12px;opacity:0;transition:opacity .25s;pointer-events:none;z-index:9}
+#toast.show{opacity:1}
+#help{position:fixed;inset:0;background:#000a;display:none;align-items:center;justify-content:center;z-index:8}
+#help.show{display:flex}
+#help>div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 22px;max-width:560px;max-height:85vh;overflow:auto}
+#help kbd{background:#000;border:1px solid var(--line);border-radius:4px;padding:0 5px;font-size:11px}
+#help li{margin:3px 0}
+@media (max-width:900px){#texLib{width:200px}#texCtl{width:240px}#studioPanel{width:250px}.tabs button{padding:5px 9px}header a{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo"><i></i>Grainhouse</div>
+  <div class="tabs"><button id="tabTex" class="on">Texture</button><button id="tabStudio">Studio</button></div>
+  <div class="grow"></div>
+  <a href="https://www.truegrittexturesupply.com/pages/free-brushes-for-procreate-photoshop-affinity-clipstudio-and-more" target="_blank" rel="noopener">Get free True Grit textures ↗</a>
+  <button id="importBtn" class="pri">Import textures</button>
+  <button id="helpBtn" title="Help">?</button>
+  <input id="importFile" type="file" multiple accept="image/*,.zip,.brushset,.brush" hidden>
+  <input id="imageFile" type="file" accept="image/*" hidden>
+</header>
+<main>
+<!-- ================= TEXTURE MODE ================= -->
+<section id="texMode" class="mode">
+  <aside id="texLib">
+    <h3>Texture library</h3>
+    <div class="sec">
+      <div class="hint">Click a texture to put it on the selected layer. Import PNG/JPG files, or the .zip / .brushset packs you download.</div>
+      <div id="libGrid" class="lib"></div>
+    </div>
+  </aside>
+  <div id="texStage" class="stage">
+    <canvas id="texCanvas" hidden></canvas>
+    <div id="texDrop" class="drop">
+      <div style="font-size:16px;color:var(--text)">Drop any image here</div>
+      <div>or</div>
+      <div class="btns"><button class="pri" id="openImg">Open image…</button><button id="sampleImg">Use a sample</button></div>
+    </div>
+  </div>
+  <aside id="texCtl">
+    <h3>Image</h3>
+    <div class="sec">
+      <div class="btns"><button id="openImg2">Open image…</button><button id="holdCompare">Hold to compare</button></div>
+      <div class="row"><label>Paper behind</label><input type="checkbox" id="paperOn"><input type="color" id="paperCol" value="#f3ede2"></div>
+    </div>
+    <h3>Texture layers<span class="grow"></span><button id="addTL" style="padding:2px 8px">+ Add</button></h3>
+    <div class="sec"><div id="tlList" class="layers"></div></div>
+    <div id="tlCtl" class="sec"></div>
+    <h3>Export</h3>
+    <div class="sec">
+      <div class="btns"><button class="pri" id="expPng">Save PNG</button><button id="expJpg">Save JPG</button><button id="toStudio">Open in Studio</button></div>
+      <div class="hint" id="expInfo"></div>
+    </div>
+  </aside>
+</section>
+
+<!-- ================= STUDIO MODE ================= -->
+<section id="studioMode" class="mode" hidden>
+  <nav id="tools">
+    <button data-tool="brush" title="Brush (B)"><svg viewBox="0 0 24 24"><path d="M4 20c2 0 4-1 4-3s-1-3-2-3-3 1-3 3"/><path d="M8 15 19 4l1 1L9 16"/></svg></button>
+    <button data-tool="eraser" title="Eraser (E)"><svg viewBox="0 0 24 24"><path d="M7 20h12"/><path d="m4 15 9-9 6 6-7 7H8z"/></svg></button>
+    <button data-tool="fill" title="Fill (G)"><svg viewBox="0 0 24 24"><path d="m5 11 7-7 7 7-7 7z"/><path d="M19 15c0 2 1 3 1 4a1 1 0 0 1-2 0c0-1 1-2 1-4"/></svg></button>
+    <button data-tool="picker" title="Eyedropper (I, or Alt-click)"><svg viewBox="0 0 24 24"><path d="m14 4 6 6"/><path d="M16 6 6 16l-2 4 4-2 10-10"/></svg></button>
+    <button data-tool="hand" title="Move view (H, or hold Space)"><svg viewBox="0 0 24 24"><path d="M8 13V6a1.5 1.5 0 0 1 3 0v5V4a1.5 1.5 0 0 1 3 0v7V6a1.5 1.5 0 0 1 3 0v8c0 4-2 6-6 6-3 0-4-1-6-4l-2-3a1.5 1.5 0 0 1 2.5-1.5L8 13"/></svg></button>
+    <hr>
+    <span class="lbl">Size</span>
+    <input type="range" class="vs" id="sizeR" min="1" max="400" value="24">
+    <span class="lbl" id="sizeV">24</span>
+    <hr>
+    <span class="lbl">Opacity</span>
+    <input type="range" class="vs" id="opR" min="1" max="100" value="100">
+    <span class="lbl" id="opV">100</span>
+    <hr>
+    <button id="undoB" title="Undo (Ctrl+Z, two-finger tap)"><svg viewBox="0 0 24 24"><path d="M9 7 4 12l5 5"/><path d="M4 12h10a6 6 0 0 1 0 12"/></svg></button>
+    <button id="redoB" title="Redo (Ctrl+Shift+Z)"><svg viewBox="0 0 24 24"><path d="m15 7 5 5-5 5"/><path d="M20 12H10a6 6 0 0 0 0 12"/></svg></button>
+    <button id="fitB" title="Fit to screen (0)"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  </nav>
+  <div id="stageWrap" class="stage"><canvas id="view"></canvas><div id="zoomBadge">100%</div></div>
+  <aside id="studioPanel">
+    <h3>Colour<span class="grow"></span><span class="cur" id="curCol"></span></h3>
+    <div class="sec">
+      <div class="sv" id="sv"><canvas id="svC" width="280" height="150"></canvas><div class="knob" id="svK"></div></div>
+      <div class="hue" id="hue"><div class="knob" id="hueK"></div></div>
+      <div class="row" style="margin-top:8px"><label style="width:auto">Hex</label><input type="text" id="hexI" style="width:90px"><span class="grow"></span></div>
+      <div class="sw" id="swatches"></div>
+    </div>
+    <h3>Brushes<span class="grow"></span><button id="newBrushTex" style="padding:2px 7px;font-size:11px" title="Make a stamp brush from the selected library texture">+ From texture</button></h3>
+    <div class="sec"><div id="brushList" class="brushes"></div></div>
+    <details id="brushSet"><summary>Brush settings</summary><div class="sec" id="brushCtl"></div></details>
+    <h3>Layers<span class="grow"></span><button id="addL" style="padding:2px 8px">+ New</button></h3>
+    <div class="sec">
+      <div id="layerList" class="layers"></div>
+      <div id="layerCtl"></div>
+    </div>
+    <details><summary>Textures on this layer</summary><div class="sec">
+      <div class="hint">Pick a texture, then stamp it over the active layer’s pixels in your current colour.</div>
+      <div id="libGrid2" class="lib" style="max-height:200px;overflow:auto"></div>
+      <div class="row"><label>How</label><select id="atMode"><option value="multiply">Ink (multiply)</option><option value="source-atop">Ink (solid)</option><option value="overlay">Overlay</option><option value="screen">Lighten (screen)</option><option value="distress">Distress (erase)</option></select></div>
+      <div class="row"><label>Strength</label><input type="range" id="atOp" min="0" max="1" step="0.01" value="0.8"></div>
+      <div class="row"><label>Scale</label><input type="range" id="atSc" min="0.1" max="3" step="0.01" value="1"></div>
+      <div class="row"><label>Contrast</label><input type="range" id="atCo" min="-1" max="1" step="0.01" value="0"></div>
+      <button class="pri" id="atGo">Apply to layer</button>
+    </div></details>
+    <details><summary>Canvas &amp; export</summary><div class="sec">
+      <div class="row"><label>New canvas</label><select id="newSize">
+        <option value="2048x1536">2048 × 1536</option><option value="1920x1080">1920 × 1080</option><option value="1080x1920">1080 × 1920</option>
+        <option value="2048x2048">2048 × 2048</option><option value="2480x3508">A4 · 300 dpi</option><option value="3000x2000">3000 × 2000</option></select></div>
+      <div class="btns"><button id="newCanvas">Create (clears)</button><button id="importLayer">Import image as layer</button></div>
+      <div class="btns" style="margin-top:8px"><button class="pri" id="sExp">Save PNG</button><button id="sExpJ">Save JPG</button><button id="toTex">Send to Texture</button></div>
+    </div></details>
+  </aside>
+</section>
+</main>
+<div id="toast"></div>
+<div id="help"><div>
+  <h2 style="margin-top:0">Grainhouse</h2>
+  <p><b>Texture</b> puts grit, grain and paper textures on any image. <b>Studio</b> is a layered painting canvas with pressure brushes.</p>
+  <p><b>Using True Grit textures:</b> download their free packs from the link at the top (they come as images, .zip or Procreate .brushset files), then press <b>Import textures</b> or drop the files anywhere. Images become library textures. Brushsets become Studio brushes with their own shape and grain. Imports stay in this browser only (IndexedDB) and are never uploaded.</p>
+  <ul>
+    <li><kbd>B</kbd> brush · <kbd>E</kbd> eraser · <kbd>G</kbd> fill · <kbd>I</kbd> eyedropper (or <kbd>Alt</kbd>-click) · <kbd>H</kbd> or hold <kbd>Space</kbd> to move</li>
+    <li><kbd>[</kbd> <kbd>]</kbd> brush size · <kbd>Ctrl</kbd>+<kbd>Z</kbd> undo · <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd> redo · <kbd>0</kbd> fit</li>
+    <li>Mouse wheel or pinch to zoom, trackpad scroll or two fingers to pan</li>
+    <li>Tablet: pen pressure controls size and opacity; two-finger tap undoes, three-finger tap redoes</li>
+  </ul>
+  <button class="pri" onclick="document.getElementById('help').classList.remove('show')">Got it</button>
+</div></div>
+<script>
+'use strict';
+/* ============================================================ utils */
+const $=s=>document.querySelector(s);
+const clamp=(v,a,b)=>v<a?a:v>b?b:v;
+const smooth=(a,b,x)=>{const t=clamp((x-a)/(b-a),0,1);return t*t*(3-2*t)};
+function mk(w,h){const c=document.createElement('canvas');c.width=Math.max(1,Math.round(w));c.height=Math.max(1,Math.round(h));return c}
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove('show'),2200)}
+const sleep0=()=>new Promise(r=>setTimeout(r,0));
+function uid(){return Math.random().toString(36).slice(2,10)}
+let dlCap=null;try{window.claude&&window.claude.use&&window.claude.use('downloads').then(d=>{dlCap=d}).catch(()=>{})}catch(e){}
+function download(canvas,name,type){canvas.toBlob(async b=>{if(dlCap){try{await dlCap.save({filename:name,data:b});return}catch(e){if(e&&/declin|cancel|abort/i.test(String(e.code||e.message)))return;console.warn(e)}}
+  const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)},type||'image/png',0.93)}
+function hexToRgb(h){h=h.replace('#','');if(h.length===3)h=h.split('').map(c=>c+c).join('');const n=parseInt(h,16);return[n>>16&255,n>>8&255,n&255]}
+function rgbToHex(r,g,b){return'#'+[r,g,b].map(v=>clamp(Math.round(v),0,255).toString(16).padStart(2,'0')).join('')}
+
+/* ============================================================ storage */
+const DB={db:null,
+  open(){return new Promise(res=>{try{const r=indexedDB.open('grainhouse',1);r.onupgradeneeded=()=>{const d=r.result;d.createObjectStore('textures',{keyPath:'id'});d.createObjectStore('brushes',{keyPath:'id'})};r.onsuccess=()=>{DB.db=r.result;res()};r.onerror=()=>res()}catch(e){res()}})},
+  all(s){return new Promise(res=>{if(!DB.db)return res([]);const q=DB.db.transaction(s).objectStore(s).getAll();q.onsuccess=()=>res(q.result||[]);q.onerror=()=>res([])})},
+  put(s,v){if(!DB.db)return;try{DB.db.transaction(s,'readwrite').objectStore(s).put(v)}catch(e){console.warn(e)}},
+  del(s,k){if(!DB.db)return;DB.db.transaction(s,'readwrite').objectStore(s).delete(k)}
+};
+
+/* ============================================================ procedural textures (original, tileable) */
+function rng(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function pnoise(N,px,py,r){const g=new Float32Array(px*py);for(let i=0;i<g.length;i++)g[i]=r();const cx=N/px,cy=N/py;
+  return(x,y)=>{const fx=x/cx,fy=y/cy;let x0=Math.floor(fx),y0=Math.floor(fy);const tx=fx-x0,ty=fy-y0,sx=tx*tx*(3-2*tx),sy=ty*ty*(3-2*ty);
+    x0=((x0%px)+px)%px;y0=((y0%py)+py)%py;const x1=(x0+1)%px,y1=(y0+1)%py;const a=g[y0*px+x0],b=g[y0*px+x1],c=g[y1*px+x0],d=g[y1*px+x1];
+    return a+(b-a)*sx+(c-a+(d-c-(b-a))*sx)*sy}}
+function fbm(N,px,py,oct,r){const L=[];for(let o=0;o<oct;o++){const qx=Math.min(N,px<<o),qy=Math.min(N,py<<o);L.push(pnoise(N,qx,qy,r))}
+  return(x,y)=>{let s=0,a=1,t=0;for(const n of L){s+=n(x,y)*a;t+=a;a*=.5}return s/t}}
+function perPixel(N,f){const c=mk(N,N),x=c.getContext('2d'),im=x.createImageData(N,N),d=im.data;let i=0;
+  for(let y=0;y<N;y++)for(let X=0;X<N;X++){const v=clamp(f(X,y),0,1)*255;d[i]=d[i+1]=d[i+2]=v;d[i+3]=255;i+=4}x.putImageData(im,0,0);return c}
+function wrap9(N,fn){for(const dx of[-N,0,N])for(const dy of[-N,0,N])fn(dx,dy)}
+const GEN=[
+ ['grain','Film Grain',(N,r)=>perPixel(N,()=>{const g=(r()+r()+r()+r())/4;return .62+(g-.5)*2.2})],
+ ['paper','Cold-press Paper',(N,r)=>{const a=fbm(N,16,16,5,r),b=fbm(N,128,128,2,r);return perPixel(N,(x,y)=>1-smooth(.4,.72,a(x,y)*.3+b(x,y)*.7+(r()-.5)*.16)*.9)}],
+ ['halftone','Halftone Fade',(N,r)=>{const v=fbm(N,2,2,3,r),cell=N/64;return perPixel(N,(x,y)=>{const cx=(Math.floor(x/cell)+.5)*cell,cy=(Math.floor(y/cell)+.5)*cell;const rad=cell*.62*Math.sqrt(smooth(.3,.8,v(cx,cy)));return smooth(rad-.9,rad+.9,Math.hypot(x+.5-cx,y+.5-cy))})}],
+ ['riso','Riso Speckle',(N,r)=>{const c=mk(N,N),x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,N,N);const dens=fbm(N,4,4,4,r);x.fillStyle='#000';
+   for(let i=0;i<26000;i++){const px=r()*N,py=r()*N;if(dens(px,py)<.5+r()*.2)continue;const rad=.4+Math.pow(r(),3)*3.2;x.globalAlpha=.5+r()*.5;wrap9(N,(dx,dy)=>{if(Math.abs(px+dx-N/2)>N/2+4||Math.abs(py+dy-N/2)>N/2+4)return;x.beginPath();x.arc(px+dx,py+dy,rad,0,7);x.fill()})}return c}],
+ ['drybrush','Dry Brush',(N,r)=>{const a=fbm(N,2,110,4,r),b=pnoise(N,6,6,r),c=fbm(N,1,400,2,r);return perPixel(N,(x,y)=>1-smooth(.46,.56,a(x,y)*.6+c(x,y)*.25+(b(x,y)-.5)*.35+.08))}],
+ ['canvas','Canvas Weave',(N,r)=>{const k=128,n=fbm(N,16,16,4,r),T=Math.PI*2;return perPixel(N,(x,y)=>{const cell=N/k;const alt=(Math.floor(x/cell)+Math.floor(y/cell))&1;const w=alt?Math.sin(T*k*(x+.5)/N/2)**2:Math.sin(T*k*(y+.5)/N/2)**2;return .45+.4*w+(n(x,y)-.5)*.5+(r()-.5)*.12})}],
+ ['concrete','Grunge Concrete',(N,r)=>{const a=fbm(N,4,4,7,r),b=fbm(N,32,32,3,r);return perPixel(N,(x,y)=>{let v=1-smooth(.5,.72,a(x,y))*.9-smooth(.62,.7,b(x,y))*.5;if(r()<.004)v-=.7;return v})}],
+ ['scratches','Scratches & Dust',(N,r)=>{const c=mk(N,N),x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,N,N);x.strokeStyle='#000';x.lineCap='round';
+   for(let i=0;i<340;i++){const px=r()*N,py=r()*N,a=r()*7,l=20+Math.pow(r(),2)*N*.5,bend=(r()-.5)*.4;x.lineWidth=.4+r()*1.6;x.globalAlpha=.25+r()*.6;
+     wrap9(N,(dx,dy)=>{x.beginPath();x.moveTo(px+dx,py+dy);x.quadraticCurveTo(px+dx+Math.cos(a+bend)*l/2,py+dy+Math.sin(a+bend)*l/2,px+dx+Math.cos(a)*l,py+dy+Math.sin(a)*l);x.stroke()})}
+   x.fillStyle='#000';for(let i=0;i<1800;i++){const px=r()*N,py=r()*N,rad=.5+Math.pow(r(),4)*4;x.globalAlpha=.4+r()*.6;wrap9(N,(dx,dy)=>{x.beginPath();x.arc(px+dx,py+dy,rad,0,7);x.fill()})}return c}],
+ ['charcoal','Charcoal Tooth',(N,r)=>{const a=fbm(N,32,32,5,r),b=fbm(N,4,4,3,r);return perPixel(N,(x,y)=>1-smooth(.42,.6,a(x,y)*.7+b(x,y)*.15+r()*.15))}],
+ ['stipple','Stipple',(N,r)=>{const d=fbm(N,4,4,4,r);return perPixel(N,(x,y)=>r()<Math.pow(d(x,y),3)*.5?0:1)}],
+ ['blot','Ink Blot',(N,r)=>{const a=fbm(N,6,6,5,r),b=pnoise(N,64,64,r);return perPixel(N,(x,y)=>smooth(.5,.53,a(x,y)*.9+b(x,y)*.1+.02))}],
+ ['linen','Woodcut Lines',(N,r)=>{const a=fbm(N,3,3,4,r);return perPixel(N,(x,y)=>{const w=Math.sin((y/N*90+a(x,y)*12)*Math.PI*2);return smooth(-.35,.1,w)+(r()-.5)*.15})}],
+];
+
+/* ============================================================ library */
+const Lib={items:[],brushAssets:new Map(),sel:'b:paper',
+  get(id){return Lib.items.find(t=>t.id===id)||Lib.brushAssets.get(id)},
+  visible(){return Lib.items}
+};
+function thumbOf(c){const t=mk(128,128),x=t.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,128,128);const s=Math.max(128/c.width,128/c.height);x.drawImage(c,(128-c.width*s)/2,(128-c.height*s)/2,c.width*s,c.height*s);return t.toDataURL('image/jpeg',.8)}
+async function genBuiltins(){
+  for(let i=0;i<GEN.length;i++){const[k,name,f]=GEN[i];const canvas=f(1024,rng(1000+i*77));
+    Lib.items.splice(i,0,{id:'b:'+k,name,builtin:true,polarity:'dark',canvas,thumb:thumbOf(canvas),cache:new Map()});
+    if(i%3===2){renderLibs();await sleep0()}}
+  renderLibs();
+}
+/* Mask: white pixels whose alpha = how much "mark" the texture has there */
+function getMask(item,contrast=0,depth=1){const key='m'+contrast.toFixed(2)+'_'+depth.toFixed(2)+item.polarity;let c=item.cache.get(key);if(c)return c;
+  if(item.cache.size>14)item.cache.clear();
+  const s=item.canvas,w=s.width,h=s.height;c=mk(w,h);const x=c.getContext('2d');x.drawImage(s,0,0);const im=x.getImageData(0,0,w,h),d=im.data;
+  const k=1+contrast*(contrast>0?5:.9),dark=item.polarity==='dark';
+  for(let i=0;i<d.length;i+=4){const l=(d[i]*.299+d[i+1]*.587+d[i+2]*.114)/255,a=d[i+3]/255;let m=a*(dark?1-l:l);m=clamp((m-.5)*k+.5,0,1);if(contrast===0)m=a*(dark?1-l:l);m=1-depth+depth*m;d[i]=d[i+1]=d[i+2]=255;d[i+3]=m*255}
+  x.putImageData(im,0,0);item.cache.set(key,c);return c}
+function getInk(item,color,contrast=0){const key='i'+color+contrast.toFixed(2)+item.polarity;let c=item.cache.get(key);if(c)return c;const m=getMask(item,contrast);
+  c=mk(m.width,m.height);const x=c.getContext('2d');x.fillStyle=color;x.fillRect(0,0,c.width,c.height);x.globalCompositeOperation='destination-in';x.drawImage(m,0,0);item.cache.set(key,c);return c}
+async function blobToCanvas(blob,max=3000){const bm=await createImageBitmap(blob);let w=bm.width,h=bm.height;const s=Math.min(1,max/Math.max(w,h));const c=mk(w*s,h*s);c.getContext('2d').drawImage(bm,0,0,c.width,c.height);bm.close&&bm.close();return c}
+function guessPolarity(c){const s=mk(64,64),x=s.getContext('2d');x.drawImage(c,0,0,64,64);const d=x.getImageData(0,0,64,64).data;let lum=0,al=0,n=0;
+  for(let i=0;i<d.length;i+=4){const a=d[i+3]/255;al+=a;lum+=a*(d[i]*.299+d[i+1]*.587+d[i+2]*.114)/255;n++}
+  if(al/n<.97)return(lum/Math.max(al,1e-6))>.6?'light':'dark'; // transparent PNG: light marks -> 'light'
+  return lum/n<.45?'light':'dark'}
+async function addTextureRecord(rec,persist){try{const canvas=await blobToCanvas(rec.blob);const item={id:rec.id,name:rec.name,builtin:false,polarity:rec.polarity||guessPolarity(canvas),canvas,thumb:thumbOf(canvas),cache:new Map(),kind:rec.kind||'texture'};
+  rec.polarity=item.polarity;if(item.kind==='brushasset')Lib.brushAssets.set(item.id,item);else Lib.items.push(item);if(persist)DB.put('textures',rec);return item}catch(e){console.warn('skip',rec.name,e);return null}}
+
+/* ---- tiny zip reader (stored + deflate), enough for .zip/.brushset/.brush ---- */
+async function unzip(buf){const dv=new DataView(buf),u8=new Uint8Array(buf);let e=-1;for(let i=buf.byteLength-22;i>=Math.max(0,buf.byteLength-65600);i--)if(dv.getUint32(i,true)===0x06054b50){e=i;break}
+  if(e<0)throw new Error('Not a zip file');const n=dv.getUint16(e+10,true);let p=dv.getUint32(e+16,true);const out=[],td=new TextDecoder();
+  for(let k=0;k<n;k++){if(dv.getUint32(p,true)!==0x02014b50)break;const method=dv.getUint16(p+10,true),cs=dv.getUint32(p+20,true),nl=dv.getUint16(p+28,true),xl=dv.getUint16(p+30,true),cl=dv.getUint16(p+32,true),lho=dv.getUint32(p+42,true);
+    const name=td.decode(u8.subarray(p+46,p+46+nl));p+=46+nl+xl+cl;if(name.endsWith('/'))continue;
+    out.push({name,async data(){const ln=dv.getUint16(lho+26,true),lx=dv.getUint16(lho+28,true),st=lho+30+ln+lx;const raw=u8.slice(st,st+cs);
+      if(method===0)return raw.buffer;if(method===8)return new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer();throw new Error('zip method '+method)}})}
+  return out}
+const IMG_RE=/\.(png|jpe?g|webp|gif|bmp|avif)$/i,ZIP_RE=/\.(zip|brushset|brush)$/i;
+const mimeOf=n=>/\.png$/i.test(n)?'image/png':/\.webp$/i.test(n)?'image/webp':/\.gif$/i.test(n)?'image/gif':'image/jpeg';
+const baseName=n=>n.split('/').pop().replace(/\.[^.]+$/,'');
+async function importFiles(files){let tex=0,br=0;toast('Importing…');
+  async function handleZip(buf,packName,depth){const ents=await unzip(buf);const byDir=new Map();
+    for(const en of ents){if(/(^|\/)(__MACOSX|\._)/.test(en.name)||/QuickLook\//i.test(en.name))continue;
+      if(ZIP_RE.test(en.name)&&depth<3){await handleZip(await en.data(),baseName(en.name),depth+1);continue}
+      if(!IMG_RE.test(en.name))continue;const dir=en.name.includes('/')?en.name.slice(0,en.name.lastIndexOf('/')):'';
+      if(!byDir.has(dir))byDir.set(dir,[]);byDir.get(dir).push(en)}
+    let bi=0;
+    for(const[dir,list]of byDir){const shape=list.find(e=>/(^|\/)shape\.png$/i.test(e.name)),grain=list.find(e=>/(^|\/)grain\.png$/i.test(e.name));
+      if(shape){bi++;const sid='t:'+uid(),rec={id:sid,name:packName+' shape',blob:new Blob([await shape.data()],{type:'image/png'}),kind:'brushasset',polarity:'light'};await addTextureRecord(rec,true);
+        let gid=null;if(grain){gid='t:'+uid();await addTextureRecord({id:gid,name:packName+' grain',blob:new Blob([await grain.data()],{type:'image/png'}),kind:'brushasset',polarity:'light'},true)}
+        const b=Object.assign({},BDEF,{id:'u:'+uid(),name:packName+(byDir.size>1?' '+bi:''),tip:'tex:'+sid,grain:gid,spacing:.12,flow:.9,sizePressure:.8,opacityPressure:.3,angleJitter:0,size:40,custom:true});
+        addBrush(b,true);br++;list.splice(list.indexOf(shape),1);if(grain)list.splice(list.indexOf(grain),1)}
+      for(const en of list){const rec={id:'t:'+uid(),name:baseName(en.name),blob:new Blob([await en.data()],{type:mimeOf(en.name)})};if(await addTextureRecord(rec,true))tex++}}}
+  for(const f of files){try{if(ZIP_RE.test(f.name))await handleZip(await f.arrayBuffer(),baseName(f.name),0);
+    else if(f.type.startsWith('image/')||IMG_RE.test(f.name)){if(await addTextureRecord({id:'t:'+uid(),name:baseName(f.name),blob:f},true))tex++}
+    else if(/\.abr$/i.test(f.name))toast('Photoshop .abr brushes can’t be read. Use the PNG or Procreate version of the pack.');}
+    catch(e){console.error(e);toast('Could not read '+f.name+': '+e.message)}}
+  renderLibs();renderBrushes();
+  const last=Lib.items[Lib.items.length-1];if(tex&&last)Lib.sel=last.id,renderLibs();
+  toast(`Imported ${tex} texture${tex===1?'':'s'}${br?` and ${br} brush${br===1?'':'es'}`:''}`)}
+async function loadStored(){for(const r of await DB.all('textures'))await addTextureRecord(r,false);for(const b of await DB.all('brushes'))addBrush(b,false)}
+function deleteTexture(id){Lib.items=Lib.items.filter(t=>t.id!==id);DB.del('textures',id);if(Lib.sel===id)Lib.sel='b:paper';renderLibs();scheduleTex()}
+function renderLibGrid(el){el.innerHTML='';for(const t of Lib.visible()){const d=document.createElement('div');d.className='tex'+(t.id===Lib.sel?' sel':'');d.title=t.name+(t.builtin?' (built-in)':' (imported)');
+  d.innerHTML=`<img src="${t.thumb}" alt=""><span></span>`+(t.builtin?'':'<div class="x"><b data-a="inv" title="Swap which tone counts as the texture">◐</b><b data-a="del" title="Remove">✕</b></div>');
+  d.querySelector('span').textContent=t.name;
+  d.onclick=ev=>{const a=ev.target.dataset&&ev.target.dataset.a;if(a==='del'){deleteTexture(t.id);return}
+    if(a==='inv'){t.polarity=t.polarity==='dark'?'light':'dark';t.cache.clear();DB.all('textures').then(rs=>{const r=rs.find(r=>r.id===t.id);if(r){r.polarity=t.polarity;DB.put('textures',r)}});toast('Texture tone flipped');scheduleTex();renderBrushes();return}
+    Lib.sel=t.id;renderLibs();if(el.id==='libGrid')pickTextureForLayer(t.id)};el.appendChild(d)}}
+function renderLibs(){renderLibGrid($('#libGrid'));renderLibGrid($('#libGrid2'));if($('#brushCtl').childElementCount)renderBrushCtl()}
+
+/* ============================================================ shared texture painter */
+function fillTexture(ctx,src,W,H,o){const pat=ctx.createPattern(src,'repeat');const k=(W*o.scale)/src.width;
+  const m=new DOMMatrix().translateSelf(W/2+o.ox*W,H/2+o.oy*H).rotateSelf(o.rot||0).scaleSelf(k*(o.flip?-1:1),k).translateSelf(-src.width/2,-src.height/2);
+  pat.setTransform(m);ctx.fillStyle=pat;ctx.fillRect(0,0,W,H)}
+/* apply one texture layer onto canvas `out` (whose pixels are the image so far) */
+function applyTextureTo(out,L,item,tmp){const W=out.width,H=out.height,o=out.getContext('2d');tmp=tmp||mk(W,H);const t=tmp.getContext('2d');
+  t.setTransform(1,0,0,1,0,0);t.globalCompositeOperation='source-over';t.globalAlpha=1;t.clearRect(0,0,W,H);
+  if(L.mode==='distress'){fillTexture(t,getMask(item,L.contrast),W,H,L);o.save();o.globalCompositeOperation='destination-out';o.globalAlpha=L.opacity;o.drawImage(tmp,0,0);o.restore();return}
+  fillTexture(t,L.source==='original'?item.canvas:getInk(item,L.tint,L.contrast),W,H,L);
+  if(L.clip){t.globalCompositeOperation='destination-in';t.drawImage(out,0,0)}
+  o.save();o.globalCompositeOperation=L.blend;o.globalAlpha=L.opacity;o.drawImage(tmp,0,0);o.restore()}
+
+/* ============================================================ TEXTURE MODE */
+const T={base:null,name:'image',layers:[],sel:-1,paperOn:false,paper:'#f3ede2',compare:false};
+const BLENDS=[['multiply','Multiply'],['source-over','Normal'],['darken','Darken'],['color-burn','Colour burn'],['overlay','Overlay'],['soft-light','Soft light'],['hard-light','Hard light'],['screen','Screen'],['lighten','Lighten'],['color-dodge','Colour dodge'],['difference','Difference'],['exclusion','Exclusion'],['luminosity','Luminosity']];
+function newTL(texId){return{id:uid(),texId,mode:'blend',blend:'multiply',source:'ink',tint:'#1c1815',opacity:.7,scale:1,rot:0,ox:0,oy:0,contrast:0,clip:true,flip:false,visible:true}}
+function setBase(c,name){T.base=c;T.name=name||'image';$('#texDrop').hidden=true;$('#texCanvas').hidden=false;if(!T.layers.length){T.layers.push(newTL(Lib.sel));T.sel=0}renderTL();scheduleTex();
+  $('#expInfo').textContent=`Full size export: ${c.width} × ${c.height}px`}
+function composeTex(scale){const W=Math.round(T.base.width*scale),H=Math.round(T.base.height*scale);const out=mk(W,H),o=out.getContext('2d');o.imageSmoothingQuality='high';o.drawImage(T.base,0,0,W,H);
+  if(!T.compare){const tmp=mk(W,H);for(const L of T.layers){if(!L.visible)continue;const it=Lib.get(L.texId);if(it)applyTextureTo(out,L,it,tmp)}}
+  if(T.paperOn){o.save();o.globalCompositeOperation='destination-over';o.fillStyle=T.paper;o.fillRect(0,0,W,H);o.restore()}return out}
+let texRaf=0;function scheduleTex(){if(!T.base||texRaf)return;texRaf=requestAnimationFrame(()=>{texRaf=0;const s=Math.min(1,1600/Math.max(T.base.width,T.base.height));const r=composeTex(s);const c=$('#texCanvas');c.width=r.width;c.height=r.height;c.getContext('2d').drawImage(r,0,0)})}
+function pickTextureForLayer(id){if(!T.base)return;if(T.sel<0){T.layers.push(newTL(id));T.sel=T.layers.length-1}else T.layers[T.sel].texId=id;renderTL();scheduleTex()}
+function renderTL(){const el=$('#tlList');el.innerHTML='';
+  if(!T.layers.length)el.innerHTML='<div class="hint">No texture layers yet. Pick a texture on the left, or press + Add.</div>';
+  T.layers.slice().reverse().forEach(L=>{const i=T.layers.indexOf(L),it=Lib.get(L.texId);const d=document.createElement('div');d.className='lay'+(i===T.sel?' sel':'');
+    d.innerHTML=`<img src="${it?it.thumb:''}" alt=""><div class="nm"></div><button class="eye${L.visible?'':' off'}" title="Show/hide">👁</button><button class="eye" title="Delete">✕</button>`;
+    d.querySelector('.nm').innerHTML=`${it?it.name.replace(/</g,'&lt;'):'(missing)'}<br><small>${L.mode==='distress'?'Distress':BLENDS.find(b=>b[0]===L.blend)[1]} · ${Math.round(L.opacity*100)}%</small>`;
+    const[eye,del]=d.querySelectorAll('button');eye.onclick=e=>{e.stopPropagation();L.visible=!L.visible;renderTL();scheduleTex()};
+    del.onclick=e=>{e.stopPropagation();T.layers.splice(i,1);T.sel=Math.min(T.sel,T.layers.length-1);renderTL();scheduleTex()};
+    d.onclick=()=>{T.sel=i;Lib.sel=L.texId;renderLibs();renderTL()};el.appendChild(d)});
+  renderTLCtl()}
+function ctlRow(parent,label,el,valFmt){const r=document.createElement('div');r.className='row';const l=document.createElement('label');l.textContent=label;r.append(l,el);if(valFmt){const v=document.createElement('span');v.className='val';r.append(v);const up=()=>v.textContent=valFmt(+el.value);el.addEventListener('input',up);up()}parent.append(r);return el}
+function slider(min,max,step,val,on){const e=document.createElement('input');e.type='range';e.min=min;e.max=max;e.step=step;e.value=val;e.oninput=()=>on(+e.value);return e}
+function selectEl(opts,val,on){const e=document.createElement('select');for(const[v,n]of opts){const o=document.createElement('option');o.value=v;o.textContent=n;e.append(o)}e.value=val;e.onchange=()=>on(e.value);return e}
+function renderTLCtl(){const el=$('#tlCtl');el.innerHTML='';const L=T.layers[T.sel];if(!L)return;const up=()=>{scheduleTex();clearTimeout(renderTLCtl._t);renderTLCtl._t=setTimeout(()=>{const s=$('#tlList .sel small');if(s)s.textContent=`${L.mode==='distress'?'Distress':BLENDS.find(b=>b[0]===L.blend)[1]} · ${Math.round(L.opacity*100)}%`},50)};
+  ctlRow(el,'Effect',selectEl([['blend','Blend over image'],['distress','Distress (eat into image)']],L.mode,v=>{L.mode=v;renderTLCtl();up()}));
+  if(L.mode==='blend'){ctlRow(el,'Blend mode',selectEl(BLENDS,L.blend,v=>{L.blend=v;up()}));
+    ctlRow(el,'Colour from',selectEl([['ink','Ink colour'],['original','Texture’s own']],L.source,v=>{L.source=v;renderTLCtl();up()}));
+    if(L.source==='ink'){const c=document.createElement('input');c.type='color';c.value=L.tint;c.oninput=()=>{L.tint=c.value;up()};ctlRow(el,'Ink colour',c)}}
+  ctlRow(el,'Strength',slider(0,1,.01,L.opacity,v=>{L.opacity=v;up()}),v=>Math.round(v*100)+'%');
+  ctlRow(el,'Scale',slider(.05,4,.01,L.scale,v=>{L.scale=v;up()}),v=>v.toFixed(2)+'×');
+  ctlRow(el,'Rotate',slider(-180,180,1,L.rot,v=>{L.rot=v;up()}),v=>v+'°');
+  ctlRow(el,'Shift X',slider(-1,1,.005,L.ox,v=>{L.ox=v;up()}),v=>Math.round(v*100));
+  ctlRow(el,'Shift Y',slider(-1,1,.005,L.oy,v=>{L.oy=v;up()}),v=>Math.round(v*100));
+  ctlRow(el,'Contrast',slider(-1,1,.01,L.contrast,v=>{L.contrast=v;up()}),v=>Math.round(v*100));
+  if(L.mode==='blend'){const cb=document.createElement('input');cb.type='checkbox';cb.checked=L.clip;cb.onchange=()=>{L.clip=cb.checked;up()};ctlRow(el,'Keep to image',cb)}
+  const cf=document.createElement('input');cf.type='checkbox';cf.checked=L.flip;cf.onchange=()=>{L.flip=cf.checked;up()};ctlRow(el,'Mirror',cf);
+  const b=document.createElement('div');b.className='btns';b.innerHTML='<button data-a="dup">Duplicate</button><button data-a="up">Move up</button><button data-a="dn">Move down</button><button data-a="rnd">Random shift</button>';
+  b.onclick=e=>{const a=e.target.dataset.a;if(!a)return;const i=T.sel;
+    if(a==='dup'){T.layers.splice(i+1,0,Object.assign({},L,{id:uid()}));T.sel=i+1}
+    if(a==='up'&&i<T.layers.length-1){[T.layers[i],T.layers[i+1]]=[T.layers[i+1],T.layers[i]];T.sel=i+1}
+    if(a==='dn'&&i>0){[T.layers[i],T.layers[i-1]]=[T.layers[i-1],T.layers[i]];T.sel=i-1}
+    if(a==='rnd'){L.ox=Math.random()*2-1;L.oy=Math.random()*2-1;L.rot=Math.round(Math.random()*360-180)}
+    renderTL();scheduleTex()};el.append(b)}
+function sampleImage(){const W=1600,H=1100,c=mk(W,H),x=c.getContext('2d');let g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#f2c38b');g.addColorStop(.55,'#e9845a');g.addColorStop(1,'#7b3f57');x.fillStyle=g;x.fillRect(0,0,W,H);
+  x.fillStyle='#fbe6b0';x.beginPath();x.arc(W*.62,H*.5,210,0,7);x.fill();
+  const hills=[['#b8545a',.62,80],['#7e3a55',.72,60],['#3e2446',.84,40]];hills.forEach(([col,yb,amp],i)=>{x.fillStyle=col;x.beginPath();x.moveTo(0,H);for(let X=0;X<=W;X+=20)x.lineTo(X,H*yb+Math.sin(X/(170+i*60)+i*2)*amp+Math.sin(X/53+i)*amp*.2);x.lineTo(W,H);x.fill()});
+  x.strokeStyle='#2b1830';x.lineWidth=5;x.lineCap='round';[[420,300],[500,260],[560,330]].forEach(([bx,by])=>{x.beginPath();x.moveTo(bx-22,by);x.quadraticCurveTo(bx-10,by-14,bx,by);x.quadraticCurveTo(bx+10,by-14,bx+22,by);x.stroke()});
+  x.fillStyle='#fff7e8';x.font='bold 120px Georgia,serif';x.textAlign='center';x.fillText('GOLDEN HOUR',W/2,H*.2);return c}
+
+/* ============================================================ STUDIO */
+const BDEF={tip:'round',hardness:.8,spacing:.1,flow:1,sizePressure:.8,opacityPressure:0,minSize:.08,sizeJitter:0,scatter:0,angleJitter:0,followAngle:false,count:1,dotScale:1,flat:false,grain:null,grainScale:.6,grainDepth:1,smoothing:.3,tipFade:false,size:20,opacity:1};
+const BUILTIN_BRUSHES=[
+  {name:'Studio Pen',hardness:.96,spacing:.05,sizePressure:1,minSize:.12,smoothing:.45,size:14},
+  {name:'Sketch Pencil',hardness:.55,spacing:.08,flow:.7,sizePressure:.35,opacityPressure:.85,grain:'b:paper',grainScale:.45,smoothing:.15,size:7},
+  {name:'Dry Ink',hardness:.92,spacing:.04,sizePressure:1,grain:'b:drybrush',grainScale:.5,grainDepth:.9,smoothing:.35,size:26},
+  {name:'Soft Air',hardness:0,spacing:.05,flow:.06,sizePressure:.2,opacityPressure:1,smoothing:.2,size:160},
+  {name:'Flat Marker',hardness:.85,spacing:.04,flat:true,sizePressure:.15,smoothing:.3,size:34,opacity:.55},
+  {name:'Charcoal Stick',tip:'tex:b:charcoal',tipFade:true,spacing:.12,flow:.75,angleJitter:1,sizeJitter:.2,sizePressure:.5,opacityPressure:.5,grain:'b:charcoal',grainScale:.35,grainDepth:.85,size:40},
+  {name:'Gouache',hardness:.7,spacing:.04,flow:.9,sizePressure:.6,grain:'b:canvas',grainScale:.35,grainDepth:.55,size:44},
+  {name:'Riso Spray',hardness:.9,spacing:.35,count:7,dotScale:.09,scatter:1,sizeJitter:.7,sizePressure:.2,smoothing:0,size:90},
+  {name:'Stipple Grit',tip:'tex:b:stipple',tipFade:true,spacing:.3,angleJitter:1,sizeJitter:.3,sizePressure:.4,flow:.9,size:90},
+  {name:'Halftone Roller',hardness:.9,spacing:.04,flat:true,sizePressure:.3,grain:'b:halftone',grainScale:.6,size:90},
+];
+const Brushes=[];
+function addBrush(b,persist){b=Object.assign({},BDEF,b);b.id=b.id||'bb:'+Brushes.length;b._def=b._def||JSON.stringify(b);Brushes.push(b);if(persist)saveBrush(b);return b}
+function saveBrush(b){if(!b.custom)return;const o={};for(const k in b)if(k[0]!=='_')o[k]=b[k];DB.put('brushes',o)}
+BUILTIN_BRUSHES.forEach(b=>addBrush(b,false));
+
+const S={W:2048,H:1536,bg:'#f6f1e7',bgOn:true,layers:[],active:0,view:{x:0,y:0,z:1},tool:'brush',bi:0,color:'#1d1b1a',size:14,opacity:1,hsv:[0,0,.11],undo:[],redo:[],undoBytes:0,dirty:false,recent:[]};
+const view=$('#view'),vctx=view.getContext('2d');
+let strokeBuf,sbx,grainBuf,gbx,compBuf,cbx;
+function allocBuffers(){strokeBuf=mk(S.W,S.H);sbx=strokeBuf.getContext('2d');grainBuf=mk(S.W,S.H);gbx=grainBuf.getContext('2d');compBuf=mk(S.W,S.H);cbx=compBuf.getContext('2d')}
+function newLayer(name){const c=mk(S.W,S.H);return{id:uid(),name:name||'Layer '+(S.layers.length+1),canvas:c,ctx:c.getContext('2d'),visible:true,opacity:1,blend:'source-over',alphaLock:false,thumb:mk(92,68)}}
+function newDoc(W,H){S.W=W;S.H=H;S.layers=[newLayer('Layer 1')];S.active=0;S.undo=[];S.redo=[];S.undoBytes=0;S.dirty=false;allocBuffers();renderLayers();fitView();}
+const brush=()=>Brushes[S.bi];
+
+/* ---------- tips */
+function getTip(b){if(b._tip)return b._tip;let c;
+  if(b.tip.startsWith('tex:')){const it=Lib.get(b.tip.slice(4));if(!it){b._tipMissing=true;c=roundTip(.8)}else{const m=getMask(it);const s=Math.min(1,256/Math.max(m.width,m.height));c=mk(m.width*s,m.height*s);const x=c.getContext('2d');x.drawImage(m,0,0,c.width,c.height);
+    if(b.tipFade){const g=x.createRadialGradient(c.width/2,c.height/2,0,c.width/2,c.height/2,Math.min(c.width,c.height)/2);g.addColorStop(0,'#fff');g.addColorStop(.55,'rgba(255,255,255,.9)');g.addColorStop(1,'rgba(255,255,255,0)');x.globalCompositeOperation='destination-in';x.fillStyle=g;x.fillRect(0,0,c.width,c.height)}}}
+  else c=roundTip(b.hardness);b._tip=c;return c}
+function roundTip(h){const N=128,c=mk(N,N),x=c.getContext('2d'),g=x.createRadialGradient(N/2,N/2,0,N/2,N/2,N/2);const e=Math.min(h,.93);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(e,'rgba(255,255,255,1)');
+  if(h<.5){g.addColorStop(e+(1-e)*.5,'rgba(255,255,255,.35)')}g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,N,N);return c}
+function coloredTip(b,color){const t=getTip(b),c=mk(t.width,t.height),x=c.getContext('2d');x.fillStyle=color;x.fillRect(0,0,c.width,c.height);x.globalCompositeOperation='destination-in';x.drawImage(t,0,0);return c}
+function grainPattern(b,ctx){const it=b.grain&&Lib.get(b.grain);if(!it)return null;const m=getMask(it,0,b.grainDepth);const p=ctx.createPattern(m,'repeat');const k=b.grainScale*1024/m.width;p.setTransform(new DOMMatrix().scaleSelf(k,k));return p}
+
+/* ---------- stroke engine */
+class Stroker{constructor(b,color,size,ctx){this.b=b;this.ct=coloredTip(b,color);this.size=size;this.ctx=ctx;this.last=null;this.acc=0;this.bb=[1e9,1e9,-1e9,-1e9];this.ang=0}
+  sizeAt(p){const b=this.b;return Math.max(this.size*(1-b.sizePressure*(1-p)),this.size*b.minSize,.6)}
+  stamp(x,y,p){const b=this.b,c=this.ctx,s0=this.sizeAt(p),ct=this.ct,asp=ct.height/ct.width;c.globalAlpha=b.flat?1:clamp(b.flow*(1-b.opacityPressure*(1-p)),0,1);
+    for(let i=0;i<b.count;i++){let s=s0*b.dotScale*(1-b.sizeJitter*Math.random()),sx=x,sy=y;
+      if(b.scatter){const a=Math.random()*6.283,r=Math.sqrt(Math.random())*s0*.5*b.scatter;sx+=Math.cos(a)*r;sy+=Math.sin(a)*r}
+      const w=s,h=s*asp,ang=(b.followAngle?this.ang:0)+(b.angleJitter?(Math.random()-.5)*6.283*b.angleJitter:0);
+      if(ang){c.save();c.translate(sx,sy);c.rotate(ang);c.drawImage(ct,-w/2,-h/2,w,h);c.restore()}else c.drawImage(ct,sx-w/2,sy-h/2,w,h);
+      const R=Math.max(w,h)*.75+2;const B=this.bb;if(sx-R<B[0])B[0]=sx-R;if(sy-R<B[1])B[1]=sy-R;if(sx+R>B[2])B[2]=sx+R;if(sy+R>B[3])B[3]=sy+R}}
+  add(x,y,p){if(!this.last){this.stamp(x,y,p);this.last={x,y,p};return}
+    let{x:sx,y:sy,p:sp}=this.last,rem=Math.hypot(x-sx,y-sy),acc=this.acc;if(rem<1e-3)return;this.ang=Math.atan2(y-sy,x-sx);
+    for(let guard=0;guard<20000;guard++){const step=Math.max(.5,this.sizeAt(sp)*this.b.spacing*(this.b.count>1?1:1)),need=step-acc;if(need>rem){acc+=rem;break}
+      const f=need/rem;sx+=(x-sx)*f;sy+=(y-sy)*f;sp+=(p-sp)*f;rem-=need;acc=0;this.stamp(sx,sy,sp)}
+    this.acc=acc;this.last={x,y,p}}}
+
+let stroke=null; // {st, pts, smooth:{x,y,p}, eraser, grain}
+function beginStroke(pt){const b=brush();sbx.setTransform(1,0,0,1,0,0);sbx.globalCompositeOperation='source-over';sbx.clearRect(0,0,S.W,S.H);
+  const st=new Stroker(b,S.color,S.size,sbx);stroke={st,b,sm:{...pt},eraser:S.tool==='eraser',grain:grainPattern(b,gbx),moved:0};st.add(pt.x,pt.y,pt.p);updateGrained();requestRender()}
+function moveStroke(pt){if(!stroke)return;const s=stroke,k=1-s.b.smoothing*.9;s.sm.x+=(pt.x-s.sm.x)*k;s.sm.y+=(pt.y-s.sm.y)*k;s.sm.p+=(pt.p-s.sm.p)*Math.min(1,k*1.5);s.moved++;s.st.add(s.sm.x,s.sm.y,s.sm.p)}
+function bboxRect(bb){const x0=clamp(Math.floor(bb[0]),0,S.W),y0=clamp(Math.floor(bb[1]),0,S.H),x1=clamp(Math.ceil(bb[2]),0,S.W),y1=clamp(Math.ceil(bb[3]),0,S.H);return{x:x0,y:y0,w:x1-x0,h:y1-y0}}
+function updateGrained(){if(!stroke||!stroke.grain)return;const r=bboxRect(stroke.st.bb);if(r.w<=0||r.h<=0)return;gbx.globalCompositeOperation='source-over';gbx.clearRect(r.x,r.y,r.w,r.h);gbx.drawImage(strokeBuf,r.x,r.y,r.w,r.h,r.x,r.y,r.w,r.h);
+  gbx.globalCompositeOperation='destination-in';gbx.fillStyle=stroke.grain;gbx.fillRect(r.x,r.y,r.w,r.h);gbx.globalCompositeOperation='source-over'}
+const strokeSrc=()=>stroke&&stroke.grain?grainBuf:strokeBuf;
+function endStroke(pt){if(!stroke)return;if(pt)stroke.st.add(pt.x,pt.y,stroke.sm.p);updateGrained();const L=S.layers[S.active],r=bboxRect(stroke.st.bb);
+  if(r.w>0&&r.h>0&&L){const before=L.ctx.getImageData(r.x,r.y,r.w,r.h);L.ctx.save();L.ctx.globalAlpha=S.opacity;L.ctx.globalCompositeOperation=stroke.eraser?'destination-out':L.alphaLock?'source-atop':'source-over';
+    L.ctx.drawImage(strokeSrc(),r.x,r.y,r.w,r.h,r.x,r.y,r.w,r.h);L.ctx.restore();const after=L.ctx.getImageData(r.x,r.y,r.w,r.h);pushPixelUndo(L,r,before,after);thumbLayer(L)}
+  stroke=null;requestRender()}
+function cancelStroke(){stroke=null;requestRender()}
+
+/* ---------- undo */
+function pushUndo(e){S.undo.push(e);S.undoBytes+=e.bytes||0;S.redo=[];S.dirty=true;while(S.undo.length>60||S.undoBytes>450e6){const o=S.undo.shift();S.undoBytes-=o.bytes||0}}
+function pushPixelUndo(L,r,before,after){pushUndo({bytes:before.data.length*2,undo(){L.ctx.putImageData(before,r.x,r.y);thumbLayer(L)},redo(){L.ctx.putImageData(after,r.x,r.y);thumbLayer(L)}})}
+function snapshotUndo(L,fn){const b=L.ctx.getImageData(0,0,S.W,S.H);fn();const a=L.ctx.getImageData(0,0,S.W,S.H);pushPixelUndo(L,{x:0,y:0},b,a);thumbLayer(L);requestRender()}
+function undo(){const e=S.undo.pop();if(!e)return toast('Nothing to undo');e.undo();S.redo.push(e);renderLayers();requestRender()}
+function redo(){const e=S.redo.pop();if(!e)return toast('Nothing to redo');e.redo();S.undo.push(e);renderLayers();requestRender()}
+
+/* ---------- view */
+function resizeView(){const r=view.getBoundingClientRect(),d=devicePixelRatio||1;view.width=Math.max(1,r.width*d);view.height=Math.max(1,r.height*d);requestRender()}
+function fitView(){const r=view.getBoundingClientRect();if(!r.width)return;const z=Math.min((r.width-40)/S.W,(r.height-40)/S.H);S.view={z,x:(r.width-S.W*z)/2,y:(r.height-S.H*z)/2};requestRender()}
+function zoomAt(cx,cy,f){const v=S.view,nz=clamp(v.z*f,.03,32);v.x=cx-(cx-v.x)*nz/v.z;v.y=cy-(cy-v.y)*nz/v.z;v.z=nz;requestRender()}
+let rq=0;function requestRender(){if(!rq)rq=requestAnimationFrame(render)}
+let checker=null;
+function render(){rq=0;if(stroke)updateGrained();const d=devicePixelRatio||1,v=S.view,c=vctx;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globalCompositeOperation='source-over';c.fillStyle='#121110';c.fillRect(0,0,view.width,view.height);
+  c.setTransform(d*v.z,0,0,d*v.z,d*v.x,d*v.y);c.imageSmoothingEnabled=v.z<1.5;c.shadowColor='rgba(0,0,0,.5)';c.shadowBlur=30*d;
+  if(S.bgOn){c.fillStyle=S.bg;c.fillRect(0,0,S.W,S.H)}else{if(!checker){const k=mk(32,32),x=k.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,32,32);x.fillStyle='#d6d6d6';x.fillRect(0,0,16,16);x.fillRect(16,16,16,16);checker=c.createPattern(k,'repeat')}c.fillStyle=checker;c.fillRect(0,0,S.W,S.H)}
+  c.shadowBlur=0;c.shadowColor='transparent';
+  S.layers.forEach((L,i)=>{if(!L.visible)return;let src=L.canvas;
+    if(stroke&&i===S.active){const r=bboxRect(stroke.st.bb);cbx.globalCompositeOperation='copy';cbx.globalAlpha=1;cbx.drawImage(L.canvas,0,0);cbx.globalCompositeOperation=stroke.eraser?'destination-out':L.alphaLock?'source-atop':'source-over';cbx.globalAlpha=S.opacity;
+      if(r.w>0&&r.h>0)cbx.drawImage(strokeSrc(),r.x,r.y,r.w,r.h,r.x,r.y,r.w,r.h);cbx.globalAlpha=1;cbx.globalCompositeOperation='source-over';src=compBuf}
+    c.globalAlpha=L.opacity;c.globalCompositeOperation=L.blend;c.drawImage(src,0,0)});
+  c.globalAlpha=1;c.globalCompositeOperation='source-over';
+  if(cursor.show&&(S.tool==='brush'||S.tool==='eraser')){c.setTransform(d,0,0,d,0,0);c.lineWidth=1;c.strokeStyle='rgba(0,0,0,.6)';c.beginPath();c.arc(cursor.x,cursor.y,Math.max(2,S.size*v.z/2),0,7);c.stroke();c.strokeStyle='rgba(255,255,255,.7)';c.beginPath();c.arc(cursor.x,cursor.y,Math.max(2,S.size*v.z/2)+1,0,7);c.stroke()}
+  $('#zoomBadge').textContent=Math.round(v.z*100)+'%'}
+function composite(withBg=true){const c=mk(S.W,S.H),x=c.getContext('2d');if(withBg&&S.bgOn){x.fillStyle=S.bg;x.fillRect(0,0,S.W,S.H)}for(const L of S.layers){if(!L.visible)continue;x.globalAlpha=L.opacity;x.globalCompositeOperation=L.blend;x.drawImage(L.canvas,0,0)}return c}
+
+/* ---------- input */
+const cursor={x:0,y:0,show:false};const pointers=new Map();let gesture=null,panning=null,spaceDown=false;
+function docPt(e){const r=view.getBoundingClientRect(),v=S.view;const pen=e.pointerType==='pen';return{x:(e.clientX-r.left-v.x)/v.z,y:(e.clientY-r.top-v.y)/v.z,p:pen?clamp(e.pressure||0.01,0.01,1):1}}
+function localPt(e){const r=view.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}}
+view.addEventListener('pointerdown',e=>{view.setPointerCapture(e.pointerId);pointers.set(e.pointerId,{...localPt(e),type:e.pointerType});
+  const touches=[...pointers.values()].filter(p=>p.type==='touch');
+  if(e.pointerType==='touch'&&touches.length>=2){if(stroke){cancelStroke()}startGesture();return}
+  if(gesture)return;
+  if(e.button===1||spaceDown||S.tool==='hand'){panning={...localPt(e),vx:S.view.x,vy:S.view.y};view.style.cursor='grabbing';return}
+  if(e.button!==0&&e.pointerType==='mouse')return;
+  const pt=docPt(e);
+  if(e.altKey||S.tool==='picker'){pickColor(pt);return}
+  if(S.tool==='fill'){floodFill(pt);return}
+  if(!S.layers[S.active].visible){toast('This layer is hidden');return}
+  beginStroke(pt)});
+view.addEventListener('pointermove',e=>{const lp=localPt(e);cursor.x=lp.x;cursor.y=lp.y;cursor.show=e.pointerType!=='touch';
+  if(pointers.has(e.pointerId))Object.assign(pointers.get(e.pointerId),lp);
+  if(gesture){moveGesture();return}
+  if(panning){S.view.x=panning.vx+lp.x-panning.x;S.view.y=panning.vy+lp.y-panning.y;requestRender();return}
+  if(stroke){const evs=e.getCoalescedEvents?e.getCoalescedEvents():[e];for(const ev of(evs.length?evs:[e]))moveStroke(docPt(ev))}
+  requestRender()});
+function upHandler(e){const wasTouch=pointers.get(e.pointerId);pointers.delete(e.pointerId);
+  if(gesture){if(pointers.size===0)endGesture();return}
+  if(panning){panning=null;view.style.cursor='';return}
+  if(stroke)endStroke(e.type==='pointerup'?docPt(e):null)}
+view.addEventListener('pointerup',upHandler);view.addEventListener('pointercancel',upHandler);
+view.addEventListener('pointerleave',()=>{cursor.show=false;requestRender()});
+function startGesture(){const ps=[...pointers.values()];const[a,b]=ps;gesture={t:performance.now(),n:ps.length,maxN:ps.length,move:0,mid:{x:(a.x+b.x)/2,y:(a.y+b.y)/2},dist:Math.hypot(a.x-b.x,a.y-b.y)||1,v:{...S.view}}}
+function moveGesture(){const ps=[...pointers.values()];if(ps.length<2)return;gesture.maxN=Math.max(gesture.maxN,ps.length);const[a,b]=ps;const mid={x:(a.x+b.x)/2,y:(a.y+b.y)/2},dist=Math.hypot(a.x-b.x,a.y-b.y)||1;
+  const g=gesture,z=clamp(g.v.z*dist/g.dist,.03,32);gesture.move=Math.max(gesture.move,Math.hypot(mid.x-g.mid.x,mid.y-g.mid.y)+Math.abs(dist-g.dist));
+  const dx=(g.mid.x-g.v.x)/g.v.z,dy=(g.mid.y-g.v.y)/g.v.z;S.view={z,x:mid.x-dx*z,y:mid.y-dy*z};requestRender()}
+function endGesture(){const g=gesture;gesture=null;if(performance.now()-g.t<300&&g.move<14){if(g.maxN>=3)redo();else undo()}}
+view.addEventListener('wheel',e=>{e.preventDefault();const lp=localPt(e);const mouseWheel=!e.ctrlKey&&e.deltaX===0&&(e.deltaMode===1||Math.abs(e.deltaY)>=50&&Number.isInteger(e.deltaY));
+  if(e.ctrlKey||e.metaKey||mouseWheel)zoomAt(lp.x,lp.y,Math.exp(-e.deltaY*(e.ctrlKey?.01:.0015)));else{S.view.x-=e.deltaX;S.view.y-=e.deltaY;requestRender()}},{passive:false});
+new ResizeObserver(resizeView).observe(view);
+
+function pickColor(pt){const x=Math.floor(pt.x),y=Math.floor(pt.y);if(x<0||y<0||x>=S.W||y>=S.H)return;const c=mk(1,1),cx=c.getContext('2d');if(S.bgOn){cx.fillStyle=S.bg;cx.fillRect(0,0,1,1)}
+  for(const L of S.layers){if(!L.visible)continue;cx.globalAlpha=L.opacity;cx.globalCompositeOperation=L.blend;cx.drawImage(L.canvas,x,y,1,1,0,0,1,1)}const d=cx.getImageData(0,0,1,1).data;setColor(rgbToHex(d[0],d[1],d[2]));if(S.tool==='picker')setTool('brush')}
+function floodFill(pt){const L=S.layers[S.active],x0=Math.floor(pt.x),y0=Math.floor(pt.y);if(x0<0||y0<0||x0>=S.W||y0>=S.H)return;
+  snapshotUndo(L,()=>{const W=S.W,H=S.H,im=L.ctx.getImageData(0,0,W,H),d=im.data,i0=(y0*W+x0)*4,sr=d[i0],sg=d[i0+1],sb=d[i0+2],sa=d[i0+3],[r,g,b]=hexToRgb(S.color),a=Math.round(S.opacity*255),tol=40;
+    const mask=new Uint8Array(W*H),same=i=>{const j=i*4;return Math.abs(d[j]-sr)+Math.abs(d[j+1]-sg)+Math.abs(d[j+2]-sb)+Math.abs(d[j+3]-sa)*1.5<=tol*2};
+    const st=[x0,y0];while(st.length){const y=st.pop(),x=st.pop();let l=x;while(l>0&&!mask[y*W+l-1]&&same(y*W+l-1))l--;let rr=x;while(rr<W-1&&!mask[y*W+rr+1]&&same(y*W+rr+1))rr++;
+      for(let i=l;i<=rr;i++){mask[y*W+i]=1;if(y>0&&!mask[(y-1)*W+i]&&same((y-1)*W+i))st.push(i,y-1);if(y<H-1&&!mask[(y+1)*W+i]&&same((y+1)*W+i))st.push(i,y+1)}}
+    // grow by 1px to cover anti-aliased edges
+    const grown=mask.slice();for(let y=1;y<H-1;y++)for(let x=1;x<W-1;x++){const i=y*W+x;if(!mask[i]&&(mask[i-1]||mask[i+1]||mask[i-W]||mask[i+W]))grown[i]=1}
+    for(let i=0;i<W*H;i++)if(grown[i]){const j=i*4,da=d[j+3]/255,aa=a/255,oa=aa+da*(1-aa);if(oa<=0)continue;d[j]=(r*aa+d[j]*da*(1-aa))/oa;d[j+1]=(g*aa+d[j+1]*da*(1-aa))/oa;d[j+2]=(b*aa+d[j+2]*da*(1-aa))/oa;d[j+3]=oa*255}
+    L.ctx.putImageData(im,0,0)})}
+
+/* ---------- tools & keys */
+function setTool(t){S.tool=t;document.querySelectorAll('#tools [data-tool]').forEach(b=>b.classList.toggle('on',b.dataset.tool===t));view.style.cursor=t==='hand'?'grab':'crosshair';requestRender()}
+document.querySelectorAll('#tools [data-tool]').forEach(b=>b.onclick=()=>setTool(b.dataset.tool));
+function setSize(v){S.size=clamp(Math.round(v),1,400);$('#sizeR').value=S.size;$('#sizeV').textContent=S.size;brush().size=S.size;requestRender()}
+function setOpacity(v){S.opacity=clamp(v,.01,1);$('#opR').value=Math.round(S.opacity*100);$('#opV').textContent=Math.round(S.opacity*100);brush().opacity=S.opacity}
+$('#sizeR').oninput=e=>setSize(+e.target.value);$('#opR').oninput=e=>setOpacity(e.target.value/100);
+$('#undoB').onclick=undo;$('#redoB').onclick=redo;$('#fitB').onclick=fitView;
+addEventListener('keydown',e=>{if(e.target.matches('input[type=text],input[type=number],textarea'))return;if($('#studioMode').hidden)return;const k=e.key.toLowerCase();
+  if((e.ctrlKey||e.metaKey)&&k==='z'){e.preventDefault();e.shiftKey?redo():undo();return}if((e.ctrlKey||e.metaKey)&&k==='y'){e.preventDefault();redo();return}
+  if(e.ctrlKey||e.metaKey)return;
+  if(k===' '){spaceDown=true;view.style.cursor='grab';e.preventDefault()}else if(k==='b')setTool('brush');else if(k==='e')setTool('eraser');else if(k==='i')setTool('picker');else if(k==='h')setTool('hand');else if(k==='g')setTool('fill');
+  else if(k==='[')setSize(S.size*.85-1);else if(k===']')setSize(S.size*1.18+1);else if(k==='0')fitView();else if(k==='='||k==='+'){const r=view.getBoundingClientRect();zoomAt(r.width/2,r.height/2,1.25)}else if(k==='-'){const r=view.getBoundingClientRect();zoomAt(r.width/2,r.height/2,.8)}});
+addEventListener('keyup',e=>{if(e.key===' '){spaceDown=false;view.style.cursor=S.tool==='hand'?'grab':'crosshair'}});
+addEventListener('beforeunload',e=>{if(S.dirty){e.preventDefault();e.returnValue=''}});
+
+/* ---------- colour */
+const svC=$('#svC'),svX=svC.getContext('2d');
+function hsvToRgb(h,s,v){const f=n=>{const k=(n+h/60)%6;return v-v*s*Math.max(0,Math.min(k,4-k,1))};return[f(5)*255,f(3)*255,f(1)*255]}
+function rgbToHsv(r,g,b){r/=255;g/=255;b/=255;const M=Math.max(r,g,b),m=Math.min(r,g,b),d=M-m;let h=0;if(d){h=M===r?((g-b)/d)%6:M===g?(b-r)/d+2:(r-g)/d+4;h*=60;if(h<0)h+=360}return[h,M?d/M:0,M]}
+function drawSV(){const[h]=S.hsv,W=svC.width,H=svC.height;svX.fillStyle=`hsl(${h},100%,50%)`;svX.fillRect(0,0,W,H);let g=svX.createLinearGradient(0,0,W,0);g.addColorStop(0,'#fff');g.addColorStop(1,'rgba(255,255,255,0)');svX.fillStyle=g;svX.fillRect(0,0,W,H);
+  g=svX.createLinearGradient(0,0,0,H);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'#000');svX.fillStyle=g;svX.fillRect(0,0,W,H);
+  $('#svK').style.left=S.hsv[1]*100+'%';$('#svK').style.top=(1-S.hsv[2])*100+'%';$('#hueK').style.left=h/360*100+'%'}
+function applyHsv(){const[r,g,b]=hsvToRgb(...S.hsv);S.color=rgbToHex(r,g,b);$('#hexI').value=S.color;$('#curCol').style.background=S.color;drawSV()}
+function setColor(hex){S.color=hex;S.hsv=rgbToHsv(...hexToRgb(hex));$('#hexI').value=hex;$('#curCol').style.background=hex;drawSV();remember(hex)}
+function remember(hex){S.recent=[hex,...S.recent.filter(c=>c!==hex)].slice(0,8);renderSwatches()}
+function drag(el,fn){el.addEventListener('pointerdown',e=>{el.setPointerCapture(e.pointerId);fn(e);const mv=ev=>fn(ev),up=()=>{el.removeEventListener('pointermove',mv);el.removeEventListener('pointerup',up);remember(S.color)};el.addEventListener('pointermove',mv);el.addEventListener('pointerup',up)})}
+drag($('#sv'),e=>{const r=$('#sv').getBoundingClientRect();S.hsv[1]=clamp((e.clientX-r.left)/r.width,0,1);S.hsv[2]=1-clamp((e.clientY-r.top)/r.height,0,1);applyHsv()});
+drag($('#hue'),e=>{const r=$('#hue').getBoundingClientRect();S.hsv[0]=clamp((e.clientX-r.left)/r.width,0,.9999)*360;applyHsv()});
+$('#hexI').onchange=e=>{const v=e.target.value.trim();if(/^#?[0-9a-f]{3}([0-9a-f]{3})?$/i.test(v))setColor(rgbToHex(...hexToRgb(v)))};
+const PALETTE=['#1d1b1a','#f6f1e7','#c2452d','#e8a33d','#f2d27a','#5d8c4a','#2f6f73','#2c4a7a','#6a3d6f','#d98aa0','#8a5a3b','#7a7f87'];
+function renderSwatches(){const el=$('#swatches');el.innerHTML='';[...S.recent,...PALETTE.filter(c=>!S.recent.includes(c))].slice(0,20).forEach(c=>{const b=document.createElement('b');b.style.background=c;b.title=c;b.onclick=()=>setColor(c);el.append(b)})}
+
+/* ---------- brushes UI */
+function previewBrush(b,c){const x=c.getContext('2d'),W=c.width,H=c.height;x.clearRect(0,0,W,H);const sz=Math.min(H*.55,Math.max(4,b.size*.5));const st=new Stroker(b,'#1d1b1a',b.tip==='round'&&b.count===1?sz:Math.max(sz,H*.5),x);
+  for(let i=0;i<=60;i++){const t=i/60;st.add(12+t*(W-24),H/2+Math.sin(t*Math.PI*2)*H*.22,Math.sin(Math.PI*t)*.9+.1)}
+  const g=grainPattern(b,x);if(g){x.globalCompositeOperation='destination-in';x.globalAlpha=1;x.fillStyle=g;x.fillRect(0,0,W,H);x.globalCompositeOperation='source-over'}x.globalAlpha=1}
+function renderBrushes(){const el=$('#brushList');el.innerHTML='';Brushes.forEach((b,i)=>{if(b.tip.startsWith('tex:'))b._tip=null;const d=document.createElement('div');d.className='br'+(i===S.bi?' sel':'');
+  const c=mk(520,76);d.append(c);const s=document.createElement('span');s.innerHTML=`<b></b><em>${b.custom?'imported · ✕':''}</em>`;s.querySelector('b').textContent=b.name;d.append(s);
+  s.querySelector('em').onclick=ev=>{if(!b.custom)return;ev.stopPropagation();Brushes.splice(i,1);DB.del('brushes',b.id);if(S.bi>=Brushes.length)S.bi=0;selectBrush(S.bi)};
+  d.onclick=()=>selectBrush(i);el.append(d);try{previewBrush(b,c)}catch(e){}})}
+function selectBrush(i){S.bi=i;const b=brush();setSize(b.size);setOpacity(b.opacity);if(S.tool!=='eraser')setTool('brush');renderBrushes();renderBrushCtl()}
+function renderBrushCtl(){const el=$('#brushCtl'),b=brush();el.innerHTML='';const ch=(k,v)=>{b[k]=v;if(k==='hardness'||k==='tipFade')b._tip=null;saveBrush(b);clearTimeout(renderBrushCtl._t);renderBrushCtl._t=setTimeout(()=>{const c=$('#brushList .sel canvas');c&&previewBrush(b,c)},80)};
+  const nm=document.createElement('input');nm.type='text';nm.value=b.name;nm.onchange=()=>{b.name=nm.value;saveBrush(b);renderBrushes()};ctlRow(el,'Name',nm);
+  const pct=v=>Math.round(v*100)+'%';
+  ctlRow(el,'StreamLine',slider(0,.95,.01,b.smoothing,v=>ch('smoothing',v)),pct);
+  ctlRow(el,'Spacing',slider(.02,1.5,.01,b.spacing,v=>ch('spacing',v)),pct);
+  ctlRow(el,'Flow',slider(.01,1,.01,b.flow,v=>ch('flow',v)),pct);
+  if(b.tip==='round')ctlRow(el,'Hardness',slider(0,1,.01,b.hardness,v=>ch('hardness',v)),pct);
+  ctlRow(el,'Size ← pen',slider(0,1,.01,b.sizePressure,v=>ch('sizePressure',v)),pct);
+  ctlRow(el,'Opacity ← pen',slider(0,1,.01,b.opacityPressure,v=>ch('opacityPressure',v)),pct);
+  ctlRow(el,'Size jitter',slider(0,1,.01,b.sizeJitter,v=>ch('sizeJitter',v)),pct);
+  ctlRow(el,'Scatter',slider(0,3,.01,b.scatter,v=>ch('scatter',v)),pct);
+  ctlRow(el,'Rotation jitter',slider(0,1,.01,b.angleJitter,v=>ch('angleJitter',v)),pct);
+  ctlRow(el,'Dabs per step',slider(1,20,1,b.count,v=>ch('count',v)),v=>v);
+  if(b.count>1)ctlRow(el,'Dab size',slider(.02,1,.01,b.dotScale,v=>ch('dotScale',v)),pct);
+  const fa=document.createElement('input');fa.type='checkbox';fa.checked=b.followAngle;fa.onchange=()=>ch('followAngle',fa.checked);ctlRow(el,'Follow stroke',fa);
+  const fl=document.createElement('input');fl.type='checkbox';fl.checked=b.flat;fl.onchange=()=>ch('flat',fl.checked);ctlRow(el,'No build-up',fl);
+  const opts=[['','None'],...Lib.items.map(t=>[t.id,t.name])];if(b.grain&&!Lib.items.find(t=>t.id===b.grain))opts.push([b.grain,'Brush’s own grain']);
+  ctlRow(el,'Grain',selectEl(opts,b.grain||'',v=>{ch('grain',v||null)}));
+  ctlRow(el,'Grain scale',slider(.05,3,.01,b.grainScale,v=>ch('grainScale',v)),v=>v.toFixed(2)+'×');
+  ctlRow(el,'Grain depth',slider(0,1,.01,b.grainDepth,v=>ch('grainDepth',v)),pct);
+  const bt=document.createElement('div');bt.className='btns';bt.innerHTML='<button data-a="dup">Duplicate brush</button>'+(b.custom?'':'<button data-a="reset">Reset</button>');
+  bt.onclick=e=>{const a=e.target.dataset.a;if(a==='dup'){const n=addBrush(Object.assign({},b,{id:'u:'+uid(),name:b.name+' copy',custom:true,_tip:null,_def:null}),true);selectBrush(Brushes.indexOf(n))}
+    if(a==='reset'){Object.assign(b,JSON.parse(b._def));b._tip=null;selectBrush(S.bi)}};el.append(bt)}
+$('#newBrushTex').onclick=()=>{const it=Lib.get(Lib.sel);if(!it)return toast('Pick a texture first');const b=addBrush({id:'u:'+uid(),name:'Stamp · '+it.name,tip:'tex:'+it.id,tipFade:true,spacing:.25,angleJitter:1,sizeJitter:.3,flow:.85,sizePressure:.5,size:90,custom:true},true);selectBrush(Brushes.indexOf(b));toast('New brush made from '+it.name)};
+
+/* ---------- layers UI */
+function thumbLayer(L){const t=L.thumb,x=t.getContext('2d');x.clearRect(0,0,t.width,t.height);const s=Math.min(t.width/S.W,t.height/S.H);x.drawImage(L.canvas,(t.width-S.W*s)/2,(t.height-S.H*s)/2,S.W*s,S.H*s)}
+const LBLENDS=[['source-over','Normal'],...BLENDS.filter(b=>b[0]!=='source-over')];
+function renderLayers(){const el=$('#layerList');el.innerHTML='';
+  S.layers.slice().reverse().forEach(L=>{const i=S.layers.indexOf(L);const d=document.createElement('div');d.className='lay'+(i===S.active?' sel':'');thumbLayer(L);d.append(L.thumb);
+    const nm=document.createElement('div');nm.className='nm';nm.innerHTML=`<span></span><br><small>${LBLENDS.find(b=>b[0]===L.blend)[1]} · ${Math.round(L.opacity*100)}%${L.alphaLock?' · 🔒':''}</small>`;nm.querySelector('span').textContent=L.name;d.append(nm);
+    nm.ondblclick=()=>{const inp=document.createElement('input');inp.type='text';inp.value=L.name;inp.style.width='100%';nm.replaceChildren(inp);inp.focus();inp.select();inp.onblur=inp.onchange=()=>{L.name=inp.value||L.name;renderLayers()}};
+    const eye=document.createElement('button');eye.className='eye'+(L.visible?'':' off');eye.textContent='👁';eye.title='Show/hide';eye.onclick=ev=>{ev.stopPropagation();L.visible=!L.visible;renderLayers();requestRender()};d.append(eye);
+    d.onclick=()=>{S.active=i;renderLayers()};el.append(d)});
+  const bg=document.createElement('div');bg.className='lay';bg.innerHTML=`<input type="color" value="${S.bg}" style="width:46px;height:34px"><div class="nm">Background</div><button class="eye${S.bgOn?'':' off'}">👁</button>`;
+  bg.querySelector('input').oninput=e=>{S.bg=e.target.value;requestRender()};bg.querySelector('button').onclick=()=>{S.bgOn=!S.bgOn;renderLayers();requestRender()};el.append(bg);
+  const L=S.layers[S.active],c=$('#layerCtl');c.innerHTML='';if(!L)return;
+  ctlRow(c,'Opacity',slider(0,1,.01,L.opacity,v=>{L.opacity=v;requestRender();const s=$('#layerList .sel small');if(s)s.textContent=`${LBLENDS.find(b=>b[0]===L.blend)[1]} · ${Math.round(v*100)}%`}),v=>Math.round(v*100)+'%');
+  ctlRow(c,'Blend',selectEl(LBLENDS,L.blend,v=>{L.blend=v;renderLayers();requestRender()}));
+  const al=document.createElement('input');al.type='checkbox';al.checked=L.alphaLock;al.onchange=()=>{L.alphaLock=al.checked;renderLayers()};ctlRow(c,'Lock alpha',al);
+  const b=document.createElement('div');b.className='btns';b.innerHTML='<button data-a="dup">Duplicate</button><button data-a="merge">Merge down</button><button data-a="up">Up</button><button data-a="dn">Down</button><button data-a="clear">Clear</button><button data-a="del">Delete</button>';
+  b.onclick=e=>layerOp(e.target.dataset.a);c.append(b)}
+function layerOp(a){const i=S.active,L=S.layers[i];if(!a||!L)return;
+  if(a==='add'){const n=newLayer();S.layers.splice(i+1,0,n);S.active=i+1;pushUndo({undo(){S.layers.splice(S.layers.indexOf(n),1);S.active=clamp(S.active,0,S.layers.length-1)},redo(){S.layers.splice(i+1,0,n);S.active=i+1}})}
+  if(a==='dup'){const n=newLayer(L.name+' copy');n.ctx.drawImage(L.canvas,0,0);Object.assign(n,{opacity:L.opacity,blend:L.blend});S.layers.splice(i+1,0,n);S.active=i+1;pushUndo({bytes:S.W*S.H*4,undo(){S.layers.splice(S.layers.indexOf(n),1);S.active=clamp(S.active,0,S.layers.length-1)},redo(){S.layers.splice(i+1,0,n);S.active=i+1}})}
+  if(a==='del'){if(S.layers.length===1){snapshotUndo(L,()=>L.ctx.clearRect(0,0,S.W,S.H))}else{S.layers.splice(i,1);S.active=Math.max(0,i-1);pushUndo({bytes:S.W*S.H*4,undo(){S.layers.splice(i,0,L);S.active=i},redo(){S.layers.splice(S.layers.indexOf(L),1);S.active=Math.max(0,i-1)}})}}
+  if(a==='up'&&i<S.layers.length-1){const sw=()=>{[S.layers[i],S.layers[i+1]]=[S.layers[i+1],S.layers[i]]};sw();S.active=i+1;pushUndo({undo(){sw();S.active=i},redo(){sw();S.active=i+1}})}
+  if(a==='dn'&&i>0){const sw=()=>{[S.layers[i],S.layers[i-1]]=[S.layers[i-1],S.layers[i]]};sw();S.active=i-1;pushUndo({undo(){sw();S.active=i},redo(){sw();S.active=i-1}})}
+  if(a==='clear')snapshotUndo(L,()=>L.ctx.clearRect(0,0,S.W,S.H));
+  if(a==='merge'&&i>0){const lo=S.layers[i-1],before=lo.ctx.getImageData(0,0,S.W,S.H);lo.ctx.save();lo.ctx.globalAlpha=L.opacity;lo.ctx.globalCompositeOperation=L.blend;if(L.visible)lo.ctx.drawImage(L.canvas,0,0);lo.ctx.restore();const after=lo.ctx.getImageData(0,0,S.W,S.H);
+    S.layers.splice(i,1);S.active=i-1;thumbLayer(lo);pushUndo({bytes:before.data.length*2,undo(){lo.ctx.putImageData(before,0,0);S.layers.splice(i,0,L);S.active=i;thumbLayer(lo)},redo(){lo.ctx.putImageData(after,0,0);S.layers.splice(i,1);S.active=i-1;thumbLayer(lo)}})}
+  renderLayers();requestRender()}
+$('#addL').onclick=()=>layerOp('add');
+function placeImageAsLayer(c,name){const n=newLayer(name||'Image');const s=Math.min(S.W/c.width,S.H/c.height,1);n.ctx.imageSmoothingQuality='high';n.ctx.drawImage(c,(S.W-c.width*s)/2,(S.H-c.height*s)/2,c.width*s,c.height*s);
+  const i=S.active;S.layers.splice(i+1,0,n);S.active=i+1;pushUndo({bytes:S.W*S.H*4,undo(){S.layers.splice(S.layers.indexOf(n),1);S.active=clamp(S.active,0,S.layers.length-1)},redo(){S.layers.splice(i+1,0,n);S.active=i+1}});renderLayers();requestRender()}
+$('#atGo').onclick=()=>{const L=S.layers[S.active],it=Lib.get(Lib.sel);if(!L||!it)return toast('Pick a texture first');const mode=$('#atMode').value;
+  const opt={mode:mode==='distress'?'distress':'blend',blend:mode==='distress'?'source-over':mode,source:'ink',tint:S.color,opacity:+$('#atOp').value,scale:+$('#atSc').value,rot:0,ox:0,oy:0,contrast:+$('#atCo').value,clip:true,flip:false};
+  if(mode==='source-atop'){opt.blend='source-atop';opt.clip=false}
+  snapshotUndo(L,()=>applyTextureTo(L.canvas,opt,it));toast('Texture applied to '+L.name)};
+
+/* ---------- canvas & export */
+$('#newCanvas').onclick=e=>{const b=e.target;if(b.dataset.arm!=='1'&&S.dirty){b.dataset.arm='1';b.textContent='Click again to clear';setTimeout(()=>{b.dataset.arm='';b.textContent='Create (clears)'},2500);return}b.dataset.arm='';b.textContent='Create (clears)';const[w,h]=$('#newSize').value.split('x').map(Number);newDoc(w,h)};
+$('#importLayer').onclick=()=>{imageTarget='studio';$('#imageFile').click()};
+$('#sExp').onclick=()=>download(composite(),'grainhouse-painting.png');$('#sExpJ').onclick=()=>{const c=composite(),j=mk(c.width,c.height),x=j.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,j.width,j.height);x.drawImage(c,0,0);download(j,'grainhouse-painting.jpg','image/jpeg')};
+$('#toTex').onclick=()=>{setBase(composite(),'painting');showMode('tex');toast('Painting sent to Texture')};
+
+/* ============================================================ wiring */
+let imageTarget='tex';
+function showMode(m){$('#texMode').hidden=m!=='tex';$('#studioMode').hidden=m!=='studio';$('#tabTex').classList.toggle('on',m==='tex');$('#tabStudio').classList.toggle('on',m==='studio');if(m==='studio'){resizeView();if(!showMode._fit){showMode._fit=1;fitView()}}}
+$('#tabTex').onclick=()=>showMode('tex');$('#tabStudio').onclick=()=>showMode('studio');
+$('#helpBtn').onclick=()=>$('#help').classList.add('show');
+$('#importBtn').onclick=()=>$('#importFile').click();
+$('#importFile').onchange=e=>{importFiles([...e.target.files]);e.target.value=''};
+const openImg=()=>{imageTarget='tex';$('#imageFile').click()};$('#openImg').onclick=openImg;$('#openImg2').onclick=openImg;
+$('#imageFile').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;const c=await blobToCanvas(f,8000);if(imageTarget==='studio')placeImageAsLayer(c,baseName(f.name));else setBase(c,baseName(f.name))};
+$('#sampleImg').onclick=()=>setBase(sampleImage(),'sample');
+$('#addTL').onclick=()=>{if(!T.base)return toast('Open an image first');T.layers.push(newTL(Lib.sel));T.sel=T.layers.length-1;renderTL();scheduleTex()};
+$('#paperOn').onchange=e=>{T.paperOn=e.target.checked;scheduleTex()};$('#paperCol').oninput=e=>{T.paper=e.target.value;scheduleTex()};
+const cmp=$('#holdCompare');cmp.onpointerdown=()=>{T.compare=true;scheduleTex()};cmp.onpointerup=cmp.onpointerleave=()=>{if(T.compare){T.compare=false;scheduleTex()}};
+$('#expPng').onclick=()=>{if(!T.base)return;download(composeTex(Math.min(1,8000/Math.max(T.base.width,T.base.height))),T.name+'-textured.png')};
+$('#expJpg').onclick=()=>{if(!T.base)return;const c=composeTex(Math.min(1,8000/Math.max(T.base.width,T.base.height))),j=mk(c.width,c.height),x=j.getContext('2d');x.fillStyle=T.paper;x.fillRect(0,0,j.width,j.height);x.drawImage(c,0,0);download(j,T.name+'-textured.jpg','image/jpeg')};
+$('#toStudio').onclick=()=>{if(!T.base)return;placeImageAsLayer(composeTex(Math.min(1,Math.max(S.W,S.H)/Math.max(T.base.width,T.base.height))),T.name);showMode('studio');toast('Added as a new layer in Studio')};
+/* global drag and drop: images -> base image (texture mode) or layer (studio); packs -> library */
+let dragDepth=0;
+addEventListener('dragenter',e=>{e.preventDefault();dragDepth++;document.body.classList.add('dragover')});
+addEventListener('dragleave',()=>{if(--dragDepth<=0){dragDepth=0;document.body.classList.remove('dragover')}});
+addEventListener('dragover',e=>e.preventDefault());
+addEventListener('drop',async e=>{e.preventDefault();dragDepth=0;document.body.classList.remove('dragover');const files=[...e.dataTransfer.files];if(!files.length)return;
+  const onLib=e.target.closest&&e.target.closest('#texLib,#libGrid2');
+  const imgs=files.filter(f=>f.type.startsWith('image/')),packs=files.filter(f=>!f.type.startsWith('image/'));
+  if(packs.length)await importFiles(packs);
+  if(imgs.length){if(onLib){await importFiles(imgs);return}
+    if(!$('#texMode').hidden&&imgs.length===1&&!T.base){setBase(await blobToCanvas(imgs[0],8000),baseName(imgs[0].name));return}
+    if(!$('#texMode').hidden&&T.base&&imgs.length===1){setBase(await blobToCanvas(imgs[0],8000),baseName(imgs[0].name));return}
+    if(!$('#studioMode').hidden){for(const f of imgs)placeImageAsLayer(await blobToCanvas(f,8000),baseName(f.name));return}
+    await importFiles(imgs)}});
+
+(async function init(){newDoc(2048,1536);setColor('#1d1b1a');S.recent=[];renderSwatches();setTool('brush');selectBrush(0);renderTL();
+  await DB.open();await genBuiltins();await loadStored();renderLibs();renderBrushes();renderBrushCtl();
+  if(!localStorage.getItem('gh-seen')){localStorage.setItem('gh-seen','1');$('#help').classList.add('show')}})();
+</script>
+</body>
+</html>
