@@ -1,0 +1,387 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "KAL EPISODE 27",
+ "day": 26,
+ "ep": 26,
+ "slug": "shiva-e026-ved-bhi-darta-hai-hinglish",
+ "purana": "shiva",
+ "title": "Episode 26 (Hinglish): Ved bhi darta hai",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "journey": {
+  "label": "Vayaviya Samhita, Purva Khanda",
+  "chapter": 1,
+  "of": 35
+ },
+ "bpm": 104,
+ "raga": "desh",
+ "seed": 2601,
+ "verse": {
+  "purana": "shiva",
+  "book": "7.1",
+  "chapter": 1,
+  "verse": 40,
+  "sanskrit": "इतिहासपुराणाभ्यां वेदं समुपबृंहयेत् ।\nबिभेत्यल्पश्रुताद्वेदो मामयं प्रतरिष्यति ॥",
+  "iast": "itihāsapurāṇābhyāṃ vedaṃ samupabṛṃhayet |\nbibhety alpaśrutād vedo mām ayaṃ pratariṣyati ||",
+  "translation": "One should unfold the Veda with the help of the Itihasas and Puranas. The Veda is afraid of a person of little learning: 'he will lead me astray.'",
+  "hindi": "इतिहास और पुराणों की सहायता से वेद का विस्तार से अर्थ समझना चाहिए। अल्पज्ञानी से वेद डरता है कि यह मुझे भटका देगा।",
+  "claim": "SHIVA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "SHIVA PURANA · VAYAVIYA (PURVA) 1.40",
+  "ref": "Shiva Purana, Vayaviya Samhita, Purva Khanda 1.40"
+ },
+ "art": {
+  "trees": {
+   "lib": "shiva_under_trees",
+   "path": "art/trees.jpg"
+  },
+  "nataraja": {
+   "lib": "nataraja_chola",
+   "path": "art/nataraja.jpg"
+  },
+  "ekamukha": {
+   "lib": "ekamukhalinga",
+   "path": "art/ekamukha.jpg"
+  },
+  "ganga": {
+   "lib": "ganga_descent",
+   "path": "art/ganga.jpg"
+  },
+  "teacher": {
+   "lib": "teacher_pupil",
+   "path": "art/teacher.jpg"
+  },
+  "throne": {
+   "lib": "shiva_throne",
+   "path": "art/throne.jpg"
+  },
+  "kashmir": {
+   "lib": "shiva_mahadeva_kashmir",
+   "path": "art/kashmir.jpg"
+  },
+  "ascetics": {
+   "lib": "prince_ascetics",
+   "path": "art/ascetics.jpg"
+  },
+  "brahma": {
+   "lib": "brahma_kalighat",
+   "path": "art/brahma.jpg"
+  },
+  "chola": {
+   "lib": "shiva_parvati_chola",
+   "path": "art/chola.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "trees",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "trees",
+    "text": "Rudraksh: Shiva ke aansu."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: विद्येश्वर संहिता पूरी. आज: सीज़न टू!",
+     "cap": "Pichhli baar: Vidyeshwar Samhita poori. Aaj: Season two!"
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "nataraja",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.4
+    ],
+    [
+     0.5,
+     0.45,
+     1.15
+    ]
+   ],
+   "trans": "zoom",
+   "top": "SEASON 2",
+   "title": "VAYAVIYA SAMHITA",
+   "hl": "VAYAVIYA",
+   "fx": [
+    "flash",
+    "shake"
+   ],
+   "sfx": [
+    "riser"
+   ],
+   "lines": [
+    {
+     "hi": "हम सीधा सातवीं संहिता पर जंप कर रहे हैं. क्यों? सुनो.",
+     "cap": "Hum seedha saatvi Samhita par jump kar rahe hain. Kyun? Suno."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "ekamukha",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "trans": "whip",
+   "caps": "box",
+   "badge": {
+    "text": "Sirf verified shlok",
+    "emoji": "✅",
+    "color": "green",
+    "ref": "GRETIL"
+   },
+   "lines": [
+    {
+     "hi": "संहिता दो से छह का संस्कृत टेक्स्ट, अभी वेरिफ़ाइड नहीं मिला. और हम बिना चेक किए श्लोक नहीं बोलते.",
+     "cap": "Samhita do se chheh ka Sanskrit text, abhi verified nahi mila. Aur hum bina check kiye shlok nahi bolte."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "ganga",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "trans": "whip",
+   "caps": "type",
+   "lines": [
+    {
+     "hi": "ये कथा श्वेत कल्प में वायु देव ने सुनाई थी. इसलिए नाम: वायवीय.",
+     "cap": "Yeh katha Shvet Kalp mein Vaayu dev ne sunaayi thi. Isliye naam: Vaayaviya."
+    }
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "teacher",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "quiz": {
+    "q": "Soot ji ke hisaab se kitni vidyaayein?",
+    "options": [
+     "14",
+     "18"
+    ],
+    "answer": 1,
+    "reveal": 0.55
+   },
+   "lines": [
+    {
+     "hi": "क्विज़: कितनी विद्याएँ? अठारह! और सबके पहले ऑथर: ख़ुद शिव.",
+     "cap": "Quiz: kitni vidyaayein? Athaarah! Aur sabke pehle author: khud Shiva."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "throne",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.5
+    ],
+    [
+     0.5,
+     0.5,
+     1.25
+    ]
+   ],
+   "trans": "zoom",
+   "top": "KYUN PADHEIN?",
+   "title": "VED BHI DARTA HAI",
+   "hl": "DARTA",
+   "fx": [
+    "glitch"
+   ],
+   "sfx": [
+    "scratch"
+   ],
+   "lines": [
+    {
+     "hi": "पर पुराण पढ़ें क्यों? क्योंकि वेद भी डरता है.",
+     "cap": "Par Purana padhein kyun? Kyunki Ved bhi darta hai."
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "kashmir",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "lines": [
+    {
+     "hi": "इतिहास और पुराण से, वेद को खोलकर समझो.",
+     "cap": "Itihaas aur Purana se, Ved ko kholkar samjho."
+    },
+    {
+     "hi": "कम पढ़े आदमी से वेद डरता है: ये मुझे भटका देगा.",
+     "cap": "Kam padhe aadmi se Ved darta hai: yeh mujhe bhatka dega."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "ascetics",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "box",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "इतिहासपुराणाभ्याम्",
+     "en": "itihaas, purana se"
+    },
+    {
+     "sa": "समुपबृंहयेत्",
+     "en": "vistaar se samjho"
+    },
+    {
+     "sa": "बिभेति",
+     "en": "darta hai"
+    },
+    {
+     "sa": "अल्पश्रुतात्",
+     "en": "kam padhe se"
+    },
+    {
+     "sa": "प्रतरिष्यति",
+     "en": "bhatka dega"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "अल्प श्रुत: जिसने थोड़ा सुना, और समझा सब जान लिया.",
+     "cap": "Alp shrut: jisne thoda suna, aur samjha sab jaan liya."
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "brahma",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Sabse bada kaun? Rishiyon ki behes",
+    "art": "chola"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "अगला एपिसोड: सबसे बड़ा कौन? ऋषियों की बहस. फ़ॉलो करो.",
+     "cap": "Agla episode: sabse bada kaun? Rishiyon ki behes. Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "An upbeat Raga Desh fusion track from Instagram's library",
+  "Any trending 'season 2 premiere' audio"
+ ],
+ "hashtags": [
+  "#ShivaPurana",
+  "#Mahadev",
+  "#VayaviyaSamhita",
+  "#Puranas",
+  "#Vedas",
+  "#Hinglish",
+  "#SanskritShloka",
+  "#Episode26",
+  "#Reels"
+ ],
+ "caption": "Season 2: Vayaviya Samhita. Ved bhi darta hai? 🔱📜\n\nShiva Purana, Episode 26: Ved bhi darta hai. We now jump from the first samhita to the seventh, the Vayaviya. We don't yet have a verified Sanskrit text for the Rudra, Shatarudra, Kotirudra, Uma and Kailasa Samhitas, and we only quote shlokas we can check against the source, so those five are skipped for now. Chapter 1 of the Vayaviya Samhita opens at Prayag, where Suta arrives at the sages' great sacrifice (1.4-9). He lists the eighteen branches of knowledge and says Shiva, the trident-bearer, is the first author of them all (1.25-27); the Purana came first to Brahma, then the Vedas from his mouths (1.31-32); Vishnu as Vyasa arranges them in every Dvapara (1.34-37). This samhita was first told by Vayu in the Shveta Kalpa (1.23). The key verse: the Veda should be unfolded with Itihasa and Purana, because the Veda fears a person of little learning (1.40). References are GRETIL's (book 7.1, chapter 1); other editions number this samhita differently.\n\n“इतिहासपुराणाभ्यां वेदं समुपबृंहयेत् । बिभेत्यल्पश्रुताद्वेदो मामयं प्रतरिष्यति ॥”\nShiva Purana, Vayaviya Samhita (Purva Khanda) 1.40\n\n“One should unfold the Veda with the help of the Itihasas and Puranas. The Veda is afraid of a person of little learning: 'he will lead me astray.'”\n\nKal Episode 27: Sabse bada kaun? Rishiyon ki behes."
+}

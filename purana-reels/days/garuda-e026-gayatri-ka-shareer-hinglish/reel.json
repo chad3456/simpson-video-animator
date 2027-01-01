@@ -1,0 +1,391 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "KAL EPISODE 27",
+ "day": 26,
+ "ep": 26,
+ "slug": "garuda-e026-gayatri-ka-shareer-hinglish",
+ "purana": "garuda",
+ "title": "Episode 26 (Hinglish): Gayatri ka shareer",
+ "tag": "GARUDA PURANA",
+ "icon": "🦅",
+ "journey": {
+  "label": "Achara Kanda",
+  "chapter": 35,
+  "of": 240
+ },
+ "bpm": 92,
+ "raga": "bhairav",
+ "seed": 2602,
+ "verse": {
+  "purana": "garuda",
+  "book": "1",
+  "chapter": 35,
+  "verse": 2,
+  "sanskrit": "ब्रह्मशीर्षा रुद्रशिखा विष्णोर्हृदयसंश्रिता ।\nविनियोगैकनयना कात्यायनसगोत्रजा ॥",
+  "iast": "brahmaśīrṣā rudraśikhā viṣṇor hṛdayasaṃśritā |\nviniyogaikanayanā kātyāyanasagotrajā ||",
+  "translation": "Brahma is her head, Rudra her crest-lock, and she dwells in Vishnu's heart; her application is her one eye, and she belongs to the Katyayana gotra.",
+  "hindi": "ब्रह्मा उनका सिर हैं, रुद्र उनकी शिखा, वे विष्णु के हृदय में स्थित हैं; विनियोग उनका एक नेत्र है, और वे कात्यायन गोत्र की हैं।",
+  "claim": "GARUDA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "GARUDA PURANA · ACHARA KANDA 35.2",
+  "ref": "Garuda Purana, Achara Kanda 35.2"
+ },
+ "art": {
+  "teacher": {
+   "lib": "teacher_pupil",
+   "path": "art/teacher.jpg"
+  },
+  "surya": {
+   "lib": "surya_puja_girl",
+   "path": "art/surya.jpg"
+  },
+  "brahma": {
+   "lib": "brahma_kalighat",
+   "path": "art/brahma.jpg"
+  },
+  "mahadeva": {
+   "lib": "shiva_mahadeva_kashmir",
+   "path": "art/mahadeva.jpg"
+  },
+  "kashmir": {
+   "lib": "vishnu_kashmir_attendants",
+   "path": "art/kashmir.jpg"
+  },
+  "lakshmi": {
+   "lib": "lakshmi_sarasvati",
+   "path": "art/lakshmi.jpg"
+  },
+  "sun": {
+   "lib": "surya_kashmir",
+   "path": "art/sun.jpg"
+  },
+  "fire": {
+   "lib": "sacrificial_fire",
+   "path": "art/fire.jpg"
+  },
+  "mathura": {
+   "lib": "vishnu_mathura",
+   "path": "art/mathura.jpg"
+  },
+  "hermit": {
+   "lib": "bharadvaja_hermitage",
+   "path": "art/hermit.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "teacher",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "teacher",
+    "text": "Hayagriv: vidya ke Bhagwaan."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: विद्या के भगवान. आज: सबसे फ़ेमस मंत्र का शरीर.",
+     "cap": "Pichhli baar: vidya ke Bhagwaan. Aaj: sabse famous mantra ka shareer."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "surya",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.4
+    ],
+    [
+     0.5,
+     0.45,
+     1.15
+    ]
+   ],
+   "trans": "zoom",
+   "top": "MANTRA KI ANATOMY",
+   "title": "GAYATRI KA SHAREER",
+   "hl": "GAYATRI",
+   "fx": [
+    "rays"
+   ],
+   "sfx": [
+    "riser"
+   ],
+   "lines": [
+    {
+     "hi": "गायत्री मंत्र. ऋषि: विश्वामित्र. देवता: सविता. पर इस मंत्र का एक शरीर भी है.",
+     "cap": "Gayatri mantra. Rishi: Vishvamitra. Devta: Savita. Par is mantra ka ek shareer bhi hai."
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "sun",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "lines": [
+    {
+     "hi": "ब्रह्मा उनका सिर, रुद्र उनकी शिखा, और वो विष्णु के हृदय में रहती हैं.",
+     "cap": "Brahma unka sir, Rudra unki shikha, aur woh Vishnu ke hriday mein rehti hain."
+    },
+    {
+     "hi": "विनियोग उनकी एक आँख, और गोत्र: कात्यायन.",
+     "cap": "Viniyog unki ek aankh, aur gotra: Kaatyaayan."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "brahma",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "trans": "whip",
+   "caps": "box",
+   "badge": {
+    "text": "Sir = Brahma",
+    "emoji": "🧠",
+    "color": "saffron",
+    "ref": "35.2"
+   },
+   "lines": [
+    {
+     "hi": "बॉडी मैप, पार्ट वन: सिर, ब्रह्मा.",
+     "cap": "Body map, part one: sir, Brahma."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "mahadeva",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "trans": "whip",
+   "caps": "box",
+   "badge": {
+    "text": "Shikha = Rudra",
+    "emoji": "🔱",
+    "color": "purple",
+    "ref": "35.2"
+   },
+   "lines": [
+    {
+     "hi": "पार्ट टू: शिखा, रुद्र.",
+     "cap": "Part two: shikha, Rudra."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "kashmir",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "trans": "whip",
+   "caps": "box",
+   "badge": {
+    "text": "Dil = Vishnu",
+    "emoji": "💙",
+    "color": "blue",
+    "ref": "35.2"
+   },
+   "lines": [
+    {
+     "hi": "पार्ट थ्री: दिल, विष्णु. और तीनों लोक उनके पैर, धरती उनकी कोख.",
+     "cap": "Part three: dil, Vishnu. Aur teenon lok unke pair, dharti unki kokh."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "lakshmi",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "type",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "ब्रह्मशीर्षा",
+     "en": "Brahma jiska sir"
+    },
+    {
+     "sa": "रुद्रशिखा",
+     "en": "Rudra jiski shikha"
+    },
+    {
+     "sa": "हृदयसंश्रिता",
+     "en": "hriday mein basi"
+    },
+    {
+     "sa": "एकनयना",
+     "en": "ek aankh wali"
+    },
+    {
+     "sa": "सगोत्रजा",
+     "en": "us gotra ki"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "यानी एक ही मंत्र में, ब्रह्मा, विष्णु, महेश, तीनों.",
+     "cap": "Yaani ek hi mantra mein, Brahma, Vishnu, Mahesh, teenon."
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "fire",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "fx": [
+    "embers"
+   ],
+   "sfx": [
+    "sparkle"
+   ],
+   "badge": {
+    "text": "Gayatri se upar kuch nahi",
+    "emoji": "✨",
+    "color": "gold",
+    "ref": "35.11"
+   },
+   "lines": [
+    {
+     "hi": "और लास्ट लाइन: जो छुए, जो देखे, सब पवित्र. गायत्री से ऊपर कुछ नहीं.",
+     "cap": "Aur last line: jo chhuye, jo dekhe, sab pavitra. Gayatri se upar kuch nahi."
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "mathura",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Sandhya vandan kaise karein",
+    "art": "hermit"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "अगला एपिसोड: संध्या वंदन, कैसे करें. फ़ॉलो करो.",
+     "cap": "Agla episode: sandhya vandan, kaise karein. Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "A sunrise Raga Bhairav flute from Instagram's library",
+  "Any trending 'anatomy breakdown' audio"
+ ],
+ "hashtags": [
+  "#GarudaPurana",
+  "#Gayatri",
+  "#GayatriMantra",
+  "#Savita",
+  "#Trimurti",
+  "#Hinglish",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode26",
+  "#Reels"
+ ],
+ "caption": "Gayatri mantra ka bhi shareer hai: sir Brahma, shikha Rudra, dil Vishnu. 🦅☀️\n\nGaruda Purana, Episode 26: Gayatri ka shareer. In chapter 35 of the Achara Kanda, Hari teaches Shankara the nyasa of the Gayatri: its rishi is Vishvamitra and its deity Savitr, the sun (35.1). The mantra is pictured as a goddess with Brahma as her head, Rudra as her crest-lock, dwelling in Vishnu's heart (35.2), the three worlds as her feet and the earth in her belly (35.3). It is recited with three feet of eight syllables each (35.4); its syllables are placed on the body from the toes to the crown, each with its own colour (35.6-10). The chapter ends: whatever you touch with your hand or see with your eyes becomes pure, and nothing is known higher than the Gayatri (35.11).\n\n“ब्रह्मशीर्षा रुद्रशिखा विष्णोर्हृदयसंश्रिता । विनियोगैकनयना कात्यायनसगोत्रजा ॥”\nGaruda Purana, Achara Kanda 35.2\n\n“Brahma is her head, Rudra her crest-lock, and she dwells in Vishnu's heart; her application is her one eye, and she belongs to the Katyayana gotra.”\n\nKal Episode 27: Sandhya vandan kaise karein."
+}
