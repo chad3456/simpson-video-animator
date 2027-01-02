@@ -1,0 +1,399 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "KAL EPISODE 28",
+ "day": 27,
+ "ep": 27,
+ "slug": "garuda-e027-teen-sandhya-teen-rang-hinglish",
+ "purana": "garuda",
+ "title": "Episode 27 (Hinglish): Teen sandhya, teen rang",
+ "tag": "GARUDA PURANA",
+ "icon": "🦅",
+ "journey": {
+  "label": "Achara Kanda",
+  "chapter": 36,
+  "of": 240
+ },
+ "bpm": 88,
+ "raga": "yaman",
+ "seed": 2702,
+ "verse": {
+  "purana": "garuda",
+  "book": "1",
+  "chapter": 36,
+  "verse": 11,
+  "sanskrit": "रक्ता भवति गायत्त्री सावित्री शुक्लवर्णिका ।\nकृष्णा सरस्वती ज्ञेया सन्ध्यात्रयमुदाहृतम् ॥",
+  "iast": "raktā bhavati gāyattrī sāvitrī śuklavarṇikā |\nkṛṣṇā sarasvatī jñeyā sandhyātrayam udāhṛtam ||",
+  "translation": "Gayatri is red, Savitri is white, and Sarasvati should be known as dark: these are called the three sandhyas.",
+  "hindi": "गायत्री लाल वर्ण की हैं, सावित्री श्वेत वर्ण की, और सरस्वती कृष्ण वर्ण की जाननी चाहिए; यही तीन संध्याएँ कही गई हैं।",
+  "claim": "GARUDA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "GARUDA PURANA · ACHARA KANDA 36.11",
+  "ref": "Garuda Purana, Achara Kanda 36.11"
+ },
+ "art": {
+  "sun": {
+   "lib": "surya_kashmir",
+   "path": "art/sun.jpg"
+  },
+  "girl": {
+   "lib": "surya_puja_girl",
+   "path": "art/girl.jpg"
+  },
+  "hermit": {
+   "lib": "prince_ascetics",
+   "path": "art/hermit.jpg"
+  },
+  "lakshmi": {
+   "lib": "lakshmi_sarasvati",
+   "path": "art/lakshmi.jpg"
+  },
+  "fire": {
+   "lib": "sacrificial_fire",
+   "path": "art/fire.jpg"
+  },
+  "ganga": {
+   "lib": "ganga_descent",
+   "path": "art/ganga.jpg"
+  },
+  "markandeya": {
+   "lib": "markandeya_ocean",
+   "path": "art/markandeya.jpg"
+  },
+  "kashmir": {
+   "lib": "vishnu_kashmir_attendants",
+   "path": "art/kashmir.jpg"
+  },
+  "mathura": {
+   "lib": "vishnu_mathura",
+   "path": "art/mathura.jpg"
+  },
+  "teacher": {
+   "lib": "teacher_pupil",
+   "path": "art/teacher.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "sun",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "sun",
+    "text": "Gayatri ka shareer: sir Brahma, dil Vishnu."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: गायत्री का शरीर. आज: दिन में तीन बार, संध्या.",
+     "cap": "Pichhli baar: Gayatri ka shareer. Aaj: din mein teen baar, sandhya."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "girl",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.4
+    ],
+    [
+     0.5,
+     0.45,
+     1.15
+    ]
+   ],
+   "trans": "zoom",
+   "top": "DAILY ROUTINE",
+   "title": "SANDHYA VANDAN",
+   "hl": "SANDHYA",
+   "fx": [
+    "rays"
+   ],
+   "sfx": [
+    "riser"
+   ],
+   "lines": [
+    {
+     "hi": "विष्णु, रुद्र को बताते हैं: संध्या की विधि, जो पाप मिटाए.",
+     "cap": "Vishnu, Rudra ko bataate hain: sandhya ki vidhi, jo paap mitaaye."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "hermit",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "trans": "whip",
+   "caps": "type",
+   "badge": {
+    "text": "Step 1: praanaayaam",
+    "emoji": "🌬️",
+    "color": "blue",
+    "ref": "36.2-3"
+   },
+   "lines": [
+    {
+     "hi": "स्टेप वन: ओम और गायत्री के साथ तीन बार प्राणायाम. मन, वाणी, शरीर की ग़लती जल जाती है.",
+     "cap": "Step one: Om aur Gayatri ke saath teen baar praanaayaam. Mann, vaani, shareer ki galti jal jaati hai."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "ganga",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "trans": "whip",
+   "caps": "type",
+   "pops": [
+    {
+     "at": "kusha",
+     "sticker": "🌿",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "स्टेप टू: आपो हि ष्ठा मंत्र से, कुशा के जल से मार्जन. फिर सूरज को उपस्थान.",
+     "cap": "Step two: Aapo hi shtha mantra se, kusha ke jal se maarjan. Phir sooraj ko upasthaan."
+    }
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "lakshmi",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "quiz": {
+    "q": "Subah ki sandhya ka rang?",
+    "options": [
+     "Laal",
+     "Kaala"
+    ],
+    "answer": 0,
+    "reveal": 0.55
+   },
+   "lines": [
+    {
+     "hi": "क्विज़: सुबह की संध्या का रंग? लाल! पर तीनों संध्या, तीन रंग, तीन देवियाँ.",
+     "cap": "Quiz: subah ki sandhya ka rang? Laal! Par teenon sandhya, teen rang, teen deviyaan."
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "markandeya",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "fx": [
+    "moon"
+   ],
+   "lines": [
+    {
+     "hi": "गायत्री लाल है, सावित्री सफ़ेद,",
+     "cap": "Gayatri laal hai, Saavitri safed,"
+    },
+    {
+     "hi": "और सरस्वती काली. यही हैं तीन संध्याएँ.",
+     "cap": "aur Saraswati kaali. Yahi hain teen sandhyaayein."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "kashmir",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "box",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "रक्ता",
+     "en": "laal"
+    },
+    {
+     "sa": "शुक्लवर्णिका",
+     "en": "safed rang wali"
+    },
+    {
+     "sa": "कृष्णा",
+     "en": "kaali, shyaam"
+    },
+    {
+     "sa": "सन्ध्यात्रयम्",
+     "en": "teen sandhya"
+    },
+    {
+     "sa": "उदाहृतम्",
+     "en": "kaha gaya"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "सुबह गायत्री, दोपहर सावित्री, शाम सरस्वती.",
+     "cap": "Subah Gayatri, dopahar Saavitri, shaam Saraswati."
+    }
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "fire",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.45
+    ]
+   ],
+   "fx": [
+    "embers"
+   ],
+   "sfx": [
+    "sparkle"
+   ],
+   "badge": {
+    "text": "10 / 100 / 1000 jaap",
+    "emoji": "📿",
+    "color": "gold",
+    "ref": "36.10"
+   },
+   "lines": [
+    {
+     "hi": "और गिनती: दस जाप, इस जन्म के पाप. सौ, पिछले जन्म के. हज़ार, तीन युगों के.",
+     "cap": "Aur ginti: das jaap, is janm ke paap. Sau, pichhle janm ke. Hazaar, teen yugon ke."
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "mathura",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Gayatri kalp: 1008 jaap",
+    "art": "teacher"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "अगला एपिसोड: गायत्री कल्प. फ़ॉलो करो.",
+     "cap": "Agla episode: Gayatri kalp. Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "A calm Raga Yaman morning flute from Instagram's library",
+  "Any trending 'daily routine' audio"
+ ],
+ "hashtags": [
+  "#GarudaPurana",
+  "#Sandhya",
+  "#SandhyaVandan",
+  "#Gayatri",
+  "#Pranayama",
+  "#Hinglish",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode27",
+  "#Reels"
+ ],
+ "caption": "Subah laal, dopahar safed, shaam shyaam: teen sandhya, teen rang. 🦅🌅\n\nGaruda Purana, Episode 27: Teen sandhya, teen rang. In chapter 36 of the Achara Kanda, Hari teaches Rudra the sandhya rite. First pranayama: the Gayatri with Om, the vyahritis and its head, recited three times on a held breath, which burns faults of mind, speech and body (36.2-3). Then sipping water with the right mantra for morning, noon and evening (36.4), sprinkling with kusha water and 'apo hi shtha' (36.5), aghamarshana, and worship of the sun (36.7-8). Stand for the morning sandhya, sit for the evening one, repeating the Gayatri (36.9); ten repetitions remove the sins of this birth, a hundred of past ones, a thousand those of three yugas (36.10). The three sandhyas are three goddesses: red Gayatri, white Savitri, dark Sarasvati (36.11). The text addresses the twice-born (36.3).\n\n“रक्ता भवति गायत्त्री सावित्री शुक्लवर्णिका । कृष्णा सरस्वती ज्ञेया सन्ध्यात्रयमुदाहृतम् ॥”\nGaruda Purana, Achara Kanda 36.11\n\n“Gayatri is red, Savitri is white, and Sarasvati should be known as dark: these are called the three sandhyas.”\n\nKal Episode 28: Gayatri kalp."
+}

@@ -1,0 +1,362 @@
+{
+ "series": "purana",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "voice_hi": "hm_psi",
+ "speed_hi": 1.1,
+ "lang": "hinglish",
+ "cta_sub": "KAL EPISODE 28",
+ "day": 27,
+ "ep": 27,
+ "slug": "shiva-e027-sabse-bada-kaun-hinglish",
+ "purana": "shiva",
+ "title": "Episode 27 (Hinglish): Sabse bada kaun?",
+ "tag": "SHIVA PURANA",
+ "icon": "🔱",
+ "journey": {
+  "label": "Vayaviya Samhita, Purva Khanda",
+  "chapter": 2,
+  "of": 35
+ },
+ "bpm": 110,
+ "raga": "marwa",
+ "seed": 2701,
+ "verse": {
+  "purana": "shiva",
+  "book": "7.1",
+  "chapter": 2,
+  "verse": 31,
+  "sanskrit": "उत्थाय सुचिरं ध्यात्वा रुद्र इत्युद्धरन् गिरम् ।\nआनन्दक्लिन्नसर्वाङ्गः कृताञ्जलिरभाषत ॥",
+  "iast": "utthāya suciraṃ dhyātvā rudra ity uddharan giram |\nānandaklinnasarvāṅgaḥ kṛtāñjalir abhāṣata ||",
+  "translation": "He rose, meditated for a long time, and lifting up the word 'Rudra', his whole body drenched in bliss, he folded his hands and spoke.",
+  "hindi": "वे उठे, बहुत देर तक ध्यान किया, और 'रुद्र' शब्द का उच्चारण करते हुए, आनन्द से पूरे शरीर में भीगे हुए, हाथ जोड़कर बोले।",
+  "claim": "SHIVA PURANA MEIN SACH MEIN LIKHA HAI 👇",
+  "seal": "SHIVA PURANA · VAYAVIYA (PURVA) 2.31",
+  "ref": "Shiva Purana, Vayaviya Samhita, Purva Khanda 2.31"
+ },
+ "art": {
+  "throne": {
+   "lib": "shiva_throne",
+   "path": "art/throne.jpg"
+  },
+  "ascetics": {
+   "lib": "prince_ascetics",
+   "path": "art/ascetics.jpg"
+  },
+  "brahma": {
+   "lib": "brahma_kalighat",
+   "path": "art/brahma.jpg"
+  },
+  "kashmir": {
+   "lib": "shiva_mahadeva_kashmir",
+   "path": "art/kashmir.jpg"
+  },
+  "night": {
+   "lib": "shiva_puja_night",
+   "path": "art/night.jpg"
+  },
+  "nataraja": {
+   "lib": "nataraja_chola",
+   "path": "art/nataraja.jpg"
+  },
+  "sculpt": {
+   "lib": "shiva_temple_sculptures",
+   "path": "art/sculpt.jpg"
+  },
+  "mahakala": {
+   "lib": "mahakala",
+   "path": "art/mahakala.jpg"
+  },
+  "linga": {
+   "lib": "linga_banyan",
+   "path": "art/linga.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "story",
+   "art": "throne",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "music": 0.7,
+   "recap": {
+    "art": "throne",
+    "text": "Ved bhi darta hai."
+   },
+   "lines": [
+    {
+     "hi": "पिछली बार: सीज़न टू शुरू. आज: ऋषियों की सबसे बड़ी बहस.",
+     "cap": "Pichhli baar: Season two shuru. Aaj: rishiyon ki sabse badi behes."
+    }
+   ]
+  },
+  {
+   "kind": "hook",
+   "art": "ascetics",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.4
+    ],
+    [
+     0.5,
+     0.45,
+     1.15
+    ]
+   ],
+   "trans": "zoom",
+   "top": "BREAKING",
+   "title": "SABSE BADA KAUN?",
+   "hl": "KAUN",
+   "fx": [
+    "glitch",
+    "shake"
+   ],
+   "sfx": [
+    "scratch"
+   ],
+   "lines": [
+    {
+     "hi": "छह कुलों के ऋषि. एक सवाल: सबसे परम कौन? ये नहीं, वो नहीं. कोई फ़ैसला नहीं.",
+     "cap": "Chheh kulon ke rishi. Ek sawaal: sabse param kaun? Yeh nahi, woh nahi. Koi faisla nahi."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "brahma",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.5
+    ]
+   ],
+   "trans": "whip",
+   "caps": "type",
+   "pops": [
+    {
+     "at": "Meru",
+     "sticker": "🏔️",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "तो केस गया सुप्रीम कोर्ट: मेरु पर्वत पर, ब्रह्मा जी के पास.",
+     "cap": "Toh case gaya supreme court: Meru parvat par, Brahma ji ke paas."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "mahakala",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "trans": "whip",
+   "caps": "box",
+   "badge": {
+    "text": "Hum andhere mein hain",
+    "emoji": "🌑",
+    "color": "purple",
+    "ref": "2.26"
+   },
+   "lines": [
+    {
+     "hi": "ऋषि बोले: हम घने अँधेरे में हैं. बताइए, वो पहला, शुद्ध, पूरा परमेश्वर कौन है?",
+     "cap": "Rishi bole: hum ghane andhere mein hain. Bataiye, woh pehla, shuddh, poora Parmeshwar kaun hai?"
+    }
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "night",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "riser"
+   ],
+   "quiz": {
+    "q": "Brahma ji ka jawaab kya tha?",
+    "options": [
+     "Main hoon",
+     "Rudra"
+    ],
+    "answer": 1,
+    "reveal": 0.62
+   },
+   "lines": [
+    {
+     "hi": "क्विज़: ब्रह्मा जी ने क्या कहा? मैं? नहीं. बस एक नाम: रुद्र.",
+     "cap": "Quiz: Brahma ji ne kya kaha? Main? Nahi. Bas ek naam: Rudra."
+    }
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "kashmir",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "fx": [
+    "rays"
+   ],
+   "lines": [
+    {
+     "hi": "ब्रह्मा उठे, देर तक ध्यान किया, और बोले: रुद्र.",
+     "cap": "Brahma uthe, der tak dhyaan kiya, aur bole: Rudra."
+    },
+    {
+     "hi": "आनंद से पूरा शरीर भीग गया, हाथ जोड़े, और बोलना शुरू किया.",
+     "cap": "Aanand se poora shareer bheeg gaya, haath jode, aur bolna shuru kiya."
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "sculpt",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.4
+    ],
+    [
+     0.5,
+     0.5,
+     1.55
+    ]
+   ],
+   "music": 0.5,
+   "trans": "whip",
+   "caps": "box",
+   "gloss_title": "Word by word",
+   "gloss": [
+    {
+     "sa": "उत्थाय",
+     "en": "uthkar"
+    },
+    {
+     "sa": "सुचिरं ध्यात्वा",
+     "en": "der tak dhyaan karke"
+    },
+    {
+     "sa": "रुद्र इति",
+     "en": "'Rudra' kehkar"
+    },
+    {
+     "sa": "आनन्दक्लिन्न",
+     "en": "aanand se bheega"
+    },
+    {
+     "sa": "कृताञ्जलिः",
+     "en": "haath jodkar"
+    }
+   ],
+   "lines": [
+    {
+     "hi": "सोचो: सृष्टि के रचयिता, एक नाम लेते ही, आनंद से भीग गए.",
+     "cap": "Socho: srishti ke rachayita, ek naam lete hi, aanand se bheeg gaye."
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "nataraja",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.08
+    ]
+   ],
+   "teaser": {
+    "text": "Brahma ka jawaab: jahaan shabd laut aate hain",
+    "art": "linga"
+   },
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2,
+   "lines": [
+    {
+     "hi": "क्लिफ़हैंगर! ब्रह्मा ने क्या कहा? अगले एपिसोड में. फ़ॉलो करो.",
+     "cap": "Cliffhanger! Brahma ne kya kaha? Agle episode mein. Follow karo."
+    }
+   ]
+  }
+ ],
+ "music_suggestions": [
+  "A tense Raga Marwa santoor track from Instagram's library",
+  "Any trending 'courtroom drama' or cliffhanger audio"
+ ],
+ "hashtags": [
+  "#ShivaPurana",
+  "#Mahadev",
+  "#Rudra",
+  "#Brahma",
+  "#VayaviyaSamhita",
+  "#Hinglish",
+  "#Puranas",
+  "#SanskritShloka",
+  "#Episode27",
+  "#Reels"
+ ],
+ "caption": "Rishiyon ki behes: sabse bada kaun? Brahma ka jawaab: ek naam. 🔱\n\nShiva Purana, Episode 27: Sabse bada kaun? In chapter 2 of the Vayaviya Samhita (Purva Khanda), at the start of a new kalpa, sages of six lineages argue over what is supreme, 'this is highest, no, that is', and cannot decide (2.1-3). They go to Brahma in his city on Mount Meru (2.4-12), praise him as the cause of creation, preservation and dissolution, and confess that they are lost in great darkness: who is the ancient, pure, complete, eternal Supreme Lord (2.18-28)? Brahma's eyes widen in wonder. He rises, meditates a long time, says 'Rudra', and, drenched in bliss, folds his hands to answer (2.30-31). His answer opens the next chapter. English and Hindi renderings are ours; GRETIL prints 'girim', we print 'giram'.\n\n“उत्थाय सुचिरं ध्यात्वा रुद्र इत्युद्धरन् गिरम् । आनन्दक्लिन्नसर्वाङ्गः कृताञ्जलिरभाषत ॥”\nShiva Purana, Vayaviya Samhita (Purva Khanda) 2.31\n\n“He rose, meditated for a long time, and lifting up the word 'Rudra', his whole body drenched in bliss, he folded his hands and spoke.”\n\nKal Episode 28: Brahma ka jawaab, jahaan shabd laut aate hain."
+}
