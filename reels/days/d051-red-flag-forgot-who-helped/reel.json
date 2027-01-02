@@ -1,0 +1,262 @@
+{
+ "day": 51,
+ "slug": "d051-red-flag-forgot-who-helped",
+ "format": "Red flag",
+ "lesson_id": "grateful-and-fair",
+ "title": "Red flag: forgot who helped",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "bpm": 140,
+ "raga": "hamsadhwani",
+ "seed": 351,
+ "verse": {
+  "kanda": "ayodhya",
+  "sarga": 1,
+  "shloka": 25,
+  "sanskrit": "शास्त्रज्ञश्च कृतज्ञश्च पुरुषान्तरकोविदः ।\nयः प्रग्रहानुग्रहयोर्यथान्यायं विचक्षणः ॥",
+  "iast": "śāstrajñaś ca kṛtajñaś ca puruṣāntarakovidaḥ |\nyaḥ pragrahānugrahayor yathānyāyaṃ vicakṣaṇaḥ ||",
+  "translation": "He knew the scriptures, he was grateful, he understood the differences between people, and he was wise in knowing when to restrain and when to show favour, as justice required."
+ },
+ "art": {
+  "glow": {
+   "lib": "celestial_chariot",
+   "path": "art/glow.jpg"
+  },
+  "ring": {
+   "lib": "sita_ashoka_ring",
+   "path": "art/ring.jpg"
+  },
+  "rama": {
+   "lib": "rama_panchayan",
+   "path": "art/rama.jpg"
+  },
+  "court": {
+   "lib": "coronation_kangra",
+   "path": "art/court.jpg"
+  },
+  "team": {
+   "lib": "bridge_monkeys",
+   "path": "art/team.jpg"
+  }
+ },
+ "beats": [
+  {
+   "kind": "hook",
+   "art": "glow",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.5
+    ],
+    [
+     0.5,
+     0.42,
+     1.25
+    ]
+   ],
+   "top": "Red flag:",
+   "title": "FORGOT WHO HELPED",
+   "hl": "HELPED",
+   "vo": "You hit ten K followers, and suddenly the friend who edited your first video is left on seen. Red flag.",
+   "pops": [
+    {
+     "at": "seen.",
+     "sticker": "🚩",
+     "sfx": "boom"
+    }
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "desat"
+   ]
+  },
+  {
+   "kind": "twist",
+   "art": "ring",
+   "cam": [
+    [
+     0.5,
+     0.45,
+     1.6
+    ],
+    [
+     0.5,
+     0.48,
+     1.35
+    ]
+   ],
+   "title": "PLOT TWIST",
+   "vo": "Hanuman crosses the ocean, finds Sita in Lanka, and flies back with the one news Rama was praying for.",
+   "pops": [
+    {
+     "at": "Sita",
+     "sticker": "💍",
+     "sfx": "scratch"
+    }
+   ],
+   "sfx": [
+    "scratch"
+   ],
+   "fx": [
+    "glitch"
+   ]
+  },
+  {
+   "kind": "story",
+   "art": "rama",
+   "cam": [
+    [
+     0.2,
+     0.7,
+     1.5
+    ],
+    [
+     0.3,
+     0.62,
+     1.3
+    ]
+   ],
+   "vo": "And Rama, a prince, says: I have nothing here that could repay this. So this embrace is everything I have. And he hugs him.",
+   "pops": [
+    {
+     "at": "hugs",
+     "sticker": "🫂"
+    }
+   ],
+   "fx": [
+    "rays"
+   ],
+   "sfx": [
+    "riser"
+   ]
+  },
+  {
+   "kind": "verse",
+   "art": "court",
+   "cam": [
+    [
+     0.5,
+     0.4,
+     1.5
+    ],
+    [
+     0.5,
+     0.42,
+     1.3
+    ]
+   ],
+   "vo": "He knew the scriptures, he was grateful, he understood people, and he knew when to be firm and when to be kind, as justice required.",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "kind": "lesson",
+   "art": "rama",
+   "cam": [
+    [
+     0.43,
+     0.3,
+     1.25
+    ],
+    [
+     0.43,
+     0.27,
+     1.6
+    ]
+   ],
+   "badge": {
+    "text": "Never forget your day ones",
+    "emoji": "🫶",
+    "color": "green",
+    "ref": "Ayodhya Kanda 1.25"
+   },
+   "vo": "Grateful, and fair. Remember who helped you, and treat each person the way they've actually earned.",
+   "sfx": [
+    "boom"
+   ],
+   "fx": [
+    "flash",
+    "rays"
+   ]
+  },
+  {
+   "kind": "flex",
+   "art": "team",
+   "cam": [
+    [
+     0.4,
+     0.5,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.6
+    ]
+   ],
+   "vo": "Rama won with a team of monkeys and bears, and he never once acted like he did it alone.",
+   "pops": [
+    {
+     "at": "alone.",
+     "sticker": "🐒"
+    }
+   ],
+   "fx": [
+    "ink"
+   ]
+  },
+  {
+   "kind": "cta",
+   "art": "rama",
+   "cam": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.08
+    ]
+   ],
+   "title": "Day 51 of learning from Rama",
+   "vo": "Day fifty one of learning from Rama. Send this to the friend who was there before the glow up.",
+   "pops": [
+    {
+     "at": "Send",
+     "sticker": "📩"
+    }
+   ],
+   "sfx": [
+    "shankh"
+   ],
+   "fx": [
+    "embers"
+   ],
+   "min": 3.2
+  }
+ ],
+ "music_suggestions": [
+  "A warm, nostalgic 'friendship' track from Instagram's library",
+  "Any trending 'day ones' audio"
+ ],
+ "caption": "Red flag: forgot who helped 🚩\n\nWhen Hanuman returns from Lanka with news of Sita, Rama says he has nothing that could repay him, so his embrace is everything he has to give, and he holds him close (Yuddha Kanda 1.13). Valmiki had already named this trait in his portrait of Rama: grateful, and fair to each person.\n\n“शास्त्रज्ञश्च कृतज्ञश्च पुरुषान्तरकोविदः । यः प्रग्रहानुग्रहयोर्यथान्यायं विचक्षणः ॥”\nValmiki Ramayana, Ayodhya Kanda 1.25\n\nNever forget your day ones. Day 51 of learning from Rama.",
+ "hashtags": [
+  "#Ramayana",
+  "#Valmiki",
+  "#ShriRam",
+  "#JaiShriRam",
+  "#Hanuman",
+  "#Gratitude",
+  "#Friendship",
+  "#LifeLessons",
+  "#Reels",
+  "#SanskritShloka"
+ ]
+}
